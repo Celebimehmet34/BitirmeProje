@@ -1,0 +1,2001 @@
+cell_id,cell_type,donor,condition,n_counts
+AAACATACCTCGCT-1,CD14+ Monocytes,patient_1256,ctrl,3420
+AAACATACGCCAAT-1,CD14+ Monocytes,patient_1016,ctrl,1142
+AAACCGTGAGCCAT-1,CD4 T cells,patient_1016,ctrl,1414
+AAACGGCTGTTTGG-1,CD4 T cells,patient_1488,ctrl,764
+AAACGGCTTACTCT-1,FCGR3A+ Monocytes,patient_1488,ctrl,2245
+AAACTTGAGGAAAT-1,CD4 T cells,patient_1244,ctrl,1521
+AAAGATCTACACAC-1,CD4 T cells,patient_1256,ctrl,912
+AAAGGCCTTGACAC-1,B cells,patient_101,ctrl,784
+AAAGTTTGCGAGAG-1,FCGR3A+ Monocytes,patient_1488,ctrl,1856
+AAAGTTTGTCTAGG-1,CD4 T cells,patient_1256,ctrl,1110
+AAATCCCTAAGAGT-1,CD4 T cells,patient_107,ctrl,1333
+AAATCTGATTCTGT-1,CD4 T cells,patient_101,ctrl,941
+AAATTCGATAAGGA-1,CD4 T cells,patient_1016,ctrl,698
+AAATTCGATGTCGA-1,B cells,patient_1016,ctrl,899
+AAATTGACAAACAG-1,CD14+ Monocytes,patient_1016,ctrl,1854
+AAATTGACGCTTCC-1,NK cells,patient_1256,ctrl,834
+AACACTCTAAGTAG-1,CD14+ Monocytes,patient_1039,ctrl,2996
+AACCACGATACTCT-1,CD8 T cells,patient_1015,ctrl,980
+AACCAGTGGACGAG-1,CD4 T cells,patient_1256,ctrl,1566
+AACCCAGACCGATA-1,CD14+ Monocytes,patient_1015,ctrl,1643
+AACGCAACCAGTTG-1,CD4 T cells,patient_101,ctrl,1316
+AACGCATGGCCATA-1,CD14+ Monocytes,patient_1016,ctrl,1930
+AACGCATGTGAAGA-1,CD14+ Monocytes,patient_1015,ctrl,1338
+AACGGTACCCATGA-1,CD4 T cells,patient_1244,ctrl,1114
+AACGGTTGACTACG-1,FCGR3A+ Monocytes,patient_1244,ctrl,2170
+AACGTGTGACGCAT-1,CD4 T cells,patient_1244,ctrl,1039
+AACGTGTGTATGCG-1,CD4 T cells,patient_1244,ctrl,757
+AACTACCTGTAAAG-1,FCGR3A+ Monocytes,patient_1016,ctrl,2180
+AACTCGGATCAGTG-1,CD8 T cells,patient_1256,ctrl,703
+AACTTGCTGGGCAA-1,CD8 T cells,patient_1016,ctrl,912
+AAGAATCTCTAGTG-1,CD4 T cells,patient_107,ctrl,1331
+AAGAATCTGTGAGG-1,CD14+ Monocytes,patient_1244,ctrl,1989
+AAGACAGATCTCCG-1,CD8 T cells,patient_1016,ctrl,678
+AAGATGGACCGATA-1,CD4 T cells,patient_1488,ctrl,1104
+AAGCAAGATAACCG-1,FCGR3A+ Monocytes,patient_1015,ctrl,2121
+AAGCAAGATATGGC-1,NK cells,patient_1256,ctrl,694
+AAGCGACTAAACGA-1,CD14+ Monocytes,patient_1015,ctrl,1125
+AAGCGACTATGTCG-1,CD4 T cells,patient_1039,ctrl,1262
+AAGCGTACGGTGTT-1,CD4 T cells,patient_101,ctrl,1700
+AAGGCTACTCTATC-1,CD4 T cells,patient_1015,ctrl,1053
+AAGGTCACACCTTT-1,B cells,patient_107,ctrl,1257
+AAGGTCTGTTGAGC-1,CD4 T cells,patient_1488,ctrl,1110
+AAGTAACTGTCAAC-1,CD4 T cells,patient_1015,ctrl,1333
+AAGTAACTTCAGTG-1,NK cells,patient_1015,ctrl,1033
+AAGTAACTTCCGTC-1,CD4 T cells,patient_1039,ctrl,835
+AAGTATACACCTTT-1,CD4 T cells,patient_1039,ctrl,753
+AAGTCTCTTGTCCC-1,CD4 T cells,patient_1015,ctrl,1232
+AAGTGCACGCCCTT-1,CD4 T cells,patient_1488,ctrl,770
+AAGTGGCTACTGTG-1,CD14+ Monocytes,patient_1015,ctrl,1710
+AAGTGGCTCTTCTA-1,CD14+ Monocytes,patient_1488,ctrl,1082
+AAGTTATGAACGTC-1,CD4 T cells,patient_1488,ctrl,1130
+AAGTTATGCTAAGC-1,CD14+ Monocytes,patient_1015,ctrl,2376
+AAGTTATGTTACTC-1,CD4 T cells,patient_1039,ctrl,1552
+AATAACACGGTAAA-1,CD14+ Monocytes,patient_1015,ctrl,1047
+AATACCCTTTAGGC-1,CD4 T cells,patient_1016,ctrl,1548
+AATACTGAAGGAGC-1,CD14+ Monocytes,patient_1256,ctrl,2946
+AATACTGACCTCCA-1,CD4 T cells,patient_1015,ctrl,1105
+AATACTGATCGCTC-1,CD14+ Monocytes,patient_1016,ctrl,2645
+AATCCGGATTTACC-1,CD4 T cells,patient_1015,ctrl,998
+AATCCTTGGTGTTG-1,CD14+ Monocytes,patient_1016,ctrl,1917
+AATCTAGACTTTAC-1,CD4 T cells,patient_1015,ctrl,1019
+AATGATACGTACGT-1,CD4 T cells,patient_1039,ctrl,1057
+AATGCGTGTCCCAC-1,NK cells,patient_1015,ctrl,1041
+AATGGAGACAAAGA-1,CD14+ Monocytes,patient_107,ctrl,3698
+AATGGAGAGAAGGC-1,CD4 T cells,patient_1016,ctrl,1075
+AATGGCTGTGCAGT-1,CD4 T cells,patient_1256,ctrl,1149
+AATGTAACCACCAA-1,NK cells,patient_1256,ctrl,664
+AATTACGAAAACGA-1,CD4 T cells,patient_1244,ctrl,1323
+AATTACGATTGCTT-1,CD14+ Monocytes,patient_1015,ctrl,2265
+AATTGATGGAACCT-1,CD4 T cells,patient_1016,ctrl,1196
+ACAACCGATCCAGA-1,FCGR3A+ Monocytes,patient_1016,ctrl,2472
+ACAAGAGACGAGTT-1,B cells,patient_1015,ctrl,1207
+ACAAGCACTACGAC-1,CD4 T cells,patient_1488,ctrl,1104
+ACAATAACACACTG-1,FCGR3A+ Monocytes,patient_1488,ctrl,2239
+ACAATCCTCACTTT-1,B cells,patient_1016,ctrl,812
+ACACATCTACCAGT-1,CD14+ Monocytes,patient_101,ctrl,2212
+ACACATCTTGCGTA-1,CD8 T cells,patient_1016,ctrl,948
+ACACCAGACTAGTG-1,CD4 T cells,patient_1244,ctrl,997
+ACACGATGCATGGT-1,B cells,patient_1256,ctrl,1106
+ACACGTGATGACTG-1,B cells,patient_1015,ctrl,864
+ACAGGTACGCGTTA-1,CD4 T cells,patient_1488,ctrl,1226
+ACAGTCGAAGCGGA-1,CD8 T cells,patient_1016,ctrl,944
+ACAGTGACCGTTAG-1,CD14+ Monocytes,patient_1244,ctrl,3953
+ACAGTGACCTTCGC-1,CD14+ Monocytes,patient_1488,ctrl,1160
+ACAGTTCTGGTGAG-1,CD14+ Monocytes,patient_1015,ctrl,1467
+ACATGGTGAGGAGC-1,CD4 T cells,patient_1016,ctrl,751
+ACCAACGATACGAC-1,FCGR3A+ Monocytes,patient_1488,ctrl,2755
+ACCACCTGGTGTTG-1,CD4 T cells,patient_1039,ctrl,960
+ACCACCTGGTTGAC-1,FCGR3A+ Monocytes,patient_1256,ctrl,2842
+ACCACCTGTCCTCG-1,B cells,patient_1015,ctrl,863
+ACCAGCCTGGGTGA-1,CD4 T cells,patient_1488,ctrl,1208
+ACCAGCCTGGTTTG-1,CD14+ Monocytes,patient_107,ctrl,2321
+ACCAGTGAACCTTT-1,B cells,patient_1016,ctrl,1259
+ACCATTACTCGCCT-1,CD4 T cells,patient_1488,ctrl,1196
+ACCCGTACCGAGAG-1,FCGR3A+ Monocytes,patient_1488,ctrl,1892
+ACCCGTTGGCATCA-1,FCGR3A+ Monocytes,patient_1016,ctrl,3019
+ACCGAAACAGCGTT-1,CD14+ Monocytes,patient_1016,ctrl,2017
+ACCGCGGAACACGT-1,CD14+ Monocytes,patient_1015,ctrl,3477
+ACCGTGCTACTAGC-1,CD8 T cells,patient_1256,ctrl,903
+ACCTATTGTGAACC-1,CD4 T cells,patient_1244,ctrl,1122
+ACCTATTGTGGAAA-1,B cells,patient_1256,ctrl,1483
+ACCTCCGACACCAA-1,CD14+ Monocytes,patient_1015,ctrl,1481
+ACCTCCGACTACTT-1,NK cells,patient_101,ctrl,789
+ACCTGAGAGTCCTC-1,CD14+ Monocytes,patient_1015,ctrl,1125
+ACCTGAGATGCTAG-1,FCGR3A+ Monocytes,patient_1488,ctrl,2169
+ACCTGAGATTTCAC-1,B cells,patient_1015,ctrl,871
+ACCTGGCTGCCCTT-1,CD4 T cells,patient_1488,ctrl,1384
+ACCTGGCTGCGAGA-1,CD4 T cells,patient_1488,ctrl,1105
+ACGAAGCTAACAGA-1,CD4 T cells,patient_1015,ctrl,988
+ACGAAGCTAAGATG-1,CD4 T cells,patient_1244,ctrl,817
+ACGAAGCTAGAGGC-1,CD4 T cells,patient_1488,ctrl,1190
+ACGAGGGAGTTGAC-1,B cells,patient_1015,ctrl,1026
+ACGAGTACTTGTGG-1,NK cells,patient_101,ctrl,979
+ACGATTCTAATGCC-1,CD4 T cells,patient_1016,ctrl,888
+ACGCAATGAGGGTG-1,CD14+ Monocytes,patient_1244,ctrl,2192
+ACGCCACTACAGTC-1,CD4 T cells,patient_1488,ctrl,1194
+ACGCCACTCAATCG-1,CD4 T cells,patient_1244,ctrl,1464
+ACGCCACTCTCAAG-1,B cells,patient_1015,ctrl,937
+ACGCCACTTCTATC-1,CD14+ Monocytes,patient_1015,ctrl,702
+ACGCCGGAGCATCA-1,CD8 T cells,patient_1016,ctrl,794
+ACGCGGTGCTCGCT-1,CD4 T cells,patient_1016,ctrl,732
+ACGCGGTGTGCCAA-1,CD8 T cells,patient_1016,ctrl,923
+ACGCGGTGTGGCAT-1,CD4 T cells,patient_1244,ctrl,1463
+ACGCTCACCTAGCA-1,B cells,patient_1488,ctrl,1677
+ACGGAACTGGGTGA-1,CD4 T cells,patient_1256,ctrl,755
+ACGGAACTTATTCC-1,CD8 T cells,patient_1016,ctrl,726
+ACGGAGGATGCTGA-1,CD4 T cells,patient_1039,ctrl,1222
+ACGGCGTGCAGCTA-1,FCGR3A+ Monocytes,patient_1244,ctrl,4686
+ACGGCTCTCTGTTT-1,CD14+ Monocytes,patient_1015,ctrl,2178
+ACGGGAGAAAGGCG-1,CD4 T cells,patient_1015,ctrl,1863
+ACGGTATGACCAGT-1,CD14+ Monocytes,patient_1015,ctrl,2511
+ACGGTATGCCGCTT-1,CD14+ Monocytes,patient_1488,ctrl,2039
+ACGTCAGAGGTGAG-1,CD4 T cells,patient_1256,ctrl,913
+ACGTCGCTCAGGAG-1,CD4 T cells,patient_101,ctrl,1302
+ACGTGATGCTGAGT-1,FCGR3A+ Monocytes,patient_1015,ctrl,1582
+ACGTGATGGCATCA-1,B cells,patient_1488,ctrl,1473
+ACGTGCCTTGGAGG-1,CD4 T cells,patient_101,ctrl,610
+ACGTGCCTTGTCCC-1,CD8 T cells,patient_1488,ctrl,922
+ACGTTACTCTGTTT-1,CD14+ Monocytes,patient_1256,ctrl,3626
+ACGTTGGACTCAGA-1,CD4 T cells,patient_1244,ctrl,1461
+ACGTTGGAGGTCAT-1,CD4 T cells,patient_1016,ctrl,788
+ACGTTTACAGCTCA-1,CD4 T cells,patient_1488,ctrl,2052
+ACTCAGGACAAGCT-1,CD4 T cells,patient_1488,ctrl,1144
+ACTCAGGATATGCG-1,CD4 T cells,patient_1015,ctrl,1333
+ACTCCCGAGATACC-1,CD4 T cells,patient_1015,ctrl,981
+ACTCGAGAGTAGCT-1,CD14+ Monocytes,patient_1244,ctrl,1259
+ACTCTATGCTTATC-1,B cells,patient_1015,ctrl,1854
+ACTGAGACCGGGAA-1,FCGR3A+ Monocytes,patient_1016,ctrl,2657
+ACTGAGACTTCTTG-1,CD4 T cells,patient_1488,ctrl,1216
+ACTGCCACTAGCGT-1,NK cells,patient_101,ctrl,739
+ACTTAGCTAGTTCG-1,CD4 T cells,patient_1256,ctrl,631
+ACTTGACTTCACCC-1,CD14+ Monocytes,patient_1015,ctrl,4390
+ACTTGGGAATGGTC-1,CD4 T cells,patient_1488,ctrl,1277
+AGAAAGTGTGCATG-1,CD4 T cells,patient_1488,ctrl,1189
+AGAACAGACCATAG-1,CD4 T cells,patient_101,ctrl,1202
+AGAACGCTCACTTT-1,CD8 T cells,patient_1016,ctrl,992
+AGACACACCCTACC-1,CD4 T cells,patient_1015,ctrl,659
+AGACACTGTCCGAA-1,B cells,patient_1015,ctrl,2271
+AGACCTGATACTTC-1,CD14+ Monocytes,patient_1244,ctrl,2429
+AGACTTCTATCAGC-1,CD4 T cells,patient_1015,ctrl,1348
+AGAGAAACCCGCTT-1,CD4 T cells,patient_1256,ctrl,1258
+AGATATACTTAGGC-1,CD4 T cells,patient_1015,ctrl,1319
+AGATTAACGTATCG-1,CD14+ Monocytes,patient_101,ctrl,2697
+AGATTCCTGGGAGT-1,CD4 T cells,patient_1488,ctrl,1290
+AGATTCCTTAGTCG-1,FCGR3A+ Monocytes,patient_1016,ctrl,2194
+AGCAAGCTCAAGCT-1,CD4 T cells,patient_1016,ctrl,1401
+AGCACAACTTCGTT-1,CD14+ Monocytes,patient_1488,ctrl,2114
+AGCATCGACAGATC-1,CD4 T cells,patient_1015,ctrl,1002
+AGCATTCTTTCTCA-1,CD4 T cells,patient_1256,ctrl,649
+AGCCAATGGAGGGT-1,CD4 T cells,patient_1488,ctrl,750
+AGCCAATGTATTCC-1,CD8 T cells,patient_1016,ctrl,926
+AGCCACCTTAGTCG-1,CD4 T cells,patient_107,ctrl,1766
+AGCCGGACAGCACT-1,CD4 T cells,patient_1488,ctrl,1341
+AGCCTCTGCAATCG-1,CD4 T cells,patient_1488,ctrl,1087
+AGCGATACGGTACT-1,FCGR3A+ Monocytes,patient_1015,ctrl,4036
+AGCGCTCTGGTGGA-1,CD4 T cells,patient_1488,ctrl,1162
+AGCTCGCTCGGAGA-1,B cells,patient_101,ctrl,807
+AGGAAATGACCATG-1,CD4 T cells,patient_1244,ctrl,1113
+AGGAACCTTTTGCT-1,NK cells,patient_1256,ctrl,767
+AGGACTTGCAGAGG-1,B cells,patient_1256,ctrl,1210
+AGGAGTCTCTACGA-1,NK cells,patient_1256,ctrl,738
+AGGATAGATGCTAG-1,Dendritic cells,patient_1039,ctrl,3369
+AGGATGCTCTGCAA-1,CD4 T cells,patient_1039,ctrl,1993
+AGGCTAACCGTTAG-1,CD4 T cells,patient_1256,ctrl,1187
+AGGGCCACTCCAGA-1,CD4 T cells,patient_1015,ctrl,1069
+AGGGCCTGTTACCT-1,B cells,patient_1488,ctrl,1404
+AGGTACACCGTGTA-1,NK cells,patient_101,ctrl,956
+AGGTCATGGGTATC-1,CD8 T cells,patient_1015,ctrl,668
+AGGTCATGGTTTCT-1,CD14+ Monocytes,patient_1256,ctrl,3122
+AGGTCTGACGCTAA-1,CD4 T cells,patient_1256,ctrl,1905
+AGTAAGGATTGACG-1,CD4 T cells,patient_107,ctrl,919
+AGTAATTGTTCTTG-1,CD4 T cells,patient_1244,ctrl,1165
+AGTACGTGGCGAAG-1,CD14+ Monocytes,patient_101,ctrl,1344
+AGTATCCTGCGAAG-1,Dendritic cells,patient_1016,ctrl,4159
+AGTCACGAGCTTCC-1,NK cells,patient_1039,ctrl,1124
+AGTCAGACCACTAG-1,NK cells,patient_1244,ctrl,1011
+AGTCAGACTTCCCG-1,CD4 T cells,patient_1488,ctrl,1225
+AGTCGCCTCTGGAT-1,CD8 T cells,patient_1016,ctrl,1014
+AGTCTTACCTCAGA-1,CD4 T cells,patient_1015,ctrl,1339
+AGTCTTACTTCGCC-1,CD4 T cells,patient_1244,ctrl,1048
+AGTGACACAAGGTA-1,CD14+ Monocytes,patient_1488,ctrl,2466
+AGTGACACGGGTGA-1,CD14+ Monocytes,patient_1488,ctrl,1150
+AGTGACTGTTTCGT-1,NK cells,patient_1015,ctrl,1017
+AGTGCAACCACTGA-1,NK cells,patient_1488,ctrl,871
+AGTGCAACGGCGAA-1,CD4 T cells,patient_1244,ctrl,1518
+AGTGTTCTCTACGA-1,NK cells,patient_1256,ctrl,885
+AGTGTTCTCTGATG-1,CD4 T cells,patient_1256,ctrl,1400
+AGTTAAACTAGCGT-1,CD8 T cells,patient_1015,ctrl,890
+AGTTTAGAATTCTC-1,CD4 T cells,patient_1039,ctrl,1216
+AGTTTAGATAAGCC-1,CD14+ Monocytes,patient_1015,ctrl,3492
+AGTTTAGATGCTTT-1,CD4 T cells,patient_1016,ctrl,1095
+AGTTTCACATCACG-1,CD8 T cells,patient_1016,ctrl,939
+ATAACATGTGAAGA-1,B cells,patient_101,ctrl,753
+ATAAGTACCTCGAA-1,CD14+ Monocytes,patient_107,ctrl,1949
+ATAAGTTGACGGGA-1,B cells,patient_1016,ctrl,1002
+ATAATCGAGGTGTT-1,CD4 T cells,patient_1488,ctrl,1122
+ATAATCGAGTGAGG-1,CD8 T cells,patient_1015,ctrl,795
+ATACACCTACAGTC-1,CD14+ Monocytes,patient_1256,ctrl,2471
+ATAGATTGAAACAG-1,CD4 T cells,patient_1256,ctrl,1400
+ATAGCCGATCGTGA-1,B cells,patient_1488,ctrl,681
+ATAGGAGATTTCTG-1,CD14+ Monocytes,patient_107,ctrl,1241
+ATAGGCTGAGAAGT-1,CD14+ Monocytes,patient_107,ctrl,2282
+ATAGGCTGCTGCTC-1,CD4 T cells,patient_1256,ctrl,1286
+ATAGTCCTCCGCTT-1,CD4 T cells,patient_1016,ctrl,3641
+ATAGTTGAACCTAG-1,CD4 T cells,patient_1015,ctrl,639
+ATATACGAGTCTAG-1,CD14+ Monocytes,patient_1244,ctrl,1500
+ATCAACCTGGACGA-1,CD14+ Monocytes,patient_107,ctrl,1372
+ATCACACTGTTGCA-1,B cells,patient_1015,ctrl,1572
+ATCACGGACCGATA-1,NK cells,patient_101,ctrl,748
+ATCACTACGACGGA-1,CD4 T cells,patient_1488,ctrl,1225
+ATCACTTGCGCAAT-1,CD4 T cells,patient_1256,ctrl,1394
+ATCAGGTGGAACTC-1,CD4 T cells,patient_1256,ctrl,906
+ATCCGCACACTTTC-1,CD4 T cells,patient_1256,ctrl,860
+ATCCTAACGAAGGC-1,CD4 T cells,patient_1256,ctrl,1009
+ATCGACGAGGTGGA-1,CD4 T cells,patient_1488,ctrl,1298
+ATCGCCACAGGCGA-1,CD14+ Monocytes,patient_1256,ctrl,2601
+ATCGCGCTATGGTC-1,B cells,patient_1015,ctrl,2164
+ATCGGAACTTCTAC-1,CD14+ Monocytes,patient_1256,ctrl,1225
+ATCGGTGAAGCGGA-1,B cells,patient_1256,ctrl,1659
+ATCGGTGAGGTTCA-1,FCGR3A+ Monocytes,patient_1488,ctrl,3509
+ATCTACACGGAGGT-1,B cells,patient_1015,ctrl,1245
+ATCTACTGAAGCCT-1,CD4 T cells,patient_1244,ctrl,946
+ATCTCAACTCGCCT-1,CD14+ Monocytes,patient_1016,ctrl,914
+ATCTGTTGATTCTC-1,CD4 T cells,patient_1488,ctrl,912
+ATCTGTTGCGTTGA-1,NK cells,patient_107,ctrl,777
+ATCTTGACCGGAGA-1,CD4 T cells,patient_1039,ctrl,1200
+ATGAGAGACTCCCA-1,CD14+ Monocytes,patient_1256,ctrl,2282
+ATGAGCACAGAGTA-1,CD4 T cells,patient_1244,ctrl,1177
+ATGAGCACAGCATC-1,CD4 T cells,patient_1256,ctrl,1187
+ATGCACGATAGCCA-1,CD4 T cells,patient_107,ctrl,895
+ATGCACGATTCATC-1,CD4 T cells,patient_101,ctrl,904
+ATGCAGTGTGTGCA-1,CD14+ Monocytes,patient_1488,ctrl,1176
+ATGCGATGCGAGTT-1,CD4 T cells,patient_1488,ctrl,780
+ATGCGATGTGAGCT-1,CD4 T cells,patient_107,ctrl,1067
+ATGGTGACCGGGAA-1,NK cells,patient_1488,ctrl,764
+ATGTCACTCAAGCT-1,NK cells,patient_1244,ctrl,833
+ATGTCGGATGAAGA-1,CD4 T cells,patient_1488,ctrl,990
+ATGTCGGATGGAGG-1,CD4 T cells,patient_1244,ctrl,2027
+ATGTTAGAGAGAGC-1,CD4 T cells,patient_1256,ctrl,946
+ATGTTGCTAAGTAG-1,Dendritic cells,patient_1015,ctrl,3452
+ATTACCTGCTACCC-1,CD4 T cells,patient_1488,ctrl,913
+ATTACCTGGGAGTG-1,CD14+ Monocytes,patient_1256,ctrl,2950
+ATTAGATGCTTTAC-1,CD8 T cells,patient_1016,ctrl,989
+ATTAGATGGGGTGA-1,B cells,patient_1015,ctrl,867
+ATTAGTGACCTCCA-1,CD4 T cells,patient_1244,ctrl,1431
+ATTAGTGATTCTAC-1,CD4 T cells,patient_1016,ctrl,865
+ATTATGGATCCGTC-1,CD4 T cells,patient_101,ctrl,950
+ATTCGGGATGAACC-1,B cells,patient_1256,ctrl,1138
+ATTGCACTCCTCAC-1,NK cells,patient_1256,ctrl,645
+ATTGCACTGAGGTG-1,CD4 T cells,patient_1488,ctrl,1139
+ATTGCGGACTCTAT-1,B cells,patient_1256,ctrl,976
+ATTGCGGATGTCTT-1,CD14+ Monocytes,patient_1015,ctrl,4163
+ATTGCTACAAAAGC-1,NK cells,patient_1256,ctrl,865
+ATTGCTACCTCTCG-1,FCGR3A+ Monocytes,patient_1015,ctrl,2831
+ATTGCTTGCCTAAG-1,NK cells,patient_1244,ctrl,691
+ATTGGGTGTGCGTA-1,CD4 T cells,patient_1244,ctrl,1403
+ATTGGTCTGCATAC-1,CD4 T cells,patient_1488,ctrl,1593
+ATTGTAGAGACGGA-1,CD8 T cells,patient_101,ctrl,1138
+ATTGTCTGCTTATC-1,CD8 T cells,patient_1016,ctrl,813
+ATTTAGGATGCAGT-1,NK cells,patient_1015,ctrl,968
+ATTTCCGAGGAACG-1,CD4 T cells,patient_107,ctrl,1050
+ATTTCCGATTGCTT-1,CD14+ Monocytes,patient_1244,ctrl,565
+ATTTCGTGATGTGC-1,CD4 T cells,patient_1015,ctrl,566
+ATTTCGTGCCTACC-1,CD14+ Monocytes,patient_1244,ctrl,843
+ATTTCGTGTGAGGG-1,NK cells,patient_1039,ctrl,763
+ATTTCTCTCATGCA-1,CD4 T cells,patient_101,ctrl,1329
+ATTTGCACCTTCGC-1,CD14+ Monocytes,patient_1256,ctrl,4003
+CAAACTCTTTACCT-1,CD14+ Monocytes,patient_1488,ctrl,1614
+CAAAGCTGAACCGT-1,CD8 T cells,patient_1244,ctrl,932
+CAAAGCTGCCTACC-1,CD4 T cells,patient_1015,ctrl,1394
+CAAATATGACTCAG-1,B cells,patient_1039,ctrl,1029
+CAACAGACATACCG-1,CD8 T cells,patient_1016,ctrl,1023
+CAACGTGACTGAGT-1,CD4 T cells,patient_1016,ctrl,621
+CAACTTTGCCACCT-1,CD8 T cells,patient_1244,ctrl,1016
+CAAGAAGACCAACA-1,CD4 T cells,patient_1015,ctrl,1163
+CAAGACTGAGTCGT-1,CD4 T cells,patient_1015,ctrl,977
+CAAGCATGGTACGT-1,CD4 T cells,patient_1488,ctrl,1115
+CAAGCTGACAATCG-1,CD8 T cells,patient_1015,ctrl,822
+CAAGGTTGGGTACT-1,CD4 T cells,patient_1016,ctrl,1288
+CAAGTCGACTGTAG-1,CD4 T cells,patient_1244,ctrl,1040
+CAATAAACTGAGAA-1,CD4 T cells,patient_1016,ctrl,1006
+CAATAATGATGCTG-1,CD14+ Monocytes,patient_1016,ctrl,836
+CAATGGACCAGTTG-1,CD4 T cells,patient_101,ctrl,1247
+CAATTCACATGCTG-1,B cells,patient_1488,ctrl,581
+CACAACGACAGAGG-1,CD4 T cells,patient_1488,ctrl,1087
+CACACCTGCAGATC-1,CD4 T cells,patient_1015,ctrl,1304
+CACACCTGCGGAGA-1,CD4 T cells,patient_1244,ctrl,1033
+CACACCTGTGTCTT-1,CD4 T cells,patient_1016,ctrl,1758
+CACAGATGAAGAGT-1,CD4 T cells,patient_1256,ctrl,1477
+CACATGGAGGGAGT-1,CD4 T cells,patient_1016,ctrl,904
+CACCGGGAAGGAGC-1,CD14+ Monocytes,patient_1256,ctrl,1287
+CACCGTTGTCGTAG-1,FCGR3A+ Monocytes,patient_1016,ctrl,3097
+CACCTGACGGGCAA-1,CD14+ Monocytes,patient_1256,ctrl,3106
+CACGAAACGCATAC-1,B cells,patient_1256,ctrl,1041
+CACGACCTCGTAGT-1,CD4 T cells,patient_1488,ctrl,1304
+CACGCTACTAAGCC-1,Dendritic cells,patient_1256,ctrl,1302
+CACGGGTGCTTTAC-1,CD4 T cells,patient_1256,ctrl,1112
+CACTGCACGGAGGT-1,CD14+ Monocytes,patient_1015,ctrl,607
+CACTGCTGACCCTC-1,CD4 T cells,patient_1488,ctrl,1512
+CACTTTGACTGTTT-1,CD14+ Monocytes,patient_1488,ctrl,628
+CAGAAGCTGCGAAG-1,CD4 T cells,patient_1256,ctrl,1518
+CAGACTGACTCTCG-1,CD4 T cells,patient_101,ctrl,954
+CAGAGGGAGACACT-1,CD14+ Monocytes,patient_107,ctrl,1481
+CAGCCTACCTGAAC-1,CD4 T cells,patient_1016,ctrl,656
+CAGCGGACTATTCC-1,CD4 T cells,patient_107,ctrl,942
+CAGCGTCTGTTCTT-1,CD14+ Monocytes,patient_1488,ctrl,1886
+CAGCGTCTTCGTGA-1,CD4 T cells,patient_1244,ctrl,1417
+CAGCTCACGGTACT-1,CD4 T cells,patient_1015,ctrl,2191
+CAGCTCTGAAGAGT-1,CD4 T cells,patient_1015,ctrl,1003
+CAGCTCTGTCATTC-1,CD4 T cells,patient_1244,ctrl,824
+CAGGAACTACACGT-1,CD4 T cells,patient_1015,ctrl,948
+CAGGCCGAAAGATG-1,CD4 T cells,patient_1016,ctrl,1919
+CAGTGATGGGTCAT-1,CD14+ Monocytes,patient_1244,ctrl,2256
+CAGTGTGACTTTAC-1,CD4 T cells,patient_1244,ctrl,1226
+CAGTGTGATCAGGT-1,CD8 T cells,patient_1256,ctrl,1252
+CAGTTACTTGCCCT-1,NK cells,patient_1488,ctrl,1538
+CAGTTTACTCATTC-1,CD4 T cells,patient_1256,ctrl,1076
+CATAAAACGTCTGA-1,CD4 T cells,patient_1244,ctrl,1292
+CATAACCTACCTAG-1,CD14+ Monocytes,patient_1488,ctrl,4105
+CATACTACACTACG-1,CD4 T cells,patient_1016,ctrl,1150
+CATAGTCTAATGCC-1,B cells,patient_1488,ctrl,1089
+CATAGTCTCTGTTT-1,CD14+ Monocytes,patient_1039,ctrl,2031
+CATAGTCTGGCAAG-1,CD4 T cells,patient_1244,ctrl,1295
+CATCAACTACTACG-1,CD4 T cells,patient_1244,ctrl,1094
+CATCATACGCCTTC-1,CD4 T cells,patient_1256,ctrl,1030
+CATCGCTGGCTAAC-1,CD4 T cells,patient_1488,ctrl,826
+CATGCCACAACTGC-1,CD14+ Monocytes,patient_1256,ctrl,754
+CATGCGCTCCTTCG-1,B cells,patient_1256,ctrl,1107
+CATGGATGGGTGGA-1,B cells,patient_107,ctrl,660
+CATGTACTCAAGCT-1,CD14+ Monocytes,patient_1016,ctrl,1202
+CATGTTTGGATAGA-1,CD4 T cells,patient_1488,ctrl,1359
+CATGTTTGTCTCTA-1,CD4 T cells,patient_1244,ctrl,1064
+CATTGTACCTGATG-1,NK cells,patient_1256,ctrl,913
+CATTTGTGGGTCTA-1,CD4 T cells,patient_1488,ctrl,1124
+CCAAAGTGCTGTAG-1,CD4 T cells,patient_1015,ctrl,1261
+CCAATTTGCCTACC-1,CD14+ Monocytes,patient_1256,ctrl,2326
+CCACTGACGACAGG-1,CD8 T cells,patient_1488,ctrl,1491
+CCACTGACGTGAGG-1,CD4 T cells,patient_1488,ctrl,1189
+CCACTGACTGCCAA-1,CD4 T cells,patient_1256,ctrl,1078
+CCACTGTGACGACT-1,NK cells,patient_1015,ctrl,901
+CCACTGTGGCTAAC-1,CD14+ Monocytes,patient_107,ctrl,2027
+CCAGAAACATGCTG-1,CD4 T cells,patient_1015,ctrl,829
+CCAGACCTCTTATC-1,CD4 T cells,patient_101,ctrl,1154
+CCAGACCTTAAGCC-1,CD4 T cells,patient_1256,ctrl,1155
+CCAGCACTGCATAC-1,Dendritic cells,patient_107,ctrl,2946
+CCATCCGAACTTTC-1,CD4 T cells,patient_101,ctrl,1717
+CCCAACACCAAGCT-1,CD14+ Monocytes,patient_1015,ctrl,2928
+CCCAACTGACGTTG-1,CD14+ Monocytes,patient_1015,ctrl,3921
+CCCAACTGCAATCG-1,CD4 T cells,patient_1244,ctrl,839
+CCCGAACTCTGTTT-1,CD4 T cells,patient_1244,ctrl,1261
+CCCGGAGAGGGAGT-1,CD14+ Monocytes,patient_1015,ctrl,1959
+CCCTCAGAGGTAAA-1,CD4 T cells,patient_1015,ctrl,1098
+CCCTGATGGAACCT-1,CD4 T cells,patient_1015,ctrl,888
+CCGATAGAGCGGAA-1,CD4 T cells,patient_1015,ctrl,1240
+CCGGAGACTCTACT-1,CD4 T cells,patient_1488,ctrl,1257
+CCGGAGTGATTGGC-1,CD4 T cells,patient_1256,ctrl,1062
+CCTAAACTACGGAG-1,CD4 T cells,patient_1015,ctrl,864
+CCTAAACTGTGTAC-1,CD4 T cells,patient_1488,ctrl,1283
+CCTACCGACATGAC-1,CD14+ Monocytes,patient_1256,ctrl,2293
+CCTACCGATTGGCA-1,CD4 T cells,patient_1488,ctrl,1351
+CCTCATCTCCCGTT-1,NK cells,patient_101,ctrl,1018
+CCTCATCTCTCGAA-1,Dendritic cells,patient_1015,ctrl,3811
+CCTCTACTGCATAC-1,CD4 T cells,patient_1015,ctrl,656
+CCTGACTGATCACG-1,CD4 T cells,patient_1015,ctrl,1026
+CCTGAGCTACACTG-1,CD14+ Monocytes,patient_1016,ctrl,1219
+CCTGCAACAGCGGA-1,Dendritic cells,patient_101,ctrl,3636
+CCTGGACTCGTAAC-1,CD14+ Monocytes,patient_1256,ctrl,1912
+CCTGGACTGCTGTA-1,CD8 T cells,patient_1016,ctrl,961
+CCTTAATGAATCGC-1,NK cells,patient_1488,ctrl,761
+CCTTCACTTGGTCA-1,CD4 T cells,patient_1244,ctrl,1016
+CCTTTAGAATCTTC-1,CD4 T cells,patient_1244,ctrl,597
+CCTTTAGAGAAACA-1,CD14+ Monocytes,patient_1256,ctrl,3213
+CCTTTAGAGGTATC-1,Dendritic cells,patient_1488,ctrl,4237
+CGAAGGGACGTGAT-1,CD4 T cells,patient_1488,ctrl,984
+CGAAGTACAGTGTC-1,CD4 T cells,patient_1488,ctrl,827
+CGAAGTACGGAAAT-1,FCGR3A+ Monocytes,patient_1015,ctrl,2438
+CGACAAACTGTAGC-1,FCGR3A+ Monocytes,patient_1015,ctrl,2144
+CGACCTACGCGATT-1,FCGR3A+ Monocytes,patient_1015,ctrl,2055
+CGACTCTGACACTG-1,CD8 T cells,patient_1016,ctrl,764
+CGAGATTGGAATCC-1,CD4 T cells,patient_1256,ctrl,1211
+CGAGCCGACAGATC-1,NK cells,patient_1488,ctrl,648
+CGAGCGTGTGCTGA-1,NK cells,patient_1015,ctrl,1275
+CGAGGAGACTCAGA-1,CD4 T cells,patient_1256,ctrl,1355
+CGAGGCTGACTGGT-1,CD4 T cells,patient_1488,ctrl,1066
+CGAGGGCTATCGAC-1,CD4 T cells,patient_1488,ctrl,1083
+CGATAGACGAGGAC-1,CD14+ Monocytes,patient_1256,ctrl,1580
+CGATCAGATTCGGA-1,CD14+ Monocytes,patient_107,ctrl,2435
+CGATCCACCAACTG-1,CD4 T cells,patient_1016,ctrl,947
+CGCAACCTTGCTCC-1,NK cells,patient_1256,ctrl,811
+CGCACGGACACAAC-1,CD14+ Monocytes,patient_1016,ctrl,2776
+CGCACTACTCAGAC-1,CD14+ Monocytes,patient_1015,ctrl,1158
+CGCCATACCCATAG-1,CD4 T cells,patient_1244,ctrl,1091
+CGCCGAGATTGAGC-1,CD4 T cells,patient_1244,ctrl,1200
+CGCCTAACGACAAA-1,B cells,patient_1488,ctrl,716
+CGCGATCTCCTCGT-1,CD14+ Monocytes,patient_1015,ctrl,1306
+CGCTAAGAAGAAGT-1,CD4 T cells,patient_1015,ctrl,1388
+CGCTAAGAATTCCT-1,CD14+ Monocytes,patient_1015,ctrl,750
+CGGACTCTGTCTTT-1,B cells,patient_1015,ctrl,2593
+CGGACTCTTGCATG-1,CD14+ Monocytes,patient_1244,ctrl,2390
+CGGATATGATTCGG-1,NK cells,patient_1015,ctrl,1095
+CGGATATGCCGAAT-1,CD4 T cells,patient_1244,ctrl,1139
+CGGCACGATCGCCT-1,CD14+ Monocytes,patient_1015,ctrl,2583
+CGGCATCTATCGTG-1,CD14+ Monocytes,patient_1015,ctrl,1569
+CGGCCAGAGACAAA-1,NK cells,patient_1015,ctrl,922
+CGGCGAACCCTCCA-1,CD4 T cells,patient_101,ctrl,909
+CGGCGAACTCCCAC-1,CD8 T cells,patient_1256,ctrl,1968
+CGGCGATGCCTGTC-1,CD14+ Monocytes,patient_1244,ctrl,2184
+CGGGACTGTCTCAT-1,CD4 T cells,patient_1488,ctrl,920
+CGGTAAACTGGCAT-1,NK cells,patient_1016,ctrl,952
+CGGTCACTCAGATC-1,CD14+ Monocytes,patient_1016,ctrl,1307
+CGGTCACTGCTACA-1,CD4 T cells,patient_1039,ctrl,842
+CGTACAGAAGTTCG-1,CD14+ Monocytes,patient_1244,ctrl,2942
+CGTACCACCTTATC-1,CD4 T cells,patient_1256,ctrl,1487
+CGTACCACTGGAAA-1,CD4 T cells,patient_1256,ctrl,1275
+CGTAGCCTCGAGTT-1,Dendritic cells,patient_101,ctrl,5445
+CGTGAAACATTGGC-1,CD4 T cells,patient_1244,ctrl,1794
+CGTGAAACGCTAAC-1,CD4 T cells,patient_1016,ctrl,1001
+CGTGATGATTCAGG-1,CD14+ Monocytes,patient_1488,ctrl,607
+CGTTAACTACACTG-1,CD14+ Monocytes,patient_101,ctrl,3714
+CGTTAGGAAGAATG-1,CD14+ Monocytes,patient_1039,ctrl,704
+CGTTAGGATGCCAA-1,CD4 T cells,patient_1244,ctrl,1247
+CGTTATACACGTAC-1,B cells,patient_101,ctrl,2079
+CTAAGGTGCAAAGA-1,CD4 T cells,patient_1015,ctrl,1056
+CTAATAGATAGACC-1,CD14+ Monocytes,patient_1015,ctrl,1985
+CTACGCACATTCTC-1,CD8 T cells,patient_1016,ctrl,872
+CTACGCACCGAATC-1,CD4 T cells,patient_1256,ctrl,1506
+CTACGCACTGTTCT-1,CD4 T cells,patient_1016,ctrl,1385
+CTACGGCTAGAGAT-1,CD4 T cells,patient_1015,ctrl,723
+CTACTATGCTCATT-1,CD14+ Monocytes,patient_1244,ctrl,2670
+CTAGAGACACGTTG-1,CD4 T cells,patient_1244,ctrl,922
+CTAGGTGAGGACTT-1,CD4 T cells,patient_1488,ctrl,1491
+CTATAAGATATCTC-1,B cells,patient_1256,ctrl,1075
+CTATACTGTGTCGA-1,CD4 T cells,patient_1488,ctrl,1486
+CTATAGCTTTCTTG-1,CD4 T cells,patient_1256,ctrl,1089
+CTATCAACAGTCTG-1,CD4 T cells,patient_1488,ctrl,1063
+CTATGACTCGAATC-1,B cells,patient_1488,ctrl,1929
+CTCAGCACCTGCTC-1,CD14+ Monocytes,patient_1015,ctrl,2247
+CTCAGCTGCATCAG-1,CD14+ Monocytes,patient_1244,ctrl,2444
+CTCAGGCTGGACAG-1,CD4 T cells,patient_1256,ctrl,1187
+CTCCATCTAAAGTG-1,CD14+ Monocytes,patient_1488,ctrl,1973
+CTCCTACTGCGATT-1,CD14+ Monocytes,patient_101,ctrl,1413
+CTCCTACTTGTCCC-1,FCGR3A+ Monocytes,patient_1016,ctrl,2781
+CTCTAATGCTTGTT-1,CD4 T cells,patient_1244,ctrl,1373
+CTGAACGAGATAGA-1,Dendritic cells,patient_1244,ctrl,1532
+CTGAAGACCACTCC-1,CD14+ Monocytes,patient_1256,ctrl,3208
+CTGAAGACCGAGAG-1,CD4 T cells,patient_1488,ctrl,1362
+CTGAAGACCGTTGA-1,CD4 T cells,patient_1016,ctrl,1020
+CTGAAGACGTCGTA-1,CD4 T cells,patient_1244,ctrl,1039
+CTGACAGAGAATGA-1,CD4 T cells,patient_1256,ctrl,1694
+CTGAGAACTATCGG-1,NK cells,patient_1256,ctrl,718
+CTGAGAACTGAGCT-1,B cells,patient_1256,ctrl,1399
+CTGATACTCATTCT-1,CD4 T cells,patient_1244,ctrl,943
+CTGATACTCGGAGA-1,CD8 T cells,patient_1015,ctrl,749
+CTGATACTTCTACT-1,B cells,patient_1015,ctrl,1366
+CTGATGGAGGAGTG-1,CD4 T cells,patient_101,ctrl,1292
+CTGCCAACGACACT-1,CD14+ Monocytes,patient_101,ctrl,2972
+CTGGAAACCAATCG-1,NK cells,patient_1015,ctrl,959
+CTGGAAACCATCAG-1,CD4 T cells,patient_101,ctrl,919
+CTGTAACTACACGT-1,CD4 T cells,patient_1244,ctrl,1390
+CTGTAACTTTCTGT-1,CD14+ Monocytes,patient_1016,ctrl,1043
+CTTACATGCAGGAG-1,CD4 T cells,patient_1256,ctrl,1525
+CTTACATGGTACAC-1,CD4 T cells,patient_1256,ctrl,1239
+CTTACTGAACGTAC-1,CD4 T cells,patient_1016,ctrl,1013
+CTTACTGATTGTCT-1,B cells,patient_1016,ctrl,992
+CTTAGGGACAGCTA-1,FCGR3A+ Monocytes,patient_1015,ctrl,2400
+CTTATCGAGTAAGA-1,CD4 T cells,patient_1488,ctrl,1194
+CTTCACCTTGGCAT-1,B cells,patient_1015,ctrl,656
+CTTGAACTCGATAC-1,NK cells,patient_1488,ctrl,659
+CTTGAACTTCACCC-1,B cells,patient_1488,ctrl,938
+CTTGAACTTGACTG-1,CD14+ Monocytes,patient_101,ctrl,3050
+CTTGAGGATAGCCA-1,CD14+ Monocytes,patient_1016,ctrl,2419
+CTTGTATGCAACTG-1,CD4 T cells,patient_1015,ctrl,780
+CTTGTATGTACTGG-1,CD4 T cells,patient_1015,ctrl,847
+CTTTAGACCAAGCT-1,CD4 T cells,patient_1256,ctrl,621
+CTTTAGACTGGGAG-1,Dendritic cells,patient_1244,ctrl,4642
+CTTTCAGACCGAAT-1,B cells,patient_1488,ctrl,1008
+CTTTGATGCGCCTT-1,CD8 T cells,patient_1256,ctrl,989
+CTTTGATGTCGTAG-1,NK cells,patient_1256,ctrl,800
+GAAAGCCTAAACAG-1,NK cells,patient_1244,ctrl,847
+GAAAGCCTAGTACC-1,CD4 T cells,patient_1015,ctrl,1079
+GAACACACACTACG-1,CD14+ Monocytes,patient_1256,ctrl,3315
+GAACACACATCGTG-1,Dendritic cells,patient_1244,ctrl,2415
+GAACAGCTACGGAG-1,CD4 T cells,patient_1488,ctrl,1611
+GAACAGCTCTAGCA-1,CD14+ Monocytes,patient_1256,ctrl,3118
+GAACCTGAACGCTA-1,B cells,patient_1016,ctrl,1184
+GAACCTGAATGGTC-1,CD4 T cells,patient_1015,ctrl,1316
+GAACCTGACCCGTT-1,CD4 T cells,patient_1256,ctrl,1290
+GAACGTTGGTTTGG-1,CD4 T cells,patient_1488,ctrl,1525
+GAACTGTGTGCCTC-1,CD4 T cells,patient_1488,ctrl,939
+GAAGAATGCGCAAT-1,CD4 T cells,patient_101,ctrl,1142
+GAAGATGATATGGC-1,CD14+ Monocytes,patient_1488,ctrl,2356
+GAAGCTTGACGGTT-1,CD4 T cells,patient_1256,ctrl,1408
+GAAGCTTGCAGATC-1,CD4 T cells,patient_1488,ctrl,883
+GAAGTCACACCACA-1,FCGR3A+ Monocytes,patient_1016,ctrl,3516
+GAAGTCACGTTACG-1,CD4 T cells,patient_1039,ctrl,1101
+GAATGCACCTTCCG-1,CD14+ Monocytes,patient_1244,ctrl,3528
+GAATGCTGTTGCAG-1,CD4 T cells,patient_1016,ctrl,1577
+GACAACTGCGTACA-1,CD4 T cells,patient_1244,ctrl,1526
+GACAGGGAAGATGA-1,FCGR3A+ Monocytes,patient_1244,ctrl,2479
+GACAGTACACCATG-1,FCGR3A+ Monocytes,patient_1488,ctrl,1272
+GACAGTACCCTGAA-1,CD14+ Monocytes,patient_1016,ctrl,1995
+GACAGTACCTCATT-1,CD4 T cells,patient_1488,ctrl,1033
+GACAGTTGGTCAAC-1,CD8 T cells,patient_1016,ctrl,758
+GACATTCTGATACC-1,CD4 T cells,patient_1244,ctrl,1168
+GACCAAACTCCTCG-1,B cells,patient_1015,ctrl,1090
+GACCTAGAGAGGTG-1,CD4 T cells,patient_1256,ctrl,1389
+GACCTCACGTCGAT-1,CD4 T cells,patient_1488,ctrl,1269
+GACCTCTGGCTGTA-1,CD4 T cells,patient_1256,ctrl,1258
+GACGAACTAACCTG-1,FCGR3A+ Monocytes,patient_101,ctrl,2407
+GACGAACTCCGCTT-1,CD14+ Monocytes,patient_1016,ctrl,3189
+GACGAGGAGTTTGG-1,B cells,patient_1244,ctrl,901
+GACGATTGCCGTTC-1,CD8 T cells,patient_1256,ctrl,978
+GACGATTGTGTGCA-1,B cells,patient_1015,ctrl,1577
+GACGCCGAGTGCTA-1,CD4 T cells,patient_1256,ctrl,951
+GACGGCACGGCGAA-1,CD14+ Monocytes,patient_1039,ctrl,2952
+GACGTAACCGGTAT-1,NK cells,patient_1015,ctrl,1047
+GACTCCTGACAGTC-1,CD4 T cells,patient_1015,ctrl,1385
+GACTCCTGAGATCC-1,Dendritic cells,patient_1015,ctrl,4802
+GACTGAACGTATCG-1,CD8 T cells,patient_1016,ctrl,725
+GACTGATGTACTGG-1,CD4 T cells,patient_1488,ctrl,1265
+GAGAAATGTCTGGA-1,CD14+ Monocytes,patient_101,ctrl,2481
+GAGCAACTGAGGGT-1,NK cells,patient_101,ctrl,1031
+GAGCAACTTCTCAT-1,CD4 T cells,patient_1488,ctrl,1236
+GAGCAGGAAACCTG-1,CD4 T cells,patient_1039,ctrl,1006
+GAGCGAGAATTCCT-1,CD4 T cells,patient_1256,ctrl,1195
+GAGCGCACCTGTGA-1,CD4 T cells,patient_1016,ctrl,1267
+GAGCGCTGTGTTCT-1,Dendritic cells,patient_1244,ctrl,3327
+GAGCGGCTACTCAG-1,CD4 T cells,patient_1244,ctrl,593
+GAGCTCCTATCGGT-1,CD4 T cells,patient_1256,ctrl,1217
+GAGCTCCTTGAGCT-1,CD14+ Monocytes,patient_107,ctrl,700
+GAGGCAGAACAGCT-1,B cells,patient_1015,ctrl,996
+GAGGCAGACCGTAA-1,B cells,patient_101,ctrl,586
+GAGGCCACCGAATC-1,CD4 T cells,patient_1015,ctrl,1212
+GAGGGAACTATCTC-1,CD14+ Monocytes,patient_1488,ctrl,1639
+GAGGTACTGCGAAG-1,CD4 T cells,patient_1015,ctrl,2440
+GAGGTTTGGCTATG-1,CD8 T cells,patient_1488,ctrl,621
+GAGGTTTGGTCGTA-1,CD4 T cells,patient_1256,ctrl,1790
+GAGTAAGATTTACC-1,B cells,patient_101,ctrl,977
+GAGTCAACGACGTT-1,CD4 T cells,patient_1015,ctrl,1214
+GAGTCAACTGACAC-1,NK cells,patient_1256,ctrl,3138
+GAGTGGGACTAGTG-1,CD4 T cells,patient_1256,ctrl,1333
+GAGTGGGATTACTC-1,CD4 T cells,patient_1016,ctrl,1288
+GATAAGGAAGGGTG-1,CD4 T cells,patient_1016,ctrl,631
+GATAAGGACTCTAT-1,CD4 T cells,patient_101,ctrl,1428
+GATAAGGATTACCT-1,FCGR3A+ Monocytes,patient_101,ctrl,2986
+GATAGAGAAAAACG-1,CD4 T cells,patient_101,ctrl,783
+GATATAACTTTGCT-1,B cells,patient_1039,ctrl,1547
+GATATATGCCTGAA-1,CD14+ Monocytes,patient_1244,ctrl,1798
+GATATATGGTAAAG-1,CD4 T cells,patient_1256,ctrl,1245
+GATCCCTGAGCCTA-1,B cells,patient_1256,ctrl,1135
+GATCCCTGTCTTCA-1,CD4 T cells,patient_1015,ctrl,1648
+GATCGAACAATGCC-1,CD4 T cells,patient_1488,ctrl,1295
+GATCGTGAAAAAGC-1,NK cells,patient_1256,ctrl,868
+GATCTACTAAAGTG-1,CD4 T cells,patient_1256,ctrl,1218
+GATCTACTGTGCAT-1,CD14+ Monocytes,patient_1015,ctrl,1011
+GATCTTACCTGATG-1,CD14+ Monocytes,patient_101,ctrl,3903
+GATCTTTGCACCAA-1,FCGR3A+ Monocytes,patient_101,ctrl,2608
+GATCTTTGGTCTAG-1,B cells,patient_1256,ctrl,916
+GATTACCTTTCCAT-1,B cells,patient_1015,ctrl,1141
+GATTCGGAATAAGG-1,CD14+ Monocytes,patient_101,ctrl,1629
+GATTCTACAAGAGT-1,CD4 T cells,patient_1016,ctrl,1358
+GATTCTACATCGGT-1,CD4 T cells,patient_1016,ctrl,1036
+GATTCTTGAGGAGC-1,CD14+ Monocytes,patient_1015,ctrl,1210
+GATTGGACAAGTGA-1,CD4 T cells,patient_107,ctrl,1444
+GATTGGACCTCCAC-1,CD4 T cells,patient_1256,ctrl,1496
+GATTTAGAGCTATG-1,CD14+ Monocytes,patient_107,ctrl,2070
+GCAACCCTGAGGGT-1,CD14+ Monocytes,patient_1015,ctrl,1651
+GCAACCCTTGGAAA-1,B cells,patient_1244,ctrl,3636
+GCACAATGCTACGA-1,B cells,patient_1488,ctrl,1549
+GCACCACTCAACCA-1,CD8 T cells,patient_1016,ctrl,956
+GCACCTTGAAGATG-1,CD14+ Monocytes,patient_1039,ctrl,802
+GCACGGACCCAATG-1,CD14+ Monocytes,patient_1015,ctrl,1340
+GCACGGACTGTTCT-1,CD14+ Monocytes,patient_107,ctrl,1887
+GCACGGTGTCTACT-1,FCGR3A+ Monocytes,patient_101,ctrl,3213
+GCACTGCTTAAGCC-1,CD14+ Monocytes,patient_101,ctrl,727
+GCAGATACCGAACT-1,CD4 T cells,patient_1488,ctrl,1386
+GCAGCTCTATTCGG-1,CD4 T cells,patient_1488,ctrl,1251
+GCAGGCACGAATGA-1,CD4 T cells,patient_1016,ctrl,708
+GCAGGGCTATCGTG-1,CD4 T cells,patient_1256,ctrl,919
+GCAGGGCTGAAAGT-1,CD4 T cells,patient_1244,ctrl,731
+GCAGTCCTTTCGGA-1,B cells,patient_1015,ctrl,827
+GCATGTGAAACGGG-1,CD4 T cells,patient_1256,ctrl,1089
+GCATTGGATAACCG-1,CD4 T cells,patient_1244,ctrl,1129
+GCCAAATGATCGTG-1,CD4 T cells,patient_1016,ctrl,1223
+GCCACGGACGAATC-1,CD14+ Monocytes,patient_1256,ctrl,1976
+GCCATCACAGGAGC-1,CD4 T cells,patient_1244,ctrl,1542
+GCCCAGGAGGATCT-1,CD4 T cells,patient_1256,ctrl,1278
+GCCGTACTCGTAGT-1,CD4 T cells,patient_1256,ctrl,700
+GCCTAGCTTGCCTC-1,CD14+ Monocytes,patient_1015,ctrl,1980
+GCCTCAACTCTAGG-1,CD14+ Monocytes,patient_101,ctrl,2334
+GCCTCATGAGCACT-1,CD4 T cells,patient_1015,ctrl,985
+GCCTCATGCCTGTC-1,CD4 T cells,patient_1244,ctrl,1983
+GCGACTCTGGTCTA-1,CD4 T cells,patient_1256,ctrl,811
+GCGATATGGTAGGG-1,CD4 T cells,patient_1488,ctrl,1365
+GCGGACTGCCTAAG-1,CD4 T cells,patient_1256,ctrl,1124
+GCGGAGCTATTCTC-1,CD4 T cells,patient_1039,ctrl,1141
+GCGGAGCTGGCATT-1,CD4 T cells,patient_1244,ctrl,1348
+GCGGCAACCCTGTC-1,B cells,patient_1015,ctrl,879
+GCGTAATGAACCAC-1,CD4 T cells,patient_1015,ctrl,944
+GCGTACCTATCGGT-1,CD4 T cells,patient_107,ctrl,1287
+GCTATACTCATTCT-1,CD4 T cells,patient_101,ctrl,911
+GCTATACTGTTTCT-1,CD4 T cells,patient_1015,ctrl,887
+GCTCACTGCAAAGA-1,CD4 T cells,patient_1256,ctrl,1417
+GCTCAGCTATTCGG-1,CD14+ Monocytes,patient_1256,ctrl,1705
+GCTCAGCTGGCATT-1,B cells,patient_1256,ctrl,1558
+GCTTAACTACCTAG-1,CD14+ Monocytes,patient_1256,ctrl,1762
+GGAACTACAGAAGT-1,CD4 T cells,patient_1015,ctrl,1216
+GGAACTTGCGTGTA-1,CD14+ Monocytes,patient_1015,ctrl,1978
+GGAACTTGCTGTGA-1,B cells,patient_1015,ctrl,887
+GGAATCTGCCCTAC-1,B cells,patient_1016,ctrl,790
+GGACCGTGCATTTC-1,CD4 T cells,patient_1256,ctrl,1733
+GGACGCACAAGATG-1,CD4 T cells,patient_1256,ctrl,1604
+GGACTATGAAGGTA-1,NK cells,patient_1244,ctrl,1004
+GGAGACGACGATAC-1,CD4 T cells,patient_1244,ctrl,971
+GGAGAGACCTTATC-1,CD4 T cells,patient_1015,ctrl,895
+GGAGAGACGTCGAT-1,CD4 T cells,patient_1488,ctrl,1242
+GGAGCAGACCATGA-1,B cells,patient_1015,ctrl,1055
+GGAGCGCTAAGAAC-1,Dendritic cells,patient_101,ctrl,4441
+GGAGGCCTAGTCGT-1,CD4 T cells,patient_1256,ctrl,1132
+GGAGTTACATCTTC-1,B cells,patient_1244,ctrl,1014
+GGAGTTACTCTTTG-1,NK cells,patient_1256,ctrl,646
+GGAGTTTGGCTAAC-1,CD8 T cells,patient_1016,ctrl,890
+GGATACTGGGACAG-1,CD14+ Monocytes,patient_1488,ctrl,2516
+GGATAGCTCAACTG-1,CD4 T cells,patient_1244,ctrl,1173
+GGATGTACCTGTAG-1,B cells,patient_1016,ctrl,1132
+GGATTGTGGAAACA-1,CD4 T cells,patient_101,ctrl,941
+GGATTTCTTGGAGG-1,CD4 T cells,patient_1244,ctrl,1356
+GGCACTCTACACAC-1,CD4 T cells,patient_1244,ctrl,1137
+GGCACTCTCACTGA-1,CD4 T cells,patient_1256,ctrl,1617
+GGCCGATGTGCCCT-1,CD4 T cells,patient_1244,ctrl,916
+GGCGCATGCCTTGC-1,CD14+ Monocytes,patient_1016,ctrl,2922
+GGCTACCTTCGCCT-1,FCGR3A+ Monocytes,patient_101,ctrl,2894
+GGCTACCTTGCTCC-1,CD4 T cells,patient_107,ctrl,1589
+GGGAAGACTCCCGT-1,CD4 T cells,patient_1244,ctrl,1506
+GGGACCACGGAACG-1,CD4 T cells,patient_1244,ctrl,1296
+GGGATTACCTCCCA-1,CD8 T cells,patient_1016,ctrl,914
+GGGCAAGATTCCCG-1,NK cells,patient_1256,ctrl,802
+GGGCAGCTGCCTTC-1,CD8 T cells,patient_1016,ctrl,875
+GGGCCAACCCTAAG-1,B cells,patient_1015,ctrl,1058
+GGGCCAACTCTTTG-1,CD14+ Monocytes,patient_1039,ctrl,2300
+GGGCCAACTTCCGC-1,B cells,patient_1256,ctrl,1633
+GGGCCAACTTCTGT-1,CD14+ Monocytes,patient_1015,ctrl,2164
+GGGCCATGCAACTG-1,CD4 T cells,patient_1488,ctrl,974
+GGGCCATGTTCTCA-1,CD4 T cells,patient_1016,ctrl,1618
+GGGTAACTACACCA-1,CD14+ Monocytes,patient_1015,ctrl,1154
+GGGTAACTCCTACC-1,CD14+ Monocytes,patient_1015,ctrl,2447
+GGGTAACTGTTTCT-1,CD14+ Monocytes,patient_1244,ctrl,2884
+GGTAAAGAGTCATG-1,CD14+ Monocytes,patient_1015,ctrl,2174
+GGTACAACTCTAGG-1,CD14+ Monocytes,patient_1015,ctrl,1489
+GGTCAAACTCCAGA-1,CD14+ Monocytes,patient_1256,ctrl,2208
+GGTTGAACCATGCA-1,Dendritic cells,patient_1016,ctrl,1742
+GGTTTACTGAACCT-1,CD4 T cells,patient_1256,ctrl,1061
+GGTTTACTGTCGTA-1,CD4 T cells,patient_1488,ctrl,1156
+GTAACGTGGGTAAA-1,FCGR3A+ Monocytes,patient_1256,ctrl,4437
+GTAAGCTGTCAGAC-1,CD4 T cells,patient_1488,ctrl,1529
+GTAATATGAAGAAC-1,CD4 T cells,patient_1015,ctrl,1246
+GTAATATGTCCTTA-1,CD14+ Monocytes,patient_1256,ctrl,2988
+GTAATATGTCTAGG-1,NK cells,patient_1016,ctrl,703
+GTACAGTGACCCAA-1,FCGR3A+ Monocytes,patient_101,ctrl,3329
+GTACAGTGGAACTC-1,CD4 T cells,patient_1244,ctrl,1183
+GTACCCTGGTTGTG-1,B cells,patient_1244,ctrl,1107
+GTACTACTCGAATC-1,CD4 T cells,patient_1244,ctrl,583
+GTACTACTGGACTT-1,CD4 T cells,patient_101,ctrl,1347
+GTACTACTTAAAGG-1,Dendritic cells,patient_1488,ctrl,2957
+GTAGCCCTATCTCT-1,CD4 T cells,patient_101,ctrl,884
+GTAGCCCTCCAACA-1,CD4 T cells,patient_1016,ctrl,680
+GTAGCCCTTACGCA-1,CD4 T cells,patient_1256,ctrl,1394
+GTAGGTACCTCATT-1,CD4 T cells,patient_1244,ctrl,1302
+GTAGTGTGGTTTGG-1,B cells,patient_101,ctrl,1238
+GTAGTGTGTCCGTC-1,CD4 T cells,patient_1016,ctrl,1360
+GTATCACTTGAGGG-1,FCGR3A+ Monocytes,patient_107,ctrl,1177
+GTATGGTGAGAGTA-1,CD14+ Monocytes,patient_101,ctrl,1787
+GTATGGTGCTGATG-1,CD4 T cells,patient_1244,ctrl,1456
+GTATGGTGGTGAGG-1,NK cells,patient_1488,ctrl,1494
+GTATGGTGTTTCGT-1,CD4 T cells,patient_1016,ctrl,1658
+GTATTAGACATCAG-1,CD8 T cells,patient_1016,ctrl,714
+GTATTCACCGTACA-1,CD14+ Monocytes,patient_1015,ctrl,1233
+GTATTCACTGTTTC-1,CD14+ Monocytes,patient_1256,ctrl,923
+GTCAACGAGCAGAG-1,CD4 T cells,patient_101,ctrl,1342
+GTCAATCTCCCTTG-1,CD4 T cells,patient_1488,ctrl,639
+GTCAATCTCCTTTA-1,CD4 T cells,patient_1256,ctrl,874
+GTCAATCTGCGTTA-1,CD14+ Monocytes,patient_1256,ctrl,931
+GTCACCTGATTCGG-1,CD14+ Monocytes,patient_1015,ctrl,1051
+GTCCAAGATGAACC-1,CD14+ Monocytes,patient_1488,ctrl,2181
+GTCCACTGCTTGAG-1,CD4 T cells,patient_1488,ctrl,1202
+GTCCCATGTCTTCA-1,CD4 T cells,patient_1244,ctrl,1007
+GTCCCATGTGGTAC-1,CD4 T cells,patient_1015,ctrl,581
+GTCTAACTAGAATG-1,CD4 T cells,patient_1488,ctrl,1617
+GTCTAACTGACGAG-1,CD4 T cells,patient_1015,ctrl,1702
+GTCTAACTGCTTAG-1,CD4 T cells,patient_1488,ctrl,1047
+GTCTAGGATGTAGC-1,NK cells,patient_1256,ctrl,737
+GTCTGAGATGGTGT-1,FCGR3A+ Monocytes,patient_1256,ctrl,3218
+GTGAACACGACACT-1,CD8 T cells,patient_1016,ctrl,804
+GTGACAACAAAGCA-1,CD14+ Monocytes,patient_1488,ctrl,946
+GTGGAGGAGCAGAG-1,CD4 T cells,patient_1016,ctrl,718
+GTGGAGGAGCGATT-1,CD14+ Monocytes,patient_107,ctrl,1114
+GTGGATTGTCGATG-1,NK cells,patient_107,ctrl,921
+GTGGTAACCGAGTT-1,CD4 T cells,patient_1015,ctrl,1550
+GTGTAGTGGTTGTG-1,CD4 T cells,patient_1256,ctrl,1462
+GTGTCAGACACAAC-1,CD4 T cells,patient_1244,ctrl,981
+GTGTGATGGAATAG-1,B cells,patient_1015,ctrl,916
+GTTACTACACACAC-1,CD4 T cells,patient_1256,ctrl,1056
+GTTAGGTGAGAGGC-1,CD14+ Monocytes,patient_1244,ctrl,1816
+GTTATAGAACCTGA-1,CD8 T cells,patient_1016,ctrl,861
+GTTATCTGCTCCCA-1,CD4 T cells,patient_1015,ctrl,1223
+GTTATGCTGTACCA-1,CD8 T cells,patient_1016,ctrl,909
+GTTATGCTTCAAGC-1,CD4 T cells,patient_1039,ctrl,1304
+GTTCAACTCTCTCG-1,CD4 T cells,patient_1016,ctrl,784
+GTTCAGGAGTGCTA-1,CD4 T cells,patient_1015,ctrl,1230
+GTTCAGGATCGTGA-1,NK cells,patient_1015,ctrl,943
+GTTCATACACACGT-1,CD4 T cells,patient_1015,ctrl,1052
+GTTCATACCCTTCG-1,CD8 T cells,patient_1016,ctrl,769
+GTTGACGAGATAAG-1,CD4 T cells,patient_1015,ctrl,1186
+GTTGACGAGTCGTA-1,CD4 T cells,patient_1016,ctrl,1155
+GTTGAGTGCAGAAA-1,CD14+ Monocytes,patient_1016,ctrl,2002
+GTTGAGTGTCAGTG-1,CD4 T cells,patient_1244,ctrl,1309
+GTTGATCTACTTTC-1,CD14+ Monocytes,patient_1016,ctrl,1915
+TAAACAACCCATGA-1,CD14+ Monocytes,patient_1244,ctrl,3883
+TAAAGTTGACGCTA-1,CD14+ Monocytes,patient_107,ctrl,1085
+TAAAGTTGAGTCGT-1,CD4 T cells,patient_1256,ctrl,1425
+TAAATCGAACCTGA-1,CD4 T cells,patient_1015,ctrl,1376
+TAAATCGAGGTGAG-1,B cells,patient_1016,ctrl,978
+TAAATGTGCTCAGA-1,CD4 T cells,patient_1015,ctrl,1682
+TAAATGTGGTGCAT-1,B cells,patient_1015,ctrl,1073
+TAACAATGAGGTTC-1,CD4 T cells,patient_1256,ctrl,1214
+TAACAATGTGGGAG-1,CD4 T cells,patient_107,ctrl,1857
+TAACACCTAGCAAA-1,CD14+ Monocytes,patient_1244,ctrl,2367
+TAACACCTTTGTGG-1,B cells,patient_1244,ctrl,1117
+TAACGTCTCCTCAC-1,CD4 T cells,patient_1015,ctrl,1513
+TAAGAACTCAGTTG-1,CD4 T cells,patient_1244,ctrl,1323
+TAAGAGGAGGTTAC-1,CD4 T cells,patient_1039,ctrl,761
+TAAGATACGAAACA-1,Dendritic cells,patient_1244,ctrl,1886
+TAAGATACGCAAGG-1,CD4 T cells,patient_1244,ctrl,1016
+TAAGATTGAGTGTC-1,CD14+ Monocytes,patient_1488,ctrl,1202
+TAAGCGTGCCTACC-1,CD4 T cells,patient_1488,ctrl,1296
+TAAGCTCTATCGAC-1,NK cells,patient_1016,ctrl,886
+TAAGGGCTTACTCT-1,CD4 T cells,patient_1015,ctrl,843
+TAAGTCCTAAGCAA-1,B cells,patient_1016,ctrl,932
+TAATCGCTGCGTTA-1,CD14+ Monocytes,patient_1016,ctrl,1387
+TAATGCCTCAGAAA-1,CD4 T cells,patient_1488,ctrl,1561
+TAATGTGAGCTTAG-1,CD4 T cells,patient_107,ctrl,1324
+TAATGTGATATTCC-1,CD14+ Monocytes,patient_107,ctrl,1638
+TACACACTACCATG-1,CD4 T cells,patient_1244,ctrl,1323
+TACACACTTAACGC-1,CD14+ Monocytes,patient_1015,ctrl,2184
+TACATCACTCTGGA-1,CD4 T cells,patient_101,ctrl,1005
+TACCGCTGGGTCAT-1,CD4 T cells,patient_1015,ctrl,1882
+TACGACGAGGTCTA-1,Dendritic cells,patient_1256,ctrl,5245
+TACGATCTCCAGTA-1,CD14+ Monocytes,patient_1256,ctrl,3506
+TACGCAGAATGTGC-1,CD8 T cells,patient_1244,ctrl,1021
+TACGCCACAAGGGC-1,B cells,patient_1256,ctrl,1203
+TACGCCACACGACT-1,CD14+ Monocytes,patient_1039,ctrl,3455
+TACGCCACTAGTCG-1,CD4 T cells,patient_1256,ctrl,1300
+TACGCGCTACTCTT-1,CD4 T cells,patient_1015,ctrl,1641
+TACGCGCTTGCAAC-1,CD4 T cells,patient_1488,ctrl,1272
+TACGTACTAGTAGA-1,NK cells,patient_1244,ctrl,875
+TACTAAGAGAGACG-1,CD14+ Monocytes,patient_1244,ctrl,3617
+TACTACACAAGGCG-1,CD14+ Monocytes,patient_1015,ctrl,2746
+TACTCAACCTAGAC-1,CD4 T cells,patient_101,ctrl,1593
+TACTCTGACAGAGG-1,B cells,patient_101,ctrl,608
+TACTGTTGGGAGCA-1,CD8 T cells,patient_1016,ctrl,964
+TACTTGACAGTGTC-1,CD14+ Monocytes,patient_1016,ctrl,658
+TACTTGACCTGACA-1,CD14+ Monocytes,patient_1015,ctrl,2290
+TAGAAACTGTAAAG-1,CD4 T cells,patient_1015,ctrl,1249
+TAGAATTGTGCTTT-1,CD4 T cells,patient_1256,ctrl,986
+TAGACGTGAGCTCA-1,CD4 T cells,patient_101,ctrl,1109
+TAGACGTGTCGCTC-1,CD8 T cells,patient_1016,ctrl,807
+TAGAGAGAAGTACC-1,B cells,patient_1015,ctrl,3701
+TAGAGCACGAGAGC-1,CD4 T cells,patient_1256,ctrl,860
+TAGGACTGCTTGCC-1,CD4 T cells,patient_1039,ctrl,1209
+TAGGACTGGCGTAT-1,CD4 T cells,patient_1244,ctrl,817
+TAGGCAACGTCTGA-1,CD4 T cells,patient_1488,ctrl,1251
+TAGGCATGGGGAGT-1,CD4 T cells,patient_1256,ctrl,1680
+TAGGTCGATCTGGA-1,CD14+ Monocytes,patient_1244,ctrl,2687
+TAGGTGACTGAACC-1,CD4 T cells,patient_1244,ctrl,944
+TAGGTGACTGTGCA-1,CD4 T cells,patient_1015,ctrl,986
+TAGGTGTGCCTCCA-1,CD14+ Monocytes,patient_1244,ctrl,1288
+TAGGTTCTGGAGCA-1,CD14+ Monocytes,patient_1015,ctrl,2239
+TAGTAAACCCCGTT-1,NK cells,patient_1256,ctrl,631
+TAGTCGGATGATGC-1,CD4 T cells,patient_1488,ctrl,1404
+TAGTCTTGGAAAGT-1,FCGR3A+ Monocytes,patient_1256,ctrl,4641
+TAGTGGTGCTGGAT-1,CD4 T cells,patient_1244,ctrl,1296
+TAGTGGTGTCGTGA-1,CD14+ Monocytes,patient_1015,ctrl,1068
+TAGTTAGAGGAAGC-1,B cells,patient_1244,ctrl,1176
+TAGTTGCTTATCGG-1,CD4 T cells,patient_1015,ctrl,1134
+TATAAGTGAGCATC-1,CD4 T cells,patient_1488,ctrl,1193
+TATAAGTGTCTTAC-1,CD4 T cells,patient_1244,ctrl,890
+TATAGATGACCTTT-1,CD4 T cells,patient_1488,ctrl,963
+TATAGCCTTGCTTT-1,FCGR3A+ Monocytes,patient_1256,ctrl,3965
+TATCAAGACGTAGT-1,CD4 T cells,patient_1244,ctrl,1647
+TATCACTGTAACCG-1,CD4 T cells,patient_1015,ctrl,2042
+TATCCAACTAACCG-1,CD14+ Monocytes,patient_1488,ctrl,1476
+TATCGACTCGAGAG-1,CD4 T cells,patient_1244,ctrl,1351
+TATCTCGAACAGCT-1,CD4 T cells,patient_1256,ctrl,1068
+TATCTCGACTGTGA-1,CD4 T cells,patient_1488,ctrl,1046
+TATCTTCTAAGTAG-1,CD14+ Monocytes,patient_1015,ctrl,2410
+TATGAATGATTCTC-1,NK cells,patient_1488,ctrl,2074
+TATGAATGTCTTAC-1,CD4 T cells,patient_1244,ctrl,1338
+TATGCGGACGTCTC-1,CD8 T cells,patient_101,ctrl,1924
+TATGGGTGATCACG-1,CD14+ Monocytes,patient_1488,ctrl,1155
+TATGTCTGTGATGC-1,CD4 T cells,patient_1039,ctrl,1017
+TATGTGCTCTCCAC-1,CD14+ Monocytes,patient_1015,ctrl,2844
+TATGTGCTCTCTCG-1,CD4 T cells,patient_1015,ctrl,1079
+TCAAGGACAACCTG-1,CD8 T cells,patient_1016,ctrl,628
+TCAAGGTGTCTTCA-1,CD4 T cells,patient_1015,ctrl,1121
+TCAAGTCTACCATG-1,B cells,patient_1015,ctrl,2521
+TCAAGTCTGTCATG-1,NK cells,patient_1244,ctrl,1136
+TCAAGTCTTACTTC-1,CD4 T cells,patient_1015,ctrl,1171
+TCACCGTGGCTTCC-1,CD14+ Monocytes,patient_1244,ctrl,2411
+TCACCGTGGGGCAA-1,CD4 T cells,patient_1244,ctrl,1638
+TCACCTCTCCAAGT-1,CD14+ Monocytes,patient_1244,ctrl,737
+TCACGAGAATTCGG-1,CD14+ Monocytes,patient_1015,ctrl,2290
+TCACGAGACTCTCG-1,CD8 T cells,patient_1016,ctrl,987
+TCACTATGCTTCTA-1,CD14+ Monocytes,patient_1244,ctrl,2138
+TCAGCAGAAGAACA-1,CD14+ Monocytes,patient_107,ctrl,2324
+TCAGCGCTGGTCAT-1,CD14+ Monocytes,patient_1015,ctrl,2232
+TCAGCGCTTGAGGG-1,CD4 T cells,patient_1488,ctrl,1291
+TCAGGATGTGCATG-1,CD14+ Monocytes,patient_1015,ctrl,1974
+TCAGGATGTGGTCA-1,CD4 T cells,patient_1015,ctrl,1276
+TCAGTACTATCGAC-1,CD4 T cells,patient_1488,ctrl,1047
+TCAGTACTTCACGA-1,B cells,patient_1488,ctrl,792
+TCATCAACTATGCG-1,CD14+ Monocytes,patient_1256,ctrl,3397
+TCATCCCTAGCGGA-1,CD14+ Monocytes,patient_1016,ctrl,2015
+TCATCCCTCCCACT-1,CD14+ Monocytes,patient_1244,ctrl,2340
+TCATTGACACCATG-1,CD4 T cells,patient_107,ctrl,1349
+TCATTGACGTCGAT-1,CD8 T cells,patient_1016,ctrl,916
+TCCACGTGCGTGTA-1,CD14+ Monocytes,patient_1244,ctrl,3552
+TCCATCCTAGCCTA-1,CD14+ Monocytes,patient_1015,ctrl,1801
+TCCATCCTGATAGA-1,CD8 T cells,patient_1016,ctrl,830
+TCCATCCTTCGCAA-1,FCGR3A+ Monocytes,patient_1015,ctrl,2627
+TCCCATCTGGAAAT-1,FCGR3A+ Monocytes,patient_101,ctrl,2773
+TCCCATCTTTACCT-1,B cells,patient_1488,ctrl,994
+TCCCGAACCTTGCC-1,CD4 T cells,patient_1256,ctrl,690
+TCCCTACTAGATGA-1,NK cells,patient_101,ctrl,978
+TCCCTACTCTGGTA-1,CD4 T cells,patient_1256,ctrl,1288
+TCCCTACTGATGAA-1,CD4 T cells,patient_1015,ctrl,1573
+TCCTATGAAGAAGT-1,CD4 T cells,patient_1256,ctrl,1256
+TCGAGCCTGTCGAT-1,CD4 T cells,patient_1244,ctrl,1119
+TCGATACTCACAAC-1,CD14+ Monocytes,patient_1244,ctrl,3356
+TCGCACACTAGCCA-1,CD4 T cells,patient_1244,ctrl,1384
+TCGCACTGATTGGC-1,CD14+ Monocytes,patient_1016,ctrl,893
+TCGCAGCTCGCCTT-1,CD4 T cells,patient_1016,ctrl,1053
+TCGTAGGAAGAACA-1,NK cells,patient_1015,ctrl,857
+TCGTGAGAACCCTC-1,B cells,patient_1015,ctrl,1195
+TCGTGAGAGGTGAG-1,CD14+ Monocytes,patient_1016,ctrl,2690
+TCGTTATGGTCATG-1,B cells,patient_1244,ctrl,1361
+TCTAACACATTTCC-1,CD14+ Monocytes,patient_1244,ctrl,3294
+TCTAGACTGCGTAT-1,CD8 T cells,patient_1039,ctrl,929
+TCTAGTTGACCCAA-1,B cells,patient_1256,ctrl,1463
+TCTAGTTGTCTTAC-1,B cells,patient_1015,ctrl,1153
+TCTCCACTGCGGAA-1,CD4 T cells,patient_1244,ctrl,783
+TCTCTAGATTCCGC-1,CD14+ Monocytes,patient_1015,ctrl,2758
+TCTGATACCGAGAG-1,CD14+ Monocytes,patient_1488,ctrl,992
+TCTTACGAAGAATG-1,CD14+ Monocytes,patient_1015,ctrl,1854
+TCTTACGAGAAGGC-1,CD14+ Monocytes,patient_1256,ctrl,2730
+TGAAATTGTCCAGA-1,CD14+ Monocytes,patient_1244,ctrl,2309
+TGAAGCACTCTCTA-1,CD4 T cells,patient_1488,ctrl,1044
+TGAAGCACTTACTC-1,Dendritic cells,patient_1256,ctrl,3439
+TGAAGCTGGGCAAG-1,CD14+ Monocytes,patient_101,ctrl,3258
+TGAAGCTGTTCTGT-1,CD14+ Monocytes,patient_1256,ctrl,1280
+TGAATAACTCTAGG-1,CD4 T cells,patient_1244,ctrl,1198
+TGACACGACCTCAC-1,CD4 T cells,patient_1488,ctrl,1003
+TGACCAGACCAATG-1,B cells,patient_1015,ctrl,1294
+TGACGCCTAGTGCT-1,CD8 T cells,patient_1016,ctrl,946
+TGACTGGATGTGGT-1,Dendritic cells,patient_1256,ctrl,5535
+TGACTTACTAGTCG-1,CD4 T cells,patient_1244,ctrl,1063
+TGACTTTGTGGCAT-1,FCGR3A+ Monocytes,patient_1015,ctrl,3881
+TGAGACACAAAAGC-1,B cells,patient_101,ctrl,1210
+TGAGACACGAAGGC-1,NK cells,patient_1039,ctrl,777
+TGAGACACGCGTAT-1,CD14+ Monocytes,patient_1015,ctrl,1694
+TGAGACACGCTTAG-1,CD4 T cells,patient_1488,ctrl,2185
+TGAGCTGAAGTACC-1,CD4 T cells,patient_107,ctrl,1500
+TGAGCTGACAGCTA-1,CD14+ Monocytes,patient_101,ctrl,2737
+TGAGGTACGGTCAT-1,CD14+ Monocytes,patient_1015,ctrl,1172
+TGAGTCGACCTATT-1,B cells,patient_1488,ctrl,1333
+TGAGTGACCTGGAT-1,CD4 T cells,patient_1256,ctrl,921
+TGATATGAGTACCA-1,CD4 T cells,patient_1256,ctrl,1139
+TGATCGGACCTTGC-1,CD8 T cells,patient_1016,ctrl,981
+TGATTCACCAGCTA-1,NK cells,patient_101,ctrl,870
+TGATTCACCGAATC-1,CD14+ Monocytes,patient_1015,ctrl,2398
+TGCAACGAAATCGC-1,CD4 T cells,patient_1015,ctrl,978
+TGCAACGAGGAGCA-1,Dendritic cells,patient_101,ctrl,3682
+TGCAAGTGACACTG-1,CD4 T cells,patient_1488,ctrl,2895
+TGCAAGTGGAATAG-1,CD4 T cells,patient_1016,ctrl,950
+TGCAAGTGGTCTTT-1,CD14+ Monocytes,patient_1039,ctrl,4292
+TGCAAGTGTCTAGG-1,CD14+ Monocytes,patient_107,ctrl,2899
+TGCGCACTCTAGAC-1,CD4 T cells,patient_1256,ctrl,801
+TGCGTAGAAAAGCA-1,CD4 T cells,patient_1256,ctrl,1261
+TGCGTAGAGATGAA-1,B cells,patient_1015,ctrl,1070
+TGCGTAGATAAGGA-1,FCGR3A+ Monocytes,patient_101,ctrl,1351
+TGCTAGGATACAGC-1,CD14+ Monocytes,patient_101,ctrl,1094
+TGCTATACTGAGAA-1,CD4 T cells,patient_1256,ctrl,821
+TGCTGAGATTCCAT-1,CD14+ Monocytes,patient_1016,ctrl,1468
+TGGAAAGAAGTTCG-1,CD14+ Monocytes,patient_1016,ctrl,1979
+TGGATGACTGTGGT-1,Dendritic cells,patient_1244,ctrl,4835
+TGGATGTGTGCTCC-1,NK cells,patient_1015,ctrl,2840
+TGGATTCTGGTTAC-1,CD4 T cells,patient_1015,ctrl,978
+TGGCACCTAGGCGA-1,NK cells,patient_1244,ctrl,749
+TGGGTATGAGATCC-1,CD14+ Monocytes,patient_1015,ctrl,1404
+TGGGTATGTGTCAG-1,CD8 T cells,patient_1016,ctrl,936
+TGGTAGACGGTTAC-1,NK cells,patient_1256,ctrl,841
+TGGTAGACTACTGG-1,CD14+ Monocytes,patient_1244,ctrl,2200
+TGGTAGTGAAGAAC-1,CD4 T cells,patient_1016,ctrl,841
+TGGTAGTGACTACG-1,CD14+ Monocytes,patient_1015,ctrl,1788
+TGGTTACTCCATAG-1,CD14+ Monocytes,patient_1016,ctrl,2870
+TGTAACCTAAGTAG-1,B cells,patient_1015,ctrl,2702
+TGTAATGAGGCATT-1,CD4 T cells,patient_1256,ctrl,977
+TGTACTTGCGCATA-1,CD14+ Monocytes,patient_1015,ctrl,1794
+TGTACTTGTCGCAA-1,CD4 T cells,patient_1015,ctrl,1482
+TGTATCTGGTGTTG-1,CD4 T cells,patient_1488,ctrl,1355
+TGTGACGACTCAAG-1,CD4 T cells,patient_1488,ctrl,846
+TGTGAGACCATGCA-1,CD4 T cells,patient_1016,ctrl,1239
+TGTGAGACTGCTTT-1,B cells,patient_1015,ctrl,706
+TGTGAGTGAACCAC-1,CD14+ Monocytes,patient_1016,ctrl,2990
+TGTGAGTGTCTCTA-1,B cells,patient_1244,ctrl,1012
+TGTGATCTTAACGC-1,CD4 T cells,patient_1244,ctrl,1384
+TGTGATCTTCCTCG-1,NK cells,patient_1256,ctrl,687
+TGTGGATGAGCCTA-1,FCGR3A+ Monocytes,patient_101,ctrl,1432
+TGTTAAGACACTGA-1,NK cells,patient_1488,ctrl,574
+TGTTAAGACTATTC-1,CD14+ Monocytes,patient_1244,ctrl,2344
+TTAACCACATTTCC-1,CD4 T cells,patient_1015,ctrl,1155
+TTAACCACTGTCAG-1,CD4 T cells,patient_107,ctrl,1175
+TTACAGCTTGCGTA-1,NK cells,patient_1256,ctrl,869
+TTACTCGAGCGTTA-1,CD4 T cells,patient_101,ctrl,628
+TTAGACCTGTTAGC-1,NK cells,patient_1256,ctrl,1020
+TTAGCTACATCGGT-1,CD4 T cells,patient_1488,ctrl,782
+TTAGGGACCTATGG-1,CD4 T cells,patient_1488,ctrl,905
+TTAGGGACGTGTCA-1,CD4 T cells,patient_1256,ctrl,738
+TTAGTCACTATGCG-1,CD4 T cells,patient_1256,ctrl,1212
+TTATGAGATACGCA-1,CD14+ Monocytes,patient_1256,ctrl,1701
+TTATTCCTCGTCTC-1,CD8 T cells,patient_1016,ctrl,841
+TTATTCCTCGTGTA-1,CD14+ Monocytes,patient_1039,ctrl,3486
+TTATTCCTGCGATT-1,CD14+ Monocytes,patient_1244,ctrl,2132
+TTATTCCTGGCATT-1,CD8 T cells,patient_1016,ctrl,1097
+TTCAAAGATGACCA-1,CD4 T cells,patient_1016,ctrl,1420
+TTCACAACCCGTTC-1,CD14+ Monocytes,patient_101,ctrl,2993
+TTCAGTTGAAAGCA-1,CD14+ Monocytes,patient_1015,ctrl,3336
+TTCATCGAGGATTC-1,CD4 T cells,patient_1244,ctrl,1142
+TTCATGACTGGAAA-1,CD4 T cells,patient_1244,ctrl,1193
+TTCATGTGATGCCA-1,CD8 T cells,patient_1256,ctrl,767
+TTCATGTGGCATAC-1,NK cells,patient_1015,ctrl,920
+TTCATTCTACAGTC-1,B cells,patient_1016,ctrl,1617
+TTCCCACTTTGACG-1,CD4 T cells,patient_1015,ctrl,970
+TTCGTATGATCGAC-1,CD14+ Monocytes,patient_1015,ctrl,2269
+TTCTACGAAAGCCT-1,CD4 T cells,patient_1016,ctrl,772
+TTCTACGATTTACC-1,B cells,patient_1015,ctrl,959
+TTCTAGTGAACAGA-1,B cells,patient_101,ctrl,1000
+TTCTCAGATACGCA-1,CD8 T cells,patient_1488,ctrl,2374
+TTCTGATGTCATTC-1,CD4 T cells,patient_1015,ctrl,1054
+TTGATCTGCGGTAT-1,CD4 T cells,patient_1256,ctrl,914
+TTGATCTGGCCAAT-1,CD14+ Monocytes,patient_1016,ctrl,1057
+TTGCATTGCTGAGT-1,CD4 T cells,patient_101,ctrl,1372
+TTGCTAACGAGCTT-1,CD4 T cells,patient_1244,ctrl,1033
+TTGGAGACACTCAG-1,CD14+ Monocytes,patient_1015,ctrl,1056
+TTGGAGTGATTCCT-1,B cells,patient_1015,ctrl,750
+TTGGAGTGCCTACC-1,CD4 T cells,patient_1488,ctrl,1033
+TTGGAGTGGTATGC-1,CD4 T cells,patient_1256,ctrl,1156
+TTGGGAACTAGCCA-1,CD4 T cells,patient_1016,ctrl,1255
+TTGGTACTTACTGG-1,NK cells,patient_1256,ctrl,1012
+TTGGTACTTGGTGT-1,CD14+ Monocytes,patient_1244,ctrl,587
+TTGTAGCTCTCGCT-1,CD14+ Monocytes,patient_1015,ctrl,2807
+TTGTAGCTGCGTTA-1,CD4 T cells,patient_1256,ctrl,1130
+TTGTCATGCTCAAG-1,CD4 T cells,patient_1256,ctrl,896
+TTGTCATGGCTGAT-1,CD4 T cells,patient_1488,ctrl,1122
+TTTAGAGACCAACA-1,CD14+ Monocytes,patient_1244,ctrl,1076
+TTTAGAGATCAGGT-1,CD4 T cells,patient_1488,ctrl,777
+TTTAGAGATTCATC-1,CD14+ Monocytes,patient_1488,ctrl,2338
+TTTAGCTGATTCCT-1,CD14+ Monocytes,patient_1016,ctrl,2377
+TTTAGGCTCTACGA-1,CD4 T cells,patient_1256,ctrl,1160
+TTTATCCTAAGTGA-1,CD4 T cells,patient_1244,ctrl,1592
+TTTCAGTGCCTAAG-1,CD4 T cells,patient_1015,ctrl,831
+TTTCCAGAAGCCTA-1,CD4 T cells,patient_1488,ctrl,953
+TTTGACTGTTACCT-1,CD14+ Monocytes,patient_1015,ctrl,2133
+AAACATACCAAGCT-2,CD8 T cells,patient_101,stim,1160
+AAACATACGAGGTG-2,CD4 T cells,patient_1488,stim,1238
+AAACATACGTTGCA-2,CD4 T cells,patient_1256,stim,716
+AAACATACTATGGC-2,CD4 T cells,patient_1015,stim,745
+AAACATACTCAGGT-2,CD14+ Monocytes,patient_1016,stim,2152
+AAACATACTGTTTC-2,CD14+ Monocytes,patient_1256,stim,1278
+AAACGCTGGCCCTT-2,CD4 T cells,patient_1015,stim,1500
+AAAGACGATGTCCC-2,CD4 T cells,patient_1488,stim,923
+AAAGAGACAGCGTT-2,CD4 T cells,patient_1244,stim,1281
+AAAGAGACCTCTAT-2,B cells,patient_1015,stim,1338
+AAAGATCTTTCTCA-2,B cells,patient_1488,stim,1733
+AAAGCAGAATTGGC-2,B cells,patient_1015,stim,1143
+AAAGCCTGAAGGGC-2,CD14+ Monocytes,patient_1244,stim,868
+AAAGGCCTAGCTCA-2,CD14+ Monocytes,patient_1015,stim,2376
+AAAGTTTGAGACTC-2,CD14+ Monocytes,patient_1015,stim,662
+AAATACTGCAGCTA-2,FCGR3A+ Monocytes,patient_107,stim,3391
+AAATACTGCATGAC-2,CD4 T cells,patient_1016,stim,1942
+AAATACTGGACGAG-2,Dendritic cells,patient_1488,stim,2048
+AAATCATGAAGGTA-2,CD4 T cells,patient_1244,stim,1280
+AAATCATGCTTATC-2,B cells,patient_1488,stim,1142
+AAATCATGTTGAGC-2,CD4 T cells,patient_1488,stim,1298
+AAATCTGATCTTTG-2,CD14+ Monocytes,patient_1256,stim,965
+AAATGGGATGAGAA-2,B cells,patient_1488,stim,1205
+AAATTCGAACAGTC-2,B cells,patient_1015,stim,958
+AACAAACTGTGTTG-2,CD4 T cells,patient_1015,stim,742
+AACACTCTTAACGC-2,CD4 T cells,patient_1488,stim,1186
+AACAGCACAGAGTA-2,CD14+ Monocytes,patient_1256,stim,2859
+AACATTGAAGAACA-2,CD4 T cells,patient_1488,stim,1808
+AACATTGATCATTC-2,CD4 T cells,patient_1488,stim,1087
+AACCACGACGTACA-2,NK cells,patient_1244,stim,753
+AACCACGATCTTAC-2,CD4 T cells,patient_1488,stim,1108
+AACCCAGAAGCTAC-2,CD8 T cells,patient_1256,stim,1048
+AACCGCCTCAACTG-2,CD14+ Monocytes,patient_1016,stim,2577
+AACCTACTATTGGC-2,NK cells,patient_107,stim,1249
+AACCTTACAGAGAT-2,CD4 T cells,patient_1039,stim,798
+AACCTTACCCCTAC-2,NK cells,patient_1488,stim,697
+AACCTTACGTACAC-2,CD4 T cells,patient_1244,stim,1250
+AACGCAACTCCTAT-2,CD14+ Monocytes,patient_1256,stim,3890
+AACGCCCTCGATAC-2,CD14+ Monocytes,patient_101,stim,2127
+AACGGTACATGCCA-2,FCGR3A+ Monocytes,patient_1015,stim,4300
+AACGGTACGCTATG-2,CD4 T cells,patient_101,stim,1547
+AACGGTTGTGAGAA-2,CD14+ Monocytes,patient_101,stim,800
+AACGTCGACCTGAA-2,CD4 T cells,patient_1244,stim,1499
+AACGTGTGGACGGA-2,CD14+ Monocytes,patient_107,stim,2020
+AACGTTCTCCTATT-2,CD4 T cells,patient_1256,stim,1438
+AACGTTCTGGGTGA-2,B cells,patient_1256,stim,1445
+AACGTTCTTTTGCT-2,NK cells,patient_1016,stim,1469
+AACTACCTAGATCC-2,FCGR3A+ Monocytes,patient_1488,stim,1715
+AACTACCTAGTGTC-2,CD4 T cells,patient_101,stim,1319
+AACTCACTGTGTTG-2,CD8 T cells,patient_1016,stim,875
+AACTCGGAACCATG-2,CD4 T cells,patient_1256,stim,702
+AACTCGGAATGTGC-2,CD4 T cells,patient_1488,stim,944
+AACTCTTGCGTAGT-2,CD14+ Monocytes,patient_107,stim,1285
+AAGAACGACCCAAA-2,CD14+ Monocytes,patient_1244,stim,4689
+AAGAACGACTACTT-2,CD14+ Monocytes,patient_1488,stim,3377
+AAGAAGACTGCCTC-2,CD14+ Monocytes,patient_1016,stim,821
+AAGAATCTGGTTTG-2,B cells,patient_1015,stim,1091
+AAGACAGAAAAACG-2,NK cells,patient_1015,stim,1325
+AAGCCATGGTCACA-2,CD4 T cells,patient_1488,stim,1108
+AAGCCTGACTCGCT-2,CD4 T cells,patient_1039,stim,896
+AAGCGACTCCTTTA-2,CD4 T cells,patient_1488,stim,1224
+AAGGCTTGGCTCCT-2,CD4 T cells,patient_1244,stim,1230
+AAGGTCTGCTCTAT-2,CD14+ Monocytes,patient_1015,stim,2074
+AAGTAGGACAGGAG-2,CD14+ Monocytes,patient_1256,stim,1411
+AAGTCCGACCTTCG-2,FCGR3A+ Monocytes,patient_1015,stim,3427
+AAGTGCACGTTACG-2,CD4 T cells,patient_1488,stim,883
+AAGTTATGACCACA-2,CD4 T cells,patient_1256,stim,1016
+AAGTTCCTAGCCTA-2,CD4 T cells,patient_1015,stim,1169
+AAGTTCCTCACCAA-2,CD4 T cells,patient_1256,stim,946
+AATAAGCTTGTGCA-2,CD14+ Monocytes,patient_1244,stim,2967
+AATACCCTGAGGGT-2,CD8 T cells,patient_1016,stim,1183
+AATAGGGAGTCCTC-2,Dendritic cells,patient_1256,stim,2745
+AATATCGAGCGTAT-2,CD14+ Monocytes,patient_1256,stim,4881
+AATATCGATCGTTT-2,B cells,patient_101,stim,905
+AATCAAACCCACCT-2,CD4 T cells,patient_1488,stim,796
+AATCAAACCTGTTT-2,CD4 T cells,patient_101,stim,760
+AATCGGTGCTTCCG-2,CD8 T cells,patient_1016,stim,746
+AATCTAGAACACGT-2,CD4 T cells,patient_1488,stim,1452
+AATCTAGATGTGCA-2,CD4 T cells,patient_1256,stim,1018
+AATCTCTGCGTCTC-2,CD14+ Monocytes,patient_1244,stim,2023
+AATCTCTGCTCGAA-2,NK cells,patient_1016,stim,911
+AATCTCTGGAACCT-2,CD14+ Monocytes,patient_1256,stim,2620
+AATCTCTGGTCTGA-2,CD4 T cells,patient_1488,stim,1441
+AATGGCTGGTTGGT-2,CD4 T cells,patient_1488,stim,1071
+AATGGCTGTGGTCA-2,CD14+ Monocytes,patient_1256,stim,1828
+AATGTAACTCGACA-2,CD14+ Monocytes,patient_1015,stim,1074
+AATTGATGACTAGC-2,CD4 T cells,patient_1015,stim,993
+AATTGTGATTATCC-2,CD8 T cells,patient_1016,stim,852
+ACAAAGGAAGCACT-2,B cells,patient_1256,stim,1314
+ACAAAGGAGACTAC-2,CD4 T cells,patient_1015,stim,1707
+ACAAAGGAGGACAG-2,B cells,patient_1244,stim,682
+ACAACCGAGATAGA-2,CD8 T cells,patient_1016,stim,1127
+ACAATCCTATCTCT-2,CD4 T cells,patient_1244,stim,4396
+ACAATTGAAAGGCG-2,CD4 T cells,patient_1015,stim,1276
+ACAATTGAACGGAG-2,CD14+ Monocytes,patient_1256,stim,2977
+ACAATTGATTGTCT-2,CD8 T cells,patient_1016,stim,1210
+ACACAGACATGTGC-2,CD4 T cells,patient_1256,stim,1151
+ACACATCTACACCA-2,CD14+ Monocytes,patient_1015,stim,2265
+ACACCAGATCCGTC-2,CD4 T cells,patient_101,stim,872
+ACACCCTGTTCGCC-2,CD14+ Monocytes,patient_1015,stim,1807
+ACACGATGACCACA-2,CD4 T cells,patient_1244,stim,1207
+ACACGTGATCCCAC-2,CD14+ Monocytes,patient_1016,stim,1723
+ACAGCAACCATGGT-2,CD14+ Monocytes,patient_1015,stim,1979
+ACAGCAACGAACTC-2,CD4 T cells,patient_1488,stim,1291
+ACAGGTACCGTGTA-2,CD14+ Monocytes,patient_1015,stim,2500
+ACAGTCGACATGGT-2,CD14+ Monocytes,patient_1256,stim,3575
+ACAGTGTGTGGATC-2,CD14+ Monocytes,patient_1256,stim,3496
+ACATACCTGTTGAC-2,B cells,patient_107,stim,1049
+ACATCACTTACTTC-2,CD14+ Monocytes,patient_1488,stim,1423
+ACATGGTGACCCTC-2,CD14+ Monocytes,patient_1039,stim,1685
+ACATGGTGAGTACC-2,CD4 T cells,patient_101,stim,849
+ACATGGTGCAAGCT-2,CD8 T cells,patient_1016,stim,1090
+ACATGGTGGGTATC-2,CD4 T cells,patient_1256,stim,2656
+ACATTCTGCTTAGG-2,Dendritic cells,patient_1015,stim,4511
+ACATTCTGTAGTCG-2,CD4 T cells,patient_1488,stim,1050
+ACCACCTGAGAACA-2,CD8 T cells,patient_1016,stim,996
+ACCACCTGGAATGA-2,CD4 T cells,patient_1015,stim,1079
+ACCACGCTAATCGC-2,CD4 T cells,patient_101,stim,830
+ACCAGCCTGTCGAT-2,CD4 T cells,patient_107,stim,1026
+ACCAGCCTTTGGCA-2,B cells,patient_1488,stim,1047
+ACCCAAGACCAACA-2,CD4 T cells,patient_1488,stim,998
+ACCCAAGAGAAACA-2,CD14+ Monocytes,patient_1039,stim,3649
+ACCCAAGAGAAGGC-2,CD14+ Monocytes,patient_1256,stim,1454
+ACCCACTGACAGTC-2,CD4 T cells,patient_1488,stim,1213
+ACCCACTGGGAAAT-2,CD4 T cells,patient_1244,stim,1404
+ACCCACTGTAAGGA-2,B cells,patient_1488,stim,3619
+ACCCGTTGCATTTC-2,CD4 T cells,patient_1256,stim,1090
+ACCCGTTGGCGTAT-2,CD4 T cells,patient_1244,stim,1522
+ACCCTCGACTTTAC-2,B cells,patient_1488,stim,1065
+ACCGCGGAAAGATG-2,NK cells,patient_1256,stim,1535
+ACCTCCGAAGGAGC-2,B cells,patient_1015,stim,1227
+ACCTCCGACAGTCA-2,CD8 T cells,patient_1016,stim,735
+ACCTCCGATTCATC-2,CD4 T cells,patient_1488,stim,1438
+ACCTCGTGGGTGAG-2,CD4 T cells,patient_1256,stim,941
+ACCTGAGAAAAGTG-2,CD4 T cells,patient_107,stim,1885
+ACCTGAGAACGTTG-2,CD14+ Monocytes,patient_1016,stim,1715
+ACCTGAGATGCTAG-2,FCGR3A+ Monocytes,patient_1016,stim,2249
+ACCTGGCTGGTAAA-2,CD4 T cells,patient_1244,stim,858
+ACCTTTGAACTGGT-2,CD4 T cells,patient_1256,stim,1112
+ACGAAGCTAAGTAG-2,CD4 T cells,patient_1256,stim,1401
+ACGACCCTCTAGCA-2,CD4 T cells,patient_1488,stim,1215
+ACGAGGGAGGGAGT-2,CD4 T cells,patient_1256,stim,1209
+ACGATGACATCACG-2,CD14+ Monocytes,patient_1015,stim,1165
+ACGATTCTCACCAA-2,CD14+ Monocytes,patient_1015,stim,931
+ACGCACCTCAACTG-2,Dendritic cells,patient_107,stim,2405
+ACGCCACTCAGAAA-2,CD4 T cells,patient_1039,stim,981
+ACGCCACTCCCACT-2,NK cells,patient_1488,stim,1733
+ACGCCTTGGTTAGC-2,FCGR3A+ Monocytes,patient_1016,stim,2645
+ACGCCTTGTCTTTG-2,CD4 T cells,patient_1256,stim,1052
+ACGCTCACTTGGCA-2,CD4 T cells,patient_1488,stim,1334
+ACGGAGGACTACCC-2,CD14+ Monocytes,patient_1256,stim,3299
+ACGGATTGTCCGTC-2,CD14+ Monocytes,patient_1015,stim,4511
+ACGGCTCTATGTGC-2,CD4 T cells,patient_101,stim,653
+ACGGCTCTCTTGGA-2,CD8 T cells,patient_1039,stim,639
+ACGGTATGTTCTAC-2,B cells,patient_1488,stim,706
+ACGGTCCTAGCTCA-2,CD4 T cells,patient_1488,stim,883
+ACGTAGACCCTACC-2,NK cells,patient_1488,stim,737
+ACGTCAGATATGGC-2,CD4 T cells,patient_1016,stim,783
+ACGTCGCTAGTAGA-2,CD14+ Monocytes,patient_1244,stim,2402
+ACGTTACTACTCTT-2,CD14+ Monocytes,patient_1016,stim,1257
+ACGTTACTGGGCAA-2,B cells,patient_1015,stim,1060
+ACGTTGGAGTGTCA-2,CD4 T cells,patient_1488,stim,639
+ACTAAAACCCATAG-2,CD4 T cells,patient_1015,stim,1104
+ACTAAAACTTCGGA-2,B cells,patient_1244,stim,984
+ACTACTACTGGGAG-2,B cells,patient_1256,stim,907
+ACTAGGTGCAGGAG-2,CD14+ Monocytes,patient_1039,stim,2233
+ACTAGGTGGCCCTT-2,NK cells,patient_107,stim,878
+ACTATCACAACGTC-2,B cells,patient_107,stim,1447
+ACTCCTCTGTAAGA-2,CD14+ Monocytes,patient_1244,stim,1346
+ACTCGAGAGTTTGG-2,CD4 T cells,patient_1256,stim,1432
+ACTCGCACCGAATC-2,CD4 T cells,patient_1256,stim,790
+ACTCGCACGTAGCT-2,NK cells,patient_1256,stim,1326
+ACTGCCACCTATGG-2,B cells,patient_1015,stim,980
+ACTGCCTGCAACTG-2,CD14+ Monocytes,patient_101,stim,831
+ACTGTGGATAGCGT-2,CD4 T cells,patient_101,stim,743
+ACTGTGGATGGTGT-2,B cells,patient_101,stim,2174
+ACTGTTACCGTGTA-2,CD4 T cells,patient_1488,stim,1599
+ACTTAAGAACGCAT-2,NK cells,patient_1488,stim,865
+ACTTCAACCCACAA-2,CD4 T cells,patient_1488,stim,1442
+ACTTCAACTGGAGG-2,B cells,patient_1256,stim,722
+ACTTCAACTGGTCA-2,CD4 T cells,patient_1244,stim,1221
+ACTTCAACTTAGGC-2,CD4 T cells,patient_1015,stim,1162
+ACTTCCCTTTCTTG-2,CD14+ Monocytes,patient_107,stim,2444
+ACTTGACTCTGGAT-2,CD8 T cells,patient_1256,stim,816
+ACTTGACTGAGCTT-2,CD4 T cells,patient_1256,stim,1356
+ACTTTGTGCGTGAT-2,CD4 T cells,patient_1039,stim,1487
+AGAACAGAACGCAT-2,CD4 T cells,patient_1244,stim,895
+AGAACAGAAGAGTA-2,NK cells,patient_1256,stim,995
+AGAACGCTCCGATA-2,CD4 T cells,patient_1256,stim,1226
+AGACACACAGTCAC-2,CD4 T cells,patient_1256,stim,1357
+AGACACACTATGCG-2,CD4 T cells,patient_1244,stim,1229
+AGACCTGATTTACC-2,CD4 T cells,patient_1244,stim,1369
+AGAGAATGGAGGTG-2,CD4 T cells,patient_1256,stim,1527
+AGAGAATGGGACGA-2,CD4 T cells,patient_1488,stim,922
+AGAGATGAGTTGGT-2,CD4 T cells,patient_101,stim,1710
+AGAGCGGATTGCGA-2,CD4 T cells,patient_1015,stim,931
+AGAGCTACTCGCAA-2,CD4 T cells,patient_107,stim,1351
+AGATTAACTATTCC-2,FCGR3A+ Monocytes,patient_1016,stim,1379
+AGCAACACGGACGA-2,FCGR3A+ Monocytes,patient_1015,stim,3154
+AGCAAGCTCCCAAA-2,CD4 T cells,patient_101,stim,1643
+AGCATCGACTTCTA-2,B cells,patient_1016,stim,1230
+AGCCACCTTGAAGA-2,CD14+ Monocytes,patient_1015,stim,1819
+AGCCGGTGGGCGAA-2,CD4 T cells,patient_107,stim,1279
+AGCCGTCTGCTAAC-2,CD4 T cells,patient_1016,stim,1304
+AGCCTCACGTCCTC-2,CD14+ Monocytes,patient_1015,stim,2011
+AGCCTCTGTATCTC-2,CD4 T cells,patient_1039,stim,1858
+AGCCTCTGTGTTCT-2,CD4 T cells,patient_1015,stim,1405
+AGCGAACTGACACT-2,CD4 T cells,patient_1015,stim,1261
+AGCGCCGATGACCA-2,CD4 T cells,patient_1016,stim,1296
+AGCGGCTGTGTTCT-2,CD4 T cells,patient_1488,stim,1471
+AGCTCGCTAGGCGA-2,CD4 T cells,patient_1016,stim,705
+AGGAATGAAAGATG-2,CD4 T cells,patient_1015,stim,1426
+AGGACACTGGAGCA-2,CD14+ Monocytes,patient_1016,stim,2871
+AGGAGTCTCAGATC-2,CD14+ Monocytes,patient_1244,stim,1492
+AGGCCTCTACCATG-2,CD4 T cells,patient_1256,stim,1065
+AGGCCTCTGTAGCT-2,B cells,patient_1488,stim,1441
+AGGGAGTGCCTCCA-2,CD4 T cells,patient_1015,stim,1016
+AGGGCGCTAGATCC-2,B cells,patient_1256,stim,632
+AGGGCGCTTTCTAC-2,CD4 T cells,patient_1256,stim,1969
+AGGGTGGAAGCGGA-2,B cells,patient_1488,stim,999
+AGGTACACGAGACG-2,CD14+ Monocytes,patient_1015,stim,3876
+AGGTCATGTTTCAC-2,CD8 T cells,patient_1015,stim,1080
+AGGTTGTGAAAAGC-2,CD4 T cells,patient_101,stim,1099
+AGGTTGTGGTAGGG-2,CD4 T cells,patient_107,stim,1387
+AGTAGAGAAAAGCA-2,CD14+ Monocytes,patient_1488,stim,3757
+AGTAGAGACTACCC-2,CD4 T cells,patient_1015,stim,1129
+AGTAGGCTAGTACC-2,B cells,patient_1015,stim,5133
+AGTAGGCTCCCAAA-2,CD4 T cells,patient_101,stim,979
+AGTATCCTACCGAT-2,CD14+ Monocytes,patient_101,stim,3318
+AGTATCCTGCAGTT-2,CD4 T cells,patient_1256,stim,1748
+AGTCGAACAGAGTA-2,B cells,patient_101,stim,1487
+AGTCTACTAGCAAA-2,B cells,patient_1244,stim,1408
+AGTGAAGACCAATG-2,NK cells,patient_1256,stim,944
+AGTGACACCCATAG-2,NK cells,patient_1256,stim,763
+AGTGACACGTACGT-2,CD4 T cells,patient_1488,stim,1284
+AGTGCAACCGTCTC-2,CD4 T cells,patient_1016,stim,1044
+AGTGTGACTGGAGG-2,CD14+ Monocytes,patient_1039,stim,1482
+AGTTAAACCCAGTA-2,B cells,patient_1256,stim,859
+AGTTAAACGGTGGA-2,B cells,patient_1488,stim,7039
+AGTTATGACTACGA-2,CD4 T cells,patient_1039,stim,1363
+AGTTCTACAGAAGT-2,CD4 T cells,patient_1015,stim,1431
+AGTTTAGACATTGG-2,CD8 T cells,patient_1016,stim,755
+AGTTTGCTGGGATG-2,CD4 T cells,patient_101,stim,1442
+ATAAACACAGCGTT-2,CD8 T cells,patient_1256,stim,880
+ATAAACACCAAAGA-2,CD4 T cells,patient_1039,stim,837
+ATAACAACTGTAGC-2,B cells,patient_1488,stim,1164
+ATAACATGGAATAG-2,CD14+ Monocytes,patient_107,stim,6494
+ATAACATGTTCTGT-2,CD4 T cells,patient_1488,stim,2703
+ATAAGTACTGGGAG-2,CD14+ Monocytes,patient_1015,stim,1786
+ATAATCGAAAGTAG-2,B cells,patient_1015,stim,1340
+ATACCACTACCATG-2,B cells,patient_1015,stim,1333
+ATACCGGATCGCAA-2,CD4 T cells,patient_1039,stim,1326
+ATACCTTGTGGCAT-2,CD8 T cells,patient_1256,stim,944
+ATAGATACCTGTCC-2,CD14+ Monocytes,patient_1015,stim,3341
+ATAGATACGTTGTG-2,CD8 T cells,patient_101,stim,1290
+ATAGATTGAAACAG-2,B cells,patient_1039,stim,1305
+ATAGCCGACAGTTG-2,FCGR3A+ Monocytes,patient_1488,stim,2808
+ATAGGAGAAAAAGC-2,CD14+ Monocytes,patient_1244,stim,1543
+ATAGGAGAACCTGA-2,NK cells,patient_1015,stim,1613
+ATAGGAGATGTCCC-2,CD14+ Monocytes,patient_1016,stim,1798
+ATAGTCCTCTGCAA-2,CD4 T cells,patient_1488,stim,1315
+ATAGTTGAAACGTC-2,CD4 T cells,patient_1039,stim,1155
+ATAGTTGACCTCCA-2,CD4 T cells,patient_1488,stim,2116
+ATATACGACGTCTC-2,B cells,patient_1488,stim,860
+ATATAGTGCAATCG-2,CD4 T cells,patient_1488,stim,1463
+ATATGAACTGGATC-2,FCGR3A+ Monocytes,patient_1015,stim,3017
+ATATGCCTAGGTCT-2,Dendritic cells,patient_1244,stim,2341
+ATATGCCTGGGTGA-2,CD4 T cells,patient_1488,stim,1218
+ATCAACCTCGTTGA-2,CD4 T cells,patient_1244,stim,1440
+ATCAACCTCTACGA-2,CD4 T cells,patient_1244,stim,1055
+ATCAACCTTTCACT-2,CD14+ Monocytes,patient_101,stim,4250
+ATCACTTGGAATAG-2,CD14+ Monocytes,patient_1015,stim,2837
+ATCATCTGGAAACA-2,CD14+ Monocytes,patient_1015,stim,1629
+ATCCAGGAAGAACA-2,CD14+ Monocytes,patient_1488,stim,2310
+ATCCAGGACTGACA-2,B cells,patient_101,stim,1292
+ATCCATACCAAGCT-2,CD4 T cells,patient_1488,stim,1288
+ATCCGCACGGACAG-2,CD8 T cells,patient_1015,stim,1220
+ATCCTAACTATGGC-2,CD4 T cells,patient_1256,stim,1122
+ATCGAGTGTGGTCA-2,B cells,patient_1488,stim,653
+ATCGCCTGCAGAGG-2,NK cells,patient_1256,stim,772
+ATCGCCTGCTACCC-2,NK cells,patient_1256,stim,905
+ATCGGTGAAACAGA-2,CD8 T cells,patient_1016,stim,1206
+ATCGGTGATCCCAC-2,CD4 T cells,patient_1256,stim,1622
+ATCGGTGATGAGAA-2,CD4 T cells,patient_1488,stim,787
+ATCTCAACCAGCTA-2,B cells,patient_1488,stim,808
+ATCTCAACTTCGTT-2,CD8 T cells,patient_1016,stim,1127
+ATCTGACTAGCTCA-2,NK cells,patient_1015,stim,2174
+ATCTGACTCATTTC-2,CD4 T cells,patient_1488,stim,1610
+ATCTGGGACTTCCG-2,NK cells,patient_1015,stim,1256
+ATCTGTTGTGGTGT-2,B cells,patient_1256,stim,1318
+ATCTTTCTTCCCGT-2,B cells,patient_1016,stim,1420
+ATGACGTGCCCTCA-2,NK cells,patient_1015,stim,1155
+ATGAGAGAGTTGGT-2,FCGR3A+ Monocytes,patient_1015,stim,3324
+ATGATATGGCATAC-2,FCGR3A+ Monocytes,patient_1016,stim,2016
+ATGATATGTAGTCG-2,CD4 T cells,patient_1488,stim,1082
+ATGCACGATGGAAA-2,CD4 T cells,patient_1016,stim,1177
+ATGCAGTGAAGATG-2,CD4 T cells,patient_1488,stim,1302
+ATGCCGCTAGCATC-2,CD4 T cells,patient_1256,stim,1370
+ATGCGATGTCCCGT-2,CD8 T cells,patient_1016,stim,951
+ATGCTTTGCCGTAA-2,CD4 T cells,patient_1488,stim,746
+ATGTCACTGCCATA-2,CD4 T cells,patient_1016,stim,779
+ATGTTAGAGGAGCA-2,CD4 T cells,patient_1244,stim,1337
+ATGTTGCTTACTGG-2,CD4 T cells,patient_1015,stim,1137
+ATTACCTGATCACG-2,B cells,patient_1488,stim,880
+ATTACCTGCGTACA-2,CD8 T cells,patient_1256,stim,840
+ATTAGATGTGGATC-2,CD4 T cells,patient_1016,stim,650
+ATTCAAGAAACGTC-2,CD4 T cells,patient_1016,stim,1133
+ATTCCATGCTCGCT-2,CD4 T cells,patient_1488,stim,1160
+ATTCGACTGCGATT-2,CD14+ Monocytes,patient_1016,stim,3745
+ATTCTGACACTCAG-2,CD4 T cells,patient_1015,stim,1505
+ATTCTGACCATCAG-2,CD4 T cells,patient_1488,stim,1564
+ATTGAATGAATCGC-2,CD4 T cells,patient_1039,stim,616
+ATTGATGATGCAAC-2,CD4 T cells,patient_1488,stim,1401
+ATTGCTTGCAAGCT-2,CD4 T cells,patient_1256,stim,715
+ATTGGTCTAGCATC-2,CD4 T cells,patient_1244,stim,1023
+ATTGTAGAAGTAGA-2,CD14+ Monocytes,patient_1256,stim,890
+ATTGTCTGCAGATC-2,CD4 T cells,patient_1244,stim,1547
+ATTTCCGAGTAAAG-2,B cells,patient_101,stim,1404
+ATTTCGTGCCTCAC-2,CD4 T cells,patient_1256,stim,1159
+ATTTCTCTGGTTTG-2,B cells,patient_1256,stim,1362
+CAAAGCTGTGACCA-2,CD4 T cells,patient_1488,stim,1097
+CAACAGACATCTTC-2,CD14+ Monocytes,patient_1244,stim,2637
+CAACAGACGACAGG-2,CD14+ Monocytes,patient_1488,stim,1699
+CAACGTGAACGCAT-2,CD4 T cells,patient_1488,stim,1471
+CAACTTTGGGTTTG-2,CD4 T cells,patient_1244,stim,867
+CAAGAAGAACTAGC-2,CD14+ Monocytes,patient_1039,stim,2943
+CAAGAAGATTCGCC-2,CD14+ Monocytes,patient_1488,stim,1156
+CAAGACTGGTTTGG-2,CD4 T cells,patient_1244,stim,2029
+CAAGCCCTGTCGTA-2,CD4 T cells,patient_1244,stim,1597
+CAAGTCGACTATTC-2,B cells,patient_101,stim,1042
+CAAGTCGATACGCA-2,FCGR3A+ Monocytes,patient_101,stim,2857
+CAAGTTCTCACTGA-2,CD14+ Monocytes,patient_1256,stim,2954
+CAATAAACAGTTCG-2,CD4 T cells,patient_1015,stim,1290
+CAATAAACGAATAG-2,NK cells,patient_1016,stim,884
+CAATAATGTCTAGG-2,CD14+ Monocytes,patient_1488,stim,1689
+CAATCTACGGTTCA-2,CD4 T cells,patient_1488,stim,975
+CAATCTACTCTTTG-2,CD4 T cells,patient_1039,stim,688
+CAATGGACTAGTCG-2,CD4 T cells,patient_1015,stim,1010
+CAATTCACGATGAA-2,CD4 T cells,patient_1244,stim,901
+CACAATCTACTGGT-2,CD14+ Monocytes,patient_1015,stim,2257
+CACAATCTCCGCTT-2,CD8 T cells,patient_1016,stim,984
+CACAGCCTACGTTG-2,CD8 T cells,patient_1016,stim,1318
+CACAGCCTGCGAAG-2,CD4 T cells,patient_1244,stim,1060
+CACATACTCGGTAT-2,CD4 T cells,patient_1256,stim,1336
+CACATACTGGTGGA-2,CD4 T cells,patient_1488,stim,3612
+CACATGGAATCTTC-2,CD4 T cells,patient_1488,stim,1668
+CACATGGACCTACC-2,FCGR3A+ Monocytes,patient_1256,stim,1364
+CACCCATGAAAAGC-2,FCGR3A+ Monocytes,patient_101,stim,1182
+CACCGTTGACCTTT-2,CD8 T cells,patient_1016,stim,946
+CACCGTTGCCATAG-2,CD14+ Monocytes,patient_1015,stim,2756
+CACGAAACTCTCAT-2,CD4 T cells,patient_1015,stim,1238
+CACGACCTATCTCT-2,CD4 T cells,patient_1244,stim,1012
+CACTAACTTTCCCG-2,FCGR3A+ Monocytes,patient_1256,stim,2743
+CACTATACCAATCG-2,CD4 T cells,patient_1488,stim,1085
+CACTCTCTAGAATG-2,CD14+ Monocytes,patient_1488,stim,2235
+CAGACATGAGCCTA-2,B cells,patient_1016,stim,672
+CAGACCCTATACCG-2,CD14+ Monocytes,patient_1244,stim,1293
+CAGCATGAGGAACG-2,CD14+ Monocytes,patient_1488,stim,2668
+CAGCTCACTGGTGT-2,CD4 T cells,patient_1488,stim,1513
+CAGCTCTGGAAGGC-2,CD4 T cells,patient_107,stim,903
+CAGGAACTTGGTAC-2,Dendritic cells,patient_1488,stim,6187
+CAGGAACTTTCTTG-2,CD4 T cells,patient_1488,stim,1032
+CAGGTAACCTCCCA-2,CD4 T cells,patient_101,stim,1271
+CAGTGATGTGTGGT-2,CD4 T cells,patient_1488,stim,1216
+CAGTGATGTTAGGC-2,CD14+ Monocytes,patient_1016,stim,1831
+CAGTTTACGAGGCA-2,NK cells,patient_1256,stim,981
+CATAAATGAATGCC-2,CD14+ Monocytes,patient_1488,stim,2095
+CATAAATGCGAATC-2,CD4 T cells,patient_1244,stim,1137
+CATAAATGGCCATA-2,CD4 T cells,patient_1015,stim,863
+CATACTACACTGTG-2,B cells,patient_1488,stim,748
+CATACTTGGTTGCA-2,CD4 T cells,patient_107,stim,947
+CATCAACTGCTTAG-2,CD4 T cells,patient_1488,stim,1471
+CATCAGGACAAGCT-2,CD4 T cells,patient_101,stim,1397
+CATCAGGATCCTGC-2,CD4 T cells,patient_1244,stim,894
+CATCATACACCTTT-2,CD4 T cells,patient_1244,stim,1304
+CATCATACAGCGGA-2,CD14+ Monocytes,patient_107,stim,1438
+CATGAGACCACTTT-2,Dendritic cells,patient_1488,stim,2622
+CATGCCACCTACTT-2,CD4 T cells,patient_1488,stim,970
+CATGCCACGAGGAC-2,CD4 T cells,patient_1015,stim,1392
+CATGGATGTTTCAC-2,CD4 T cells,patient_101,stim,1023
+CATGTACTTCGTTT-2,CD4 T cells,patient_1256,stim,1117
+CATGTTTGACGCTA-2,CD14+ Monocytes,patient_1244,stim,3085
+CATGTTTGCGTGTA-2,CD4 T cells,patient_101,stim,756
+CATTACACTAGTCG-2,CD4 T cells,patient_1016,stim,1202
+CATTCCCTACACAC-2,CD4 T cells,patient_1488,stim,1466
+CATTGGGATCCTGC-2,CD14+ Monocytes,patient_101,stim,1179
+CATTGTACGCAGAG-2,CD14+ Monocytes,patient_101,stim,1937
+CATTTCGATAACGC-2,CD4 T cells,patient_1488,stim,1248
+CATTTGTGCCAACA-2,CD4 T cells,patient_1488,stim,1541
+CATTTGTGGCGAAG-2,CD8 T cells,patient_1016,stim,1058
+CCAAAGTGTAGAGA-2,CD14+ Monocytes,patient_1016,stim,2000
+CCAATGGAGACTAC-2,CD14+ Monocytes,patient_1015,stim,2997
+CCAATGGAGTATCG-2,CD4 T cells,patient_1256,stim,1476
+CCACGGGAAGGCGA-2,CD14+ Monocytes,patient_1015,stim,2082
+CCACGGGACGAGAG-2,CD4 T cells,patient_107,stim,1139
+CCACGGGAGGGATG-2,B cells,patient_1015,stim,1040
+CCACTTCTAGCTCA-2,CD4 T cells,patient_1256,stim,1341
+CCAGATGAGAATGA-2,CD8 T cells,patient_1016,stim,895
+CCAGATGAGTAAAG-2,CD14+ Monocytes,patient_101,stim,2384
+CCAGCACTACACGT-2,CD4 T cells,patient_1488,stim,1648
+CCAGCACTCAGAAA-2,CD8 T cells,patient_1016,stim,849
+CCAGCACTCGTCTC-2,CD4 T cells,patient_1256,stim,1151
+CCAGGTCTGCTGTA-2,CD4 T cells,patient_1244,stim,1686
+CCAGTCTGCCTTGC-2,CD4 T cells,patient_1016,stim,876
+CCATAGGACGTAAC-2,B cells,patient_1015,stim,1084
+CCATATACCAGTTG-2,CD4 T cells,patient_1488,stim,1267
+CCATCCGACCGCTT-2,B cells,patient_1015,stim,1585
+CCATGCTGACCCTC-2,CD14+ Monocytes,patient_1015,stim,3389
+CCATGCTGCCTTAT-2,CD4 T cells,patient_1244,stim,744
+CCCAACACCGGGAA-2,CD4 T cells,patient_1015,stim,1250
+CCCAACTGTGCCAA-2,B cells,patient_1015,stim,1077
+CCCGAACTGAGGAC-2,CD14+ Monocytes,patient_1256,stim,1905
+CCCGATTGTGACCA-2,CD14+ Monocytes,patient_1015,stim,1421
+CCCGGAGAACTGTG-2,CD4 T cells,patient_1015,stim,1455
+CCCTACGATATGCG-2,CD14+ Monocytes,patient_1016,stim,2075
+CCCTACGATGGAGG-2,CD8 T cells,patient_1256,stim,671
+CCCTAGTGTGCAAC-2,CD14+ Monocytes,patient_1488,stim,1413
+CCCTGATGGCGAAG-2,CD4 T cells,patient_1488,stim,794
+CCCTTACTACACGT-2,B cells,patient_1488,stim,1949
+CCGAAAACCCCTCA-2,CD4 T cells,patient_1015,stim,853
+CCGACACTCTCAGA-2,CD14+ Monocytes,patient_1256,stim,1071
+CCGATAGAGATAGA-2,CD14+ Monocytes,patient_1015,stim,3489
+CCGCGAGAGGTGTT-2,CD4 T cells,patient_1016,stim,1423
+CCGCGAGATCGCTC-2,NK cells,patient_1015,stim,896
+CCGGTACTCGCATA-2,CD4 T cells,patient_1488,stim,2726
+CCGGTACTGAGGCA-2,CD4 T cells,patient_1015,stim,1120
+CCGGTACTGTCCTC-2,FCGR3A+ Monocytes,patient_1015,stim,2891
+CCGGTACTTAGCGT-2,CD14+ Monocytes,patient_1016,stim,1053
+CCGGTACTTGACAC-2,CD4 T cells,patient_1488,stim,1172
+CCGTACACAAAACG-2,B cells,patient_1244,stim,1138
+CCTAAACTACTCAG-2,CD4 T cells,patient_1256,stim,1500
+CCTAAACTTCGTAG-2,CD4 T cells,patient_1256,stim,1351
+CCTATAACGCCATA-2,FCGR3A+ Monocytes,patient_1488,stim,2276
+CCTCATCTAGTCAC-2,CD4 T cells,patient_1244,stim,1139
+CCTCGAACCTTGTT-2,NK cells,patient_1016,stim,852
+CCTCTACTGCTTCC-2,CD14+ Monocytes,patient_1488,stim,846
+CCTGAGCTCACACA-2,CD14+ Monocytes,patient_1015,stim,3505
+CCTGAGCTGGTGAG-2,CD14+ Monocytes,patient_1015,stim,2440
+CCTTTAGAACACTG-2,CD4 T cells,patient_1016,stim,893
+CCTTTAGATGGATC-2,CD14+ Monocytes,patient_1015,stim,882
+CGAACATGAAGTAG-2,CD4 T cells,patient_1488,stim,1089
+CGAACATGCACACA-2,CD4 T cells,patient_1039,stim,620
+CGAAGGGACTCAAG-2,CD14+ Monocytes,patient_1488,stim,754
+CGAAGTACCCACAA-2,CD4 T cells,patient_1488,stim,1155
+CGACAAACCCAAGT-2,FCGR3A+ Monocytes,patient_101,stim,3354
+CGACCTTGACGTGT-2,CD4 T cells,patient_1488,stim,1013
+CGACTCTGCCAAGT-2,NK cells,patient_1488,stim,963
+CGAGGCACATTGGC-2,CD4 T cells,patient_1244,stim,1341
+CGAGGCTGACGACT-2,CD8 T cells,patient_1488,stim,799
+CGAGGGCTACTACG-2,CD4 T cells,patient_1256,stim,941
+CGAGGGCTCTGACA-2,CD4 T cells,patient_1016,stim,1337
+CGATCAGACTATTC-2,B cells,patient_1256,stim,832
+CGATCCACCCATAG-2,B cells,patient_1244,stim,1782
+CGCAAATGGCGAGA-2,CD14+ Monocytes,patient_101,stim,5735
+CGCACGGAAGCGGA-2,FCGR3A+ Monocytes,patient_101,stim,2666
+CGCACTTGTCGCAA-2,NK cells,patient_1015,stim,908
+CGCCATACTGACCA-2,CD14+ Monocytes,patient_107,stim,3901
+CGCCATTGTGTCAG-2,CD14+ Monocytes,patient_1015,stim,3899
+CGCCGAGAGAATCC-2,NK cells,patient_101,stim,1052
+CGCCGAGATCTAGG-2,CD8 T cells,patient_1016,stim,1075
+CGCTAAGAGTATGC-2,CD4 T cells,patient_1256,stim,1260
+CGCTACTGAAGTGA-2,CD4 T cells,patient_1488,stim,723
+CGCTACTGGCAAGG-2,CD14+ Monocytes,patient_1488,stim,4445
+CGGAGGCTAGGGTG-2,FCGR3A+ Monocytes,patient_1016,stim,2637
+CGGATAACTTGACG-2,CD4 T cells,patient_1488,stim,1129
+CGGATATGAACAGA-2,CD4 T cells,patient_1488,stim,1165
+CGGATATGAAGCCT-2,B cells,patient_1016,stim,1224
+CGGATATGAGTCAC-2,CD14+ Monocytes,patient_1015,stim,2940
+CGGCACGAAGGAGC-2,CD14+ Monocytes,patient_1015,stim,3366
+CGGCACGAGTTAGC-2,NK cells,patient_1256,stim,974
+CGGCATCTAGGTTC-2,B cells,patient_1488,stim,1113
+CGGGCATGAAGTGA-2,CD4 T cells,patient_1256,stim,1244
+CGTACCACCGGTAT-2,CD4 T cells,patient_1256,stim,1099
+CGTACCTGGAAAGT-2,B cells,patient_1015,stim,718
+CGTCAAGACGTCTC-2,CD14+ Monocytes,patient_1016,stim,1367
+CGTCCATGCTGTGA-2,CD14+ Monocytes,patient_1015,stim,1807
+CGTCCATGGCGATT-2,B cells,patient_1016,stim,1246
+CGTGAATGAAGGGC-2,CD14+ Monocytes,patient_1488,stim,3820
+CGTGCACTCTATGG-2,B cells,patient_1488,stim,2065
+CGTGTAGAAGAGTA-2,CD4 T cells,patient_1039,stim,1042
+CGTTATACTTCTCA-2,B cells,patient_101,stim,1318
+CGTTTAACAGCGTT-2,CD4 T cells,patient_1256,stim,1686
+CTAAACCTGTACGT-2,CD14+ Monocytes,patient_1488,stim,2162
+CTAACACTACCACA-2,CD4 T cells,patient_1244,stim,1418
+CTAACACTTACAGC-2,FCGR3A+ Monocytes,patient_1015,stim,2627
+CTAACGGACAACCA-2,B cells,patient_1488,stim,1131
+CTAACGGACCCAAA-2,CD8 T cells,patient_1016,stim,806
+CTAAGGTGTCAGTG-2,CD4 T cells,patient_1488,stim,955
+CTAATAGATGGTTG-2,FCGR3A+ Monocytes,patient_1256,stim,3963
+CTACAACTACACTG-2,CD14+ Monocytes,patient_1244,stim,4027
+CTACAACTTCCCGT-2,FCGR3A+ Monocytes,patient_1039,stim,2803
+CTAGGTGATAAGCC-2,CD8 T cells,patient_1256,stim,1090
+CTAGTTACCTTTAC-2,B cells,patient_101,stim,844
+CTAGTTTGGAGATA-2,CD4 T cells,patient_1488,stim,1568
+CTATACTGGAGAGC-2,CD14+ Monocytes,patient_1015,stim,1598
+CTATCAACCAGCTA-2,CD14+ Monocytes,patient_1488,stim,1015
+CTATCCCTAAGTGA-2,CD14+ Monocytes,patient_101,stim,3231
+CTATCCCTACGACT-2,NK cells,patient_1016,stim,994
+CTATGTTGTGGTTG-2,CD8 T cells,patient_1488,stim,1054
+CTCAATTGGTAGCT-2,CD4 T cells,patient_1015,stim,1426
+CTCAATTGTTGCGA-2,NK cells,patient_1015,stim,1109
+CTCAGAGATCTTAC-2,CD4 T cells,patient_1256,stim,1144
+CTCCGAACCCTTAT-2,B cells,patient_107,stim,720
+CTCCTACTATAAGG-2,NK cells,patient_1256,stim,847
+CTCGAAGAGAGATA-2,CD4 T cells,patient_1488,stim,1683
+CTCGACACCGCAAT-2,CD14+ Monocytes,patient_1015,stim,2788
+CTCGACACCTTGTT-2,CD4 T cells,patient_1256,stim,1165
+CTCGCATGTCGACA-2,FCGR3A+ Monocytes,patient_1039,stim,3134
+CTGAACGACCAAGT-2,CD14+ Monocytes,patient_1256,stim,2089
+CTGAAGACCATGGT-2,CD8 T cells,patient_1015,stim,1194
+CTGAATCTAAACGA-2,CD4 T cells,patient_1016,stim,958
+CTGAATCTAGATGA-2,CD14+ Monocytes,patient_107,stim,2596
+CTGACAGAGTGTCA-2,B cells,patient_1488,stim,1072
+CTGATTTGAACGGG-2,B cells,patient_1015,stim,1964
+CTGATTTGGCTGAT-2,NK cells,patient_1016,stim,901
+CTGATTTGGTGAGG-2,CD14+ Monocytes,patient_1015,stim,2578
+CTGGAAACCCTTAT-2,CD4 T cells,patient_1039,stim,788
+CTGGATGATGGTGT-2,NK cells,patient_1256,stim,973
+CTGTATACTGCTCC-2,CD4 T cells,patient_1039,stim,1090
+CTTAAAGATATGCG-2,FCGR3A+ Monocytes,patient_1488,stim,2274
+CTTAACACAGTTCG-2,CD4 T cells,patient_1015,stim,1074
+CTTACTGAGCCCTT-2,NK cells,patient_1039,stim,901
+CTTAGACTACCAGT-2,CD14+ Monocytes,patient_101,stim,3612
+CTTATCGAACAGTC-2,CD4 T cells,patient_1256,stim,691
+CTTATCGACAGCTA-2,CD4 T cells,patient_1256,stim,1085
+CTTCACCTTCGACA-2,CD14+ Monocytes,patient_1015,stim,2637
+CTTGAGGAAAGCAA-2,CD4 T cells,patient_1488,stim,1208
+CTTGAGGAAAGTAG-2,CD4 T cells,patient_1488,stim,1323
+CTTGAGGACAACCA-2,CD14+ Monocytes,patient_1488,stim,1487
+CTTGAGGATCTGGA-2,CD4 T cells,patient_1256,stim,1105
+CTTGTATGAATGCC-2,CD14+ Monocytes,patient_1015,stim,1334
+CTTTAGTGAGTCGT-2,CD4 T cells,patient_1016,stim,804
+CTTTCAGAGTGTCA-2,CD4 T cells,patient_1256,stim,1403
+CTTTCAGATCTCCG-2,CD14+ Monocytes,patient_1488,stim,2793
+CTTTGATGGTGTTG-2,CD4 T cells,patient_1244,stim,1943
+GAAATACTCGAGAG-2,CD4 T cells,patient_1256,stim,899
+GAAATACTGAGGAC-2,B cells,patient_1016,stim,973
+GAAATACTTGGGAG-2,FCGR3A+ Monocytes,patient_107,stim,1861
+GAACAGCTGCTGAT-2,B cells,patient_1039,stim,902
+GAACGTTGCTACTT-2,B cells,patient_1488,stim,1274
+GAAGAATGAGAACA-2,CD4 T cells,patient_1256,stim,1160
+GAAGGGTGAACGAA-2,CD4 T cells,patient_1488,stim,867
+GAAGGGTGATACCG-2,CD14+ Monocytes,patient_1256,stim,2664
+GAAGGTCTAGAAGT-2,FCGR3A+ Monocytes,patient_1015,stim,3012
+GAAGTAGAGCGGAA-2,CD14+ Monocytes,patient_1244,stim,609
+GAAGTCACGTGTAC-2,CD14+ Monocytes,patient_101,stim,5020
+GAAGTCACTTCGCC-2,NK cells,patient_1244,stim,768
+GAAGTGCTAGCGTT-2,CD4 T cells,patient_1256,stim,2025
+GAATGCTGTATGCG-2,CD4 T cells,patient_1015,stim,1051
+GACAACACGGAGTG-2,CD14+ Monocytes,patient_1488,stim,2830
+GACAACTGTGCGTA-2,CD14+ Monocytes,patient_1244,stim,2118
+GACATTCTGCTTCC-2,CD4 T cells,patient_1015,stim,705
+GACCATGAAAGGTA-2,CD4 T cells,patient_1488,stim,1008
+GACCCTACAGAATG-2,CD14+ Monocytes,patient_1488,stim,852
+GACCTAGACGCCTT-2,CD4 T cells,patient_1488,stim,1751
+GACCTAGATTAGGC-2,CD8 T cells,patient_1016,stim,984
+GACCTCTGTTCGCC-2,B cells,patient_1015,stim,1123
+GACGAGGACATGAC-2,CD4 T cells,patient_1244,stim,1418
+GACGATTGCCGAAT-2,CD4 T cells,patient_1244,stim,1320
+GACGGCACTTCTGT-2,CD4 T cells,patient_1015,stim,1220
+GACGGCACTTTACC-2,NK cells,patient_1015,stim,1110
+GACGTAACGTTTGG-2,CD4 T cells,patient_1015,stim,1271
+GACGTATGGAAACA-2,CD4 T cells,patient_1015,stim,1499
+GACGTCCTAAGTAG-2,CD4 T cells,patient_1244,stim,1528
+GACGTCCTCTCCAC-2,CD4 T cells,patient_1488,stim,742
+GACGTCCTGGTAGG-2,FCGR3A+ Monocytes,patient_1015,stim,2248
+GACTACGACTACCC-2,CD4 T cells,patient_1244,stim,695
+GACTACGATCCAGA-2,CD4 T cells,patient_1015,stim,624
+GACTACGATGTGAC-2,CD14+ Monocytes,patient_1015,stim,2332
+GACTCCTGAACTGC-2,CD14+ Monocytes,patient_107,stim,3334
+GACTGAACGCGAAG-2,B cells,patient_1488,stim,1024
+GACTGTGAAGTGCT-2,CD14+ Monocytes,patient_101,stim,5551
+GACTTTACTTCGCC-2,CD4 T cells,patient_101,stim,1147
+GAGAGGTGCTGGAT-2,CD4 T cells,patient_1244,stim,1416
+GAGATAGACCGTAA-2,CD4 T cells,patient_1488,stim,1586
+GAGATAGAGCATAC-2,CD14+ Monocytes,patient_1016,stim,1309
+GAGATAGATGCTAG-2,CD4 T cells,patient_1256,stim,1066
+GAGATCACACACTG-2,CD14+ Monocytes,patient_1016,stim,1469
+GAGATCACAGACTC-2,CD14+ Monocytes,patient_1016,stim,1527
+GAGATCACCAGATC-2,CD4 T cells,patient_1244,stim,952
+GAGATCACGTGCAT-2,CD4 T cells,patient_1016,stim,1123
+GAGCAACTATGGTC-2,CD4 T cells,patient_1244,stim,844
+GAGCAACTCATGAC-2,B cells,patient_1488,stim,1158
+GAGCGCTGACCTCC-2,CD14+ Monocytes,patient_1016,stim,3167
+GAGCGCTGCTGGAT-2,NK cells,patient_1016,stim,1229
+GAGCGGCTAACGGG-2,Dendritic cells,patient_1256,stim,4587
+GAGGGCCTTTCCGC-2,CD4 T cells,patient_1015,stim,860
+GAGGGTGATGTCTT-2,CD14+ Monocytes,patient_1015,stim,2590
+GAGGTACTAAGGTA-2,Dendritic cells,patient_1015,stim,6832
+GAGGTTTGAGACTC-2,CD14+ Monocytes,patient_1244,stim,831
+GAGGTTTGGGAAAT-2,CD4 T cells,patient_101,stim,744
+GAGTAAGATGTGGT-2,CD4 T cells,patient_1488,stim,2472
+GAGTCTGAACCCTC-2,CD14+ Monocytes,patient_101,stim,1918
+GAGTGACTGAATAG-2,CD4 T cells,patient_1015,stim,737
+GAGTGACTTCTCCG-2,CD4 T cells,patient_1244,stim,1769
+GAGTGTTGTTCCAT-2,CD14+ Monocytes,patient_1015,stim,2753
+GATACTCTGCAAGG-2,CD4 T cells,patient_1244,stim,1065
+GATATAACGGTGGA-2,CD14+ Monocytes,patient_1039,stim,2543
+GATATTGAAAGGGC-2,NK cells,patient_1488,stim,806
+GATATTGAGGGAGT-2,CD4 T cells,patient_107,stim,813
+GATCCGCTCATGCA-2,CD8 T cells,patient_1016,stim,925
+GATCGATGGAAAGT-2,CD4 T cells,patient_1015,stim,1352
+GATCGTGACAGGAG-2,CD14+ Monocytes,patient_1488,stim,2431
+GATCGTGACCACAA-2,FCGR3A+ Monocytes,patient_1015,stim,1215
+GATCTACTATGACC-2,CD14+ Monocytes,patient_1488,stim,1703
+GATCTTACAGAATG-2,CD4 T cells,patient_101,stim,1508
+GATCTTTGTCAGTG-2,CD4 T cells,patient_1256,stim,1536
+GATTACCTGGATTC-2,Dendritic cells,patient_1039,stim,3196
+GATTCGGATGTCCC-2,FCGR3A+ Monocytes,patient_107,stim,3609
+GATTCTTGCAACTG-2,NK cells,patient_1488,stim,1180
+GATTCTTGGTTAGC-2,CD4 T cells,patient_1488,stim,1338
+GATTGGTGCCAACA-2,B cells,patient_1256,stim,872
+GATTTGCTCTTACT-2,CD4 T cells,patient_1244,stim,1569
+GCAAACTGACACCA-2,CD4 T cells,patient_1488,stim,2090
+GCAACCCTCGACTA-2,CD4 T cells,patient_1488,stim,977
+GCAACTGAGACAGG-2,CD4 T cells,patient_1244,stim,861
+GCAACTGATTCGGA-2,FCGR3A+ Monocytes,patient_1015,stim,2732
+GCAATCGAGGACTT-2,NK cells,patient_101,stim,686
+GCAATTCTAGTCTG-2,CD14+ Monocytes,patient_1039,stim,1313
+GCAATTCTTCCTCG-2,CD14+ Monocytes,patient_1015,stim,967
+GCACAAACCTCAGA-2,CD4 T cells,patient_1488,stim,750
+GCACCACTTCTCAT-2,CD8 T cells,patient_1016,stim,899
+GCACCTTGGCCATA-2,CD4 T cells,patient_1256,stim,830
+GCACGTCTACTGGT-2,CD4 T cells,patient_1244,stim,1727
+GCACGTCTGAACCT-2,CD4 T cells,patient_1244,stim,1215
+GCAGATACGCTAAC-2,CD14+ Monocytes,patient_1244,stim,1309
+GCAGATACTTCTGT-2,FCGR3A+ Monocytes,patient_1015,stim,2752
+GCAGTTGATTGCAG-2,CD4 T cells,patient_1244,stim,1247
+GCATGATGTCAAGC-2,CD14+ Monocytes,patient_107,stim,3026
+GCATTGGACTGATG-2,CD4 T cells,patient_1256,stim,1384
+GCCAAAACTAGACC-2,CD14+ Monocytes,patient_1016,stim,731
+GCCAAATGAGCATC-2,CD14+ Monocytes,patient_1488,stim,647
+GCCACGGAACTGTG-2,NK cells,patient_1488,stim,812
+GCCACTACGTTCGA-2,B cells,patient_1015,stim,643
+GCCACTACTATCGG-2,CD8 T cells,patient_1016,stim,990
+GCCATGCTAACGGG-2,CD14+ Monocytes,patient_1256,stim,1815
+GCCCAACTTTCGGA-2,CD4 T cells,patient_1256,stim,1354
+GCCGACGATTCTCA-2,CD14+ Monocytes,patient_101,stim,3553
+GCCGGAACAAGGGC-2,CD8 T cells,patient_1015,stim,788
+GCCTACACCACCAA-2,CD14+ Monocytes,patient_1039,stim,2264
+GCCTAGCTCAATCG-2,CD4 T cells,patient_1256,stim,1228
+GCCTGACTCTCTTA-2,CD14+ Monocytes,patient_1015,stim,2882
+GCGAAGGAAGTGCT-2,CD14+ Monocytes,patient_1015,stim,3993
+GCGAGAGACAACTG-2,NK cells,patient_1015,stim,741
+GCGCACGACTGTGA-2,CD4 T cells,patient_1488,stim,1015
+GCGCGATGAAGAAC-2,CD4 T cells,patient_1244,stim,1100
+GCGGACTGGCTACA-2,CD14+ Monocytes,patient_1488,stim,2685
+GCGGACTGTGTGAC-2,CD14+ Monocytes,patient_1488,stim,874
+GCGGGACTTTCAGG-2,B cells,patient_1244,stim,1420
+GCGTAAACCACTGA-2,FCGR3A+ Monocytes,patient_1015,stim,3190
+GCTACCTGTTATCC-2,NK cells,patient_1015,stim,837
+GCTAGAACCGCTAA-2,CD14+ Monocytes,patient_1488,stim,2574
+GCTAGATGTCTTTG-2,CD4 T cells,patient_1256,stim,1679
+GCTCGACTTAGCGT-2,Dendritic cells,patient_1488,stim,4760
+GGAATCTGTCACCC-2,CD4 T cells,patient_1488,stim,1232
+GGACAACTGCTCCT-2,CD14+ Monocytes,patient_1256,stim,4014
+GGACCGTGCATTCT-2,Dendritic cells,patient_1016,stim,2920
+GGACGCACACGGGA-2,FCGR3A+ Monocytes,patient_1015,stim,2692
+GGACGCACTTAGGC-2,Dendritic cells,patient_1488,stim,3074
+GGACGCTGACTCTT-2,CD4 T cells,patient_101,stim,1351
+GGACTATGCCACCT-2,CD4 T cells,patient_1039,stim,711
+GGAGCAGAGGCAAG-2,NK cells,patient_1244,stim,978
+GGAGCCACAGTTCG-2,CD8 T cells,patient_101,stim,1134
+GGAGTTACGCTTCC-2,CD4 T cells,patient_1256,stim,913
+GGAGTTACTGGGAG-2,CD8 T cells,patient_1015,stim,677
+GGATACTGTTAGGC-2,CD8 T cells,patient_1016,stim,884
+GGATACTGTTGTCT-2,CD4 T cells,patient_1488,stim,672
+GGATAGCTGCCCTT-2,CD8 T cells,patient_1016,stim,1073
+GGATAGCTGTATCG-2,CD4 T cells,patient_101,stim,723
+GGATGTTGTTTCGT-2,B cells,patient_107,stim,1546
+GGATTGTGCTTAGG-2,CD4 T cells,patient_1015,stim,1554
+GGATTGTGTGTGGT-2,CD14+ Monocytes,patient_1039,stim,2720
+GGCAATACTTCCCG-2,B cells,patient_1039,stim,1135
+GGCACTCTTGGAGG-2,CD4 T cells,patient_1488,stim,1277
+GGCATATGCCTAAG-2,B cells,patient_1015,stim,1281
+GGCATATGCTGATG-2,B cells,patient_1488,stim,1019
+GGCCAGACTAGTCG-2,CD14+ Monocytes,patient_1256,stim,3725
+GGCCCAGACACTCC-2,CD4 T cells,patient_1015,stim,943
+GGCCCAGACGTGTA-2,NK cells,patient_101,stim,1411
+GGCCGAACGTTGTG-2,Dendritic cells,patient_1244,stim,5139
+GGCCGAACTGGTGT-2,CD4 T cells,patient_1256,stim,1148
+GGCGACTGCCTTTA-2,CD4 T cells,patient_1015,stim,928
+GGCGCATGTTAGGC-2,CD4 T cells,patient_1039,stim,1349
+GGCGGACTAGCCTA-2,B cells,patient_1015,stim,2402
+GGCTAAACTCGCCT-2,CD14+ Monocytes,patient_1016,stim,2254
+GGCTAATGTCACGA-2,CD4 T cells,patient_1488,stim,1762
+GGCTACCTAGAATG-2,CD14+ Monocytes,patient_1488,stim,2815
+GGCTACCTGGTACT-2,CD4 T cells,patient_1256,stim,1137
+GGGAAGACTCAGAC-2,CD4 T cells,patient_101,stim,1174
+GGGAAGTGATCAGC-2,CD4 T cells,patient_107,stim,1091
+GGGATTACCCCACT-2,CD14+ Monocytes,patient_1015,stim,2420
+GGGCCATGCTCCCA-2,CD4 T cells,patient_1244,stim,1122
+GGGTAACTCTGAGT-2,CD14+ Monocytes,patient_1015,stim,2916
+GGTAAAGATATGCG-2,CD4 T cells,patient_1488,stim,1161
+GGTACATGAGCAAA-2,CD4 T cells,patient_1256,stim,1451
+GGTAGTACTCACGA-2,CD4 T cells,patient_1244,stim,1976
+GGTATCGAGTGCTA-2,CD4 T cells,patient_1244,stim,1924
+GGTATGACAGTAGA-2,B cells,patient_1015,stim,2192
+GGTATGACTGGTCA-2,NK cells,patient_1488,stim,847
+GGTATGACTTGTGG-2,B cells,patient_1015,stim,2199
+GGTCTAGACCCACT-2,CD14+ Monocytes,patient_101,stim,2506
+GGTCTAGATGTCCC-2,CD4 T cells,patient_1016,stim,828
+GGTGATACCCGCTT-2,CD4 T cells,patient_1244,stim,1753
+GGTGGAGAGAATCC-2,FCGR3A+ Monocytes,patient_1244,stim,3898
+GGTGGAGATGCGTA-2,CD14+ Monocytes,patient_1039,stim,1760
+GTAAGCACGTAAGA-2,CD14+ Monocytes,patient_1488,stim,2150
+GTAAGCTGTTGGTG-2,CD4 T cells,patient_1488,stim,1140
+GTAATATGGTTCAG-2,CD14+ Monocytes,patient_1016,stim,1678
+GTACAGTGACACAC-2,CD14+ Monocytes,patient_101,stim,3092
+GTACGAACTTCCCG-2,NK cells,patient_1256,stim,987
+GTACGTGAAAGTGA-2,FCGR3A+ Monocytes,patient_1015,stim,2922
+GTACTACTGAGCAG-2,CD8 T cells,patient_1256,stim,948
+GTACTACTGTTTGG-2,CD14+ Monocytes,patient_1016,stim,2811
+GTACTTTGGTGTAC-2,CD4 T cells,patient_107,stim,1333
+GTACTTTGTTATCC-2,CD4 T cells,patient_1244,stim,969
+GTAGACTGGTTCTT-2,CD8 T cells,patient_101,stim,983
+GTAGCAACGACTAC-2,CD4 T cells,patient_101,stim,700
+GTAGCATGGAACCT-2,NK cells,patient_1244,stim,1168
+GTAGCTGACGTAAC-2,NK cells,patient_1015,stim,1048
+GTAGTCGAAGAGTA-2,CD14+ Monocytes,patient_1039,stim,4147
+GTAGTCGACGCATA-2,CD4 T cells,patient_101,stim,1248
+GTAGTGACCAGTTG-2,CD14+ Monocytes,patient_1015,stim,2976
+GTATTAGAGACACT-2,NK cells,patient_1016,stim,745
+GTCAACGAACCACA-2,CD4 T cells,patient_1039,stim,1162
+GTCAATCTGGTAGG-2,B cells,patient_1244,stim,1096
+GTCACAGAACGCAT-2,B cells,patient_1015,stim,1408
+GTCCAAGATCAGGT-2,CD14+ Monocytes,patient_1256,stim,2610
+GTCCACACGGTGGA-2,CD8 T cells,patient_1016,stim,855
+GTCCACACTTCTCA-2,CD14+ Monocytes,patient_1488,stim,2063
+GTCCACTGCTCTTA-2,CD4 T cells,patient_1015,stim,887
+GTCCACTGTTCGTT-2,CD4 T cells,patient_101,stim,1609
+GTCCCATGCTTGTT-2,CD14+ Monocytes,patient_1039,stim,2232
+GTCCCATGTATGCG-2,CD4 T cells,patient_1015,stim,1645
+GTCTAGGATCTCCG-2,CD4 T cells,patient_1015,stim,1305
+GTCTAGGATGTGCA-2,CD14+ Monocytes,patient_1039,stim,3284
+GTCTGAGAGGTATC-2,CD4 T cells,patient_1015,stim,1853
+GTGAACACGGGATG-2,CD4 T cells,patient_101,stim,1416
+GTGACCCTGGCAAG-2,CD4 T cells,patient_1488,stim,1231
+GTGAGGGAGCTGTA-2,CD14+ Monocytes,patient_107,stim,2271
+GTGATCGATGAGGG-2,CD4 T cells,patient_1015,stim,1191
+GTGATGACGGTCTA-2,B cells,patient_1015,stim,1048
+GTGATGACGTAAGA-2,CD4 T cells,patient_1488,stim,1961
+GTGCAAACCTATTC-2,B cells,patient_1488,stim,780
+GTGGTAACACTTTC-2,CD4 T cells,patient_1488,stim,1265
+GTGTAGTGAAGATG-2,CD4 T cells,patient_101,stim,1142
+GTGTAGTGAGCGGA-2,CD4 T cells,patient_1016,stim,1078
+GTGTAGTGCTGCAA-2,CD14+ Monocytes,patient_107,stim,1359
+GTGTATCTCTGGTA-2,CD4 T cells,patient_1244,stim,1956
+GTTAAATGACCTTT-2,CD4 T cells,patient_1244,stim,1152
+GTTACTACTGCAAC-2,CD14+ Monocytes,patient_1016,stim,4008
+GTTAGTCTATCGGT-2,CD14+ Monocytes,patient_1256,stim,2742
+GTTAGTCTGTCACA-2,CD14+ Monocytes,patient_1488,stim,977
+GTTATAGAGCCAAT-2,CD4 T cells,patient_1488,stim,1349
+GTTATGCTGAGGTG-2,B cells,patient_1015,stim,1025
+GTTCAACTCCACCT-2,CD4 T cells,patient_1488,stim,1560
+GTTCAGGAATTCTC-2,B cells,patient_1015,stim,979
+GTTCAGGAGAAGGC-2,CD14+ Monocytes,patient_1488,stim,1092
+GTTCATACTAGACC-2,CD4 T cells,patient_1488,stim,1639
+GTTGACGACCCGTT-2,CD4 T cells,patient_1488,stim,1265
+GTTGACGACTTGTT-2,CD4 T cells,patient_1244,stim,1433
+GTTGACGAGCAGTT-2,CD4 T cells,patient_101,stim,1249
+GTTGGATGGACTAC-2,CD4 T cells,patient_1244,stim,1072
+GTTGTACTGTTCAG-2,CD4 T cells,patient_1256,stim,808
+GTTTAAGAACACGT-2,CD14+ Monocytes,patient_1256,stim,2816
+GTTTAAGACTCCCA-2,CD14+ Monocytes,patient_1015,stim,3283
+TAAACAACATTTCC-2,CD4 T cells,patient_1488,stim,822
+TAAAGACTTGGAAA-2,Dendritic cells,patient_1256,stim,5053
+TAAATCGAGAGGAC-2,CD8 T cells,patient_1015,stim,1021
+TAACAATGCGGGAA-2,FCGR3A+ Monocytes,patient_1016,stim,2536
+TAACAATGGAATGA-2,NK cells,patient_1244,stim,918
+TAACAATGTCTGGA-2,NK cells,patient_1488,stim,755
+TAACCGGAGCTAAC-2,CD14+ Monocytes,patient_1015,stim,1261
+TAACCGGAGCTACA-2,B cells,patient_107,stim,1781
+TAACCGGATCGCTC-2,CD4 T cells,patient_1488,stim,1300
+TAACGTCTGACAGG-2,CD14+ Monocytes,patient_1015,stim,2298
+TAACGTCTGGGAGT-2,CD4 T cells,patient_1256,stim,1608
+TAAGATACGAATAG-2,CD8 T cells,patient_1016,stim,814
+TAAGATACTCACGA-2,CD4 T cells,patient_1039,stim,1549
+TAAGATTGATAAGG-2,CD14+ Monocytes,patient_1016,stim,2368
+TAAGCTCTGGTGAG-2,CD4 T cells,patient_1488,stim,1311
+TAAGTCCTCTACTT-2,CD4 T cells,patient_1256,stim,1268
+TAAGTCCTGGTCTA-2,CD4 T cells,patient_1244,stim,1336
+TAATGAACAGATCC-2,CD8 T cells,patient_1016,stim,1121
+TAATGATGCGACTA-2,B cells,patient_1256,stim,789
+TAATGTGAAGATGA-2,FCGR3A+ Monocytes,patient_1488,stim,2246
+TAATGTGACCTACC-2,CD4 T cells,patient_1039,stim,646
+TAATGTGATAACGC-2,CD4 T cells,patient_1256,stim,1428
+TACAAATGCGAATC-2,CD4 T cells,patient_1244,stim,1582
+TACATAGAGTCCTC-2,CD4 T cells,patient_1016,stim,1080
+TACATAGATGGCAT-2,CD4 T cells,patient_1488,stim,1537
+TACATCACACCACA-2,CD4 T cells,patient_1039,stim,1161
+TACATCACGCAGAG-2,CD4 T cells,patient_1015,stim,1371
+TACCATTGTCGCTC-2,CD4 T cells,patient_107,stim,1172
+TACCGAGACGGGAA-2,CD4 T cells,patient_107,stim,1520
+TACGACGAGAGAGC-2,CD4 T cells,patient_1488,stim,1186
+TACGACGATTGGCA-2,NK cells,patient_1244,stim,815
+TACGAGACATGCTG-2,CD4 T cells,patient_1244,stim,1403
+TACGAGTGACGACT-2,CD14+ Monocytes,patient_1256,stim,1155
+TACGCCACGTTACG-2,CD4 T cells,patient_1244,stim,1086
+TACGCGCTGAATAG-2,CD4 T cells,patient_1256,stim,1263
+TACGGCCTGTACAC-2,B cells,patient_1256,stim,1054
+TACGTTACGAATAG-2,B cells,patient_1256,stim,2882
+TACTACACATGCTG-2,NK cells,patient_1016,stim,837
+TACTACTGCGTACA-2,B cells,patient_1488,stim,1279
+TACTCCCTGTAAGA-2,CD4 T cells,patient_1244,stim,982
+TACTTTCTGAATCC-2,CD14+ Monocytes,patient_1015,stim,3198
+TACTTTCTTTCGGA-2,CD4 T cells,patient_1015,stim,1116
+TAGAATACGTAAAG-2,CD4 T cells,patient_1488,stim,927
+TAGAATTGTGAAGA-2,CD8 T cells,patient_1016,stim,912
+TAGACGTGGTTTCT-2,NK cells,patient_107,stim,978
+TAGACGTGTGAGAA-2,CD8 T cells,patient_1256,stim,1073
+TAGAGCACGCTTAG-2,CD8 T cells,patient_1016,stim,1691
+TAGATCCTGGCAAG-2,CD8 T cells,patient_1256,stim,657
+TAGATCCTTGGATC-2,CD4 T cells,patient_1488,stim,1441
+TAGATTGAGACAAA-2,CD4 T cells,patient_1256,stim,988
+TAGCCGCTAACGAA-2,CD4 T cells,patient_1488,stim,1469
+TAGGACTGCTCTTA-2,CD4 T cells,patient_107,stim,1212
+TAGGACTGGGTCAT-2,CD14+ Monocytes,patient_1015,stim,1308
+TAGGACTGTTCGGA-2,CD14+ Monocytes,patient_1256,stim,3358
+TAGGAGCTCATTCT-2,CD14+ Monocytes,patient_1244,stim,3224
+TAGGCAACAGATCC-2,CD14+ Monocytes,patient_1015,stim,3750
+TAGGCTGACAACCA-2,B cells,patient_1015,stim,1007
+TAGGCTGAGTAAGA-2,CD4 T cells,patient_1016,stim,1388
+TAGGCTGATCTCCG-2,CD14+ Monocytes,patient_1015,stim,1877
+TAGGTCGAATCGGT-2,NK cells,patient_1016,stim,999
+TAGGTGACATAAGG-2,CD4 T cells,patient_1488,stim,1528
+TAGGTTCTCATTTC-2,CD8 T cells,patient_1016,stim,872
+TAGGTTCTGACACT-2,CD14+ Monocytes,patient_1016,stim,2786
+TAGGTTCTGGACGA-2,CD4 T cells,patient_1244,stim,1539
+TAGGTTCTTCTACT-2,CD4 T cells,patient_1244,stim,1789
+TAGTAAACACACGT-2,CD4 T cells,patient_1015,stim,1492
+TAGTAATGGAGCAG-2,CD14+ Monocytes,patient_1015,stim,3734
+TAGTCGGAAAAGTG-2,CD4 T cells,patient_1488,stim,1420
+TAGTCTTGTTCATC-2,CD4 T cells,patient_1244,stim,1824
+TATAAGTGACGTTG-2,CD8 T cells,patient_1016,stim,978
+TATACAGACGAGAG-2,CD14+ Monocytes,patient_1488,stim,2445
+TATACCACTATCTC-2,CD8 T cells,patient_1016,stim,754
+TATACGCTAGAATG-2,B cells,patient_1015,stim,1110
+TATACGCTTCCAAG-2,CD4 T cells,patient_1039,stim,662
+TATAGATGCGTTAG-2,CD4 T cells,patient_1488,stim,1159
+TATAGATGCTGGAT-2,CD4 T cells,patient_1256,stim,1115
+TATAGCCTGCTTAG-2,CD4 T cells,patient_1244,stim,1104
+TATCACTGAAAAGC-2,CD8 T cells,patient_1016,stim,794
+TATCACTGGTGCTA-2,CD4 T cells,patient_1488,stim,805
+TATCCAACGAGGCA-2,CD14+ Monocytes,patient_1016,stim,1252
+TATCCAACGCTAAC-2,CD4 T cells,patient_1016,stim,654
+TATCCTGATTGAGC-2,CD4 T cells,patient_1256,stim,1374
+TATGAATGTCTCTA-2,CD14+ Monocytes,patient_1256,stim,1507
+TATGGGACGGATCT-2,CD14+ Monocytes,patient_101,stim,3687
+TATGGGTGCCCGTT-2,CD14+ Monocytes,patient_1244,stim,1567
+TATGGGTGCGTGAT-2,CD8 T cells,patient_1016,stim,1024
+TATGGTCTTGCCAA-2,CD4 T cells,patient_1016,stim,1123
+TATGTCACCAGAAA-2,NK cells,patient_1488,stim,782
+TATGTCTGGGGCAA-2,CD4 T cells,patient_1488,stim,1177
+TATGTCTGTCGACA-2,FCGR3A+ Monocytes,patient_1488,stim,3110
+TATTTCCTCGTACA-2,CD14+ Monocytes,patient_1015,stim,2776
+TCAATAGAACTAGC-2,CD4 T cells,patient_1256,stim,1493
+TCACAACTTATTCC-2,CD4 T cells,patient_101,stim,1247
+TCACCCGAGTAGCT-2,CD14+ Monocytes,patient_1244,stim,2131
+TCACCCGATAAGGA-2,NK cells,patient_1488,stim,863
+TCACTATGGGTACT-2,B cells,patient_1256,stim,852
+TCACTATGGTCTTT-2,CD4 T cells,patient_1015,stim,1306
+TCAGCGCTTGGGAG-2,B cells,patient_1256,stim,984
+TCAGGATGAGTACC-2,CD14+ Monocytes,patient_1256,stim,3420
+TCAGGATGCTGCAA-2,CD4 T cells,patient_1256,stim,2935
+TCAGTGGAGTATGC-2,CD4 T cells,patient_1488,stim,796
+TCAGTGGAGTTAGC-2,CD4 T cells,patient_1015,stim,1556
+TCAGTTACCCAACA-2,CD14+ Monocytes,patient_107,stim,2011
+TCATTGACCGGTAT-2,B cells,patient_101,stim,1186
+TCCACGTGAACGTC-2,NK cells,patient_1488,stim,1114
+TCCACGTGGACGGA-2,CD14+ Monocytes,patient_1015,stim,1950
+TCCACGTGGTAGCT-2,CD4 T cells,patient_1015,stim,1391
+TCCAGAGACCCGTT-2,CD4 T cells,patient_101,stim,1429
+TCCATAACTCAGGT-2,FCGR3A+ Monocytes,patient_1244,stim,3491
+TCCATCCTGAAGGC-2,NK cells,patient_1244,stim,930
+TCCATCCTTATTCC-2,CD8 T cells,patient_1256,stim,829
+TCCCAGACTAGTCG-2,CD4 T cells,patient_1015,stim,1118
+TCCCAGACTCGATG-2,CD4 T cells,patient_1256,stim,1955
+TCCCATCTAAGTAG-2,CD4 T cells,patient_101,stim,1425
+TCCCATCTGATAAG-2,CD14+ Monocytes,patient_1015,stim,2204
+TCCGAAGACTTACT-2,CD4 T cells,patient_101,stim,1764
+TCCGAGCTAGGTCT-2,CD4 T cells,patient_1256,stim,1387
+TCCTAATGAACCAC-2,B cells,patient_1015,stim,1223
+TCCTACCTAAGTGA-2,CD14+ Monocytes,patient_1244,stim,1867
+TCCTATGAGTCCTC-2,NK cells,patient_107,stim,1133
+TCGAATCTACCGAT-2,CD8 T cells,patient_1256,stim,1087
+TCGAATCTCGCAAT-2,CD4 T cells,patient_1244,stim,823
+TCGAGCCTAGTCGT-2,CD4 T cells,patient_1015,stim,1125
+TCGAGCCTCTCGAA-2,CD4 T cells,patient_1015,stim,1135
+TCGAGCCTTTTGGG-2,Dendritic cells,patient_101,stim,7044
+TCGATTTGAAAACG-2,CD4 T cells,patient_1488,stim,907
+TCGCAAGAGAGGCA-2,CD14+ Monocytes,patient_1016,stim,3671
+TCGCACACCACTCC-2,CD4 T cells,patient_1488,stim,1398
+TCGCACTGCTTCGC-2,CD14+ Monocytes,patient_107,stim,1260
+TCGCCATGACGACT-2,B cells,patient_1256,stim,1600
+TCGGACCTCTAGTG-2,CD4 T cells,patient_1016,stim,1386
+TCGGCACTCTGGTA-2,CD8 T cells,patient_1256,stim,1146
+TCGGCACTTCGACA-2,CD14+ Monocytes,patient_1244,stim,3720
+TCGGTAGAGCGTAT-2,B cells,patient_1015,stim,1247
+TCTATGTGCAATCG-2,CD4 T cells,patient_1244,stim,1134
+TCTCTAGAAGTTCG-2,CD14+ Monocytes,patient_101,stim,4498
+TCTGATACAGTCAC-2,CD14+ Monocytes,patient_1016,stim,2779
+TCTTCAGATCTTCA-2,CD4 T cells,patient_1256,stim,2111
+TCTTCAGATTACTC-2,CD8 T cells,patient_1016,stim,821
+TCTTGATGTCCTGC-2,CD14+ Monocytes,patient_1039,stim,1679
+TGAAATTGGACGGA-2,B cells,patient_1244,stim,1886
+TGAAATTGGTTTGG-2,CD4 T cells,patient_1244,stim,1613
+TGAACCGAGCGTTA-2,CD4 T cells,patient_1256,stim,1291
+TGACCGCTACTGTG-2,B cells,patient_1016,stim,672
+TGACTGGAATTCGG-2,CD4 T cells,patient_1488,stim,1371
+TGAGACACGGAACG-2,NK cells,patient_1015,stim,1066
+TGAGCAACCCATGA-2,B cells,patient_1015,stim,1216
+TGAGCTGAGCCAAT-2,CD4 T cells,patient_1488,stim,1360
+TGAGCTGAGCTTAG-2,CD14+ Monocytes,patient_1488,stim,2261
+TGAGGTACGGAAGC-2,CD4 T cells,patient_1015,stim,1480
+TGAGTCGAGAATCC-2,CD4 T cells,patient_1015,stim,1148
+TGAGTCGATTGACG-2,CD4 T cells,patient_1016,stim,1312
+TGATACCTGGCGAA-2,CD4 T cells,patient_1244,stim,1917
+TGATACCTTCTCGC-2,Dendritic cells,patient_1488,stim,5782
+TGATCACTCGCCTT-2,CD4 T cells,patient_101,stim,1982
+TGATCACTCTGATG-2,CD4 T cells,patient_1016,stim,706
+TGATCACTGTAAGA-2,CD4 T cells,patient_1488,stim,1319
+TGATTAGACTCAGA-2,B cells,patient_1256,stim,912
+TGCAAGACTGCTGA-2,FCGR3A+ Monocytes,patient_1015,stim,2968
+TGCAATCTGAGACG-2,CD14+ Monocytes,patient_1244,stim,1558
+TGCAGATGATGGTC-2,NK cells,patient_1016,stim,852
+TGCAGATGCTAAGC-2,CD4 T cells,patient_1488,stim,1506
+TGCCACTGAGAGTA-2,CD4 T cells,patient_1015,stim,1323
+TGCCACTGTCCTTA-2,NK cells,patient_1015,stim,872
+TGCCAGCTAGTGTC-2,CD4 T cells,patient_1488,stim,1252
+TGCCCAACTCATTC-2,CD4 T cells,patient_1015,stim,944
+TGCCGACTAAGATG-2,CD8 T cells,patient_1016,stim,919
+TGCCGACTTGCCTC-2,FCGR3A+ Monocytes,patient_101,stim,2237
+TGCGATGACTCTAT-2,CD4 T cells,patient_1256,stim,902
+TGCTGAGATCAGAC-2,CD8 T cells,patient_1016,stim,851
+TGGAAAGAACTAGC-2,CD4 T cells,patient_1488,stim,1923
+TGGAACTGGCCATA-2,Dendritic cells,patient_1016,stim,6163
+TGGAGACTCAGAGG-2,CD4 T cells,patient_1015,stim,640
+TGGATCGATCCTTA-2,CD4 T cells,patient_101,stim,725
+TGGATGACACACGT-2,CD8 T cells,patient_1016,stim,805
+TGGATGACGGTAGG-2,CD4 T cells,patient_1016,stim,921
+TGGATTCTGAACCT-2,CD14+ Monocytes,patient_1015,stim,2847
+TGGCAATGGGACAG-2,CD4 T cells,patient_1488,stim,1089
+TGGGTATGGGGAGT-2,CD4 T cells,patient_1244,stim,1412
+TGGTAGACTGAGCT-2,CD14+ Monocytes,patient_1488,stim,1933
+TGGTAGACTTATCC-2,FCGR3A+ Monocytes,patient_1039,stim,4569
+TGTAACCTGCGTAT-2,CD8 T cells,patient_107,stim,1345
+TGTACTTGCAAGCT-2,B cells,patient_107,stim,1291
+TGTACTTGTGAACC-2,CD14+ Monocytes,patient_1016,stim,2147
+TGTATCTGGCTATG-2,CD4 T cells,patient_1015,stim,1391
+TGTCAGGACGTAAC-2,CD14+ Monocytes,patient_101,stim,2595
+TGTCTAACAGAGGC-2,CD4 T cells,patient_1015,stim,1051
+TGTGACGAAAGAGT-2,CD14+ Monocytes,patient_107,stim,1902
+TGTGAGACGGCATT-2,CD4 T cells,patient_1488,stim,997
+TGTGAGTGGAAGGC-2,CD4 T cells,patient_1039,stim,783
+TGTGATCTCACAAC-2,CD14+ Monocytes,patient_1039,stim,2623
+TGTTAAGAGCTACA-2,CD4 T cells,patient_1016,stim,890
+TGTTAAGATGTTCT-2,CD4 T cells,patient_1244,stim,1172
+TTAACCACAGGCGA-2,CD4 T cells,patient_107,stim,1300
+TTACAGCTAAGGGC-2,CD14+ Monocytes,patient_1244,stim,2578
+TTACTCGACTAAGC-2,CD8 T cells,patient_1016,stim,768
+TTAGAATGCTCGAA-2,CD4 T cells,patient_1016,stim,899
+TTAGACCTCATACG-2,NK cells,patient_1016,stim,1225
+TTAGACCTTGGAGG-2,CD4 T cells,patient_101,stim,1468
+TTAGGGTGAGTAGA-2,B cells,patient_1256,stim,1109
+TTAGGGTGCTCAAG-2,CD14+ Monocytes,patient_1015,stim,3688
+TTAGTCACCTTTAC-2,NK cells,patient_1244,stim,1681
+TTAGTCTGGGAAGC-2,B cells,patient_1256,stim,2482
+TTATCCGATGTTTC-2,CD14+ Monocytes,patient_1015,stim,1358
+TTATGCACTCCTTA-2,CD4 T cells,patient_1015,stim,960
+TTATGGCTAAGCAA-2,CD14+ Monocytes,patient_1256,stim,2066
+TTATGGCTTTGTCT-2,CD4 T cells,patient_1244,stim,1571
+TTATTCCTAAAACG-2,CD4 T cells,patient_1488,stim,1125
+TTCAAAGACCTCAC-2,CD14+ Monocytes,patient_1016,stim,686
+TTCAACACACTAGC-2,B cells,patient_101,stim,733
+TTCAACACACTCAG-2,CD14+ Monocytes,patient_101,stim,1116
+TTCAAGCTTGAGAA-2,Dendritic cells,patient_1015,stim,3583
+TTCACCCTTGCTTT-2,CD4 T cells,patient_1256,stim,1579
+TTCAGACTATTGGC-2,CD14+ Monocytes,patient_1256,stim,750
+TTCAGACTGACGAG-2,B cells,patient_1244,stim,1646
+TTCATCGAGTACCA-2,CD4 T cells,patient_1488,stim,1453
+TTCATGACAACAGA-2,CD4 T cells,patient_1015,stim,1480
+TTCATGTGGGAAGC-2,B cells,patient_1488,stim,803
+TTCGAGGACCGCTT-2,CD14+ Monocytes,patient_1015,stim,2973
+TTCGATTGTCCTGC-2,CD4 T cells,patient_1244,stim,1587
+TTCGTATGCCTTTA-2,B cells,patient_1016,stim,1147
+TTCGTATGGAGAGC-2,CD14+ Monocytes,patient_107,stim,2255
+TTCTGATGAACCTG-2,CD14+ Monocytes,patient_1016,stim,1210
+TTGAACCTTTACTC-2,FCGR3A+ Monocytes,patient_101,stim,3144
+TTGAGGACAAGCCT-2,CD4 T cells,patient_1244,stim,1535
+TTGAGGTGAAGAAC-2,CD4 T cells,patient_101,stim,2037
+TTGAGGTGGTCACA-2,CD4 T cells,patient_1488,stim,1049
+TTGAGGTGTTCAGG-2,CD4 T cells,patient_1015,stim,1092
+TTGCTATGAACAGA-2,CD4 T cells,patient_1488,stim,1501
+TTGGAGTGAGATCC-2,CD4 T cells,patient_1244,stim,1212
+TTGGGAACCTTGTT-2,CD4 T cells,patient_1488,stim,1450
+TTGGTACTGGTTAC-2,CD14+ Monocytes,patient_1015,stim,877
+TTGTCATGTTAGGC-2,CD14+ Monocytes,patient_1015,stim,3100
+TTTAGCTGACTCAG-2,NK cells,patient_1015,stim,805
+TTTAGCTGGCCTTC-2,CD4 T cells,patient_1488,stim,1155
+TTTATCCTAAGTAG-2,CD14+ Monocytes,patient_101,stim,4912
+TTTATCCTTCTAGG-2,CD14+ Monocytes,patient_1015,stim,4013
+TTTCACGACCAACA-2,B cells,patient_1016,stim,1547
+TTTCAGTGACTGGT-2,CD4 T cells,patient_101,stim,1013
+TTTCAGTGCTAGTG-2,CD4 T cells,patient_1488,stim,1061
+TTTCCAGACACTAG-2,CD8 T cells,patient_101,stim,1113
+TTTCCAGAGTCGAT-2,NK cells,patient_1244,stim,838
+TTTGACTGGGTACT-2,B cells,patient_1256,stim,1124

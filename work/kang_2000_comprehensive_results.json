@@ -1,0 +1,2052 @@
+{
+  "tag": "kang_2000",
+  "input": "c:\\BitProRap\\data\\kang_benchmark_2000.h5ad",
+  "n_cells": 2000,
+  "n_genes": 15706,
+  "n_classes": 7,
+  "n_batches": 8,
+  "class_counts": {
+    "CD4 T cells": 916,
+    "CD14+ Monocytes": 466,
+    "B cells": 215,
+    "NK cells": 140,
+    "CD8 T cells": 132,
+    "FCGR3A+ Monocytes": 89,
+    "Dendritic cells": 42
+  },
+  "batch_counts": {
+    "patient_1015": 415,
+    "patient_1488": 374,
+    "patient_1256": 336,
+    "patient_1016": 273,
+    "patient_1244": 272,
+    "patient_101": 165,
+    "patient_107": 84,
+    "patient_1039": 81
+  },
+  "classifiers": [
+    "kNN-5",
+    "LogReg",
+    "SVM-RBF",
+    "MLP"
+  ],
+  "supervised_metrics": {
+    "Log1p + SVD (50D)": {
+      "eval_seconds": 8.49,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.9305,
+          "macro_f1": 0.8637,
+          "balanced_accuracy": 0.8383,
+          "rare_class_mean_f1": 0.9026,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9861,
+              "recall": 0.9907,
+              "f1": 0.9884,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9666,
+              "recall": 0.9936,
+              "f1": 0.9799,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9429,
+              "recall": 0.9924,
+              "f1": 0.967,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.6172,
+              "recall": 0.5985,
+              "f1": 0.6077,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9167,
+              "recall": 0.7857,
+              "f1": 0.8462,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 1.0,
+              "recall": 0.9213,
+              "f1": 0.9591,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8632,
+              "recall": 0.5857,
+              "f1": 0.6979,
+              "support": 140
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.9585,
+          "macro_f1": 0.919,
+          "balanced_accuracy": 0.9,
+          "rare_class_mean_f1": 0.917,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9813,
+              "recall": 0.9767,
+              "f1": 0.979,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9768,
+              "recall": 0.9936,
+              "f1": 0.9851,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9721,
+              "recall": 0.9902,
+              "f1": 0.9811,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.825,
+              "recall": 0.75,
+              "f1": 0.7857,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 1.0,
+              "recall": 0.7857,
+              "f1": 0.88,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9765,
+              "recall": 0.9326,
+              "f1": 0.954,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8652,
+              "recall": 0.8714,
+              "f1": 0.8683,
+              "support": 140
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.968,
+          "macro_f1": 0.9404,
+          "balanced_accuracy": 0.9293,
+          "rare_class_mean_f1": 0.9377,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9862,
+              "recall": 1.0,
+              "f1": 0.9931,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9706,
+              "recall": 0.9936,
+              "f1": 0.982,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9858,
+              "recall": 0.9847,
+              "f1": 0.9853,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.837,
+              "recall": 0.8561,
+              "f1": 0.8464,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 1.0,
+              "recall": 0.8333,
+              "f1": 0.9091,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9663,
+              "recall": 0.9663,
+              "f1": 0.9663,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.9313,
+              "recall": 0.8714,
+              "f1": 0.9004,
+              "support": 140
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.954,
+          "macro_f1": 0.9125,
+          "balanced_accuracy": 0.9012,
+          "rare_class_mean_f1": 0.9224,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9772,
+              "recall": 0.9953,
+              "f1": 0.9862,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9727,
+              "recall": 0.9936,
+              "f1": 0.983,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9803,
+              "recall": 0.9793,
+              "f1": 0.9798,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8,
+              "recall": 0.697,
+              "f1": 0.7449,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9722,
+              "recall": 0.8333,
+              "f1": 0.8974,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9878,
+              "recall": 0.9101,
+              "f1": 0.9474,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8025,
+              "recall": 0.9,
+              "f1": 0.8485,
+              "support": 140
+            }
+          }
+        }
+      }
+    },
+    "HVG + PCA (50D)": {
+      "eval_seconds": 7.12,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.938,
+          "macro_f1": 0.877,
+          "balanced_accuracy": 0.8694,
+          "rare_class_mean_f1": 0.9068,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9769,
+              "recall": 0.9814,
+              "f1": 0.9791,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9667,
+              "recall": 0.9957,
+              "f1": 0.981,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9813,
+              "recall": 0.9738,
+              "f1": 0.9775,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.75,
+              "recall": 0.5227,
+              "f1": 0.6161,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9444,
+              "recall": 0.8095,
+              "f1": 0.8718,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9759,
+              "recall": 0.9101,
+              "f1": 0.9419,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.6793,
+              "recall": 0.8929,
+              "f1": 0.7716,
+              "support": 140
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.9515,
+          "macro_f1": 0.9059,
+          "balanced_accuracy": 0.8879,
+          "rare_class_mean_f1": 0.9099,
+          "per_class": {
+            "B cells": {
+              "precision": 0.981,
+              "recall": 0.9628,
+              "f1": 0.9718,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9747,
+              "recall": 0.9914,
+              "f1": 0.983,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9649,
+              "recall": 0.9913,
+              "f1": 0.9779,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8182,
+              "recall": 0.6818,
+              "f1": 0.7438,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9444,
+              "recall": 0.8095,
+              "f1": 0.8718,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9762,
+              "recall": 0.9213,
+              "f1": 0.948,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8333,
+              "recall": 0.8571,
+              "f1": 0.8451,
+              "support": 140
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.9555,
+          "macro_f1": 0.9142,
+          "balanced_accuracy": 0.892,
+          "rare_class_mean_f1": 0.9094,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9771,
+              "recall": 0.9907,
+              "f1": 0.9838,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9567,
+              "recall": 0.9957,
+              "f1": 0.9758,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.972,
+              "recall": 0.9869,
+              "f1": 0.9794,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8174,
+              "recall": 0.7121,
+              "f1": 0.7611,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 1.0,
+              "recall": 0.7619,
+              "f1": 0.8649,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9765,
+              "recall": 0.9326,
+              "f1": 0.954,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8963,
+              "recall": 0.8643,
+              "f1": 0.88,
+              "support": 140
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.9335,
+          "macro_f1": 0.8616,
+          "balanced_accuracy": 0.8401,
+          "rare_class_mean_f1": 0.8706,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9548,
+              "recall": 0.9814,
+              "f1": 0.9679,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9587,
+              "recall": 0.9957,
+              "f1": 0.9768,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9698,
+              "recall": 0.9803,
+              "f1": 0.975,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.6979,
+              "recall": 0.5076,
+              "f1": 0.5877,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 1.0,
+              "recall": 0.6667,
+              "f1": 0.8,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9877,
+              "recall": 0.8989,
+              "f1": 0.9412,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.7256,
+              "recall": 0.85,
+              "f1": 0.7829,
+              "support": 140
+            }
+          }
+        }
+      }
+    },
+    "Autoencoder (64D)": {
+      "eval_seconds": 31.25,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.9125,
+          "macro_f1": 0.8334,
+          "balanced_accuracy": 0.8185,
+          "rare_class_mean_f1": 0.8897,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9573,
+              "recall": 0.9395,
+              "f1": 0.9484,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9623,
+              "recall": 0.9871,
+              "f1": 0.9746,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9391,
+              "recall": 0.9771,
+              "f1": 0.9577,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.625,
+              "recall": 0.3788,
+              "f1": 0.4717,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.8947,
+              "recall": 0.8095,
+              "f1": 0.85,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9753,
+              "recall": 0.8876,
+              "f1": 0.9294,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.6604,
+              "recall": 0.75,
+              "f1": 0.7023,
+              "support": 140
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.932,
+          "macro_f1": 0.875,
+          "balanced_accuracy": 0.8597,
+          "rare_class_mean_f1": 0.9138,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9806,
+              "recall": 0.9395,
+              "f1": 0.9596,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9726,
+              "recall": 0.9893,
+              "f1": 0.9809,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9604,
+              "recall": 0.9803,
+              "f1": 0.9703,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.7,
+              "recall": 0.5833,
+              "f1": 0.6364,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9722,
+              "recall": 0.8333,
+              "f1": 0.8974,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9639,
+              "recall": 0.8989,
+              "f1": 0.9302,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.7115,
+              "recall": 0.7929,
+              "f1": 0.75,
+              "support": 140
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.938,
+          "macro_f1": 0.8855,
+          "balanced_accuracy": 0.8838,
+          "rare_class_mean_f1": 0.9133,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9812,
+              "recall": 0.9721,
+              "f1": 0.9766,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9745,
+              "recall": 0.985,
+              "f1": 0.9797,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9802,
+              "recall": 0.9705,
+              "f1": 0.9753,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.6667,
+              "recall": 0.7121,
+              "f1": 0.6886,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9,
+              "recall": 0.8571,
+              "f1": 0.878,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9651,
+              "recall": 0.9326,
+              "f1": 0.9486,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.7465,
+              "recall": 0.7571,
+              "f1": 0.7518,
+              "support": 140
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.931,
+          "macro_f1": 0.8706,
+          "balanced_accuracy": 0.8639,
+          "rare_class_mean_f1": 0.9084,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9583,
+              "recall": 0.9628,
+              "f1": 0.9606,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9726,
+              "recall": 0.9893,
+              "f1": 0.9809,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9726,
+              "recall": 0.9705,
+              "f1": 0.9716,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.6952,
+              "recall": 0.553,
+              "f1": 0.616,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9211,
+              "recall": 0.8333,
+              "f1": 0.875,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9759,
+              "recall": 0.9101,
+              "f1": 0.9419,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.6824,
+              "recall": 0.8286,
+              "f1": 0.7484,
+              "support": 140
+            }
+          }
+        }
+      }
+    },
+    "scGPT": {
+      "eval_seconds": 13.8,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.9415,
+          "macro_f1": 0.895,
+          "balanced_accuracy": 0.8699,
+          "rare_class_mean_f1": 0.8809,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9859,
+              "recall": 0.9767,
+              "f1": 0.9813,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9585,
+              "recall": 0.9914,
+              "f1": 0.9747,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.945,
+              "recall": 0.9749,
+              "f1": 0.9597,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.7407,
+              "recall": 0.6061,
+              "f1": 0.6667,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9688,
+              "recall": 0.7381,
+              "f1": 0.8378,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9634,
+              "recall": 0.8876,
+              "f1": 0.924,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.9275,
+              "recall": 0.9143,
+              "f1": 0.9209,
+              "support": 140
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.9525,
+          "macro_f1": 0.9143,
+          "balanced_accuracy": 0.9113,
+          "rare_class_mean_f1": 0.9107,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9907,
+              "recall": 0.9907,
+              "f1": 0.9907,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9703,
+              "recall": 0.9807,
+              "f1": 0.9755,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9791,
+              "recall": 0.9738,
+              "f1": 0.9765,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.75,
+              "recall": 0.7727,
+              "f1": 0.7612,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9231,
+              "recall": 0.8571,
+              "f1": 0.8889,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9326,
+              "recall": 0.9326,
+              "f1": 0.9326,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8777,
+              "recall": 0.8714,
+              "f1": 0.8746,
+              "support": 140
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.9585,
+          "macro_f1": 0.9292,
+          "balanced_accuracy": 0.9135,
+          "rare_class_mean_f1": 0.9255,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9906,
+              "recall": 0.9767,
+              "f1": 0.9836,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9666,
+              "recall": 0.9936,
+              "f1": 0.9799,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9707,
+              "recall": 0.9782,
+              "f1": 0.9744,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8015,
+              "recall": 0.7955,
+              "f1": 0.7985,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 1.0,
+              "recall": 0.8333,
+              "f1": 0.9091,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9759,
+              "recall": 0.9101,
+              "f1": 0.9419,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.927,
+              "recall": 0.9071,
+              "f1": 0.917,
+              "support": 140
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.9585,
+          "macro_f1": 0.9293,
+          "balanced_accuracy": 0.924,
+          "rare_class_mean_f1": 0.9262,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9907,
+              "recall": 0.986,
+              "f1": 0.9883,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9745,
+              "recall": 0.9828,
+              "f1": 0.9786,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.976,
+              "recall": 0.976,
+              "f1": 0.976,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.7955,
+              "recall": 0.7955,
+              "f1": 0.7955,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9737,
+              "recall": 0.881,
+              "f1": 0.925,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9222,
+              "recall": 0.9326,
+              "f1": 0.9274,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.9143,
+              "recall": 0.9143,
+              "f1": 0.9143,
+              "support": 140
+            }
+          }
+        }
+      }
+    },
+    "Geneformer V2 104M": {
+      "eval_seconds": 13.72,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.9395,
+          "macro_f1": 0.8881,
+          "balanced_accuracy": 0.8699,
+          "rare_class_mean_f1": 0.9168,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9953,
+              "recall": 0.986,
+              "f1": 0.9907,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9627,
+              "recall": 0.9957,
+              "f1": 0.9789,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9492,
+              "recall": 0.9793,
+              "f1": 0.964,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.7619,
+              "recall": 0.4848,
+              "f1": 0.5926,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.973,
+              "recall": 0.8571,
+              "f1": 0.9114,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9872,
+              "recall": 0.8652,
+              "f1": 0.9222,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8012,
+              "recall": 0.9214,
+              "f1": 0.8571,
+              "support": 140
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.9625,
+          "macro_f1": 0.93,
+          "balanced_accuracy": 0.9205,
+          "rare_class_mean_f1": 0.9269,
+          "per_class": {
+            "B cells": {
+              "precision": 0.986,
+              "recall": 0.986,
+              "f1": 0.986,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9727,
+              "recall": 0.9957,
+              "f1": 0.9841,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9825,
+              "recall": 0.9814,
+              "f1": 0.982,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8374,
+              "recall": 0.7803,
+              "f1": 0.8078,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.973,
+              "recall": 0.8571,
+              "f1": 0.9114,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9647,
+              "recall": 0.9213,
+              "f1": 0.9425,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8716,
+              "recall": 0.9214,
+              "f1": 0.8958,
+              "support": 140
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.9675,
+          "macro_f1": 0.9418,
+          "balanced_accuracy": 0.9269,
+          "rare_class_mean_f1": 0.9355,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9953,
+              "recall": 0.9907,
+              "f1": 0.993,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9707,
+              "recall": 0.9957,
+              "f1": 0.9831,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9762,
+              "recall": 0.9858,
+              "f1": 0.981,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8803,
+              "recall": 0.7803,
+              "f1": 0.8273,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 1.0,
+              "recall": 0.8571,
+              "f1": 0.9231,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9762,
+              "recall": 0.9213,
+              "f1": 0.948,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.9178,
+              "recall": 0.9571,
+              "f1": 0.9371,
+              "support": 140
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.9655,
+          "macro_f1": 0.9359,
+          "balanced_accuracy": 0.9295,
+          "rare_class_mean_f1": 0.9255,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9953,
+              "recall": 0.986,
+              "f1": 0.9907,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9789,
+              "recall": 0.9957,
+              "f1": 0.9872,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9772,
+              "recall": 0.9814,
+              "f1": 0.9793,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8718,
+              "recall": 0.7727,
+              "f1": 0.8193,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.925,
+              "recall": 0.881,
+              "f1": 0.9024,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9651,
+              "recall": 0.9326,
+              "f1": 0.9486,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8933,
+              "recall": 0.9571,
+              "f1": 0.9241,
+              "support": 140
+            }
+          }
+        }
+      }
+    },
+    "scFoundation": {
+      "eval_seconds": 47.73,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.9665,
+          "macro_f1": 0.9395,
+          "balanced_accuracy": 0.9279,
+          "rare_class_mean_f1": 0.9343,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9907,
+              "recall": 0.9907,
+              "f1": 0.9907,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9728,
+              "recall": 0.9979,
+              "f1": 0.9852,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9825,
+              "recall": 0.9793,
+              "f1": 0.9809,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8321,
+              "recall": 0.8258,
+              "f1": 0.8289,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 1.0,
+              "recall": 0.8333,
+              "f1": 0.9091,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9881,
+              "recall": 0.9326,
+              "f1": 0.9595,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.9097,
+              "recall": 0.9357,
+              "f1": 0.9225,
+              "support": 140
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.962,
+          "macro_f1": 0.9346,
+          "balanced_accuracy": 0.9356,
+          "rare_class_mean_f1": 0.9365,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9907,
+              "recall": 0.986,
+              "f1": 0.9883,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9745,
+              "recall": 0.9828,
+              "f1": 0.9786,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9857,
+              "recall": 0.9782,
+              "f1": 0.9819,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8182,
+              "recall": 0.8182,
+              "f1": 0.8182,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.9524,
+              "recall": 0.9524,
+              "f1": 0.9524,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.931,
+              "recall": 0.9101,
+              "f1": 0.9205,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.8836,
+              "recall": 0.9214,
+              "f1": 0.9021,
+              "support": 140
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.9675,
+          "macro_f1": 0.9408,
+          "balanced_accuracy": 0.9261,
+          "rare_class_mean_f1": 0.9353,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9953,
+              "recall": 0.9953,
+              "f1": 0.9953,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9707,
+              "recall": 0.9957,
+              "f1": 0.9831,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9794,
+              "recall": 0.9858,
+              "f1": 0.9826,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8689,
+              "recall": 0.803,
+              "f1": 0.8346,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 1.0,
+              "recall": 0.8571,
+              "f1": 0.9231,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.9878,
+              "recall": 0.9101,
+              "f1": 0.9474,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.9034,
+              "recall": 0.9357,
+              "f1": 0.9193,
+              "support": 140
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.9585,
+          "macro_f1": 0.9202,
+          "balanced_accuracy": 0.9143,
+          "rare_class_mean_f1": 0.8871,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9859,
+              "recall": 0.9767,
+              "f1": 0.9813,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.9703,
+              "recall": 0.9807,
+              "f1": 0.9755,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.9761,
+              "recall": 0.9825,
+              "f1": 0.9793,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.8387,
+              "recall": 0.7879,
+              "f1": 0.8125,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.875,
+              "recall": 0.8333,
+              "f1": 0.8537,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.931,
+              "recall": 0.9101,
+              "f1": 0.9205,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.9091,
+              "recall": 0.9286,
+              "f1": 0.9187,
+              "support": 140
+            }
+          }
+        }
+      }
+    },
+    "scBERT (mean all)": {
+      "eval_seconds": 20.48,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.62,
+          "macro_f1": 0.4036,
+          "balanced_accuracy": 0.3885,
+          "rare_class_mean_f1": 0.3394,
+          "per_class": {
+            "B cells": {
+              "precision": 0.2927,
+              "recall": 0.1674,
+              "f1": 0.213,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.7516,
+              "recall": 0.779,
+              "f1": 0.765,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.6687,
+              "recall": 0.8286,
+              "f1": 0.7401,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.1711,
+              "recall": 0.0985,
+              "f1": 0.125,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.5,
+              "recall": 0.4048,
+              "f1": 0.4474,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.2931,
+              "recall": 0.191,
+              "f1": 0.2313,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.3846,
+              "recall": 0.25,
+              "f1": 0.303,
+              "support": 140
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.7215,
+          "macro_f1": 0.4411,
+          "balanced_accuracy": 0.4254,
+          "rare_class_mean_f1": 0.3665,
+          "per_class": {
+            "B cells": {
+              "precision": 0.5,
+              "recall": 0.0977,
+              "f1": 0.1634,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.8206,
+              "recall": 0.9421,
+              "f1": 0.8771,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.6997,
+              "recall": 0.9793,
+              "f1": 0.8162,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.5862,
+              "recall": 0.4048,
+              "f1": 0.4789,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.5172,
+              "recall": 0.1685,
+              "f1": 0.2542,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.7013,
+              "recall": 0.3857,
+              "f1": 0.4977,
+              "support": 140
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.6285,
+          "macro_f1": 0.2584,
+          "balanced_accuracy": 0.2851,
+          "rare_class_mean_f1": 0.1666,
+          "per_class": {
+            "B cells": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.6631,
+              "recall": 0.8069,
+              "f1": 0.728,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.6155,
+              "recall": 0.9509,
+              "f1": 0.7473,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.5556,
+              "recall": 0.2381,
+              "f1": 0.3333,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 140
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.689,
+          "macro_f1": 0.42,
+          "balanced_accuracy": 0.413,
+          "rare_class_mean_f1": 0.339,
+          "per_class": {
+            "B cells": {
+              "precision": 0.4054,
+              "recall": 0.0698,
+              "f1": 0.119,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.7844,
+              "recall": 0.882,
+              "f1": 0.8303,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.7002,
+              "recall": 0.9356,
+              "f1": 0.8009,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.1379,
+              "recall": 0.0303,
+              "f1": 0.0497,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.4688,
+              "recall": 0.3571,
+              "f1": 0.4054,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.4186,
+              "recall": 0.2022,
+              "f1": 0.2727,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.5225,
+              "recall": 0.4143,
+              "f1": 0.4622,
+              "support": 140
+            }
+          }
+        }
+      }
+    },
+    "scBERT (mean detected)": {
+      "eval_seconds": 17.32,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.6955,
+          "macro_f1": 0.467,
+          "balanced_accuracy": 0.4455,
+          "rare_class_mean_f1": 0.317,
+          "per_class": {
+            "B cells": {
+              "precision": 0.45,
+              "recall": 0.1674,
+              "f1": 0.2441,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.8118,
+              "recall": 0.8884,
+              "f1": 0.8484,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.7265,
+              "recall": 0.893,
+              "f1": 0.8012,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.25,
+              "recall": 0.1667,
+              "f1": 0.2,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.48,
+              "recall": 0.2857,
+              "f1": 0.3582,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.3571,
+              "recall": 0.2247,
+              "f1": 0.2759,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.6,
+              "recall": 0.4929,
+              "f1": 0.5412,
+              "support": 140
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.836,
+          "macro_f1": 0.6561,
+          "balanced_accuracy": 0.619,
+          "rare_class_mean_f1": 0.546,
+          "per_class": {
+            "B cells": {
+              "precision": 0.9056,
+              "recall": 0.7581,
+              "f1": 0.8253,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.8719,
+              "recall": 0.9785,
+              "f1": 0.9221,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.8462,
+              "recall": 0.9727,
+              "f1": 0.905,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.381,
+              "recall": 0.1212,
+              "f1": 0.1839,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.6429,
+              "recall": 0.4286,
+              "f1": 0.5143,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.8478,
+              "recall": 0.4382,
+              "f1": 0.5778,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.6953,
+              "recall": 0.6357,
+              "f1": 0.6642,
+              "support": 140
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.6665,
+          "macro_f1": 0.2444,
+          "balanced_accuracy": 0.2821,
+          "rare_class_mean_f1": 0.0588,
+          "per_class": {
+            "B cells": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.7329,
+              "recall": 0.9185,
+              "f1": 0.8152,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.6425,
+              "recall": 0.9847,
+              "f1": 0.7776,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.3333,
+              "recall": 0.0714,
+              "f1": 0.1176,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 140
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.7615,
+          "macro_f1": 0.5266,
+          "balanced_accuracy": 0.5103,
+          "rare_class_mean_f1": 0.2697,
+          "per_class": {
+            "B cells": {
+              "precision": 0.7546,
+              "recall": 0.5721,
+              "f1": 0.6508,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.8059,
+              "recall": 0.9356,
+              "f1": 0.8659,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.8294,
+              "recall": 0.9181,
+              "f1": 0.8715,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.2911,
+              "recall": 0.1742,
+              "f1": 0.218,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.4643,
+              "recall": 0.3095,
+              "f1": 0.3714,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.3333,
+              "recall": 0.1124,
+              "f1": 0.1681,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.531,
+              "recall": 0.55,
+              "f1": 0.5404,
+              "support": 140
+            }
+          }
+        }
+      }
+    },
+    "scBERT (max)": {
+      "eval_seconds": 11.52,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.6115,
+          "macro_f1": 0.3898,
+          "balanced_accuracy": 0.372,
+          "rare_class_mean_f1": 0.3753,
+          "per_class": {
+            "B cells": {
+              "precision": 0.2818,
+              "recall": 0.1442,
+              "f1": 0.1908,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.7835,
+              "recall": 0.7532,
+              "f1": 0.7681,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.6457,
+              "recall": 0.8417,
+              "f1": 0.7308,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.1111,
+              "recall": 0.0758,
+              "f1": 0.0901,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.4848,
+              "recall": 0.381,
+              "f1": 0.4267,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.434,
+              "recall": 0.2584,
+              "f1": 0.3239,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.2917,
+              "recall": 0.15,
+              "f1": 0.1981,
+              "support": 140
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.7555,
+          "macro_f1": 0.5976,
+          "balanced_accuracy": 0.5786,
+          "rare_class_mean_f1": 0.5565,
+          "per_class": {
+            "B cells": {
+              "precision": 0.6292,
+              "recall": 0.5209,
+              "f1": 0.57,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.8706,
+              "recall": 0.9099,
+              "f1": 0.8898,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.8158,
+              "recall": 0.8799,
+              "f1": 0.8466,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.3495,
+              "recall": 0.2727,
+              "f1": 0.3064,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.5806,
+              "recall": 0.4286,
+              "f1": 0.4932,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.6463,
+              "recall": 0.5955,
+              "f1": 0.6199,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.4733,
+              "recall": 0.4429,
+              "f1": 0.4576,
+              "support": 140
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.7205,
+          "macro_f1": 0.4775,
+          "balanced_accuracy": 0.4516,
+          "rare_class_mean_f1": 0.4919,
+          "per_class": {
+            "B cells": {
+              "precision": 0.5556,
+              "recall": 0.0698,
+              "f1": 0.124,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.8529,
+              "recall": 0.9335,
+              "f1": 0.8914,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.6957,
+              "recall": 0.9585,
+              "f1": 0.8062,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.25,
+              "recall": 0.0682,
+              "f1": 0.1071,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.52,
+              "recall": 0.3095,
+              "f1": 0.3881,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.8077,
+              "recall": 0.4719,
+              "f1": 0.5957,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.5568,
+              "recall": 0.35,
+              "f1": 0.4298,
+              "support": 140
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.737,
+          "macro_f1": 0.5642,
+          "balanced_accuracy": 0.5362,
+          "rare_class_mean_f1": 0.546,
+          "per_class": {
+            "B cells": {
+              "precision": 0.5625,
+              "recall": 0.293,
+              "f1": 0.3853,
+              "support": 215
+            },
+            "CD14+ Monocytes": {
+              "precision": 0.8815,
+              "recall": 0.9099,
+              "f1": 0.8955,
+              "support": 466
+            },
+            "CD4 T cells": {
+              "precision": 0.7523,
+              "recall": 0.905,
+              "f1": 0.8216,
+              "support": 916
+            },
+            "CD8 T cells": {
+              "precision": 0.3333,
+              "recall": 0.2197,
+              "f1": 0.2648,
+              "support": 132
+            },
+            "Dendritic cells": {
+              "precision": 0.5806,
+              "recall": 0.4286,
+              "f1": 0.4932,
+              "support": 42
+            },
+            "FCGR3A+ Monocytes": {
+              "precision": 0.641,
+              "recall": 0.5618,
+              "f1": 0.5988,
+              "support": 89
+            },
+            "NK cells": {
+              "precision": 0.5596,
+              "recall": 0.4357,
+              "f1": 0.49,
+              "support": 140
+            }
+          }
+        }
+      }
+    }
+  },
+  "unsupervised_and_bio_metrics": {
+    "Log1p + SVD (50D)": {
+      "ari_kmeans": 0.4823,
+      "nmi_kmeans": 0.6722,
+      "ari_ward": 0.4464,
+      "nmi_ward": 0.6283,
+      "asw_cell": 0.5564,
+      "avg_bio": 0.5703,
+      "asw_batch": 0.9083,
+      "graph_connectivity": 0.9982,
+      "ilisi_norm": 0.5112,
+      "avg_batch": 0.8059,
+      "overall_scib": 0.6645,
+      "knn_purity_15": 0.928,
+      "cross_batch_purity_15": 0.9217,
+      "rare_class_asw": 0.6113,
+      "condition_asw_within_celltype": 0.6206
+    },
+    "HVG + PCA (50D)": {
+      "ari_kmeans": 0.4479,
+      "nmi_kmeans": 0.6491,
+      "ari_ward": 0.4456,
+      "nmi_ward": 0.6483,
+      "asw_cell": 0.5489,
+      "avg_bio": 0.5486,
+      "asw_batch": 0.9207,
+      "graph_connectivity": 0.9961,
+      "ilisi_norm": 0.5086,
+      "avg_batch": 0.8085,
+      "overall_scib": 0.6526,
+      "knn_purity_15": 0.9287,
+      "cross_batch_purity_15": 0.9235,
+      "rare_class_asw": 0.6064,
+      "condition_asw_within_celltype": 0.5883
+    },
+    "Autoencoder (64D)": {
+      "ari_kmeans": 0.448,
+      "nmi_kmeans": 0.6338,
+      "ari_ward": 0.6588,
+      "nmi_ward": 0.6821,
+      "asw_cell": 0.5286,
+      "avg_bio": 0.5368,
+      "asw_batch": 0.9464,
+      "graph_connectivity": 0.9966,
+      "ilisi_norm": 0.5592,
+      "avg_batch": 0.8341,
+      "overall_scib": 0.6557,
+      "knn_purity_15": 0.8516,
+      "cross_batch_purity_15": 0.8429,
+      "rare_class_asw": 0.5645,
+      "condition_asw_within_celltype": 0.5446
+    },
+    "Harmony (HVG+PCA)": {
+      "ari_kmeans": 0.4475,
+      "nmi_kmeans": 0.65,
+      "ari_ward": 0.4497,
+      "nmi_ward": 0.6488,
+      "asw_cell": 0.5491,
+      "avg_bio": 0.5488,
+      "asw_batch": 0.8881,
+      "graph_connectivity": 0.9876,
+      "ilisi_norm": 0.6247,
+      "avg_batch": 0.8335,
+      "overall_scib": 0.6627,
+      "knn_purity_15": 0.9098,
+      "cross_batch_purity_15": 0.9022,
+      "rare_class_asw": 0.6194,
+      "condition_asw_within_celltype": 0.5981
+    },
+    "scGPT": {
+      "ari_kmeans": 0.3756,
+      "nmi_kmeans": 0.5447,
+      "ari_ward": 0.3989,
+      "nmi_ward": 0.573,
+      "asw_cell": 0.5531,
+      "avg_bio": 0.4911,
+      "asw_batch": 0.8852,
+      "graph_connectivity": 0.9928,
+      "ilisi_norm": 0.5272,
+      "avg_batch": 0.8017,
+      "overall_scib": 0.6154,
+      "knn_purity_15": 0.9187,
+      "cross_batch_purity_15": 0.9105,
+      "rare_class_asw": 0.5962,
+      "condition_asw_within_celltype": 0.643
+    },
+    "Geneformer V2 104M": {
+      "ari_kmeans": 0.4088,
+      "nmi_kmeans": 0.5728,
+      "ari_ward": 0.3812,
+      "nmi_ward": 0.5698,
+      "asw_cell": 0.5255,
+      "avg_bio": 0.5024,
+      "asw_batch": 0.9396,
+      "graph_connectivity": 0.9882,
+      "ilisi_norm": 0.5164,
+      "avg_batch": 0.8148,
+      "overall_scib": 0.6273,
+      "knn_purity_15": 0.9121,
+      "cross_batch_purity_15": 0.9013,
+      "rare_class_asw": 0.5515,
+      "condition_asw_within_celltype": 0.5822
+    },
+    "scFoundation": {
+      "ari_kmeans": 0.4674,
+      "nmi_kmeans": 0.6505,
+      "ari_ward": 0.3974,
+      "nmi_ward": 0.5718,
+      "asw_cell": 0.5658,
+      "avg_bio": 0.5613,
+      "asw_batch": 0.8799,
+      "graph_connectivity": 0.9809,
+      "ilisi_norm": 0.4963,
+      "avg_batch": 0.7857,
+      "overall_scib": 0.651,
+      "knn_purity_15": 0.9494,
+      "cross_batch_purity_15": 0.9464,
+      "rare_class_asw": 0.6103,
+      "condition_asw_within_celltype": 0.6644
+    },
+    "scBERT (mean all)": {
+      "ari_kmeans": 0.1234,
+      "nmi_kmeans": 0.1683,
+      "ari_ward": 0.1197,
+      "nmi_ward": 0.1762,
+      "asw_cell": 0.4143,
+      "avg_bio": 0.2353,
+      "asw_batch": 0.6254,
+      "graph_connectivity": 0.5577,
+      "ilisi_norm": 0.6099,
+      "avg_batch": 0.5977,
+      "overall_scib": 0.3803,
+      "knn_purity_15": 0.5299,
+      "cross_batch_purity_15": 0.5219,
+      "rare_class_asw": 0.5373,
+      "condition_asw_within_celltype": 0.5037
+    },
+    "scBERT (mean detected)": {
+      "ari_kmeans": 0.126,
+      "nmi_kmeans": 0.1948,
+      "ari_ward": 0.1147,
+      "nmi_ward": 0.1906,
+      "asw_cell": 0.4038,
+      "avg_bio": 0.2415,
+      "asw_batch": 0.5538,
+      "graph_connectivity": 0.6162,
+      "ilisi_norm": 0.6095,
+      "avg_batch": 0.5932,
+      "overall_scib": 0.3822,
+      "knn_purity_15": 0.5894,
+      "cross_batch_purity_15": 0.5822,
+      "rare_class_asw": 0.547,
+      "condition_asw_within_celltype": 0.5048
+    },
+    "scBERT (max)": {
+      "ari_kmeans": 0.1653,
+      "nmi_kmeans": 0.2298,
+      "ari_ward": 0.1548,
+      "nmi_ward": 0.2222,
+      "asw_cell": 0.4471,
+      "avg_bio": 0.2807,
+      "asw_batch": 0.7779,
+      "graph_connectivity": 0.6017,
+      "ilisi_norm": 0.5874,
+      "avg_batch": 0.6557,
+      "overall_scib": 0.4307,
+      "knn_purity_15": 0.5174,
+      "cross_batch_purity_15": 0.5054,
+      "rare_class_asw": 0.5324,
+      "condition_asw_within_celltype": 0.5041
+    }
+  }
+}

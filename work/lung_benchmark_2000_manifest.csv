@@ -1,0 +1,2001 @@
+cell_id,cell_type,batch,smoking,n_counts
+101CV0ng_AAACCTGAGGTTCCTA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2826
+101CV0ng_AAACCTGCAAGGCTCC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4096
+101CV0ng_AAACGGGAGCTGATAA-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2798
+101CV0ng_AAAGATGAGACATAAC-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3115
+101CV0ng_AAAGATGAGACTGGGT-1,club cell,101CV0ng,NonSmoking,2418
+101CV0ng_AAAGATGGTCCGTCAG-1,monocyte,101CV0ng,NonSmoking,3124
+101CV0ng_AAAGTAGGTGCGGTAA-1,fibroblast of lung,101CV0ng,NonSmoking,2585
+101CV0ng_AAATGCCGTCTAGCCG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4681
+101CV0ng_AACTGGTGTTGCGTTA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4405
+101CV0ng_AAGACCTGTCTCTCGT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2976
+101CV0ng_AAGGAGCAGACTAGAT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,5081
+101CV0ng_AAGGCAGTCAACGCTA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4001
+101CV0ng_ACACCAACAGTAACGG-1,monocyte,101CV0ng,NonSmoking,2986
+101CV0ng_ACACTGAGTCATATCG-1,monocyte,101CV0ng,NonSmoking,2915
+101CV0ng_ACAGCTAAGGACACCA-1,fibroblast of lung,101CV0ng,NonSmoking,2786
+101CV0ng_ACAGCTATCTACTTAC-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2912
+101CV0ng_ACCTTTATCTCATTCA-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,6764
+101CV0ng_ACGATACCAATGACCT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,1961
+101CV0ng_ACGATACTCCAGAAGG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2409
+101CV0ng_ACGCAGCCAAGCTGAG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2891
+101CV0ng_ACGCAGCGTAATCGTC-1,monocyte,101CV0ng,NonSmoking,2317
+101CV0ng_ACGCAGCTCCCTCAGT-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3256
+101CV0ng_ACGGAGAGTCCAGTTA-1,monocyte,101CV0ng,NonSmoking,2583
+101CV0ng_ACGGGTCGTTGTGGCC-1,monocyte,101CV0ng,NonSmoking,2807
+101CV0ng_ACTTACTCAATTCCTT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,5331
+101CV0ng_ACTTACTTCCCTCAGT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3833
+101CV0ng_ACTTTCAAGCAGACTG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4331
+101CV0ng_AGAATAGCACAGAGGT-1,monocyte,101CV0ng,NonSmoking,2459
+101CV0ng_AGAATAGGTGACTCAT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3894
+101CV0ng_AGAGCTTTCTTAGAGC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3643
+101CV0ng_AGCGGTCTCTTTAGTC-1,monocyte,101CV0ng,NonSmoking,2914
+101CV0ng_AGCGTCGAGGCTCATT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2156
+101CV0ng_AGCGTCGAGTCCGTAT-1,endothelial cell,101CV0ng,NonSmoking,4246
+101CV0ng_AGCGTCGCAAGGACTG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,1905
+101CV0ng_AGGCCACTCGGCGCTA-1,fibroblast of lung,101CV0ng,NonSmoking,2398
+101CV0ng_AGGGAGTGTTCTGGTA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4051
+101CV0ng_AGGGATGGTCCGAAGA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2914
+101CV0ng_AGTGGGATCCGCTGTT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2363
+101CV0ng_AGTTGGTTCTCGAGTA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3018
+101CV0ng_ATAAGAGTCAACCAAC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2878
+101CV0ng_ATCACGAGTCACAAGG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3595
+101CV0ng_ATCCGAACAGTCACTA-1,fibroblast of lung,101CV0ng,NonSmoking,8270
+101CV0ng_ATCGAGTTCCGTCATC-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2832
+101CV0ng_ATGAGGGTCCCTCTTT-1,endothelial cell,101CV0ng,NonSmoking,2830
+101CV0ng_ATGCGATTCAGTTTGG-1,endothelial cell,101CV0ng,NonSmoking,3868
+101CV0ng_ATTATCCTCGCACTCT-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,1974
+101CV0ng_ATTGGACAGACGCACA-1,monocyte,101CV0ng,NonSmoking,2904
+101CV0ng_ATTGGACAGATCGATA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2124
+101CV0ng_ATTTCTGCACTGAAGG-1,monocyte,101CV0ng,NonSmoking,2917
+101CV0ng_CAACCAATCACTGGGC-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3763
+101CV0ng_CAAGTTGCACTGCCAG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2896
+101CV0ng_CACAGTACAGGACCCT-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3267
+101CV0ng_CAGAATCCAATAAGCA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2301
+101CV0ng_CAGCCGATCAGCTGGC-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3376
+101CV0ng_CAGTAACTCCGCATAA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,7112
+101CV0ng_CATCAGAAGACTAGGC-1,monocyte,101CV0ng,NonSmoking,2833
+101CV0ng_CATCGAACAGTGGAGT-1,monocyte,101CV0ng,NonSmoking,2728
+101CV0ng_CATCGGGCACTGTCGG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3609
+101CV0ng_CCACGGAGTCAACATC-1,endothelial cell,101CV0ng,NonSmoking,2100
+101CV0ng_CCAGCGACAGTCTTCC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3859
+101CV0ng_CCAGCGAGTTCCAACA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3525
+101CV0ng_CCCAATCGTACGACCC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2324
+101CV0ng_CCGTGGAAGGAGTCTG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2290
+101CV0ng_CCTACCATCCAAACAC-1,endothelial cell,101CV0ng,NonSmoking,8453
+101CV0ng_CCTCTGACAAGCTGAG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3475
+101CV0ng_CCTTACGTCACCTTAT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3422
+101CV0ng_CCTTACGTCGTACCGG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2610
+101CV0ng_CGAACATTCTGGAGCC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3341
+101CV0ng_CGAATGTAGTGCGATG-1,monocyte,101CV0ng,NonSmoking,2254
+101CV0ng_CGAATGTTCGACAGCC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,1867
+101CV0ng_CGACCTTTCATGCATG-1,monocyte,101CV0ng,NonSmoking,3164
+101CV0ng_CGACTTCAGAATGTTG-1,endothelial cell of lymphatic vessel,101CV0ng,NonSmoking,12956
+101CV0ng_CGAGAAGCAGGGCATA-1,monocyte,101CV0ng,NonSmoking,2049
+101CV0ng_CGATGTACATGAACCT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3930
+101CV0ng_CGATTGATCGTTACGA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3032
+101CV0ng_CGCCAAGCACCGGAAA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3012
+101CV0ng_CGCTATCCAGTGAGTG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3059
+101CV0ng_CGCTGGAAGACTCGGA-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3573
+101CV0ng_CGCTGGACAAGCCCAC-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,4685
+101CV0ng_CGGACGTTCTATGTGG-1,lung multiciliated epithelial cell,101CV0ng,NonSmoking,2576
+101CV0ng_CGGACTGTCATTTGGG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4629
+101CV0ng_CGGAGCTGTCAGAATA-1,T cell,101CV0ng,NonSmoking,12114
+101CV0ng_CGGAGCTTCTACTCAT-1,monocyte,101CV0ng,NonSmoking,2866
+101CV0ng_CGTAGCGGTGGCCCTA-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3004
+101CV0ng_CGTGAGCCAAACGCGA-1,monocyte,101CV0ng,NonSmoking,2544
+101CV0ng_CGTGTCTTCACTCTTA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3927
+101CV0ng_CGTTCTGTCCCATTAT-1,endothelial cell,101CV0ng,NonSmoking,2383
+101CV0ng_CTACACCCATCACGTA-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2885
+101CV0ng_CTACCCAGTCGCGGTT-1,monocyte,101CV0ng,NonSmoking,8237
+101CV0ng_CTCACACGTTAGTGGG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3397
+101CV0ng_CTCGAGGGTTTGACTG-1,monocyte,101CV0ng,NonSmoking,2989
+101CV0ng_CTGAAGTTCGAATCCA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2195
+101CV0ng_CTGATAGAGTTGAGAT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2830
+101CV0ng_CTGATCCGTATAAACG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,6093
+101CV0ng_CTGCCTAGTGCACGAA-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2989
+101CV0ng_CTGGTCTTCCTGCTTG-1,monocyte,101CV0ng,NonSmoking,3597
+101CV0ng_CTGTGCTGTAGTACCT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4194
+101CV0ng_CTTAGGACATACGCTA-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2935
+101CV0ng_GAAATGATCGTAGGTT-1,endothelial cell,101CV0ng,NonSmoking,7406
+101CV0ng_GAAGCAGGTATAGGGC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3202
+101CV0ng_GACACGCCACGACTCG-1,monocyte,101CV0ng,NonSmoking,8347
+101CV0ng_GACGCGTCAGAAGCAC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4124
+101CV0ng_GACGCGTTCACCGGGT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,5887
+101CV0ng_GACGCGTTCGTGACAT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4918
+101CV0ng_GACGTGCCATCACGAT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3141
+101CV0ng_GACTGCGTCGGAGGTA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3417
+101CV0ng_GAGTCCGCATTTCAGG-1,endothelial cell,101CV0ng,NonSmoking,3542
+101CV0ng_GATCTAGTCTTTACAC-1,fibroblast of lung,101CV0ng,NonSmoking,2244
+101CV0ng_GATGAAAAGTGCGATG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2897
+101CV0ng_GATGAGGAGCTGCAAG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,6024
+101CV0ng_GATGCTACACCGCTAG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2472
+101CV0ng_GATGCTATCCGAATGT-1,T cell,101CV0ng,NonSmoking,4444
+101CV0ng_GCATGCGCACGCATCG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2780
+101CV0ng_GCATGCGTCTGCTTGC-1,monocyte,101CV0ng,NonSmoking,2535
+101CV0ng_GCGCAACAGTAGGTGC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2065
+101CV0ng_GCGGGTTCACCAGCAC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3254
+101CV0ng_GCTCCTATCTGTCCGT-1,endothelial cell,101CV0ng,NonSmoking,14202
+101CV0ng_GCTCTGTAGAACTCGG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2806
+101CV0ng_GCTGCAGCATGTAAGA-1,fibroblast of lung,101CV0ng,NonSmoking,6662
+101CV0ng_GCTTCCACACAACGCC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4798
+101CV0ng_GCTTCCACACCGTTGG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3171
+101CV0ng_GCTTCCAGTGGCGAAT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,8214
+101CV0ng_GCTTGAATCACCGGGT-1,monocyte,101CV0ng,NonSmoking,3288
+101CV0ng_GGATTACCACTACAGT-1,monocyte,101CV0ng,NonSmoking,3591
+101CV0ng_GGCGACTAGAACTGTA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3898
+101CV0ng_GGCTCGATCCACGTTC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3998
+101CV0ng_GGGAATGCAAGCGTAG-1,monocyte,101CV0ng,NonSmoking,12012
+101CV0ng_GGGATGATCGTCTGAA-1,endothelial cell,101CV0ng,NonSmoking,3368
+101CV0ng_GGTGAAGAGGGTCTCC-1,monocyte,101CV0ng,NonSmoking,2558
+101CV0ng_GTACTCCAGAAGGCCT-1,monocyte,101CV0ng,NonSmoking,2478
+101CV0ng_GTACTCCTCCTTGGTC-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2461
+101CV0ng_GTACTCCTCTTCAACT-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2524
+101CV0ng_GTCACAATCTCTAGGA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4098
+101CV0ng_GTCTCGTAGTGTCCAT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2436
+101CV0ng_GTGAAGGAGACAGGCT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2468
+101CV0ng_GTGAAGGCAGTCCTTC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2626
+101CV0ng_GTGCAGCTCATGGTCA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3744
+101CV0ng_GTGCATAAGAGATGAG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3088
+101CV0ng_GTGCATAGTAAACACA-1,monocyte,101CV0ng,NonSmoking,3530
+101CV0ng_GTGCGGTGTATAGTAG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2254
+101CV0ng_GTGCTTCGTAGCGTGA-1,endothelial cell,101CV0ng,NonSmoking,1930
+101CV0ng_TAAACCGAGCCAGAAC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,4950
+101CV0ng_TAAACCGGTCTGCAAT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3578
+101CV0ng_TAAGAGACAGACACTT-1,club cell,101CV0ng,NonSmoking,3650
+101CV0ng_TAAGAGACATTAGGCT-1,T cell,101CV0ng,NonSmoking,4460
+101CV0ng_TAAGCGTTCATGGTCA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3208
+101CV0ng_TACAGTGTCAGGTTCA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3278
+101CV0ng_TACGGTAAGTAGCCGA-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2415
+101CV0ng_TACTCATAGTCATGCT-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2478
+101CV0ng_TACTCATCATCGGACC-1,monocyte,101CV0ng,NonSmoking,3810
+101CV0ng_TACTCGCCACAAGCCC-1,fibroblast of lung,101CV0ng,NonSmoking,2117
+101CV0ng_TAGACCAAGGCAAAGA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3555
+101CV0ng_TAGCCGGGTACTCTCC-1,monocyte,101CV0ng,NonSmoking,1862
+101CV0ng_TATCTCAGTACTTGAC-1,endothelial cell,101CV0ng,NonSmoking,7922
+101CV0ng_TCAGGTAAGCTGAACG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2090
+101CV0ng_TCATTACAGATGGGTC-1,fibroblast of lung,101CV0ng,NonSmoking,2299
+101CV0ng_TCCCGATGTCAATGTC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2709
+101CV0ng_TCGAGGCAGTCAAGGC-1,T cell,101CV0ng,NonSmoking,1917
+101CV0ng_TCTCATAGTGTTCTTT-1,monocyte,101CV0ng,NonSmoking,5654
+101CV0ng_TGAAAGAAGTGAACAT-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3570
+101CV0ng_TGACGGCAGTCCCACG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3213
+101CV0ng_TGACTTTGTAGCGCTC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2411
+101CV0ng_TGAGCATGTCCGAATT-1,fibroblast of lung,101CV0ng,NonSmoking,2665
+101CV0ng_TGCACCTGTCAAAGCG-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,3126
+101CV0ng_TGCGTGGCACGAGAGT-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2547
+101CV0ng_TGCTACCAGGATATAC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,2857
+101CV0ng_TGCTGCTCATCGGAAG-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,3177
+101CV0ng_TGGTTAGAGACTGGGT-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2154
+101CV0ng_TGGTTAGCAGTTAACC-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,6868
+101CV0ng_TTCTACATCGGATGGA-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,2665
+101CV0ng_TTGAACGTCAAGGTAA-1,pulmonary alveolar type 2 cell,101CV0ng,NonSmoking,5117
+101CV0ng_TTGAACGTCTAACTTC-1,pulmonary alveolar type 1 cell,101CV0ng,NonSmoking,1880
+16E0F2ng_AACCGCGGTACTCTCC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2267
+16E0F2ng_AAGCCGCCAGTAAGCG-1,endothelial cell,16E0F2ng,NonSmoking,7303
+16E0F2ng_AAGGCAGTCGTCGTTC-1,endothelial cell,16E0F2ng,NonSmoking,2795
+16E0F2ng_AAGGTTCGTCGACTAT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2765
+16E0F2ng_AATCCAGAGTAGGTGC-1,endothelial cell,16E0F2ng,NonSmoking,4669
+16E0F2ng_AATCCAGGTACATCCA-1,endothelial cell,16E0F2ng,NonSmoking,5005
+16E0F2ng_AATCGGTAGACTAGAT-1,monocyte,16E0F2ng,NonSmoking,1870
+16E0F2ng_AATCGGTAGGACATTA-1,T cell,16E0F2ng,NonSmoking,11389
+16E0F2ng_AATCGGTGTCTAAACC-1,endothelial cell,16E0F2ng,NonSmoking,6453
+16E0F2ng_ACACCGGTCTGGCGTG-1,endothelial cell,16E0F2ng,NonSmoking,3642
+16E0F2ng_ACAGCCGGTGCTTCTC-1,fibroblast of lung,16E0F2ng,NonSmoking,2927
+16E0F2ng_ACATCAGCATATGGTC-1,T cell,16E0F2ng,NonSmoking,3653
+16E0F2ng_ACATGGTCAATAGAGT-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,2875
+16E0F2ng_ACATGGTCAGCCTTGG-1,monocyte,16E0F2ng,NonSmoking,1592
+16E0F2ng_ACATGGTTCCTATGTT-1,fibroblast of lung,16E0F2ng,NonSmoking,3771
+16E0F2ng_ACGAGGAAGTGCTGCC-1,endothelial cell,16E0F2ng,NonSmoking,5238
+16E0F2ng_ACGAGGATCACCCGAG-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1956
+16E0F2ng_ACGGCCAAGCTGTTCA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1848
+16E0F2ng_ACTTGTTGTGAAATCA-1,monocyte,16E0F2ng,NonSmoking,2596
+16E0F2ng_ACTTGTTGTTCCGTCT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,3264
+16E0F2ng_ACTTGTTTCCACTGGG-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2760
+16E0F2ng_ACTTTCACACCAGTTA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,3348
+16E0F2ng_AGAGTGGAGAGTCTGG-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1682
+16E0F2ng_AGCCTAAAGCTGAAAT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2960
+16E0F2ng_AGCGGTCAGGTGCACA-1,endothelial cell,16E0F2ng,NonSmoking,1630
+16E0F2ng_AGCGGTCTCCTAAGTG-1,monocyte,16E0F2ng,NonSmoking,4990
+16E0F2ng_AGCGTATCATCGACGC-1,endothelial cell,16E0F2ng,NonSmoking,2260
+16E0F2ng_AGCGTCGGTCCAGTTA-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,2955
+16E0F2ng_AGCGTCGTCTTACCGC-1,fibroblast of lung,16E0F2ng,NonSmoking,6487
+16E0F2ng_AGCTTGACAAACGCGA-1,monocyte,16E0F2ng,NonSmoking,1707
+16E0F2ng_AGTAGTCTCTTTACGT-1,endothelial cell,16E0F2ng,NonSmoking,2281
+16E0F2ng_ATCATCTTCGGTTAAC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,3342
+16E0F2ng_ATCCACCTCTTACCTA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2137
+16E0F2ng_ATCCGAAGTCCATCCT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1764
+16E0F2ng_ATCTGCCCACCCATGG-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2334
+16E0F2ng_ATGCGATAGGCTCTTA-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,2328
+16E0F2ng_ATTTCTGGTGAGTATA-1,endothelial cell,16E0F2ng,NonSmoking,1714
+16E0F2ng_ATTTCTGTCGGTGTTA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1958
+16E0F2ng_CAACCAAGTATCTGCA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1958
+16E0F2ng_CAAGATCCAAACGTGG-1,monocyte,16E0F2ng,NonSmoking,2433
+16E0F2ng_CACACTCTCTTACCGC-1,endothelial cell,16E0F2ng,NonSmoking,3257
+16E0F2ng_CACAGTACACTGTTAG-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2079
+16E0F2ng_CACATTTGTTGACGTT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1650
+16E0F2ng_CACTCCAAGGTTACCT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2270
+16E0F2ng_CACTCCACACAGTCGC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1942
+16E0F2ng_CACTCCATCCGTAGGC-1,T cell,16E0F2ng,NonSmoking,3720
+16E0F2ng_CAGAATCCACATAACC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,3872
+16E0F2ng_CAGAATCCAGCTCGCA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2324
+16E0F2ng_CAGAGAGTCGGTTAAC-1,endothelial cell of lymphatic vessel,16E0F2ng,NonSmoking,4735
+16E0F2ng_CAGATCATCTCTTGAT-1,endothelial cell,16E0F2ng,NonSmoking,1585
+16E0F2ng_CAGCCGAGTCCTGCTT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2503
+16E0F2ng_CAGCTGGGTTGAGTTC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2705
+16E0F2ng_CAGTCCTCACAGACTT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2394
+16E0F2ng_CATCAAGGTCCGTTAA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2536
+16E0F2ng_CATCCACGTGTATGGG-1,endothelial cell,16E0F2ng,NonSmoking,1589
+16E0F2ng_CATGACACATGCAACT-1,T cell,16E0F2ng,NonSmoking,1924
+16E0F2ng_CATGACATCTCTGTCG-1,monocyte,16E0F2ng,NonSmoking,1858
+16E0F2ng_CATGCCTCATCAGTCA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2355
+16E0F2ng_CCACGGACAAAGGCGT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2173
+16E0F2ng_CCATGTCAGTTATCGC-1,monocyte,16E0F2ng,NonSmoking,1766
+16E0F2ng_CCATGTCGTATCACCA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2362
+16E0F2ng_CCCTCCTCACGGTAAG-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,2044
+16E0F2ng_CCGTACTTCCCAAGAT-1,endothelial cell,16E0F2ng,NonSmoking,2690
+16E0F2ng_CCTACACAGTGAAGTT-1,endothelial cell,16E0F2ng,NonSmoking,2235
+16E0F2ng_CCTCAGTCACAACTGT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2437
+16E0F2ng_CCTCTGATCCAAGTAC-1,endothelial cell,16E0F2ng,NonSmoking,2414
+16E0F2ng_CCTTACGCAACGCACC-1,monocyte,16E0F2ng,NonSmoking,1705
+16E0F2ng_CCTTCGACAGTTCATG-1,monocyte,16E0F2ng,NonSmoking,2779
+16E0F2ng_CGACTTCAGACTGTAA-1,endothelial cell,16E0F2ng,NonSmoking,1605
+16E0F2ng_CGACTTCCATTGCGGC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2513
+16E0F2ng_CGACTTCTCAAACGGG-1,endothelial cell,16E0F2ng,NonSmoking,2859
+16E0F2ng_CGATGGCCACAGGAGT-1,club cell,16E0F2ng,NonSmoking,2386
+16E0F2ng_CGCCAAGGTTACGCGC-1,endothelial cell,16E0F2ng,NonSmoking,1693
+16E0F2ng_CGCGTTTTCAGATAAG-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1748
+16E0F2ng_CGCTTCACATGTAAGA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1847
+16E0F2ng_CGCTTCATCTGCTTGC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,3806
+16E0F2ng_CGGAGTCAGCCAACAG-1,endothelial cell,16E0F2ng,NonSmoking,2576
+16E0F2ng_CGGGTCAAGTGAATTG-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,3943
+16E0F2ng_CGTAGCGAGAAGCCCA-1,endothelial cell,16E0F2ng,NonSmoking,2148
+16E0F2ng_CGTAGGCTCAGGCGAA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1623
+16E0F2ng_CGTCACTTCTGACCTC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1661
+16E0F2ng_CGTCCATCAGTCAGAG-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1979
+16E0F2ng_CGTCTACCATCTCCCA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,3870
+16E0F2ng_CGTGTCTAGCACCGTC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,3722
+16E0F2ng_CGTGTCTCACGGTTTA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2583
+16E0F2ng_CGTTCTGAGCAGACTG-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,5510
+16E0F2ng_CGTTCTGTCGGGAGTA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2883
+16E0F2ng_CTAAGACAGGAGTCTG-1,endothelial cell,16E0F2ng,NonSmoking,2320
+16E0F2ng_CTCACACCACATTCGA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2279
+16E0F2ng_CTCAGAAGTAAATGAC-1,endothelial cell,16E0F2ng,NonSmoking,4056
+16E0F2ng_CTCGAAATCCGAATGT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2728
+16E0F2ng_CTCGGGAGTTAAGAAC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1657
+16E0F2ng_CTCGTACTCCGCATAA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,4262
+16E0F2ng_CTCTAATAGCAAATCA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2855
+16E0F2ng_CTCTAATAGGCGACAT-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,1915
+16E0F2ng_CTCTGGTAGGATGGTC-1,endothelial cell,16E0F2ng,NonSmoking,2631
+16E0F2ng_CTGATCCCACATTCGA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1682
+16E0F2ng_CTGCGGAAGGCCATAG-1,monocyte,16E0F2ng,NonSmoking,1578
+16E0F2ng_CTGGTCTTCAGGATCT-1,club cell,16E0F2ng,NonSmoking,3276
+16E0F2ng_CTGTGCTGTGTAAGTA-1,fibroblast of lung,16E0F2ng,NonSmoking,1871
+16E0F2ng_CTTCTCTCAGACGCAA-1,endothelial cell,16E0F2ng,NonSmoking,1570
+16E0F2ng_CTTCTCTGTTTGGCGC-1,fibroblast of lung,16E0F2ng,NonSmoking,2141
+16E0F2ng_CTTCTCTTCCGAACGC-1,club cell,16E0F2ng,NonSmoking,1670
+16E0F2ng_GAAACTCCATTTGCCC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1986
+16E0F2ng_GAATGAAAGATGAGAG-1,monocyte,16E0F2ng,NonSmoking,5607
+16E0F2ng_GACCAATCACGCGAAA-1,monocyte,16E0F2ng,NonSmoking,2618
+16E0F2ng_GACGCGTTCCACTCCA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,3466
+16E0F2ng_GACGTGCAGATGTGGC-1,club cell,16E0F2ng,NonSmoking,7702
+16E0F2ng_GACTAACCACACCGCA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,3055
+16E0F2ng_GAGGTGACATCTGGTA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2944
+16E0F2ng_GAGGTGAGTAGGGTAC-1,monocyte,16E0F2ng,NonSmoking,13109
+16E0F2ng_GAGTCCGTCGCCAGCA-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,4252
+16E0F2ng_GATCGATTCAGCGATT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2171
+16E0F2ng_GATCTAGAGAGGTAGA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,3804
+16E0F2ng_GATCTAGAGATATGGT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,3319
+16E0F2ng_GATGAAACAAGTAGTA-1,endothelial cell,16E0F2ng,NonSmoking,5736
+16E0F2ng_GATGAGGCAAGGGTCA-1,club cell,16E0F2ng,NonSmoking,1725
+16E0F2ng_GATTCAGGTTGAACTC-1,monocyte,16E0F2ng,NonSmoking,2671
+16E0F2ng_GCAAACTAGAGATGAG-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2163
+16E0F2ng_GCACATATCGTTTATC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1930
+16E0F2ng_GCACTCTTCCTAGTGA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2108
+16E0F2ng_GCAGCCAAGGAATCGC-1,endothelial cell,16E0F2ng,NonSmoking,12057
+16E0F2ng_GCAGCCACAGCTGCAC-1,endothelial cell,16E0F2ng,NonSmoking,12800
+16E0F2ng_GCAGTTAAGTTCGCGC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1600
+16E0F2ng_GCATACAAGTCGTACT-1,monocyte,16E0F2ng,NonSmoking,2123
+16E0F2ng_GCGACCAAGCGATCCC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1831
+16E0F2ng_GCGCAGTTCTACCAGA-1,monocyte,16E0F2ng,NonSmoking,2008
+16E0F2ng_GCGCCAATCACCGTAA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1721
+16E0F2ng_GCGCGATTCCTTTCGG-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,3689
+16E0F2ng_GCTCCTACATTTCAGG-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,6100
+16E0F2ng_GCTCCTATCGTTGCCT-1,endothelial cell,16E0F2ng,NonSmoking,2029
+16E0F2ng_GCTGCGATCCAGTAGT-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,3668
+16E0F2ng_GCTGGGTGTTGACGTT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1668
+16E0F2ng_GGAACTTGTTGTCTTT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2433
+16E0F2ng_GGCAATTTCCACGCAG-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,7674
+16E0F2ng_GGGAATGCAGCCACCA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1636
+16E0F2ng_GGGCATCAGCGTTTAC-1,monocyte,16E0F2ng,NonSmoking,1663
+16E0F2ng_GGTGCGTGTAGCTGCC-1,endothelial cell,16E0F2ng,NonSmoking,1563
+16E0F2ng_GGTGTTAGTCTCTTTA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2132
+16E0F2ng_GTAACTGGTAATAGCA-1,endothelial cell,16E0F2ng,NonSmoking,2314
+16E0F2ng_GTAACTGTCGTTTGCC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,6177
+16E0F2ng_GTACTCCCACACCGCA-1,fibroblast of lung,16E0F2ng,NonSmoking,2514
+16E0F2ng_GTACTCCGTATTAGCC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2004
+16E0F2ng_GTCACAAAGTGTTAGA-1,monocyte,16E0F2ng,NonSmoking,5338
+16E0F2ng_GTTAAGCAGGCTAGCA-1,endothelial cell,16E0F2ng,NonSmoking,2964
+16E0F2ng_TACACGAGTACTTGAC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2031
+16E0F2ng_TACGGGCCACCCATTC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2012
+16E0F2ng_TAGAGCTGTCGAGTTT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1652
+16E0F2ng_TAGCCGGCATGCCACG-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1950
+16E0F2ng_TAGTGGTGTTGATTGC-1,T cell,16E0F2ng,NonSmoking,2204
+16E0F2ng_TAGTTGGCATGTAGTC-1,monocyte,16E0F2ng,NonSmoking,1655
+16E0F2ng_TCAACGAAGGGTTCCC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,3532
+16E0F2ng_TCACAAGCACGCATCG-1,endothelial cell,16E0F2ng,NonSmoking,1648
+16E0F2ng_TCCACACAGAGAACAG-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1784
+16E0F2ng_TCGGTAATCGGATGTT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1700
+16E0F2ng_TCTCATAGTACTCGCG-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2308
+16E0F2ng_TCTTCGGCACCTCGTT-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,1723
+16E0F2ng_TCTTCGGGTGACGGTA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2773
+16E0F2ng_TCTTTCCCATATGCTG-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,3796
+16E0F2ng_TCTTTCCTCCTTCAAT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1988
+16E0F2ng_TGACGGCTCACATGCA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2590
+16E0F2ng_TGACTTTAGGATGCGT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1654
+16E0F2ng_TGACTTTGTTCTCATT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1595
+16E0F2ng_TGCACCTGTAAGTGGC-1,lung multiciliated epithelial cell,16E0F2ng,NonSmoking,4800
+16E0F2ng_TGCCCTAGTCGGATCC-1,club cell,16E0F2ng,NonSmoking,2526
+16E0F2ng_TGCGGGTAGTTAACGA-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2389
+16E0F2ng_TGGACGCCACGGCGTT-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2238
+16E0F2ng_TGGGCGTTCTTGTACT-1,endothelial cell,16E0F2ng,NonSmoking,4823
+16E0F2ng_TGGTTAGGTTAAGTAG-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1722
+16E0F2ng_TGGTTCCTCATTGCGA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2591
+16E0F2ng_TTAGGCATCCTTTCTC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2316
+16E0F2ng_TTCCCAGCAGACGTAG-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,1725
+16E0F2ng_TTCCCAGTCTGCGGCA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,3668
+16E0F2ng_TTCGGTCTCACATGCA-1,endothelial cell,16E0F2ng,NonSmoking,2201
+16E0F2ng_TTCTACAGTGACGCCT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2754
+16E0F2ng_TTGACTTCAGGTCCAC-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2868
+16E0F2ng_TTGCGTCGTTTGGCGC-1,pulmonary alveolar type 2 cell,16E0F2ng,NonSmoking,2331
+16E0F2ng_TTGTAGGGTCCGTTAA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1968
+16E0F2ng_TTTGCGCGTTGGTTTG-1,endothelial cell,16E0F2ng,NonSmoking,1669
+16E0F2ng_TTTGGTTGTCCCTTGT-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,2547
+16E0F2ng_TTTGGTTTCAGTTCGA-1,pulmonary alveolar type 1 cell,16E0F2ng,NonSmoking,1750
+1A1DFBng_AAAGCAAGTCGACTGC-1,monocyte,1A1DFBng,Smoking,3866
+1A1DFBng_AACACGTCACGCGAAA-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2484
+1A1DFBng_AACACGTTCTAACTTC-1,endothelial cell,1A1DFBng,Smoking,8176
+1A1DFBng_AAGGAGCTCCAAAGTC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,5738
+1A1DFBng_AAGGCAGGTCGCTTTC-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2878
+1A1DFBng_AAGGTTCTCAGAGACG-1,monocyte,1A1DFBng,Smoking,2478
+1A1DFBng_ACATACGTCCGAGCCA-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2484
+1A1DFBng_ACCCACTTCCGTAGGC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,7166
+1A1DFBng_ACGATGTCAAGCCCAC-1,monocyte,1A1DFBng,Smoking,3372
+1A1DFBng_ACGCCAGCATAGACTC-1,monocyte,1A1DFBng,Smoking,2338
+1A1DFBng_ACGGCCATCTACTTAC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2266
+1A1DFBng_AGATTGCTCGGAAACG-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,4645
+1A1DFBng_AGCATACAGTGGTAAT-1,club cell,1A1DFBng,Smoking,2692
+1A1DFBng_AGCCTAAGTGGACGAT-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2907
+1A1DFBng_AGCGTATCATCTATGG-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2795
+1A1DFBng_AGGTCATAGGACGAAA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3002
+1A1DFBng_AGGTCATCACGAAAGC-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,6175
+1A1DFBng_AGTGTCACATTTGCTT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3863
+1A1DFBng_ATCACGAAGTTATCGC-1,monocyte,1A1DFBng,Smoking,2396
+1A1DFBng_ATCACGACATTTGCTT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3332
+1A1DFBng_ATCCACCGTACCAGTT-1,monocyte,1A1DFBng,Smoking,2329
+1A1DFBng_ATCCACCTCTGCAAGT-1,monocyte,1A1DFBng,Smoking,3890
+1A1DFBng_ATGGGAGTCAACACTG-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2826
+1A1DFBng_ATTCTACTCTGCAGTA-1,monocyte,1A1DFBng,Smoking,13056
+1A1DFBng_CACAAACCAAGAAAGG-1,monocyte,1A1DFBng,Smoking,2525
+1A1DFBng_CACAAACGTGAGTATA-1,monocyte,1A1DFBng,Smoking,4578
+1A1DFBng_CACAGTAAGTGGTCCC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2320
+1A1DFBng_CACAGTACAGGGTACA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3491
+1A1DFBng_CACCACTTCTCTGTCG-1,monocyte,1A1DFBng,Smoking,2960
+1A1DFBng_CAGCTAACACTGCCAG-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2508
+1A1DFBng_CATGACATCTTTCCTC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,5324
+1A1DFBng_CCAATCCCAGTCTTCC-1,monocyte,1A1DFBng,Smoking,3393
+1A1DFBng_CCACGGAGTTGGTAAA-1,monocyte,1A1DFBng,Smoking,3133
+1A1DFBng_CCAGCGATCGCGCCAA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,4495
+1A1DFBng_CCATTCGAGGGCTTGA-1,monocyte,1A1DFBng,Smoking,2861
+1A1DFBng_CCCAATCTCAGTCAGT-1,endothelial cell,1A1DFBng,Smoking,2701
+1A1DFBng_CCCATACTCCGCATCT-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,3019
+1A1DFBng_CCCATACTCGCCATAA-1,lung multiciliated epithelial cell,1A1DFBng,Smoking,2532
+1A1DFBng_CCTACACCATATGGTC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3702
+1A1DFBng_CCTTCCCCAGTCCTTC-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,4171
+1A1DFBng_CCTTCGATCAAGAAGT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,5394
+1A1DFBng_CCTTTCTGTACTCAAC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2506
+1A1DFBng_CGAATGTCACTATCTT-1,monocyte,1A1DFBng,Smoking,2830
+1A1DFBng_CGACCTTTCCGAACGC-1,monocyte,1A1DFBng,Smoking,2745
+1A1DFBng_CGAGAAGCACACAGAG-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3017
+1A1DFBng_CGAGCCATCTCGCATC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3312
+1A1DFBng_CGATCGGGTCCCTACT-1,monocyte,1A1DFBng,Smoking,2328
+1A1DFBng_CGCTTCAAGCTGGAAC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,5254
+1A1DFBng_CGCTTCACAGTCGTGC-1,monocyte,1A1DFBng,Smoking,3365
+1A1DFBng_CGCTTCATCCACGAAT-1,monocyte,1A1DFBng,Smoking,3321
+1A1DFBng_CGGACACTCAGCAACT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3769
+1A1DFBng_CGTCACTGTATATGAG-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3330
+1A1DFBng_CGTCTACGTCTCATCC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,4813
+1A1DFBng_CGTTCTGAGTTGAGAT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,4423
+1A1DFBng_CGTTGGGGTATATGAG-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2437
+1A1DFBng_CTAATGGGTAGGCTGA-1,monocyte,1A1DFBng,Smoking,4603
+1A1DFBng_CTAATGGTCGGTCTAA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,4422
+1A1DFBng_CTACACCCATTGGGCC-1,lung multiciliated epithelial cell,1A1DFBng,Smoking,4805
+1A1DFBng_CTACCCAAGAGTACAT-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2339
+1A1DFBng_CTACGTCAGTGCGTGA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3304
+1A1DFBng_CTACGTCGTCTACCTC-1,monocyte,1A1DFBng,Smoking,2963
+1A1DFBng_CTAGAGTTCTGAGTGT-1,monocyte,1A1DFBng,Smoking,2471
+1A1DFBng_CTAGCCTAGGCCCTTG-1,monocyte,1A1DFBng,Smoking,2254
+1A1DFBng_CTAGCCTGTAGGGACT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2935
+1A1DFBng_CTCACACCACTCGACG-1,monocyte,1A1DFBng,Smoking,2560
+1A1DFBng_CTCACACCAGACGCTC-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,3309
+1A1DFBng_CTCAGAACACGACTCG-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,3287
+1A1DFBng_CTCATTACAGATCTGT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2742
+1A1DFBng_CTCATTAGTCATTAGC-1,monocyte,1A1DFBng,Smoking,3465
+1A1DFBng_CTCCTAGGTTGGGACA-1,monocyte,1A1DFBng,Smoking,2589
+1A1DFBng_CTCGAGGCAAAGGCGT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,5614
+1A1DFBng_CTCTACGGTAGCGCAA-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2921
+1A1DFBng_CTGAAACCAATACGCT-1,club cell,1A1DFBng,Smoking,14146
+1A1DFBng_CTGAAACCAGGGCATA-1,monocyte,1A1DFBng,Smoking,2358
+1A1DFBng_CTGATAGTCTCTAGGA-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,4337
+1A1DFBng_CTGATCCCATCTACGA-1,monocyte,1A1DFBng,Smoking,3175
+1A1DFBng_CTGCCTACATTACGAC-1,monocyte,1A1DFBng,Smoking,3230
+1A1DFBng_CTGCGGACATGTCCTC-1,monocyte,1A1DFBng,Smoking,2638
+1A1DFBng_CTGCTGTTCATACGGT-1,monocyte,1A1DFBng,Smoking,3863
+1A1DFBng_CTTCTCTAGTATTGGA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3833
+1A1DFBng_CTTGGCTAGGATGTAT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2723
+1A1DFBng_CTTGGCTAGTCGTACT-1,monocyte,1A1DFBng,Smoking,2833
+1A1DFBng_GAACCTACAGCTTAAC-1,T cell,1A1DFBng,Smoking,2897
+1A1DFBng_GACACGCCATGACATC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,6451
+1A1DFBng_GACGCGTCACCGAATT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3369
+1A1DFBng_GACGGCTAGTCATGCT-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2712
+1A1DFBng_GACGGCTGTTGCGCAC-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,3250
+1A1DFBng_GACGTTAGTCGAAAGC-1,endothelial cell,1A1DFBng,Smoking,7769
+1A1DFBng_GAGCAGAGTAATTGGA-1,monocyte,1A1DFBng,Smoking,2626
+1A1DFBng_GAGGTGATCATTCACT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3661
+1A1DFBng_GATGCTAGTTGCGTTA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,7505
+1A1DFBng_GCACATAGTGTTAAGA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2606
+1A1DFBng_GCATGTAGTACGAAAT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3281
+1A1DFBng_GCGAGAAGTCGGCATC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2961
+1A1DFBng_GCTGCGATCGAGCCCA-1,monocyte,1A1DFBng,Smoking,2521
+1A1DFBng_GCTGCGATCTCTAGGA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3348
+1A1DFBng_GGACAAGAGAAGATTC-1,monocyte,1A1DFBng,Smoking,4422
+1A1DFBng_GGACAGATCCGTAGTA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,6242
+1A1DFBng_GGCCGATAGCACCGTC-1,monocyte,1A1DFBng,Smoking,2351
+1A1DFBng_GGCGTGTTCGGTCTAA-1,monocyte,1A1DFBng,Smoking,2405
+1A1DFBng_GGCTGGTTCAGAGCTT-1,monocyte,1A1DFBng,Smoking,2908
+1A1DFBng_GGTGCGTTCACCACCT-1,monocyte,1A1DFBng,Smoking,3196
+1A1DFBng_GTACTCCAGCGCCTCA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,6094
+1A1DFBng_GTATTCTGTTCCACTC-1,monocyte,1A1DFBng,Smoking,2514
+1A1DFBng_GTCACGGTCACATGCA-1,monocyte,1A1DFBng,Smoking,2499
+1A1DFBng_GTCATTTCATCCAACA-1,monocyte,1A1DFBng,Smoking,2467
+1A1DFBng_GTCATTTGTACGCACC-1,endothelial cell,1A1DFBng,Smoking,2910
+1A1DFBng_GTCGGGTCAATGGAAT-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,6703
+1A1DFBng_GTGGGTCAGCGCCTCA-1,monocyte,1A1DFBng,Smoking,2839
+1A1DFBng_GTGTGCGTCGGCTACG-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,2614
+1A1DFBng_GTGTTAGTCGCCATAA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3938
+1A1DFBng_GTTACAGGTATCAGTC-1,monocyte,1A1DFBng,Smoking,3453
+1A1DFBng_GTTACAGTCTGACCTC-1,monocyte,1A1DFBng,Smoking,2623
+1A1DFBng_GTTCATTGTCAGATAA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,8336
+1A1DFBng_GTTTCTATCAGAAATG-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2416
+1A1DFBng_TAAGAGACACTAGTAC-1,monocyte,1A1DFBng,Smoking,6316
+1A1DFBng_TACACGAGTTAAGAAC-1,monocyte,1A1DFBng,Smoking,4433
+1A1DFBng_TACCTTAAGGTGACCA-1,endothelial cell of lymphatic vessel,1A1DFBng,Smoking,15516
+1A1DFBng_TACCTTATCCCTAATT-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,3374
+1A1DFBng_TACGGTAGTATCAGTC-1,endothelial cell,1A1DFBng,Smoking,2874
+1A1DFBng_TAGACCACAGCTGGCT-1,endothelial cell,1A1DFBng,Smoking,10185
+1A1DFBng_TAGAGCTAGAAGAAGC-1,endothelial cell,1A1DFBng,Smoking,2542
+1A1DFBng_TAGAGCTTCAGTGTTG-1,pulmonary alveolar type 1 cell,1A1DFBng,Smoking,3623
+1A1DFBng_TAGTGGTTCGAATGCT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2981
+1A1DFBng_TATGCCCGTATGCTTG-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3218
+1A1DFBng_TATTACCGTATGGTTC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2708
+1A1DFBng_TCACGAAAGGCAATTA-1,monocyte,1A1DFBng,Smoking,2362
+1A1DFBng_TCACGAAGTCAGAATA-1,T cell,1A1DFBng,Smoking,9223
+1A1DFBng_TCAGCTCAGCTGTCTA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3361
+1A1DFBng_TCAGGTATCCCATTAT-1,monocyte,1A1DFBng,Smoking,4196
+1A1DFBng_TCAGGTATCGCGCCAA-1,monocyte,1A1DFBng,Smoking,3159
+1A1DFBng_TCTGAGAGTGGCGAAT-1,monocyte,1A1DFBng,Smoking,2772
+1A1DFBng_TGACAACGTCTCATCC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,4356
+1A1DFBng_TGACGGCGTTCCAACA-1,monocyte,1A1DFBng,Smoking,4429
+1A1DFBng_TGAGAGGAGCTCCTTC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,18748
+1A1DFBng_TGAGAGGCATTAACCG-1,monocyte,1A1DFBng,Smoking,2967
+1A1DFBng_TGCGCAGGTACCGAGA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2487
+1A1DFBng_TGCGCAGTCGCAGGCT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2774
+1A1DFBng_TGCGTGGAGCACCGTC-1,fibroblast of lung,1A1DFBng,Smoking,6631
+1A1DFBng_TGCGTGGAGGCTCATT-1,monocyte,1A1DFBng,Smoking,2514
+1A1DFBng_TGCTACCCATCCTAGA-1,endothelial cell,1A1DFBng,Smoking,18585
+1A1DFBng_TGGCCAGCAGGGTTAG-1,fibroblast of lung,1A1DFBng,Smoking,3458
+1A1DFBng_TGGGCGTGTGCTGTAT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,3444
+1A1DFBng_TGGGCGTTCACGATGT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2567
+1A1DFBng_TGGTTAGGTCTCGTTC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,4324
+1A1DFBng_TGTTCCGAGTTTCCTT-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,4353
+1A1DFBng_TTAGGCAGTTGAGTTC-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2891
+1A1DFBng_TTCCCAGGTGCCTGCA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2933
+1A1DFBng_TTCTCCTTCGCCAAAT-1,club cell,1A1DFBng,Smoking,2467
+1A1DFBng_TTGAACGTCGAATGGG-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,2396
+1A1DFBng_TTTCCTCAGCTAAACA-1,pulmonary alveolar type 2 cell,1A1DFBng,Smoking,4200
+1A1DFBng_TTTGTCACAGTATGCT-1,monocyte,1A1DFBng,Smoking,2745
+9JQK55ng_AAACGGGGTGTGCGTC-1,monocyte,9JQK55ng,Smoking,2705
+9JQK55ng_AAATGCCCAAACCTAC-1,monocyte,9JQK55ng,Smoking,2537
+9JQK55ng_AACCGCGGTCATGCAT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,10504
+9JQK55ng_AACGTTGCAATGTTGC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3318
+9JQK55ng_AACGTTGCACGAAAGC-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2918
+9JQK55ng_AACGTTGTCATTTGGG-1,monocyte,9JQK55ng,Smoking,3042
+9JQK55ng_AACGTTGTCTTGCCGT-1,monocyte,9JQK55ng,Smoking,3023
+9JQK55ng_AAGGTTCAGATTACCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4058
+9JQK55ng_AATCCAGAGCGATAGC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3442
+9JQK55ng_AATCCAGCAAGTTGTC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,1701
+9JQK55ng_AATCCAGGTACTCAAC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,7015
+9JQK55ng_AATCCAGTCACTGGGC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,1680
+9JQK55ng_AATCCAGTCTGGTATG-1,monocyte,9JQK55ng,Smoking,1992
+9JQK55ng_ACACCCTAGGACACCA-1,monocyte,9JQK55ng,Smoking,3594
+9JQK55ng_ACATGGTAGCTAGCCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3851
+9JQK55ng_ACCAGTACACGGCCAT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,6042
+9JQK55ng_ACCAGTAGTACCAGTT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3071
+9JQK55ng_ACCTTTAGTAGCGTCC-1,monocyte,9JQK55ng,Smoking,2409
+9JQK55ng_ACGATACCACTGTCGG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2430
+9JQK55ng_ACGATACTCAGAGACG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3279
+9JQK55ng_ACGCAGCCAGTCCTTC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3125
+9JQK55ng_ACGGGCTCACTAAGTC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3957
+9JQK55ng_ACGGGCTGTGCGATAG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3842
+9JQK55ng_ACGGGCTTCAGTTCGA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3619
+9JQK55ng_ACTGATGTCCCTTGTG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4212
+9JQK55ng_ACTGCTCGTTGTGGAG-1,endothelial cell,9JQK55ng,Smoking,3382
+9JQK55ng_ACTTACTAGATGGGTC-1,monocyte,9JQK55ng,Smoking,2642
+9JQK55ng_AGACGTTGTAAGGGAA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,5866
+9JQK55ng_AGCATACAGGATGTAT-1,lung multiciliated epithelial cell,9JQK55ng,Smoking,5689
+9JQK55ng_AGCTTGAAGTGCTGCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2508
+9JQK55ng_AGGCCGTTCTATCCTA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3401
+9JQK55ng_AGGGTGAAGGGATCTG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3385
+9JQK55ng_AGGTCATAGCACAGGT-1,monocyte,9JQK55ng,Smoking,1729
+9JQK55ng_AGTAGTCAGTACGCGA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2586
+9JQK55ng_AGTGTCAAGAGTCGGT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,9681
+9JQK55ng_AGTTGGTCAATACGCT-1,monocyte,9JQK55ng,Smoking,1821
+9JQK55ng_ATCACGACAAGCGATG-1,monocyte,9JQK55ng,Smoking,2481
+9JQK55ng_ATTACTCCACTCTGTC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,7560
+9JQK55ng_ATTGGACGTAACGTTC-1,monocyte,9JQK55ng,Smoking,1995
+9JQK55ng_ATTGGACGTCTGGTCG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2007
+9JQK55ng_CAAGATCAGTGAATTG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2735
+9JQK55ng_CAAGGCCCAATTCCTT-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,3489
+9JQK55ng_CACACCTTCGCATGAT-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2058
+9JQK55ng_CACATTTGTGAGGCTA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2120
+9JQK55ng_CACCAGGAGAGGACGG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,3677
+9JQK55ng_CACCTTGGTCTCCCTA-1,monocyte,9JQK55ng,Smoking,2163
+9JQK55ng_CAGAATCCAGGACCCT-1,monocyte,9JQK55ng,Smoking,2377
+9JQK55ng_CAGAGAGGTTACTGAC-1,monocyte,9JQK55ng,Smoking,2084
+9JQK55ng_CAGATCAGTTGTTTGG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2837
+9JQK55ng_CAGCGACCACCCAGTG-1,monocyte,9JQK55ng,Smoking,1846
+9JQK55ng_CAGTAACTCGGCGCAT-1,monocyte,9JQK55ng,Smoking,2490
+9JQK55ng_CATCAAGCAATCAGAA-1,monocyte,9JQK55ng,Smoking,2125
+9JQK55ng_CATCAGAAGCGTAGTG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3596
+9JQK55ng_CATCAGATCCCTTGCA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2434
+9JQK55ng_CATCCACCATCCAACA-1,monocyte,9JQK55ng,Smoking,4730
+9JQK55ng_CATCGAATCATGGTCA-1,monocyte,9JQK55ng,Smoking,2477
+9JQK55ng_CATGACACAAATTGCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,1903
+9JQK55ng_CATGCCTTCAGCTCGG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4172
+9JQK55ng_CATGGCGAGACAAAGG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4674
+9JQK55ng_CCAATCCGTATAAACG-1,monocyte,9JQK55ng,Smoking,2715
+9JQK55ng_CCACCTAAGCCCTAAT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3460
+9JQK55ng_CCACTACAGGCTCAGA-1,club cell,9JQK55ng,Smoking,3763
+9JQK55ng_CCACTACTCCTCAACC-1,monocyte,9JQK55ng,Smoking,3582
+9JQK55ng_CCCAGTTAGGCGCTCT-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,5863
+9JQK55ng_CCTAAAGCAAGTTAAG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,1922
+9JQK55ng_CCTACCAGTCTCGTTC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3554
+9JQK55ng_CCTAGCTGTTGGTAAA-1,monocyte,9JQK55ng,Smoking,1877
+9JQK55ng_CCTCAGTCATACTACG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3367
+9JQK55ng_CCTCAGTTCTGTTTGT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3766
+9JQK55ng_CCTTTCTAGTCGTACT-1,monocyte,9JQK55ng,Smoking,3129
+9JQK55ng_CGAGAAGCAAGCTGAG-1,monocyte,9JQK55ng,Smoking,2097
+9JQK55ng_CGAGCCACACAGGAGT-1,endothelial cell,9JQK55ng,Smoking,3151
+9JQK55ng_CGCGGTAGTGGCGAAT-1,monocyte,9JQK55ng,Smoking,1899
+9JQK55ng_CGCTGGAAGAATGTGT-1,monocyte,9JQK55ng,Smoking,2462
+9JQK55ng_CGCTGGAAGAGGTAGA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2872
+9JQK55ng_CGCTTCAGTCACCCAG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,5157
+9JQK55ng_CGGACTGAGATAGCAT-1,monocyte,9JQK55ng,Smoking,2966
+9JQK55ng_CGGCTAGTCGTGGACC-1,monocyte,9JQK55ng,Smoking,1733
+9JQK55ng_CGGCTAGTCTTCGGTC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3952
+9JQK55ng_CGGTTAAGTAAACGCG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,5151
+9JQK55ng_CGGTTAAGTAGAGGAA-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2650
+9JQK55ng_CGTAGCGAGCAGACTG-1,monocyte,9JQK55ng,Smoking,2300
+9JQK55ng_CGTCAGGGTTCGCGAC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4963
+9JQK55ng_CGTCTACAGATGCCTT-1,monocyte,9JQK55ng,Smoking,4539
+9JQK55ng_CGTTCTGAGCTACCTA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4770
+9JQK55ng_CGTTCTGTCAGCTCTC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4021
+9JQK55ng_CTAACTTAGTCCATAC-1,monocyte,9JQK55ng,Smoking,6586
+9JQK55ng_CTAACTTTCATGCTCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4676
+9JQK55ng_CTAACTTTCATTATCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3036
+9JQK55ng_CTACACCCACTGAAGG-1,monocyte,9JQK55ng,Smoking,3858
+9JQK55ng_CTAGCCTCACATGTGT-1,fibroblast of lung,9JQK55ng,Smoking,6207
+9JQK55ng_CTCAGAACACATCCAA-1,endothelial cell,9JQK55ng,Smoking,2988
+9JQK55ng_CTCAGAAGTGCCTGTG-1,monocyte,9JQK55ng,Smoking,2765
+9JQK55ng_CTCATTACAATAAGCA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,6862
+9JQK55ng_CTCGGAGTCAAACAAG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,3055
+9JQK55ng_CTGAAGTTCATCGGAT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2882
+9JQK55ng_CTGCCTATCGGCGCTA-1,T cell,9JQK55ng,Smoking,3506
+9JQK55ng_CTGCGGACAAGCGAGT-1,endothelial cell,9JQK55ng,Smoking,5139
+9JQK55ng_CTGGTCTGTTCACGGC-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2011
+9JQK55ng_CTGTGCTCACAAGTAA-1,monocyte,9JQK55ng,Smoking,3537
+9JQK55ng_CTGTTTAGTTACGGAG-1,monocyte,9JQK55ng,Smoking,2627
+9JQK55ng_CTTGGCTTCGGATGTT-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2793
+9JQK55ng_GAACATCTCCGAATGT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2848
+9JQK55ng_GAACCTATCAGAAATG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,3578
+9JQK55ng_GAACGGACACAGCGTC-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,3029
+9JQK55ng_GACCAATGTCGACTAT-1,endothelial cell,9JQK55ng,Smoking,2185
+9JQK55ng_GACGCGTAGCTCTCGG-1,club cell,9JQK55ng,Smoking,9349
+9JQK55ng_GACGTGCAGTTGAGTA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,7944
+9JQK55ng_GACGTGCGTTAAGACA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3551
+9JQK55ng_GAGCAGACACACCGCA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,1994
+9JQK55ng_GAGCAGACACGCGAAA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4708
+9JQK55ng_GAGCAGATCCGAGCCA-1,monocyte,9JQK55ng,Smoking,2413
+9JQK55ng_GAGTCCGAGACAAGCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,12025
+9JQK55ng_GATCAGTAGTTTAGGA-1,endothelial cell,9JQK55ng,Smoking,1771
+9JQK55ng_GATCGATTCACTTACT-1,club cell,9JQK55ng,Smoking,3744
+9JQK55ng_GATTCAGAGATTACCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3089
+9JQK55ng_GCAATCACATTGGCGC-1,monocyte,9JQK55ng,Smoking,5959
+9JQK55ng_GCATGCGGTAAAGGAG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3314
+9JQK55ng_GCATGCGTCTTTCCTC-1,monocyte,9JQK55ng,Smoking,4752
+9JQK55ng_GCGAGAATCGCCATAA-1,endothelial cell,9JQK55ng,Smoking,1668
+9JQK55ng_GCGGGTTAGCCGATTT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3456
+9JQK55ng_GCGGGTTTCCCTGACT-1,lung multiciliated epithelial cell,9JQK55ng,Smoking,3657
+9JQK55ng_GCTCCTAGTCATCCCT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,6237
+9JQK55ng_GCTGCGACACGTGAGA-1,monocyte,9JQK55ng,Smoking,2201
+9JQK55ng_GCTGCGATCTGCGTAA-1,monocyte,9JQK55ng,Smoking,2092
+9JQK55ng_GGAACTTTCTGACCTC-1,monocyte,9JQK55ng,Smoking,2219
+9JQK55ng_GGACAAGGTATTCGTG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3809
+9JQK55ng_GGACAAGTCTGCGACG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,1727
+9JQK55ng_GGAGCAAGTTATTCTC-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,4156
+9JQK55ng_GGATGTTAGGCCGAAT-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2893
+9JQK55ng_GGCTCGACAGGGATTG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2549
+9JQK55ng_GGGACCTTCTATCCCG-1,monocyte,9JQK55ng,Smoking,2173
+9JQK55ng_GGGTCTGGTCGATTGT-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,3335
+9JQK55ng_GTAACGTGTCTCCATC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2680
+9JQK55ng_GTACGTAGTCCTCCAT-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,4501
+9JQK55ng_GTCAAGTAGAATTCCC-1,endothelial cell,9JQK55ng,Smoking,5310
+9JQK55ng_GTCAAGTAGACTAGGC-1,monocyte,9JQK55ng,Smoking,2166
+9JQK55ng_GTCGTAACAATAGCGG-1,monocyte,9JQK55ng,Smoking,2225
+9JQK55ng_GTGCATAAGTCTCGGC-1,monocyte,9JQK55ng,Smoking,6401
+9JQK55ng_GTGCGGTAGTCGTACT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2888
+9JQK55ng_GTTCATTCATCTATGG-1,monocyte,9JQK55ng,Smoking,3370
+9JQK55ng_TAAACCGGTTATCCGA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3491
+9JQK55ng_TAAGCGTTCGTCCAGG-1,monocyte,9JQK55ng,Smoking,2124
+9JQK55ng_TACCTTAAGTTGAGAT-1,monocyte,9JQK55ng,Smoking,3039
+9JQK55ng_TACGGTACAACTGCTA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4568
+9JQK55ng_TAGACCAGTCTACCTC-1,fibroblast of lung,9JQK55ng,Smoking,3084
+9JQK55ng_TAGACCAGTGGTAACG-1,monocyte,9JQK55ng,Smoking,3394
+9JQK55ng_TAGCCGGCACAGGAGT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2459
+9JQK55ng_TAGGCATGTCTAGGTT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,1778
+9JQK55ng_TATCAGGAGCTCAACT-1,monocyte,9JQK55ng,Smoking,1896
+9JQK55ng_TATCAGGTCCTCCTAG-1,monocyte,9JQK55ng,Smoking,4628
+9JQK55ng_TCAGATGTCCCTTGCA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,7065
+9JQK55ng_TCAGGATCACTTAAGC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4646
+9JQK55ng_TCAGGTACAATGCCAT-1,monocyte,9JQK55ng,Smoking,2162
+9JQK55ng_TCATTTGTCTGAGGGA-1,monocyte,9JQK55ng,Smoking,4176
+9JQK55ng_TCCACACCAGTCAGAG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2835
+9JQK55ng_TCGCGTTAGGCCCTCA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2388
+9JQK55ng_TCTCTAAGTTAAGATG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2665
+9JQK55ng_TCTTCGGCATTGGCGC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2854
+9JQK55ng_TCTTCGGGTCTAGTGT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,2873
+9JQK55ng_TCTTCGGGTTCGCTAA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4884
+9JQK55ng_TGAAAGATCTTTACAC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3262
+9JQK55ng_TGACAACAGAATTGTG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3372
+9JQK55ng_TGACTAGTCATCTGTT-1,fibroblast of lung,9JQK55ng,Smoking,4563
+9JQK55ng_TGAGGGACAGGGATTG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,4038
+9JQK55ng_TGATTTCAGACAAGCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,16633
+9JQK55ng_TGATTTCTCAACCAAC-1,monocyte,9JQK55ng,Smoking,2742
+9JQK55ng_TGCCAAAGTTACCAGT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4180
+9JQK55ng_TGCCCATAGATCCCGC-1,monocyte,9JQK55ng,Smoking,7098
+9JQK55ng_TGCCCTAAGAGGGATA-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2642
+9JQK55ng_TGCCCTAAGTTAGGTA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,5987
+9JQK55ng_TGCCCTACAGGGATTG-1,endothelial cell,9JQK55ng,Smoking,2948
+9JQK55ng_TGCGCAGCACAGGCCT-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,1837
+9JQK55ng_TGCGGGTCAAGCCATT-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2086
+9JQK55ng_TGGCGCACAGCTCCGA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,5909
+9JQK55ng_TGGGAAGCATCTATGG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,6368
+9JQK55ng_TGGTTAGAGTCAATAG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,3045
+9JQK55ng_TGGTTCCGTTCAACCA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,4605
+9JQK55ng_TGTATTCTCTGGTGTA-1,monocyte,9JQK55ng,Smoking,2643
+9JQK55ng_TGTCCCATCCGCTGTT-1,lung multiciliated epithelial cell,9JQK55ng,Smoking,7022
+9JQK55ng_TGTGGTAGTCCGTCAG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,7203
+9JQK55ng_TTAGGCATCTGCCAGG-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2506
+9JQK55ng_TTAGTTCCAGTATCTG-1,monocyte,9JQK55ng,Smoking,2009
+9JQK55ng_TTCGGTCGTACTTAGC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,5337
+9JQK55ng_TTCTACATCGCACTCT-1,monocyte,9JQK55ng,Smoking,4002
+9JQK55ng_TTCTCAAAGACCTAGG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3421
+9JQK55ng_TTGCGTCCAGGGTTAG-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3259
+9JQK55ng_TTGGCAAGTCGGATCC-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,3224
+9JQK55ng_TTTATGCTCTCCCTGA-1,pulmonary alveolar type 1 cell,9JQK55ng,Smoking,2501
+9JQK55ng_TTTGTCATCACCGTAA-1,pulmonary alveolar type 2 cell,9JQK55ng,Smoking,5799
+A9LCTZng_AAACCTGCATGTCTCC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3084
+A9LCTZng_AAACGGGAGGACTGGT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2694
+A9LCTZng_AAAGATGGTCAGAATA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4885
+A9LCTZng_AAAGTAGAGAGTACAT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4059
+A9LCTZng_AACCATGGTCGCTTCT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3933
+A9LCTZng_AACTCCCAGAAAGTGG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4075
+A9LCTZng_AACTCCCCACTGTGTA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,6980
+A9LCTZng_AAGACCTGTTAAGAAC-1,monocyte,A9LCTZng,NonSmoking,3338
+A9LCTZng_AAGCCGCAGTACACCT-1,endothelial cell,A9LCTZng,NonSmoking,7365
+A9LCTZng_AATCGGTGTCTGGAGA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3052
+A9LCTZng_ACACTGATCTGCCCTA-1,monocyte,A9LCTZng,NonSmoking,2225
+A9LCTZng_ACAGCCGAGGCCATAG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4681
+A9LCTZng_ACAGCCGGTTATGTGC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3328
+A9LCTZng_ACAGCTAGTCTGATCA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,6395
+A9LCTZng_ACATGGTCAATCGAAA-1,fibroblast of lung,A9LCTZng,NonSmoking,3459
+A9LCTZng_ACCAGTAGTTCAGACT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4241
+A9LCTZng_ACCCACTAGCAATATG-1,endothelial cell of lymphatic vessel,A9LCTZng,NonSmoking,4962
+A9LCTZng_ACGAGCCGTATTCTCT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4635
+A9LCTZng_ACGAGGATCGGTCCGA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,2897
+A9LCTZng_ACGATGTGTTACCGAT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,2307
+A9LCTZng_ACGCCAGAGCGTAATA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4626
+A9LCTZng_ACGCCGAGTATGCTTG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3721
+A9LCTZng_ACGGAGAGTAAACGCG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4943
+A9LCTZng_ACGGGCTTCCCTTGTG-1,monocyte,A9LCTZng,NonSmoking,2694
+A9LCTZng_ACTGAACGTATTACCG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3055
+A9LCTZng_ACTGAGTCATCTATGG-1,endothelial cell,A9LCTZng,NonSmoking,7048
+A9LCTZng_ACTTGTTCAAATCCGT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,6574
+A9LCTZng_AGAATAGTCACCGTAA-1,endothelial cell,A9LCTZng,NonSmoking,2326
+A9LCTZng_AGACGTTCACGTCTCT-1,monocyte,A9LCTZng,NonSmoking,2522
+A9LCTZng_AGACGTTTCCGAATGT-1,endothelial cell of lymphatic vessel,A9LCTZng,NonSmoking,9660
+A9LCTZng_AGAGCGACAAGGTTTC-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4313
+A9LCTZng_AGAGCTTAGCAAATCA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,8811
+A9LCTZng_AGATTGCCATCGATTG-1,endothelial cell,A9LCTZng,NonSmoking,2135
+A9LCTZng_AGGGAGTGTAATTGGA-1,monocyte,A9LCTZng,NonSmoking,3164
+A9LCTZng_AGGGATGTCTTGCATT-1,endothelial cell,A9LCTZng,NonSmoking,5359
+A9LCTZng_AGGGTGAGTTGCTCCT-1,monocyte,A9LCTZng,NonSmoking,2871
+A9LCTZng_AGGGTGATCGAATGGG-1,monocyte,A9LCTZng,NonSmoking,2240
+A9LCTZng_AGGTCCGTCGAATGCT-1,fibroblast of lung,A9LCTZng,NonSmoking,3262
+A9LCTZng_AGTGGGAGTTCAGACT-1,club cell,A9LCTZng,NonSmoking,4271
+A9LCTZng_ATAAGAGAGCTACCTA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2859
+A9LCTZng_ATCATGGGTTCAGCGC-1,monocyte,A9LCTZng,NonSmoking,4253
+A9LCTZng_ATCCACCAGTCCCACG-1,endothelial cell of lymphatic vessel,A9LCTZng,NonSmoking,4778
+A9LCTZng_ATCCACCGTAAATACG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3416
+A9LCTZng_ATCGAGTTCGTTGCCT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2421
+A9LCTZng_ATGGGAGCATCGTCGG-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,2561
+A9LCTZng_ATGGGAGTCTCGGACG-1,monocyte,A9LCTZng,NonSmoking,2642
+A9LCTZng_ATGTGTGTCGGCCGAT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3781
+A9LCTZng_ATTACTCAGGGTCTCC-1,T cell,A9LCTZng,NonSmoking,2477
+A9LCTZng_ATTATCCGTAGCGTGA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4091
+A9LCTZng_ATTATCCGTTCTGTTT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3395
+A9LCTZng_ATTCTACCAGCTCGAC-1,monocyte,A9LCTZng,NonSmoking,3646
+A9LCTZng_ATTCTACTCCGAATGT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4592
+A9LCTZng_ATTGGACCAGCTGGCT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,6974
+A9LCTZng_ATTGGTGAGACTCGGA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,2664
+A9LCTZng_CAACCTCGTAGAAAGG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3102
+A9LCTZng_CAACCTCTCGAACGGA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4214
+A9LCTZng_CACAAACAGCTACCGC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,5577
+A9LCTZng_CACACCTGTGCACGAA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3403
+A9LCTZng_CACACTCAGACAGACC-1,endothelial cell of lymphatic vessel,A9LCTZng,NonSmoking,4833
+A9LCTZng_CACAGGCAGATCGATA-1,T cell,A9LCTZng,NonSmoking,4169
+A9LCTZng_CACAGTACACTATCTT-1,endothelial cell,A9LCTZng,NonSmoking,6399
+A9LCTZng_CACATAGGTATAGGGC-1,T cell,A9LCTZng,NonSmoking,2940
+A9LCTZng_CACCAGGAGTATCGAA-1,T cell,A9LCTZng,NonSmoking,3496
+A9LCTZng_CAGCATAGTGATGTGG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3473
+A9LCTZng_CAGCATATCCAGAAGG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3693
+A9LCTZng_CAGCCGATCTTGACGA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2648
+A9LCTZng_CAGCGACAGAAGGCCT-1,monocyte,A9LCTZng,NonSmoking,9031
+A9LCTZng_CAGCTAATCTCAACTT-1,monocyte,A9LCTZng,NonSmoking,3156
+A9LCTZng_CAGGTGCAGTCCCACG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3464
+A9LCTZng_CAGTCCTAGCCCAGCT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2378
+A9LCTZng_CAGTCCTTCCGCGTTT-1,monocyte,A9LCTZng,NonSmoking,3782
+A9LCTZng_CATCAAGCAGTACACT-1,endothelial cell,A9LCTZng,NonSmoking,5231
+A9LCTZng_CATCAAGTCCAATGGT-1,endothelial cell,A9LCTZng,NonSmoking,6646
+A9LCTZng_CATCGAACATCGATTG-1,monocyte,A9LCTZng,NonSmoking,3369
+A9LCTZng_CATCGGGCAATCGGTT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2737
+A9LCTZng_CATGACAAGTGAAGTT-1,club cell,A9LCTZng,NonSmoking,2651
+A9LCTZng_CATGCCTGTTCCAACA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2733
+A9LCTZng_CATGGCGTCGCATGAT-1,T cell,A9LCTZng,NonSmoking,7907
+A9LCTZng_CCAATCCAGGATCGCA-1,endothelial cell,A9LCTZng,NonSmoking,2942
+A9LCTZng_CCGTACTCACAGGAGT-1,monocyte,A9LCTZng,NonSmoking,3339
+A9LCTZng_CCTACACCATCACGTA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3561
+A9LCTZng_CCTACCAGTTGGAGGT-1,endothelial cell,A9LCTZng,NonSmoking,18281
+A9LCTZng_CCTACCATCGAACTGT-1,monocyte,A9LCTZng,NonSmoking,3859
+A9LCTZng_CCTACCATCGCGATCG-1,fibroblast of lung,A9LCTZng,NonSmoking,4517
+A9LCTZng_CCTAGCTCAAGCGCTC-1,monocyte,A9LCTZng,NonSmoking,2485
+A9LCTZng_CCTATTATCCCTCAGT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,5210
+A9LCTZng_CCTTACGTCTCTAAGG-1,monocyte,A9LCTZng,NonSmoking,2914
+A9LCTZng_CCTTCCCAGGACCACA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,5053
+A9LCTZng_CGAGAAGGTCAACTGT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,2483
+A9LCTZng_CGAGAAGTCTATGTGG-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3473
+A9LCTZng_CGATGGCAGACGCAAC-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,2996
+A9LCTZng_CGCGTTTTCGCGTTTC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3579
+A9LCTZng_CGCTATCGTTGGTAAA-1,fibroblast of lung,A9LCTZng,NonSmoking,2410
+A9LCTZng_CGCTTCAGTCATCGGC-1,monocyte,A9LCTZng,NonSmoking,4965
+A9LCTZng_CGGACACAGACCTAGG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4179
+A9LCTZng_CGGACACTCAATAAGG-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3101
+A9LCTZng_CGGACGTCATAAAGGT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,5967
+A9LCTZng_CGGAGTCGTCCAGTGC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3317
+A9LCTZng_CGTCACTGTTTGCATG-1,monocyte,A9LCTZng,NonSmoking,2942
+A9LCTZng_CGTCAGGTCGTCTGAA-1,club cell,A9LCTZng,NonSmoking,2688
+A9LCTZng_CGTCTACGTTGGTGGA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2982
+A9LCTZng_CGTGAGCGTGAGGGAG-1,monocyte,A9LCTZng,NonSmoking,5519
+A9LCTZng_CGTGTCTCAGTCACTA-1,monocyte,A9LCTZng,NonSmoking,3874
+A9LCTZng_CGTTAGAGTTAAGAAC-1,fibroblast of lung,A9LCTZng,NonSmoking,4724
+A9LCTZng_CGTTCTGGTAGCGTCC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,7843
+A9LCTZng_CTACGTCTCAGCCTAA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3628
+A9LCTZng_CTAGAGTGTGACAAAT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4501
+A9LCTZng_CTAGTGAAGCGATGAC-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3194
+A9LCTZng_CTCACACCAAGGCTCC-1,lung multiciliated epithelial cell,A9LCTZng,NonSmoking,3764
+A9LCTZng_CTCATTATCAGCAACT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4356
+A9LCTZng_CTCCTAGAGGTCGGAT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3472
+A9LCTZng_CTCGAAAGTAGAAGGA-1,monocyte,A9LCTZng,NonSmoking,3168
+A9LCTZng_CTCGTACGTGGCGAAT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3547
+A9LCTZng_CTCGTCAAGTTAAGTG-1,monocyte,A9LCTZng,NonSmoking,3059
+A9LCTZng_CTGCCTAGTTCCCGAG-1,monocyte,A9LCTZng,NonSmoking,3958
+A9LCTZng_CTGCTGTTCAGGCCCA-1,monocyte,A9LCTZng,NonSmoking,3517
+A9LCTZng_CTGTGCTAGCTTTGGT-1,endothelial cell,A9LCTZng,NonSmoking,2481
+A9LCTZng_CTGTTTATCTCGCATC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4845
+A9LCTZng_CTTGGCTAGTACGCCC-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3599
+A9LCTZng_GAAACTCAGTCGTTTG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4449
+A9LCTZng_GACACGCGTAATCGTC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4098
+A9LCTZng_GACAGAGAGTATGACA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2267
+A9LCTZng_GACCAATAGTACGCCC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2149
+A9LCTZng_GACCTGGGTGCAACGA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,20354
+A9LCTZng_GACCTGGGTGGACGAT-1,monocyte,A9LCTZng,NonSmoking,4802
+A9LCTZng_GACGTGCAGCACACAG-1,endothelial cell,A9LCTZng,NonSmoking,2371
+A9LCTZng_GACGTGCAGTACACCT-1,monocyte,A9LCTZng,NonSmoking,5639
+A9LCTZng_GACGTGCGTTGGACCC-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3816
+A9LCTZng_GATCGCGGTTTGGGCC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3571
+A9LCTZng_GATCGTATCCTCATTA-1,fibroblast of lung,A9LCTZng,NonSmoking,2460
+A9LCTZng_GATCTAGAGCAACGGT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2695
+A9LCTZng_GATGAGGAGGACGAAA-1,lung multiciliated epithelial cell,A9LCTZng,NonSmoking,6007
+A9LCTZng_GATGAGGGTTATCGGT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,6754
+A9LCTZng_GATGAGGGTTGAACTC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4359
+A9LCTZng_GATGCTAAGACTAGAT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,6678
+A9LCTZng_GCATACATCGCCAAAT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2817
+A9LCTZng_GCATGCGAGCTCCTTC-1,monocyte,A9LCTZng,NonSmoking,2566
+A9LCTZng_GCATGCGGTCTTCTCG-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3435
+A9LCTZng_GCCAAATCACTTCGAA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4985
+A9LCTZng_GCCAAATTCCAAACTG-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,2409
+A9LCTZng_GCCTCTACATTGCGGC-1,monocyte,A9LCTZng,NonSmoking,2471
+A9LCTZng_GCCTCTAGTCGTCTTC-1,fibroblast of lung,A9LCTZng,NonSmoking,4778
+A9LCTZng_GCGCAACTCATGGTCA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2857
+A9LCTZng_GCGGGTTAGCTCCCAG-1,monocyte,A9LCTZng,NonSmoking,6303
+A9LCTZng_GCGGGTTTCCAGGGCT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,8979
+A9LCTZng_GCTGCGACAAAGTGCG-1,endothelial cell,A9LCTZng,NonSmoking,2744
+A9LCTZng_GCTGCTTTCTGTTTGT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,5352
+A9LCTZng_GCTGGGTAGGTGCAAC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4505
+A9LCTZng_GCTGGGTCAAAGTCAA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3629
+A9LCTZng_GGAATAAGTGTAAGTA-1,monocyte,A9LCTZng,NonSmoking,4709
+A9LCTZng_GGAATAATCGTTTATC-1,monocyte,A9LCTZng,NonSmoking,3059
+A9LCTZng_GGACAGACAAGTTGTC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,9214
+A9LCTZng_GGACGTCCAAGCCGTC-1,fibroblast of lung,A9LCTZng,NonSmoking,2480
+A9LCTZng_GGAGCAAGTACACCGC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3105
+A9LCTZng_GGAGCAAGTGATGCCC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2772
+A9LCTZng_GGCAATTGTCAAACTC-1,monocyte,A9LCTZng,NonSmoking,4619
+A9LCTZng_GGCGACTAGTGTGGCA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3165
+A9LCTZng_GGCGTGTCAGTCAGCC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,6089
+A9LCTZng_GGCTGGTTCCGAATGT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4161
+A9LCTZng_GGGAATGAGACTAAGT-1,monocyte,A9LCTZng,NonSmoking,2833
+A9LCTZng_GGGAATGCACTGCCAG-1,T cell,A9LCTZng,NonSmoking,4042
+A9LCTZng_GGGACCTCAGGGATTG-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,5438
+A9LCTZng_GGGCACTTCGGCATCG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,7836
+A9LCTZng_GGGCATCGTACCTACA-1,monocyte,A9LCTZng,NonSmoking,9264
+A9LCTZng_GGTGCGTTCAACACGT-1,endothelial cell,A9LCTZng,NonSmoking,3725
+A9LCTZng_GGTGTTAGTAATCACC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,6873
+A9LCTZng_GGTGTTAGTGTTGAGG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2809
+A9LCTZng_GTACTTTCAGCTCCGA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,7959
+A9LCTZng_GTACTTTTCTGTGCAA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3793
+A9LCTZng_GTAGGCCAGCCCAGCT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,6507
+A9LCTZng_GTAGTCAGTATTACCG-1,endothelial cell,A9LCTZng,NonSmoking,6251
+A9LCTZng_GTATCTTCAATGGATA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3515
+A9LCTZng_GTATCTTTCTGAGTGT-1,endothelial cell,A9LCTZng,NonSmoking,2258
+A9LCTZng_GTATTCTTCATACGGT-1,endothelial cell,A9LCTZng,NonSmoking,2773
+A9LCTZng_GTCAAGTTCTTTCCTC-1,endothelial cell,A9LCTZng,NonSmoking,6210
+A9LCTZng_GTCACAAAGGTGATAT-1,monocyte,A9LCTZng,NonSmoking,2722
+A9LCTZng_GTCGGGTTCCTCAACC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4221
+A9LCTZng_GTCGTAAAGGCATGTG-1,monocyte,A9LCTZng,NonSmoking,2444
+A9LCTZng_GTCGTAAAGTGGGTTG-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3163
+A9LCTZng_GTCGTAAGTCGGCTCA-1,monocyte,A9LCTZng,NonSmoking,2844
+A9LCTZng_GTCGTAATCTCGCATC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4769
+A9LCTZng_GTGCATAAGGGCATGT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2700
+A9LCTZng_GTGCGGTTCTTTAGGG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3832
+A9LCTZng_GTTTCTACAGATCTGT-1,monocyte,A9LCTZng,NonSmoking,2600
+A9LCTZng_TAAGCGTGTATGAATG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2803
+A9LCTZng_TAAGTGCCACGGTAAG-1,monocyte,A9LCTZng,NonSmoking,2296
+A9LCTZng_TACGGTAGTCGAGTTT-1,fibroblast of lung,A9LCTZng,NonSmoking,2387
+A9LCTZng_TACTTACAGGACAGAA-1,endothelial cell,A9LCTZng,NonSmoking,2710
+A9LCTZng_TACTTGTTCAATCTCT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4609
+A9LCTZng_TAGGCATAGGCCCTTG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4125
+A9LCTZng_TAGGCATCACTGTTAG-1,endothelial cell,A9LCTZng,NonSmoking,2338
+A9LCTZng_TATCAGGAGGGCATGT-1,fibroblast of lung,A9LCTZng,NonSmoking,4525
+A9LCTZng_TCAATCTCACCCTATC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3235
+A9LCTZng_TCAATCTCACTCAGGC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4857
+A9LCTZng_TCACAAGGTACCCAAT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,5417
+A9LCTZng_TCACGAAAGTCACGCC-1,monocyte,A9LCTZng,NonSmoking,2654
+A9LCTZng_TCATTACAGAAAGTGG-1,fibroblast of lung,A9LCTZng,NonSmoking,4740
+A9LCTZng_TCATTACCAGTCCTTC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,8167
+A9LCTZng_TCATTTGTCGTCTGCT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2695
+A9LCTZng_TCCACACGTTTGTTTC-1,monocyte,A9LCTZng,NonSmoking,2953
+A9LCTZng_TCGCGAGTCGCCTGAG-1,monocyte,A9LCTZng,NonSmoking,2652
+A9LCTZng_TCGCGTTAGGCCGAAT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2928
+A9LCTZng_TCGGGACAGAAGATTC-1,endothelial cell,A9LCTZng,NonSmoking,16653
+A9LCTZng_TCGGGACCAATCTACG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4630
+A9LCTZng_TCGGTAAGTAATTGGA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3225
+A9LCTZng_TCGGTAAGTAGCTAAA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,5517
+A9LCTZng_TCGTACCAGGTAAACT-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,4365
+A9LCTZng_TCGTACCCACGTAAGG-1,monocyte,A9LCTZng,NonSmoking,7996
+A9LCTZng_TCGTAGATCCTCAATT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3791
+A9LCTZng_TCGTAGATCCTTTCTC-1,monocyte,A9LCTZng,NonSmoking,2473
+A9LCTZng_TCTCTAAGTCTGATTG-1,monocyte,A9LCTZng,NonSmoking,3295
+A9LCTZng_TCTGAGAGTAGCCTAT-1,monocyte,A9LCTZng,NonSmoking,2462
+A9LCTZng_TCTGAGAGTTACAGAA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,2927
+A9LCTZng_TCTTCGGAGAGAGCTC-1,monocyte,A9LCTZng,NonSmoking,2333
+A9LCTZng_TGAGGGAAGCTGAACG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4439
+A9LCTZng_TGATTTCCAAGGTTCT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3233
+A9LCTZng_TGATTTCCACGAGGTA-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3270
+A9LCTZng_TGCACCTCAGGCGATA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3167
+A9LCTZng_TGCCAAAAGCGATCCC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4125
+A9LCTZng_TGCCCATGTGCAACGA-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3566
+A9LCTZng_TGCGCAGTCGGATGGA-1,monocyte,A9LCTZng,NonSmoking,4943
+A9LCTZng_TGCGGGTTCCTTAATC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4978
+A9LCTZng_TGCTACCAGCGCCTCA-1,monocyte,A9LCTZng,NonSmoking,2735
+A9LCTZng_TGCTACCAGTGGAGTC-1,fibroblast of lung,A9LCTZng,NonSmoking,2267
+A9LCTZng_TGGCCAGTCTTGTATC-1,T cell,A9LCTZng,NonSmoking,4752
+A9LCTZng_TGGGCGTGTACATGTC-1,endothelial cell,A9LCTZng,NonSmoking,2837
+A9LCTZng_TGGTTCCAGATGTGGC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4587
+A9LCTZng_TGTATTCTCACCACCT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3865
+A9LCTZng_TGTCCCAAGTCAAGGC-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3614
+A9LCTZng_TTAGGCAAGCTATGCT-1,monocyte,A9LCTZng,NonSmoking,2619
+A9LCTZng_TTAGGCACAGTTTACG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,4863
+A9LCTZng_TTAGTTCTCAATAAGG-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,2544
+A9LCTZng_TTCGGTCAGTTAGCGG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3976
+A9LCTZng_TTCTCCTTCCTAGAAC-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,5868
+A9LCTZng_TTCTCCTTCGGCGCAT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,2852
+A9LCTZng_TTGACTTTCTCACATT-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3972
+A9LCTZng_TTGCCGTTCATCGATG-1,pulmonary alveolar type 2 cell,A9LCTZng,NonSmoking,3652
+A9LCTZng_TTGCGTCCAGCTCGAC-1,pulmonary alveolar type 1 cell,A9LCTZng,NonSmoking,3683
+A9LCTZng_TTGGAACAGGGCTCTC-1,monocyte,A9LCTZng,NonSmoking,2695
+A9LCTZng_TTTACTGTCCACGTTC-1,endothelial cell,A9LCTZng,NonSmoking,2952
+JVV9L8ng_AAAGTAGTCACGGTTA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,6716
+JVV9L8ng_AACGTTGAGCAATCTC-1,monocyte,JVV9L8ng,NonSmoking,3657
+JVV9L8ng_AACTCTTGTCATATCG-1,monocyte,JVV9L8ng,NonSmoking,2900
+JVV9L8ng_AACTCTTTCCCGACTT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2785
+JVV9L8ng_AAGCCGCGTTTAGGAA-1,endothelial cell,JVV9L8ng,NonSmoking,2311
+JVV9L8ng_AAGGAGCGTCTCACCT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1782
+JVV9L8ng_AAGGTTCAGTGTTTGC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3157
+JVV9L8ng_AATCCAGTCGGCTTGG-1,endothelial cell,JVV9L8ng,NonSmoking,2644
+JVV9L8ng_AATCGGTAGGACGAAA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,4359
+JVV9L8ng_ACATACGTCGTTTAGG-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3532
+JVV9L8ng_ACCCACTCAGGAACGT-1,endothelial cell,JVV9L8ng,NonSmoking,3541
+JVV9L8ng_ACGAGCCGTCCAAGTT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1682
+JVV9L8ng_ACGAGCCTCGTTGCCT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2697
+JVV9L8ng_ACGATGTTCCTACAGA-1,fibroblast of lung,JVV9L8ng,NonSmoking,15548
+JVV9L8ng_ACGGAGACAAAGGAAG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2446
+JVV9L8ng_ACGGAGACATACCATG-1,endothelial cell,JVV9L8ng,NonSmoking,4599
+JVV9L8ng_ACGGAGACATGGAATA-1,monocyte,JVV9L8ng,NonSmoking,3808
+JVV9L8ng_ACGTCAAGTGTCCTCT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3278
+JVV9L8ng_ACTGAACCATTGGTAC-1,T cell,JVV9L8ng,NonSmoking,1557
+JVV9L8ng_ACTGAACGTGTTGGGA-1,endothelial cell,JVV9L8ng,NonSmoking,1764
+JVV9L8ng_ACTGAGTGTCAAAGAT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4629
+JVV9L8ng_ACTGATGCATGCATGT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2877
+JVV9L8ng_ACTGCTCAGATGTCGG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1499
+JVV9L8ng_ACTGTCCTCGGGAGTA-1,endothelial cell,JVV9L8ng,NonSmoking,2055
+JVV9L8ng_ACTTACTAGAAACCTA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3660
+JVV9L8ng_ACTTGTTTCTACTTAC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2019
+JVV9L8ng_AGACGTTAGGACGAAA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1555
+JVV9L8ng_AGACGTTCAAGCTGAG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1747
+JVV9L8ng_AGACGTTCAGATGAGC-1,monocyte,JVV9L8ng,NonSmoking,4379
+JVV9L8ng_AGAGCTTAGCAGATCG-1,monocyte,JVV9L8ng,NonSmoking,3707
+JVV9L8ng_AGCATACCAATCCGAT-1,fibroblast of lung,JVV9L8ng,NonSmoking,4670
+JVV9L8ng_AGCGTCGCATTGGGCC-1,endothelial cell,JVV9L8ng,NonSmoking,3982
+JVV9L8ng_AGCGTCGGTCAGTGGA-1,fibroblast of lung,JVV9L8ng,NonSmoking,1564
+JVV9L8ng_AGCTCCTAGTACGCCC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4113
+JVV9L8ng_AGCTCCTTCACTGGGC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4139
+JVV9L8ng_AGCTCTCGTTTGACTG-1,monocyte,JVV9L8ng,NonSmoking,2621
+JVV9L8ng_AGCTTGAGTGAAATCA-1,monocyte,JVV9L8ng,NonSmoking,3385
+JVV9L8ng_AGGCCGTGTTTGACTG-1,endothelial cell,JVV9L8ng,NonSmoking,1981
+JVV9L8ng_AGGGTGAGTGGTCTCG-1,endothelial cell,JVV9L8ng,NonSmoking,2557
+JVV9L8ng_AGTAGTCCAATGGATA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2200
+JVV9L8ng_AGTAGTCTCTCTAGGA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3076
+JVV9L8ng_AGTCTTTAGGTAGCCA-1,monocyte,JVV9L8ng,NonSmoking,7301
+JVV9L8ng_AGTGTCAGTAATAGCA-1,monocyte,JVV9L8ng,NonSmoking,2979
+JVV9L8ng_AGTGTCATCGCCAGCA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4662
+JVV9L8ng_ATCACGAGTCGATTGT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,1878
+JVV9L8ng_ATGAGGGCATCCCACT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4058
+JVV9L8ng_ATTACTCCACGAGGTA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2984
+JVV9L8ng_ATTATCCGTACTCGCG-1,endothelial cell,JVV9L8ng,NonSmoking,4046
+JVV9L8ng_ATTATCCTCCTTTACA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4664
+JVV9L8ng_CAAGTTGAGACCCACC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1633
+JVV9L8ng_CACAGGCTCAGCACAT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3535
+JVV9L8ng_CACCTTGAGACTTGAA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3039
+JVV9L8ng_CACCTTGCAACACGCC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,4195
+JVV9L8ng_CAGATCATCAACACAC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3745
+JVV9L8ng_CAGCCGAAGTAGGCCA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2538
+JVV9L8ng_CAGCCGATCGATAGAA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2882
+JVV9L8ng_CATCAAGGTCCGAATT-1,monocyte,JVV9L8ng,NonSmoking,8503
+JVV9L8ng_CATCGAAAGTCCTCCT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,6304
+JVV9L8ng_CATGCCTAGACTTGAA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4856
+JVV9L8ng_CATGCCTAGTACGCGA-1,monocyte,JVV9L8ng,NonSmoking,2872
+JVV9L8ng_CATGGCGTCAACGCTA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4332
+JVV9L8ng_CATTCGCGTCGATTGT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4163
+JVV9L8ng_CCATGTCAGTCAATAG-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3638
+JVV9L8ng_CCCAATCAGCCTATGT-1,monocyte,JVV9L8ng,NonSmoking,2289
+JVV9L8ng_CCCAGTTTCCTTTACA-1,monocyte,JVV9L8ng,NonSmoking,2071
+JVV9L8ng_CCCATACCATAAAGGT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,5509
+JVV9L8ng_CCGTGGATCGGCTACG-1,endothelial cell,JVV9L8ng,NonSmoking,2196
+JVV9L8ng_CCTAAAGAGACCACGA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2662
+JVV9L8ng_CCTACACTCCGCAGTG-1,fibroblast of lung,JVV9L8ng,NonSmoking,3220
+JVV9L8ng_CCTACCAAGTTGTCGT-1,monocyte,JVV9L8ng,NonSmoking,1813
+JVV9L8ng_CCTAGCTCAAGACACG-1,endothelial cell,JVV9L8ng,NonSmoking,6661
+JVV9L8ng_CCTTCCCAGCAAATCA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3618
+JVV9L8ng_CCTTTCTCATCAGTCA-1,fibroblast of lung,JVV9L8ng,NonSmoking,4350
+JVV9L8ng_CGAGCACGTTTGCATG-1,endothelial cell,JVV9L8ng,NonSmoking,1972
+JVV9L8ng_CGCTGGACACCTATCC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4180
+JVV9L8ng_CGCTTCAAGCATCATC-1,monocyte,JVV9L8ng,NonSmoking,2849
+JVV9L8ng_CGCTTCAAGCCAGGAT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2404
+JVV9L8ng_CGGACACAGAGTGAGA-1,monocyte,JVV9L8ng,NonSmoking,1620
+JVV9L8ng_CGGACGTAGCATCATC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4391
+JVV9L8ng_CGGACTGAGCCCAGCT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2500
+JVV9L8ng_CGGAGCTGTTCGAATC-1,endothelial cell,JVV9L8ng,NonSmoking,1692
+JVV9L8ng_CGGGTCAAGTTTAGGA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2662
+JVV9L8ng_CGGGTCATCCCTAACC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3538
+JVV9L8ng_CGTAGGCCACAGGTTT-1,fibroblast of lung,JVV9L8ng,NonSmoking,1483
+JVV9L8ng_CGTAGGCCAGTAAGAT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2728
+JVV9L8ng_CGTCAGGGTGTCAATC-1,endothelial cell,JVV9L8ng,NonSmoking,1984
+JVV9L8ng_CGTCTACAGAGCTGGT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2037
+JVV9L8ng_CGTGTAACAGATGGGT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1701
+JVV9L8ng_CGTTCTGCATGCCACG-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2068
+JVV9L8ng_CGTTCTGGTCTGCGGT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,4295
+JVV9L8ng_CTACACCAGCTAACAA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1926
+JVV9L8ng_CTACATTGTACCTACA-1,monocyte,JVV9L8ng,NonSmoking,2365
+JVV9L8ng_CTAGAGTTCTACCTGC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3047
+JVV9L8ng_CTAGCCTGTTCTGTTT-1,monocyte,JVV9L8ng,NonSmoking,3708
+JVV9L8ng_CTAGTGACACCAGTTA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2412
+JVV9L8ng_CTCACACAGATTACCC-1,endothelial cell,JVV9L8ng,NonSmoking,1858
+JVV9L8ng_CTCACACCATAGACTC-1,endothelial cell,JVV9L8ng,NonSmoking,2216
+JVV9L8ng_CTCAGAACACAGTCGC-1,monocyte,JVV9L8ng,NonSmoking,3568
+JVV9L8ng_CTCAGAACATTCCTGC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3836
+JVV9L8ng_CTCATTAAGGGAACGG-1,monocyte,JVV9L8ng,NonSmoking,2639
+JVV9L8ng_CTCCTAGGTATCGCAT-1,fibroblast of lung,JVV9L8ng,NonSmoking,3517
+JVV9L8ng_CTCGTCAAGAGCTATA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2367
+JVV9L8ng_CTCGTCATCTCGAGTA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,1966
+JVV9L8ng_CTGAAACGTTGTACAC-1,lung multiciliated epithelial cell,JVV9L8ng,NonSmoking,4233
+JVV9L8ng_CTGAAGTCAAGGCTCC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3112
+JVV9L8ng_CTGATAGCAGGGTACA-1,endothelial cell,JVV9L8ng,NonSmoking,2514
+JVV9L8ng_CTGATCCAGCAGGTCA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2979
+JVV9L8ng_CTGCCTAAGCTACCTA-1,endothelial cell,JVV9L8ng,NonSmoking,2264
+JVV9L8ng_CTGCTGTCATATACCG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2968
+JVV9L8ng_CTGTTTACAACGATGG-1,endothelial cell,JVV9L8ng,NonSmoking,2158
+JVV9L8ng_CTGTTTATCGCTAGCG-1,monocyte,JVV9L8ng,NonSmoking,2074
+JVV9L8ng_CTTAGGATCTGCGGCA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2522
+JVV9L8ng_CTTGGCTGTTACGTCA-1,fibroblast of lung,JVV9L8ng,NonSmoking,3045
+JVV9L8ng_CTTTGCGAGCGCTTAT-1,endothelial cell,JVV9L8ng,NonSmoking,2230
+JVV9L8ng_GAAACTCCAACTGCTA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2945
+JVV9L8ng_GAAACTCTCTCGGACG-1,endothelial cell,JVV9L8ng,NonSmoking,2121
+JVV9L8ng_GAACCTATCTGATTCT-1,endothelial cell,JVV9L8ng,NonSmoking,3889
+JVV9L8ng_GAATAAGAGTCCGTAT-1,fibroblast of lung,JVV9L8ng,NonSmoking,2328
+JVV9L8ng_GAATAAGCACGGCCAT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,4432
+JVV9L8ng_GACTACAGTTCAGTAC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,5094
+JVV9L8ng_GATCAGTAGTCATCCA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,6106
+JVV9L8ng_GATCGATTCAAGCCTA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1588
+JVV9L8ng_GATCGCGCACATTCGA-1,fibroblast of lung,JVV9L8ng,NonSmoking,10174
+JVV9L8ng_GATCTAGAGCGTGAAC-1,endothelial cell,JVV9L8ng,NonSmoking,1654
+JVV9L8ng_GATCTAGAGGTGATAT-1,endothelial cell,JVV9L8ng,NonSmoking,2299
+JVV9L8ng_GATGAGGCAATCACAC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2186
+JVV9L8ng_GATGAGGGTAACGACG-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2334
+JVV9L8ng_GATGAGGTCACTTACT-1,monocyte,JVV9L8ng,NonSmoking,3128
+JVV9L8ng_GCACATAGTTTCCACC-1,monocyte,JVV9L8ng,NonSmoking,3910
+JVV9L8ng_GCACATATCCACGTGG-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2929
+JVV9L8ng_GCACATATCGCCGTGA-1,endothelial cell,JVV9L8ng,NonSmoking,1613
+JVV9L8ng_GCACTCTAGGATTCGG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,6258
+JVV9L8ng_GCACTCTGTGTCTGAT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3127
+JVV9L8ng_GCATACACAGGGTTAG-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3428
+JVV9L8ng_GCATGATCACATAACC-1,endothelial cell,JVV9L8ng,NonSmoking,1653
+JVV9L8ng_GCATGATGTTCCACAA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2165
+JVV9L8ng_GCATGATTCCATTCTA-1,T cell,JVV9L8ng,NonSmoking,1513
+JVV9L8ng_GCATGTACACAACTGT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,5288
+JVV9L8ng_GCATGTACATTGTGCA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2013
+JVV9L8ng_GCCTCTAAGGTGCACA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3986
+JVV9L8ng_GCGCCAACACGTCTCT-1,fibroblast of lung,JVV9L8ng,NonSmoking,1499
+JVV9L8ng_GCGCCAACATTACGAC-1,T cell,JVV9L8ng,NonSmoking,1464
+JVV9L8ng_GCTGCAGGTAACGTTC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2757
+JVV9L8ng_GCTGCTTTCCACGAAT-1,club cell,JVV9L8ng,NonSmoking,2608
+JVV9L8ng_GCTTCCAAGTGTTAGA-1,endothelial cell of lymphatic vessel,JVV9L8ng,NonSmoking,1786
+JVV9L8ng_GCTTGAAAGGGATCTG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3406
+JVV9L8ng_GGACAAGTCTCCCTGA-1,fibroblast of lung,JVV9L8ng,NonSmoking,2256
+JVV9L8ng_GGATGTTTCTGTTGAG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1897
+JVV9L8ng_GGATTACTCACTCCTG-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,4712
+JVV9L8ng_GGCAATTGTGCGATAG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3344
+JVV9L8ng_GGCGTGTAGTTACCCA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,1741
+JVV9L8ng_GGTATTGGTAGAGGAA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2938
+JVV9L8ng_GGTGAAGGTAATCGTC-1,monocyte,JVV9L8ng,NonSmoking,3391
+JVV9L8ng_GTACTCCAGACAGGCT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1911
+JVV9L8ng_GTACTTTCATCCGCGA-1,fibroblast of lung,JVV9L8ng,NonSmoking,1836
+JVV9L8ng_GTATTCTCAAGTCTAC-1,endothelial cell,JVV9L8ng,NonSmoking,4371
+JVV9L8ng_GTCAAGTTCTCGTATT-1,monocyte,JVV9L8ng,NonSmoking,1485
+JVV9L8ng_GTCCTCATCATGTGGT-1,monocyte,JVV9L8ng,NonSmoking,3777
+JVV9L8ng_GTCGGGTTCGTTACAG-1,monocyte,JVV9L8ng,NonSmoking,1788
+JVV9L8ng_GTCTCGTCATCCTTGC-1,monocyte,JVV9L8ng,NonSmoking,2600
+JVV9L8ng_GTCTTCGCATCCGCGA-1,endothelial cell,JVV9L8ng,NonSmoking,2825
+JVV9L8ng_GTCTTCGTCCCATTTA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2194
+JVV9L8ng_GTGTTAGTCAACGGCC-1,endothelial cell,JVV9L8ng,NonSmoking,2201
+JVV9L8ng_GTTCATTAGGGTATCG-1,endothelial cell,JVV9L8ng,NonSmoking,4498
+JVV9L8ng_GTTCGGGCAGGATTGG-1,monocyte,JVV9L8ng,NonSmoking,2172
+JVV9L8ng_GTTCGGGGTTATTCTC-1,monocyte,JVV9L8ng,NonSmoking,1595
+JVV9L8ng_GTTCGGGTCGATAGAA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,1979
+JVV9L8ng_TAAGCGTAGAGTACAT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2275
+JVV9L8ng_TACAGTGCAGGACGTA-1,endothelial cell,JVV9L8ng,NonSmoking,1563
+JVV9L8ng_TACTCATAGTGCGTGA-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,3667
+JVV9L8ng_TACTCGCGTGATGTCT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,1434
+JVV9L8ng_TACTTACAGAGTTGGC-1,T cell,JVV9L8ng,NonSmoking,1495
+JVV9L8ng_TATCAGGTCGCGGATC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,12412
+JVV9L8ng_TATGCCCAGGGTCGAT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3088
+JVV9L8ng_TCAATCTTCAAACCGT-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2900
+JVV9L8ng_TCACGAAAGCACAGGT-1,endothelial cell,JVV9L8ng,NonSmoking,2537
+JVV9L8ng_TCACGAAGTAGAAAGG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3272
+JVV9L8ng_TCAGCTCCATCGGACC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2578
+JVV9L8ng_TCAGCTCGTACAGACG-1,endothelial cell of lymphatic vessel,JVV9L8ng,NonSmoking,1926
+JVV9L8ng_TCGAGGCGTATGCTTG-1,T cell,JVV9L8ng,NonSmoking,3493
+JVV9L8ng_TCGTAGACACGTGAGA-1,monocyte,JVV9L8ng,NonSmoking,3930
+JVV9L8ng_TCTATTGAGTCAAGGC-1,endothelial cell,JVV9L8ng,NonSmoking,1426
+JVV9L8ng_TCTCTAAAGAGTGACC-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,2207
+JVV9L8ng_TCTCTAACACGTAAGG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2844
+JVV9L8ng_TCTGAGAAGTACGTTC-1,monocyte,JVV9L8ng,NonSmoking,3357
+JVV9L8ng_TCTGAGAGTACGCTGC-1,fibroblast of lung,JVV9L8ng,NonSmoking,4430
+JVV9L8ng_TCTTCGGCAGTCAGAG-1,monocyte,JVV9L8ng,NonSmoking,2200
+JVV9L8ng_TCTTTCCCATGTTGAC-1,endothelial cell,JVV9L8ng,NonSmoking,2169
+JVV9L8ng_TGAAAGAGTACCGGCT-1,endothelial cell,JVV9L8ng,NonSmoking,1592
+JVV9L8ng_TGACGGCTCGGATGGA-1,endothelial cell,JVV9L8ng,NonSmoking,2153
+JVV9L8ng_TGACTAGGTAAGGGCT-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4577
+JVV9L8ng_TGACTAGGTGTGACCC-1,endothelial cell,JVV9L8ng,NonSmoking,2473
+JVV9L8ng_TGAGAGGCATCACGTA-1,endothelial cell,JVV9L8ng,NonSmoking,1533
+JVV9L8ng_TGAGGGACAGTCGTGC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,4300
+JVV9L8ng_TGAGGGAGTCGGCACT-1,endothelial cell,JVV9L8ng,NonSmoking,1625
+JVV9L8ng_TGAGGGAGTCTCAACA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,1984
+JVV9L8ng_TGCACCTGTCACCCAG-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3086
+JVV9L8ng_TGCGGGTAGGTAGCCA-1,fibroblast of lung,JVV9L8ng,NonSmoking,1802
+JVV9L8ng_TGCGTGGGTGACGGTA-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3416
+JVV9L8ng_TGCGTGGTCAGTCAGT-1,endothelial cell,JVV9L8ng,NonSmoking,2286
+JVV9L8ng_TGCTACCGTACGACCC-1,endothelial cell,JVV9L8ng,NonSmoking,4862
+JVV9L8ng_TGCTACCTCTTCAACT-1,T cell,JVV9L8ng,NonSmoking,1831
+JVV9L8ng_TGTCCCAAGATTACCC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,3405
+JVV9L8ng_TTCGAAGTCTTGCCGT-1,T cell,JVV9L8ng,NonSmoking,1588
+JVV9L8ng_TTCTCAATCTATCCCG-1,pulmonary alveolar type 1 cell,JVV9L8ng,NonSmoking,4516
+JVV9L8ng_TTGAACGTCAGATAAG-1,monocyte,JVV9L8ng,NonSmoking,2125
+JVV9L8ng_TTGGAACTCGTAGATC-1,pulmonary alveolar type 2 cell,JVV9L8ng,NonSmoking,2633
+JVV9L8ng_TTTGTCAAGAGGTACC-1,endothelial cell,JVV9L8ng,NonSmoking,2064
+KJYDM1ng_AAAGATGCACCATCCT-1,monocyte,KJYDM1ng,NonSmoking,6433
+KJYDM1ng_AAAGATGGTTCGTGAT-1,monocyte,KJYDM1ng,NonSmoking,5713
+KJYDM1ng_AATCCAGTCAGTTCGA-1,club cell,KJYDM1ng,NonSmoking,5838
+KJYDM1ng_ACACCGGCACTGAAGG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5604
+KJYDM1ng_ACAGCTATCCCTGACT-1,monocyte,KJYDM1ng,NonSmoking,9099
+KJYDM1ng_ACCAGTATCAGAGACG-1,monocyte,KJYDM1ng,NonSmoking,6686
+KJYDM1ng_ACCTTTATCTTCTGGC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,8328
+KJYDM1ng_ACGAGCCGTAGATTAG-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5289
+KJYDM1ng_ACGATGTCACATGTGT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7520
+KJYDM1ng_ACGGCCATCAAACAAG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,8926
+KJYDM1ng_ACGGGCTCACTGAAGG-1,endothelial cell,KJYDM1ng,NonSmoking,10379
+KJYDM1ng_ACGGGCTTCGCTTGTC-1,monocyte,KJYDM1ng,NonSmoking,5636
+KJYDM1ng_ACGTCAAAGAGGTACC-1,endothelial cell,KJYDM1ng,NonSmoking,6942
+KJYDM1ng_ACGTCAAAGGCTAGGT-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5886
+KJYDM1ng_ACTGCTCTCAGGTTCA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7026
+KJYDM1ng_ACTGTCCGTCTTCTCG-1,T cell,KJYDM1ng,NonSmoking,11311
+KJYDM1ng_ACTTACTGTATATGGA-1,endothelial cell,KJYDM1ng,NonSmoking,5408
+KJYDM1ng_ACTTTCAGTTCAGCGC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6977
+KJYDM1ng_ACTTTCAGTTCGTGAT-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5788
+KJYDM1ng_AGAATAGTCCTTTACA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,10830
+KJYDM1ng_AGACGTTTCCTTGCCA-1,monocyte,KJYDM1ng,NonSmoking,7393
+KJYDM1ng_AGATTGCCAGTTAACC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6066
+KJYDM1ng_AGCCTAAAGTAGCCGA-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,8926
+KJYDM1ng_AGCGGTCTCTCACATT-1,endothelial cell,KJYDM1ng,NonSmoking,9689
+KJYDM1ng_AGCGTATCACCAGCAC-1,fibroblast of lung,KJYDM1ng,NonSmoking,10761
+KJYDM1ng_ATAGACCTCCTAGTGA-1,endothelial cell,KJYDM1ng,NonSmoking,18364
+KJYDM1ng_ATCATGGGTGTAATGA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6817
+KJYDM1ng_ATCTACTAGAGTACCG-1,monocyte,KJYDM1ng,NonSmoking,4909
+KJYDM1ng_CAAGATCCACTTACGA-1,fibroblast of lung,KJYDM1ng,NonSmoking,10407
+KJYDM1ng_CAAGGCCTCAAAGTAG-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5122
+KJYDM1ng_CACACAAGTTTGTGTG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6106
+KJYDM1ng_CACATTTGTATCAGTC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,8716
+KJYDM1ng_CACCACTAGCTATGCT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7156
+KJYDM1ng_CACCAGGGTAGCAAAT-1,endothelial cell,KJYDM1ng,NonSmoking,4999
+KJYDM1ng_CACCTTGGTGCACGAA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6330
+KJYDM1ng_CAGGTGCGTAATCGTC-1,monocyte,KJYDM1ng,NonSmoking,5439
+KJYDM1ng_CATCAGAAGGGAGTAA-1,endothelial cell,KJYDM1ng,NonSmoking,16791
+KJYDM1ng_CATCAGAGTTGTACAC-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,6190
+KJYDM1ng_CATCCACCAATCGAAA-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,6986
+KJYDM1ng_CATCGAACACCGTTGG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5985
+KJYDM1ng_CCAATCCTCTTTACAC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,8473
+KJYDM1ng_CCACCTACAGTCAGAG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7424
+KJYDM1ng_CCAGCGAAGGTAGCTG-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5148
+KJYDM1ng_CCGGGATGTCCGAATT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7013
+KJYDM1ng_CCTAGCTGTCGCTTCT-1,monocyte,KJYDM1ng,NonSmoking,6301
+KJYDM1ng_CCTTCCCAGCTGAACG-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,6625
+KJYDM1ng_CCTTCGAAGGGATCTG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,15212
+KJYDM1ng_CGACCTTAGGTACTCT-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5925
+KJYDM1ng_CGAGCCACAACACCCG-1,endothelial cell,KJYDM1ng,NonSmoking,5235
+KJYDM1ng_CGGACGTTCCTTTCGG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7036
+KJYDM1ng_CGGAGTCTCCAAACAC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5373
+KJYDM1ng_CGGGTCAGTATGCTTG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,4959
+KJYDM1ng_CGGTTAATCTGCGACG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6050
+KJYDM1ng_CGTAGGCGTATAAACG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5492
+KJYDM1ng_CGTCTACCACGGACAA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,8335
+KJYDM1ng_CGTCTACGTGTGGCTC-1,monocyte,KJYDM1ng,NonSmoking,5126
+KJYDM1ng_CTACACCGTTTCGCTC-1,monocyte,KJYDM1ng,NonSmoking,6055
+KJYDM1ng_CTACGTCCAGCCTTGG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6038
+KJYDM1ng_CTACGTCGTGCACGAA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5121
+KJYDM1ng_CTCAGAATCGATGAGG-1,monocyte,KJYDM1ng,NonSmoking,5941
+KJYDM1ng_CTCATTAGTTGCTCCT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,8812
+KJYDM1ng_CTCATTAGTTGGAGGT-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,4902
+KJYDM1ng_CTCCTAGGTTAAAGAC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7300
+KJYDM1ng_CTCTAATTCTATCCTA-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5842
+KJYDM1ng_CTCTACGGTAGAAGGA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,9006
+KJYDM1ng_CTGTGCTCAGACTCGC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5087
+KJYDM1ng_CTTCTCTGTACACCGC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,10492
+KJYDM1ng_GAATGAATCTTGAGAC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7333
+KJYDM1ng_GACCTGGGTATAGGTA-1,fibroblast of lung,KJYDM1ng,NonSmoking,8975
+KJYDM1ng_GACGTGCTCTTGCCGT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,8982
+KJYDM1ng_GACTAACAGCAAATCA-1,monocyte,KJYDM1ng,NonSmoking,5421
+KJYDM1ng_GAGTCCGAGTTGCAGG-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,6922
+KJYDM1ng_GCGAGAAGTCGAAAGC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7566
+KJYDM1ng_GCGGGTTTCTCAAACG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5068
+KJYDM1ng_GCTCTGTAGGCTCATT-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,6832
+KJYDM1ng_GCTGCTTTCTCCTATA-1,fibroblast of lung,KJYDM1ng,NonSmoking,9177
+KJYDM1ng_GGAAAGCAGCTCAACT-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5500
+KJYDM1ng_GGACAAGAGCACACAG-1,endothelial cell,KJYDM1ng,NonSmoking,6530
+KJYDM1ng_GGACAGACATGCCACG-1,monocyte,KJYDM1ng,NonSmoking,5200
+KJYDM1ng_GGATGTTTCGTCTGAA-1,monocyte,KJYDM1ng,NonSmoking,5741
+KJYDM1ng_GGATTACGTAGCTCCG-1,monocyte,KJYDM1ng,NonSmoking,5414
+KJYDM1ng_GGCGACTTCTTGTCAT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6550
+KJYDM1ng_GGCTCGAGTCAGGACA-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5192
+KJYDM1ng_GGGACCTGTTCACGGC-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5277
+KJYDM1ng_GGGCATCAGCCACGCT-1,monocyte,KJYDM1ng,NonSmoking,4825
+KJYDM1ng_GGGCATCCATGTAAGA-1,T cell,KJYDM1ng,NonSmoking,9337
+KJYDM1ng_GGGTCTGAGTACTTGC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5300
+KJYDM1ng_GGTATTGTCCACTCCA-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5089
+KJYDM1ng_GGTGAAGGTGTGTGCC-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,4981
+KJYDM1ng_GGTGCGTTCAGCGATT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5266
+KJYDM1ng_GTACTTTAGCGCCTCA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,9439
+KJYDM1ng_GTCACAACACGCGAAA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5410
+KJYDM1ng_GTCTTCGAGAAGATTC-1,endothelial cell,KJYDM1ng,NonSmoking,10391
+KJYDM1ng_GTGAAGGCATTAGGCT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6782
+KJYDM1ng_GTGCAGCGTGGTCCGT-1,endothelial cell,KJYDM1ng,NonSmoking,12378
+KJYDM1ng_GTTCTCGAGTCTCCTC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5770
+KJYDM1ng_TACACGATCATCTGCC-1,monocyte,KJYDM1ng,NonSmoking,4842
+KJYDM1ng_TACCTTAAGACTTGAA-1,monocyte,KJYDM1ng,NonSmoking,7128
+KJYDM1ng_TACGGTACACTAAGTC-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,6586
+KJYDM1ng_TACTCATAGTCAATAG-1,endothelial cell,KJYDM1ng,NonSmoking,6154
+KJYDM1ng_TCATTTGCACGCGAAA-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5654
+KJYDM1ng_TCCACACTCGCCGTGA-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,5559
+KJYDM1ng_TCGGGACCATCCGCGA-1,endothelial cell,KJYDM1ng,NonSmoking,5701
+KJYDM1ng_TCGGTAACAAGGCTCC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6933
+KJYDM1ng_TCTCATACATAGTAAG-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5149
+KJYDM1ng_TCTCATAGTGCAACTT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,6319
+KJYDM1ng_TCTCTAAAGTGAACAT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7214
+KJYDM1ng_TCTGGAAGTAGCGCAA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,4930
+KJYDM1ng_TGCCCATGTATTCTCT-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5045
+KJYDM1ng_TGCTACCTCTGCCCTA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,7210
+KJYDM1ng_TGGGCGTGTAGCGCAA-1,monocyte,KJYDM1ng,NonSmoking,11569
+KJYDM1ng_TGGTTCCTCTACCAGA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,4968
+KJYDM1ng_TTATGCTGTGTCCTCT-1,monocyte,KJYDM1ng,NonSmoking,20950
+KJYDM1ng_TTCTCAAAGGTGTTAA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5825
+KJYDM1ng_TTCTCCTGTTCCAACA-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,8427
+KJYDM1ng_TTCTTAGCACTTCTGC-1,pulmonary alveolar type 2 cell,KJYDM1ng,NonSmoking,5252
+KJYDM1ng_TTGCCGTCACTATCTT-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,4998
+KJYDM1ng_TTGTAGGCAAGAAAGG-1,fibroblast of lung,KJYDM1ng,NonSmoking,5280
+KJYDM1ng_TTGTAGGTCTGCGTAA-1,pulmonary alveolar type 1 cell,KJYDM1ng,NonSmoking,4949
+ODGS1Mng_AACCATGTCCGCGGTA-1,club cell,ODGS1Mng,NonSmoking,3407
+ODGS1Mng_AACTCAGCAGCATGAG-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,8667
+ODGS1Mng_AACTTTCGTAAGAGGA-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,4991
+ODGS1Mng_AAGGTTCGTTCAGACT-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,5701
+ODGS1Mng_ACATCAGGTAAACCTC-1,monocyte,ODGS1Mng,NonSmoking,3048
+ODGS1Mng_ACCCACTCAGCTGTGC-1,endothelial cell,ODGS1Mng,NonSmoking,12691
+ODGS1Mng_ACGAGGAGTGGTACAG-1,monocyte,ODGS1Mng,NonSmoking,3229
+ODGS1Mng_ACGATACAGTATCGAA-1,club cell,ODGS1Mng,NonSmoking,5249
+ODGS1Mng_ACGGGTCCAGCGTCCA-1,endothelial cell,ODGS1Mng,NonSmoking,16604
+ODGS1Mng_ACTATCTAGTGAACGC-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,9532
+ODGS1Mng_ACTATCTCATGTTGAC-1,club cell,ODGS1Mng,NonSmoking,7228
+ODGS1Mng_ACTGAACTCAGTGTTG-1,monocyte,ODGS1Mng,NonSmoking,12284
+ODGS1Mng_ACTGAGTAGAACAATC-1,club cell,ODGS1Mng,NonSmoking,3180
+ODGS1Mng_ACTTTCATCAATAAGG-1,endothelial cell,ODGS1Mng,NonSmoking,12474
+ODGS1Mng_AGAGCTTGTGCTGTAT-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3170
+ODGS1Mng_AGATCTGAGGGCATGT-1,monocyte,ODGS1Mng,NonSmoking,3716
+ODGS1Mng_AGCCTAAAGTTCGCAT-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,6031
+ODGS1Mng_AGGGTGAAGACAGACC-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3247
+ODGS1Mng_AGGTCATTCCGCAAGC-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,3395
+ODGS1Mng_ATAAGAGGTACCCAAT-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,12726
+ODGS1Mng_ATAGACCTCCATTCTA-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,5461
+ODGS1Mng_ATCACGAGTTATCGGT-1,T cell,ODGS1Mng,NonSmoking,16712
+ODGS1Mng_ATCCACCGTAGCTGCC-1,club cell,ODGS1Mng,NonSmoking,2901
+ODGS1Mng_ATCCGAACAAGGTTTC-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,5020
+ODGS1Mng_ATTATCCTCACAAACC-1,monocyte,ODGS1Mng,NonSmoking,4010
+ODGS1Mng_ATTCTACTCGTAGGAG-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,4089
+ODGS1Mng_ATTGGACTCCTACAGA-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3094
+ODGS1Mng_CACAGGCGTTTCCACC-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3513
+ODGS1Mng_CACAGGCTCTGAAAGA-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,4980
+ODGS1Mng_CAGCTAAAGAGTGACC-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,5053
+ODGS1Mng_CATATTCCATCTACGA-1,club cell,ODGS1Mng,NonSmoking,5738
+ODGS1Mng_CATGACAAGAGCAATT-1,club cell,ODGS1Mng,NonSmoking,11772
+ODGS1Mng_CCGGTAGAGGCCATAG-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3342
+ODGS1Mng_CCGTGGACATACTACG-1,T cell,ODGS1Mng,NonSmoking,6222
+ODGS1Mng_CCTACACAGTTAGGTA-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,2930
+ODGS1Mng_CGAGAAGAGGGTTTCT-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3361
+ODGS1Mng_CGCCAAGAGGTCGGAT-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,4834
+ODGS1Mng_CGGACGTTCCATTCTA-1,fibroblast of lung,ODGS1Mng,NonSmoking,18675
+ODGS1Mng_CGGACTGGTTTCCACC-1,endothelial cell of lymphatic vessel,ODGS1Mng,NonSmoking,3533
+ODGS1Mng_CGTTGGGGTCAAAGAT-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,5556
+ODGS1Mng_CTACGTCGTTCCTCCA-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,3264
+ODGS1Mng_CTCGAAATCCATTCTA-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,4982
+ODGS1Mng_CTCTACGAGTCTTGCA-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3443
+ODGS1Mng_CTTAACTGTCTCTCTG-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3606
+ODGS1Mng_CTTCTCTCATATGCTG-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,3259
+ODGS1Mng_GACACGCTCTTTACAC-1,endothelial cell,ODGS1Mng,NonSmoking,26744
+ODGS1Mng_GACAGAGGTACGCTGC-1,monocyte,ODGS1Mng,NonSmoking,5012
+ODGS1Mng_GACGCGTGTCATATGC-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,5321
+ODGS1Mng_GATCGATGTCATCCCT-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,4350
+ODGS1Mng_GATGCTAAGGTGGGTT-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3513
+ODGS1Mng_GATTCAGGTAAGTTCC-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3068
+ODGS1Mng_GCAAACTTCACTTACT-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,4437
+ODGS1Mng_GCTGCTTTCGAGAACG-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,4673
+ODGS1Mng_GCTTCCATCCTGTAGA-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,3844
+ODGS1Mng_GGATGTTCACTATCTT-1,club cell,ODGS1Mng,NonSmoking,6015
+ODGS1Mng_GGCGACTAGCTACCTA-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,8253
+ODGS1Mng_GGCGACTAGTATGACA-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,4528
+ODGS1Mng_GGGACCTGTCACCTAA-1,club cell,ODGS1Mng,NonSmoking,5351
+ODGS1Mng_GGGAGATAGCGTGAAC-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,2984
+ODGS1Mng_GTAACTGAGATAGTCA-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,2996
+ODGS1Mng_GTAGGCCGTCTGGAGA-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,3099
+ODGS1Mng_GTTAAGCAGGTACTCT-1,endothelial cell,ODGS1Mng,NonSmoking,6385
+ODGS1Mng_GTTAAGCTCGGGAGTA-1,monocyte,ODGS1Mng,NonSmoking,5579
+ODGS1Mng_TAAGAGATCACAAACC-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,4930
+ODGS1Mng_TAGAGCTCATACTCTT-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,7563
+ODGS1Mng_TAGGCATTCATGTCCC-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,2988
+ODGS1Mng_TATTACCCACATGTGT-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3927
+ODGS1Mng_TCAATCTGTCTCTTTA-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,3295
+ODGS1Mng_TCAGCAACATTCGACA-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,3043
+ODGS1Mng_TCAGGATGTAAGTAGT-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3803
+ODGS1Mng_TCGGGACGTTCAGGCC-1,fibroblast of lung,ODGS1Mng,NonSmoking,3950
+ODGS1Mng_TCTATTGTCTTTAGTC-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,3946
+ODGS1Mng_TGATTTCAGTCTTGCA-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,2906
+ODGS1Mng_TGCCAAATCGTTTAGG-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,3002
+ODGS1Mng_TGTCCCAGTTATCACG-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,3373
+ODGS1Mng_TGTGTTTCATCCGTGG-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,4123
+ODGS1Mng_TTATGCTGTCCTCTTG-1,club cell,ODGS1Mng,NonSmoking,2913
+ODGS1Mng_TTCCCAGGTGTGGCTC-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3998
+ODGS1Mng_TTCGAAGCAGCTCGAC-1,lung multiciliated epithelial cell,ODGS1Mng,NonSmoking,3064
+ODGS1Mng_TTCTCAATCAAAGACA-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3769
+ODGS1Mng_TTCTCCTGTATCAGTC-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,3120
+ODGS1Mng_TTGGAACCATCCGTGG-1,pulmonary alveolar type 2 cell,ODGS1Mng,NonSmoking,3480
+ODGS1Mng_TTGGCAACACATTAGC-1,pulmonary alveolar type 1 cell,ODGS1Mng,NonSmoking,3152
+QZY9VQng_AAAGATGCACACCGCA-1,monocyte,QZY9VQng,Smoking,1342
+QZY9VQng_AACCGCGCATAGACTC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1047
+QZY9VQng_AACTCCCAGAATGTTG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1506
+QZY9VQng_AACTCTTTCAACGGGA-1,monocyte,QZY9VQng,Smoking,5267
+QZY9VQng_AACTGGTAGAAACCTA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1648
+QZY9VQng_AAGACCTGTATAAACG-1,endothelial cell,QZY9VQng,Smoking,1346
+QZY9VQng_AAGCCGCGTGAACCTT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,4070
+QZY9VQng_AAGGTTCCAAATCCGT-1,monocyte,QZY9VQng,Smoking,3454
+QZY9VQng_AATCCAGAGGCTATCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1036
+QZY9VQng_AATCCAGCACTATCTT-1,monocyte,QZY9VQng,Smoking,957
+QZY9VQng_ACACCGGCATTAGGCT-1,monocyte,QZY9VQng,Smoking,3832
+QZY9VQng_ACAGCTACACTATCTT-1,monocyte,QZY9VQng,Smoking,1159
+QZY9VQng_ACCAGTATCTTACCTA-1,monocyte,QZY9VQng,Smoking,1431
+QZY9VQng_ACCCACTGTACCTACA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,912
+QZY9VQng_ACCGTAAAGTCCCACG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,4530
+QZY9VQng_ACCTTTAAGCAGATCG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1137
+QZY9VQng_ACCTTTATCTTAACCT-1,monocyte,QZY9VQng,Smoking,1204
+QZY9VQng_ACGAGCCTCCTCAATT-1,monocyte,QZY9VQng,Smoking,1016
+QZY9VQng_ACGCAGCTCAAAGACA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,974
+QZY9VQng_ACGCAGCTCGCACTCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1058
+QZY9VQng_ACGCCAGAGACCACGA-1,fibroblast of lung,QZY9VQng,Smoking,3811
+QZY9VQng_ACGGCCAAGTTGCAGG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2500
+QZY9VQng_ACGGGTCAGCCTTGAT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,6044
+QZY9VQng_ACTATCTCAATTCCTT-1,monocyte,QZY9VQng,Smoking,2371
+QZY9VQng_ACTGTCCCATTAGCCA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,3963
+QZY9VQng_AGAGCTTGTTCGCTAA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,3085
+QZY9VQng_AGCCTAAGTAGGACAC-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1354
+QZY9VQng_AGCCTAAGTGCTAGCC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,905
+QZY9VQng_AGCGTATGTATAGTAG-1,endothelial cell,QZY9VQng,Smoking,4204
+QZY9VQng_AGCGTCGTCATCGGAT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1050
+QZY9VQng_AGCTCCTTCCCGACTT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2531
+QZY9VQng_AGGGTGACAAGGACAC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2234
+QZY9VQng_AGGTCCGAGCTATGCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2598
+QZY9VQng_AGGTCCGCACATCTTT-1,fibroblast of lung,QZY9VQng,Smoking,2421
+QZY9VQng_AGTCTTTTCCCGACTT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1684
+QZY9VQng_AGTCTTTTCCGCGGTA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1525
+QZY9VQng_AGTTGGTCATTGTGCA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1240
+QZY9VQng_ATAACGCTCCAAATGC-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1572
+QZY9VQng_ATCATCTTCTCATTCA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1747
+QZY9VQng_ATGCGATAGATATACG-1,monocyte,QZY9VQng,Smoking,1488
+QZY9VQng_ATGGGAGGTTGTCTTT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,3448
+QZY9VQng_CACAAACGTCTTTCAT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2118
+QZY9VQng_CACACCTGTAGCCTAT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,3233
+QZY9VQng_CACACTCCACAGACTT-1,T cell,QZY9VQng,Smoking,1469
+QZY9VQng_CACAGGCAGCCCTAAT-1,monocyte,QZY9VQng,Smoking,1274
+QZY9VQng_CACAGTACACCAGATT-1,monocyte,QZY9VQng,Smoking,2254
+QZY9VQng_CACATAGAGGTGCACA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1931
+QZY9VQng_CACATTTCATTGGTAC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1035
+QZY9VQng_CACCAGGAGATACACA-1,endothelial cell,QZY9VQng,Smoking,2329
+QZY9VQng_CACCTTGCACAGAGGT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2618
+QZY9VQng_CAGAATCCATGTTGAC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2119
+QZY9VQng_CAGATCAGTTCCACAA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1053
+QZY9VQng_CAGCATAGTCTTCTCG-1,monocyte,QZY9VQng,Smoking,1123
+QZY9VQng_CAGCATATCTTGTCAT-1,fibroblast of lung,QZY9VQng,Smoking,3496
+QZY9VQng_CAGCCGAGTATAGGGC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1819
+QZY9VQng_CAGCTAAAGGTTACCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1901
+QZY9VQng_CAGTAACTCCTGTACC-1,monocyte,QZY9VQng,Smoking,2389
+QZY9VQng_CAGTCCTAGGACACCA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1438
+QZY9VQng_CAGTCCTGTCTAAAGA-1,monocyte,QZY9VQng,Smoking,1018
+QZY9VQng_CATATGGCACTTAACG-1,monocyte,QZY9VQng,Smoking,2356
+QZY9VQng_CATCGAATCACCAGGC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2793
+QZY9VQng_CATGCCTAGGGCACTA-1,monocyte,QZY9VQng,Smoking,1287
+QZY9VQng_CATGCCTCATGGGAAC-1,endothelial cell,QZY9VQng,Smoking,1018
+QZY9VQng_CCACTACCATCCGCGA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1934
+QZY9VQng_CCACTACTCAGGTAAA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,2075
+QZY9VQng_CCACTACTCCTCAACC-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1489
+QZY9VQng_CCATGTCGTGCATCTA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2034
+QZY9VQng_CCCAATCAGCTATGCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2333
+QZY9VQng_CCCTCCTGTGAGTATA-1,monocyte,QZY9VQng,Smoking,1319
+QZY9VQng_CCCTCCTTCCGTCAAA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1689
+QZY9VQng_CCGGGATAGTTGAGTA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,4758
+QZY9VQng_CCGGGATCACTGCCAG-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1259
+QZY9VQng_CCGGGATCATTGTGCA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1797
+QZY9VQng_CCGTGGAAGGTTACCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1871
+QZY9VQng_CCTACACCATCTGGTA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1265
+QZY9VQng_CCTACCAGTCATGCAT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1562
+QZY9VQng_CCTACCAGTGCGAAAC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2444
+QZY9VQng_CCTAGCTGTTGAGGTG-1,fibroblast of lung,QZY9VQng,Smoking,4994
+QZY9VQng_CCTATTACAAGGTTCT-1,T cell,QZY9VQng,Smoking,973
+QZY9VQng_CGAATGTCAAAGCAAT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1609
+QZY9VQng_CGAATGTCATAAAGGT-1,lung multiciliated epithelial cell,QZY9VQng,Smoking,2030
+QZY9VQng_CGAATGTGTCTTGCGG-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,957
+QZY9VQng_CGACCTTCATCACCCT-1,T cell,QZY9VQng,Smoking,924
+QZY9VQng_CGACCTTGTAGCGCAA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,2237
+QZY9VQng_CGACTTCTCATAACCG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2700
+QZY9VQng_CGAGCACCACGGCGTT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1763
+QZY9VQng_CGATGTATCATTCACT-1,monocyte,QZY9VQng,Smoking,2133
+QZY9VQng_CGATTGATCGCGATCG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,887
+QZY9VQng_CGCGGTAGTCACCTAA-1,endothelial cell,QZY9VQng,Smoking,2623
+QZY9VQng_CGCGGTAGTCTCCATC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,3134
+QZY9VQng_CGCTATCCATCCCACT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,3475
+QZY9VQng_CGGAGCTGTCGGCACT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2010
+QZY9VQng_CGGAGTCGTGACTCAT-1,T cell,QZY9VQng,Smoking,1871
+QZY9VQng_CGTAGCGCACAAGTAA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1699
+QZY9VQng_CGTCACTAGAGCCTAG-1,club cell,QZY9VQng,Smoking,1650
+QZY9VQng_CGTCACTAGAGTCTGG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1341
+QZY9VQng_CGTCAGGTCTGGCGTG-1,monocyte,QZY9VQng,Smoking,1227
+QZY9VQng_CGTGTCTCAAGCCGTC-1,monocyte,QZY9VQng,Smoking,1194
+QZY9VQng_CGTTCTGCAGGAATCG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2420
+QZY9VQng_CTAACTTCAGTAACGG-1,monocyte,QZY9VQng,Smoking,1594
+QZY9VQng_CTAACTTGTCGTTGTA-1,monocyte,QZY9VQng,Smoking,1561
+QZY9VQng_CTAACTTTCACCCGAG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1612
+QZY9VQng_CTAACTTTCCTTGGTC-1,monocyte,QZY9VQng,Smoking,1703
+QZY9VQng_CTAAGACTCTTACCTA-1,monocyte,QZY9VQng,Smoking,1557
+QZY9VQng_CTAATGGAGCCCAACC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1930
+QZY9VQng_CTACACCAGAACAATC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1140
+QZY9VQng_CTACCCACATGATCCA-1,monocyte,QZY9VQng,Smoking,2500
+QZY9VQng_CTACCCAGTAAGTGTA-1,endothelial cell,QZY9VQng,Smoking,1404
+QZY9VQng_CTACGTCCAATGTAAG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1039
+QZY9VQng_CTAGAGTAGCGCCTCA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1475
+QZY9VQng_CTCACACAGGAATTAC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,987
+QZY9VQng_CTCATTAAGACTAAGT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1585
+QZY9VQng_CTCATTACAGCTTCGG-1,endothelial cell,QZY9VQng,Smoking,2287
+QZY9VQng_CTCGGGAGTCTGATCA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1306
+QZY9VQng_CTCGTACGTCCTAGCG-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,2906
+QZY9VQng_CTCTACGGTAGGCATG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,3346
+QZY9VQng_CTCTACGGTCGCGAAA-1,monocyte,QZY9VQng,Smoking,1209
+QZY9VQng_CTGAAACAGAGATGAG-1,monocyte,QZY9VQng,Smoking,3005
+QZY9VQng_CTGATAGTCTTATCTG-1,monocyte,QZY9VQng,Smoking,2183
+QZY9VQng_CTGCGGATCTACTATC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,875
+QZY9VQng_CTGGTCTTCGGCATCG-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1090
+QZY9VQng_CTGTGCTAGCAACGGT-1,monocyte,QZY9VQng,Smoking,1357
+QZY9VQng_CTTAGGACATTTCAGG-1,endothelial cell,QZY9VQng,Smoking,1215
+QZY9VQng_CTTAGGATCCTCAATT-1,monocyte,QZY9VQng,Smoking,2134
+QZY9VQng_CTTCTCTGTTGTGGAG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1408
+QZY9VQng_CTTGGCTTCGTAGGTT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1331
+QZY9VQng_GAACATCCAGTATGCT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,2115
+QZY9VQng_GAACCTACAGGTTTCA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1151
+QZY9VQng_GAACGGATCCAAGTAC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2717
+QZY9VQng_GACACGCAGTCAAGCG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,944
+QZY9VQng_GACACGCGTACTCTCC-1,endothelial cell,QZY9VQng,Smoking,1308
+QZY9VQng_GACCTGGTCTCTGAGA-1,monocyte,QZY9VQng,Smoking,938
+QZY9VQng_GACGGCTAGATAGTCA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1759
+QZY9VQng_GACGTTAGTCGTTGTA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,5398
+QZY9VQng_GACTACAGTATGAAAC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1144
+QZY9VQng_GACTGCGGTAACGTTC-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1841
+QZY9VQng_GATCGCGAGTTTGCGT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,3219
+QZY9VQng_GATGCTAAGGACGAAA-1,T cell,QZY9VQng,Smoking,2219
+QZY9VQng_GCAAACTTCGTCGTTC-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1308
+QZY9VQng_GCAGTTAAGTACGACG-1,monocyte,QZY9VQng,Smoking,1879
+QZY9VQng_GCATACATCGTGGTCG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,978
+QZY9VQng_GCATGCGGTTTCGCTC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2641
+QZY9VQng_GCATGTACATCGATGT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1812
+QZY9VQng_GCGACCAGTCCGTCAG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2138
+QZY9VQng_GCGCAACTCCTATTCA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1289
+QZY9VQng_GCGCAGTCATCGATGT-1,monocyte,QZY9VQng,Smoking,1312
+QZY9VQng_GCGCGATCACTGCCAG-1,endothelial cell,QZY9VQng,Smoking,6405
+QZY9VQng_GCGGGTTCAGACGCTC-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,966
+QZY9VQng_GCTCTGTCACCAGTTA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2283
+QZY9VQng_GCTGCAGAGCTACCGC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1484
+QZY9VQng_GCTGCTTTCGTGGACC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1096
+QZY9VQng_GCTTGAAGTGACTCAT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,3663
+QZY9VQng_GCTTGAATCCTCGCAT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2932
+QZY9VQng_GGACAAGAGTGTACGG-1,endothelial cell,QZY9VQng,Smoking,1231
+QZY9VQng_GGACATTGTGTTTGGT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,926
+QZY9VQng_GGACGTCCAAGCCGCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,4340
+QZY9VQng_GGACGTCCAGCCACCA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1714
+QZY9VQng_GGAGCAAAGTCCCACG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1623
+QZY9VQng_GGAGCAAGTCTCTCGT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1420
+QZY9VQng_GGCGTGTAGTGTCTCA-1,T cell,QZY9VQng,Smoking,1011
+QZY9VQng_GGCTCGACATGGTAGG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1734
+QZY9VQng_GGGACCTTCCCTAATT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1363
+QZY9VQng_GGGATGAAGATATACG-1,monocyte,QZY9VQng,Smoking,2443
+QZY9VQng_GGGCACTTCTAACTCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1974
+QZY9VQng_GGGCACTTCTTTCCTC-1,monocyte,QZY9VQng,Smoking,1032
+QZY9VQng_GTAACTGAGCCGCCTA-1,endothelial cell of lymphatic vessel,QZY9VQng,Smoking,921
+QZY9VQng_GTAACTGGTTCCGGCA-1,monocyte,QZY9VQng,Smoking,1000
+QZY9VQng_GTAACTGGTTCGTTGA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2501
+QZY9VQng_GTAGGCCAGTTTAGGA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1053
+QZY9VQng_GTATCTTCATGAGCGA-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,909
+QZY9VQng_GTCAAGTCACAAGCCC-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1447
+QZY9VQng_GTCACAACAGGAACGT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1388
+QZY9VQng_GTCACGGTCCTTGCCA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1771
+QZY9VQng_GTCATTTGTCGCATAT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,2122
+QZY9VQng_GTCGGGTAGGGTTCCC-1,endothelial cell,QZY9VQng,Smoking,925
+QZY9VQng_GTCGTAATCGAATGCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1384
+QZY9VQng_GTGAAGGGTCAAACTC-1,monocyte,QZY9VQng,Smoking,1472
+QZY9VQng_GTGGGTCTCGCATGAT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1418
+QZY9VQng_GTTACAGCAGCGTCCA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1550
+QZY9VQng_GTTTCTACATATGCTG-1,monocyte,QZY9VQng,Smoking,1120
+QZY9VQng_GTTTCTAGTCAGAGGT-1,monocyte,QZY9VQng,Smoking,1116
+QZY9VQng_TACAGTGAGGGCACTA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2025
+QZY9VQng_TACGGATGTAGCCTAT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1530
+QZY9VQng_TACGGGCCATCCGTGG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1241
+QZY9VQng_TACTTGTAGCAGACTG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2253
+QZY9VQng_TAGACCAAGGACAGAA-1,monocyte,QZY9VQng,Smoking,977
+QZY9VQng_TAGAGCTAGAAGGCCT-1,monocyte,QZY9VQng,Smoking,1910
+QZY9VQng_TAGAGCTTCTAAGCCA-1,monocyte,QZY9VQng,Smoking,1738
+QZY9VQng_TAGCCGGTCCTAGTGA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2260
+QZY9VQng_TAGCCGGTCTGCAAGT-1,fibroblast of lung,QZY9VQng,Smoking,1812
+QZY9VQng_TATCTCAGTCTGGTCG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,5734
+QZY9VQng_TCACGAACATGGTTGT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2216
+QZY9VQng_TCAGATGCACACGCTG-1,endothelial cell,QZY9VQng,Smoking,1987
+QZY9VQng_TCAGGTACATGCTGGC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,922
+QZY9VQng_TCGAGGCCAAACTGTC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1011
+QZY9VQng_TCGCGAGAGCTACCTA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,894
+QZY9VQng_TCGTACCTCTGCAAGT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1078
+QZY9VQng_TCTATTGAGAAAGTGG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2278
+QZY9VQng_TCTGGAACACGGACAA-1,monocyte,QZY9VQng,Smoking,2441
+QZY9VQng_TGACGGCCAAGGACAC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1910
+QZY9VQng_TGACGGCGTGGTGTAG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1301
+QZY9VQng_TGACTAGCAAGGACAC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1561
+QZY9VQng_TGAGGGACATGCATGT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,3246
+QZY9VQng_TGCCCTATCCCATTAT-1,T cell,QZY9VQng,Smoking,1018
+QZY9VQng_TGGCCAGTCTGATACG-1,monocyte,QZY9VQng,Smoking,1260
+QZY9VQng_TGGGCGTGTGCGCTTG-1,endothelial cell,QZY9VQng,Smoking,1085
+QZY9VQng_TGGGCGTGTTCCGTCT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1349
+QZY9VQng_TGGTTCCAGACGCTTT-1,monocyte,QZY9VQng,Smoking,2217
+QZY9VQng_TGTGTTTAGTTGTCGT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,2226
+QZY9VQng_TGTTCCGAGATGTAAC-1,endothelial cell,QZY9VQng,Smoking,1742
+QZY9VQng_TTAGGCACATCGATTG-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1995
+QZY9VQng_TTATGCTCATCCCACT-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1756
+QZY9VQng_TTATGCTTCCAAAGTC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,2077
+QZY9VQng_TTCCCAGTCAACACCA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,4041
+QZY9VQng_TTGACTTCATGCCTTC-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1077
+QZY9VQng_TTGGAACAGAGCTATA-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,3391
+QZY9VQng_TTGGAACTCGTCACGG-1,monocyte,QZY9VQng,Smoking,2045
+QZY9VQng_TTGGCAAAGATCCCGC-1,pulmonary alveolar type 2 cell,QZY9VQng,Smoking,1275
+QZY9VQng_TTGGCAATCGGCGGTT-1,pulmonary alveolar type 1 cell,QZY9VQng,Smoking,1875
+QZY9VQng_TTTGGTTGTTGTGGCC-1,endothelial cell,QZY9VQng,Smoking,2094
+QZY9VQng_TTTGTCAGTACAAGTA-1,club cell,QZY9VQng,Smoking,5749
+S4ECX8ng_AAAGTAGTCAGAGACG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,4493
+S4ECX8ng_AAATGCCCATACTCTT-1,endothelial cell,S4ECX8ng,NonSmoking,3298
+S4ECX8ng_AACACGTTCCGCGCAA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2144
+S4ECX8ng_AACTCTTGTCACTTCC-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3467
+S4ECX8ng_AACTTTCAGACAGAGA-1,club cell,S4ECX8ng,NonSmoking,2070
+S4ECX8ng_AAGACCTCATATGGTC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2950
+S4ECX8ng_AAGCCGCCACGGTAGA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,1229
+S4ECX8ng_AAGCCGCGTCTGATCA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,6878
+S4ECX8ng_AAGGTTCCAAGAAAGG-1,monocyte,S4ECX8ng,NonSmoking,3998
+S4ECX8ng_ACACCGGGTACCAGTT-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2586
+S4ECX8ng_ACACTGACACGGACAA-1,club cell,S4ECX8ng,NonSmoking,1108
+S4ECX8ng_ACCCACTAGCCTATGT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1770
+S4ECX8ng_ACGCCGACAGTTTACG-1,monocyte,S4ECX8ng,NonSmoking,3089
+S4ECX8ng_ACGCCGAGTTCGCTAA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1809
+S4ECX8ng_ACTGATGAGTTAGCGG-1,monocyte,S4ECX8ng,NonSmoking,2171
+S4ECX8ng_ACTTGTTCAAACGTGG-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,3837
+S4ECX8ng_AGAATAGTCGTACGGC-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2576
+S4ECX8ng_AGACGTTCATGGAATA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,4935
+S4ECX8ng_AGAGCGAAGCTACCTA-1,endothelial cell,S4ECX8ng,NonSmoking,1472
+S4ECX8ng_AGAGCGAAGTGTACCT-1,monocyte,S4ECX8ng,NonSmoking,2355
+S4ECX8ng_AGAGCGATCAAACGGG-1,fibroblast of lung,S4ECX8ng,NonSmoking,1216
+S4ECX8ng_AGAGCGATCAGCTCGG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,1414
+S4ECX8ng_AGAGCTTTCCGTAGGC-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,3086
+S4ECX8ng_AGATCTGTCCCTAATT-1,fibroblast of lung,S4ECX8ng,NonSmoking,2393
+S4ECX8ng_AGCAGCCCAAGGGTCA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,4426
+S4ECX8ng_AGCGTATTCTCCCTGA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3373
+S4ECX8ng_AGCGTCGTCGGAATCT-1,monocyte,S4ECX8ng,NonSmoking,1181
+S4ECX8ng_AGCTCCTGTCAAAGAT-1,monocyte,S4ECX8ng,NonSmoking,1980
+S4ECX8ng_AGCTCTCGTTGAACTC-1,endothelial cell,S4ECX8ng,NonSmoking,1860
+S4ECX8ng_AGCTTGAAGAGGTAGA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1083
+S4ECX8ng_AGGCCGTAGTAAGTAC-1,monocyte,S4ECX8ng,NonSmoking,2941
+S4ECX8ng_AGGGAGTGTTCAGGCC-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2162
+S4ECX8ng_AGGGTGACACTATCTT-1,endothelial cell,S4ECX8ng,NonSmoking,1386
+S4ECX8ng_AGGTCATTCGTTTATC-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2845
+S4ECX8ng_AGTCTTTCATCCGTGG-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,3321
+S4ECX8ng_AGTGGGAAGTGTTAGA-1,club cell,S4ECX8ng,NonSmoking,1218
+S4ECX8ng_AGTGTCACATAGGATA-1,endothelial cell of lymphatic vessel,S4ECX8ng,NonSmoking,2034
+S4ECX8ng_ATAACGCTCTGTCTCG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2360
+S4ECX8ng_ATCACGACATCACCCT-1,T cell,S4ECX8ng,NonSmoking,5642
+S4ECX8ng_ATCATGGGTTGGTTTG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2972
+S4ECX8ng_ATCCGAATCGTTGCCT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2085
+S4ECX8ng_ATCTGCCCATGATCCA-1,monocyte,S4ECX8ng,NonSmoking,1826
+S4ECX8ng_ATTTCTGAGAAGGGTA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1748
+S4ECX8ng_CAACTAGCAGGTCTCG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1910
+S4ECX8ng_CAAGTTGGTCCGAGTC-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3025
+S4ECX8ng_CACAAACCAATAACGA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2461
+S4ECX8ng_CACATAGAGACTGGGT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2254
+S4ECX8ng_CACATAGAGCGATCCC-1,endothelial cell,S4ECX8ng,NonSmoking,1846
+S4ECX8ng_CACCAGGAGTAGGCCA-1,T cell,S4ECX8ng,NonSmoking,1022
+S4ECX8ng_CACCAGGCATGCAACT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2828
+S4ECX8ng_CAGATCAGTCCGCTGA-1,club cell,S4ECX8ng,NonSmoking,4464
+S4ECX8ng_CATATTCTCGGTCTAA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1501
+S4ECX8ng_CATCAGATCAGCGACC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2223
+S4ECX8ng_CATCGAACATACCATG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3549
+S4ECX8ng_CATCGGGGTTAAGATG-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2098
+S4ECX8ng_CATGACACACGTGAGA-1,T cell,S4ECX8ng,NonSmoking,4400
+S4ECX8ng_CATGCCTCAAGAGTCG-1,club cell,S4ECX8ng,NonSmoking,1834
+S4ECX8ng_CATGGCGCAAAGAATC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3403
+S4ECX8ng_CATGGCGTCGTCACGG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2937
+S4ECX8ng_CCAATCCAGAGAGCTC-1,endothelial cell,S4ECX8ng,NonSmoking,4699
+S4ECX8ng_CCACCTACATCAGTCA-1,fibroblast of lung,S4ECX8ng,NonSmoking,1137
+S4ECX8ng_CCCAATCAGTCAAGCG-1,monocyte,S4ECX8ng,NonSmoking,1222
+S4ECX8ng_CCCTCCTCACGTTGGC-1,club cell,S4ECX8ng,NonSmoking,2061
+S4ECX8ng_CCGTACTAGAGCCTAG-1,club cell,S4ECX8ng,NonSmoking,6076
+S4ECX8ng_CCGTGGAAGTACGTAA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2694
+S4ECX8ng_CGAACATCAGGAATGC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3641
+S4ECX8ng_CGAACATTCATTGCCC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,9570
+S4ECX8ng_CGAGCACGTAGATTAG-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2975
+S4ECX8ng_CGATCGGCATTGGTAC-1,club cell,S4ECX8ng,NonSmoking,4182
+S4ECX8ng_CGATGGCGTAATTGGA-1,endothelial cell,S4ECX8ng,NonSmoking,1455
+S4ECX8ng_CGATTGACATCACGTA-1,endothelial cell,S4ECX8ng,NonSmoking,2174
+S4ECX8ng_CGCGGTAAGGCTAGCA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2661
+S4ECX8ng_CGCGTTTAGGGTATCG-1,endothelial cell,S4ECX8ng,NonSmoking,1059
+S4ECX8ng_CGCTTCATCGCGATCG-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,3244
+S4ECX8ng_CGGAGCTAGGAGTTGC-1,club cell,S4ECX8ng,NonSmoking,1097
+S4ECX8ng_CGGCTAGGTCAGAAGC-1,monocyte,S4ECX8ng,NonSmoking,4071
+S4ECX8ng_CGGGTCACACGCTTTC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,4583
+S4ECX8ng_CGTCCATGTAAGGGAA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3369
+S4ECX8ng_CGTGTAACACCAGATT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2444
+S4ECX8ng_CGTGTCTTCAGTTAGC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1625
+S4ECX8ng_CGTTAGACACCTATCC-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3587
+S4ECX8ng_CGTTAGATCCCTCTTT-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2692
+S4ECX8ng_CTAACTTCAATTGCTG-1,endothelial cell,S4ECX8ng,NonSmoking,1253
+S4ECX8ng_CTAACTTTCAGTTTGG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3032
+S4ECX8ng_CTAGCCTGTGGTTTCA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2291
+S4ECX8ng_CTAGTGATCTGTTGAG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2553
+S4ECX8ng_CTCACACAGCGTAGTG-1,monocyte,S4ECX8ng,NonSmoking,2138
+S4ECX8ng_CTCATTATCTGAAAGA-1,monocyte,S4ECX8ng,NonSmoking,1196
+S4ECX8ng_CTCGAAACATAGAAAC-1,club cell,S4ECX8ng,NonSmoking,1101
+S4ECX8ng_CTCGAGGAGTGCAAGC-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,1931
+S4ECX8ng_CTGAAGTAGTCTTGCA-1,club cell,S4ECX8ng,NonSmoking,1711
+S4ECX8ng_CTGCCTATCGCACTCT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3827
+S4ECX8ng_CTGCTGTGTTGAACTC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,7551
+S4ECX8ng_CTGTGCTGTGGTCCGT-1,monocyte,S4ECX8ng,NonSmoking,2256
+S4ECX8ng_CTTCTCTGTAGGAGTC-1,club cell,S4ECX8ng,NonSmoking,2748
+S4ECX8ng_GAATAAGTCGATAGAA-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2572
+S4ECX8ng_GACACGCCAATGGAGC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2445
+S4ECX8ng_GACACGCGTCCAACTA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3644
+S4ECX8ng_GACGGCTAGTCCGTAT-1,monocyte,S4ECX8ng,NonSmoking,3125
+S4ECX8ng_GACGTGCGTATGCTTG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3016
+S4ECX8ng_GAGCAGAAGTTAGGTA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,3611
+S4ECX8ng_GAGGTGAGTTCGTGAT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,4070
+S4ECX8ng_GATCGCGTCACGCGGT-1,club cell,S4ECX8ng,NonSmoking,2701
+S4ECX8ng_GATCGTAGTGATGTCT-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3705
+S4ECX8ng_GATCTAGGTGTTGGGA-1,club cell,S4ECX8ng,NonSmoking,1365
+S4ECX8ng_GATGAGGCATCTCCCA-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3002
+S4ECX8ng_GATGCTACACCGATAT-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2500
+S4ECX8ng_GCACTCTTCGCTTGTC-1,endothelial cell,S4ECX8ng,NonSmoking,3568
+S4ECX8ng_GCATACAAGATCACGG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2848
+S4ECX8ng_GCATGTAGTGAACCTT-1,endothelial cell,S4ECX8ng,NonSmoking,2861
+S4ECX8ng_GCCTCTAGTCCAGTAT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2017
+S4ECX8ng_GCGCAGTCAGCGTCCA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3059
+S4ECX8ng_GCGCGATAGACGCAAC-1,endothelial cell,S4ECX8ng,NonSmoking,1410
+S4ECX8ng_GCGGGTTCAATCGGTT-1,monocyte,S4ECX8ng,NonSmoking,2447
+S4ECX8ng_GCTCCTAGTAGCAAAT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1428
+S4ECX8ng_GGACATTGTGGTCTCG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3031
+S4ECX8ng_GGCTGGTTCACGGTTA-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2210
+S4ECX8ng_GGCTGGTTCCTATTCA-1,T cell,S4ECX8ng,NonSmoking,1359
+S4ECX8ng_GGGCACTTCCATGAAC-1,endothelial cell,S4ECX8ng,NonSmoking,1641
+S4ECX8ng_GGTGCGTAGATATACG-1,club cell,S4ECX8ng,NonSmoking,4669
+S4ECX8ng_GTAACTGCACCCATGG-1,endothelial cell,S4ECX8ng,NonSmoking,1271
+S4ECX8ng_GTAACTGGTTAAGACA-1,endothelial cell,S4ECX8ng,NonSmoking,1433
+S4ECX8ng_GTACGTAGTGGCCCTA-1,club cell,S4ECX8ng,NonSmoking,2865
+S4ECX8ng_GTCCTCACACATCCGG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1670
+S4ECX8ng_GTCCTCAGTACAGTGG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2549
+S4ECX8ng_GTCTTCGAGAATTGTG-1,club cell,S4ECX8ng,NonSmoking,1526
+S4ECX8ng_GTGCAGCGTCATGCCG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3394
+S4ECX8ng_GTTACAGGTAAATACG-1,T cell,S4ECX8ng,NonSmoking,3325
+S4ECX8ng_GTTCATTTCACATAGC-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3634
+S4ECX8ng_GTTCTCGGTTATCCGA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,7178
+S4ECX8ng_GTTCTCGGTTCGTCTC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2130
+S4ECX8ng_GTTTCTAAGTATTGGA-1,endothelial cell,S4ECX8ng,NonSmoking,1366
+S4ECX8ng_TAAGCGTAGTATCTCG-1,fibroblast of lung,S4ECX8ng,NonSmoking,1201
+S4ECX8ng_TACGGGCAGTGTGAAT-1,monocyte,S4ECX8ng,NonSmoking,1532
+S4ECX8ng_TACGGTAGTCGTGGCT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,5079
+S4ECX8ng_TACTTACGTGCAGTAG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2937
+S4ECX8ng_TAGACCAAGGAGCGAG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1702
+S4ECX8ng_TAGACCAGTTACGTCA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1876
+S4ECX8ng_TAGTGGTGTCCTCTTG-1,fibroblast of lung,S4ECX8ng,NonSmoking,1521
+S4ECX8ng_TATGCCCGTCAACTGT-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,1834
+S4ECX8ng_TATGCCCGTGACAAAT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2962
+S4ECX8ng_TATGCCCTCGCATGAT-1,monocyte,S4ECX8ng,NonSmoking,2790
+S4ECX8ng_TATTACCAGATATACG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2536
+S4ECX8ng_TCAGCTCTCAGTTAGC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2167
+S4ECX8ng_TCATTTGAGTACGCGA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2291
+S4ECX8ng_TCCCGATTCACAGGCC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2086
+S4ECX8ng_TCGCGAGAGTACACCT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1042
+S4ECX8ng_TCGGTAAAGGCATGTG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,2789
+S4ECX8ng_TCGTACCCAATCTGCA-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,9048
+S4ECX8ng_TCGTACCCAATGGATA-1,endothelial cell,S4ECX8ng,NonSmoking,1461
+S4ECX8ng_TCGTACCGTAAAGGAG-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,4279
+S4ECX8ng_TCGTAGAGTCTGGAGA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,1856
+S4ECX8ng_TCTCTAAAGGGCACTA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1648
+S4ECX8ng_TCTGAGAAGCCGTCGT-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,5685
+S4ECX8ng_TCTGGAAAGGGTGTTG-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,1066
+S4ECX8ng_TCTGGAAGTGCCTTGG-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2242
+S4ECX8ng_TCTTCGGTCACATGCA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2027
+S4ECX8ng_TGAAAGAGTCCAGTTA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3077
+S4ECX8ng_TGACAACCATTCTTAC-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2958
+S4ECX8ng_TGAGAGGTCACAGTAC-1,monocyte,S4ECX8ng,NonSmoking,1165
+S4ECX8ng_TGCCAAAGTCTTCTCG-1,monocyte,S4ECX8ng,NonSmoking,2392
+S4ECX8ng_TGCCAAATCATACGGT-1,club cell,S4ECX8ng,NonSmoking,1429
+S4ECX8ng_TGCGCAGGTGATAAAC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3052
+S4ECX8ng_TGCGGGTTCGCAAACT-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3379
+S4ECX8ng_TGCTACCTCCTCTAGC-1,club cell,S4ECX8ng,NonSmoking,2969
+S4ECX8ng_TGCTACCTCGAATGCT-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,5538
+S4ECX8ng_TGCTGCTAGCGATAGC-1,club cell,S4ECX8ng,NonSmoking,2821
+S4ECX8ng_TGGCCAGGTGCTAGCC-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2588
+S4ECX8ng_TGGCTGGAGTGACATA-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,3197
+S4ECX8ng_TGGCTGGCATTGAGCT-1,club cell,S4ECX8ng,NonSmoking,1598
+S4ECX8ng_TGGCTGGGTATATGGA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3572
+S4ECX8ng_TGGGAAGGTTACGTCA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,3699
+S4ECX8ng_TGGTTAGTCGAACTGT-1,lung multiciliated epithelial cell,S4ECX8ng,NonSmoking,8119
+S4ECX8ng_TGTGGTAGTCGACTGC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2178
+S4ECX8ng_TTAACTCGTGGTAACG-1,endothelial cell,S4ECX8ng,NonSmoking,1275
+S4ECX8ng_TTCCCAGAGGCTCTTA-1,pulmonary alveolar type 1 cell,S4ECX8ng,NonSmoking,2899
+S4ECX8ng_TTCTACAAGTTAAGTG-1,fibroblast of lung,S4ECX8ng,NonSmoking,1362
+S4ECX8ng_TTCTCAACACGGCTAC-1,fibroblast of lung,S4ECX8ng,NonSmoking,9441
+S4ECX8ng_TTGGCAACAATCCAAC-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,6442
+S4ECX8ng_TTTCCTCAGACACTAA-1,fibroblast of lung,S4ECX8ng,NonSmoking,3648
+S4ECX8ng_TTTCCTCAGATATGCA-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,2730
+S4ECX8ng_TTTGTCACACAGGAGT-1,pulmonary alveolar type 2 cell,S4ECX8ng,NonSmoking,5393
+SHMI57ng_AAACCTGAGTTATCGC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4039
+SHMI57ng_AAAGCAAGTCCAGTGC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3047
+SHMI57ng_AACCATGCACTTCGAA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3661
+SHMI57ng_AACTCCCAGCCTTGAT-1,club cell,SHMI57ng,NonSmoking,2537
+SHMI57ng_AATCCAGGTACTCTCC-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,3881
+SHMI57ng_AATCCAGGTGTGAATA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4433
+SHMI57ng_ACACCGGAGTTACCCA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4640
+SHMI57ng_ACACTGAGTGTTCGAT-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,2893
+SHMI57ng_ACGGGCTCACGTGAGA-1,monocyte,SHMI57ng,NonSmoking,4056
+SHMI57ng_ACTGTCCCATGCCTTC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4336
+SHMI57ng_ACTGTCCGTGTGACGA-1,club cell,SHMI57ng,NonSmoking,4618
+SHMI57ng_AGAGCTTAGATGAGAG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,2989
+SHMI57ng_AGAGCTTTCTACGAGT-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,5638
+SHMI57ng_AGCATACTCATTTGGG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4704
+SHMI57ng_AGCCTAATCGCAAACT-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,3832
+SHMI57ng_AGGTCCGGTAAACCTC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3613
+SHMI57ng_AGTGAGGAGCAGGTCA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4117
+SHMI57ng_ATAGACCCAGGTGGAT-1,monocyte,SHMI57ng,NonSmoking,2581
+SHMI57ng_ATAGACCTCAACCAAC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3443
+SHMI57ng_ATCACGAGTCTAAACC-1,monocyte,SHMI57ng,NonSmoking,2745
+SHMI57ng_ATCACGAGTGTGGCTC-1,monocyte,SHMI57ng,NonSmoking,2546
+SHMI57ng_ATCATCTGTGCGATAG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4435
+SHMI57ng_ATCCACCTCAGAGACG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3227
+SHMI57ng_ATCCGAAAGCAGCGTA-1,endothelial cell,SHMI57ng,NonSmoking,3037
+SHMI57ng_ATCCGAAAGTAACCCT-1,monocyte,SHMI57ng,NonSmoking,3146
+SHMI57ng_ATGGGAGCAGCCAGAA-1,T cell,SHMI57ng,NonSmoking,7057
+SHMI57ng_CAAGAAAGTTCTGAAC-1,monocyte,SHMI57ng,NonSmoking,3366
+SHMI57ng_CACATAGGTAAAGTCA-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,5099
+SHMI57ng_CACCAGGTCTTTACAC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4459
+SHMI57ng_CAGCTGGCAAGTAGTA-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,2610
+SHMI57ng_CAGGTGCGTGCGCTTG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3826
+SHMI57ng_CAGTAACAGTGTACTC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,5791
+SHMI57ng_CAGTAACGTAAACGCG-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,4453
+SHMI57ng_CATCAAGCAGTATAAG-1,fibroblast of lung,SHMI57ng,NonSmoking,5558
+SHMI57ng_CATCGAAGTAGCGTAG-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,2826
+SHMI57ng_CATGCCTGTTACCGAT-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,6496
+SHMI57ng_CATTCGCAGAAGGTGA-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,4902
+SHMI57ng_CATTCGCCACGAAATA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3890
+SHMI57ng_CCACTACTCGTTGACA-1,monocyte,SHMI57ng,NonSmoking,9835
+SHMI57ng_CCCATACGTGCCTTGG-1,endothelial cell of lymphatic vessel,SHMI57ng,NonSmoking,4319
+SHMI57ng_CCGGGATAGATAGGAG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3642
+SHMI57ng_CCGTACTTCCGGCACA-1,monocyte,SHMI57ng,NonSmoking,3447
+SHMI57ng_CCTACACTCACGCATA-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,4192
+SHMI57ng_CCTAGCTCATACTCTT-1,endothelial cell,SHMI57ng,NonSmoking,6213
+SHMI57ng_CCTTCCCAGACTCGGA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,2582
+SHMI57ng_CGGACACGTAATCACC-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,3978
+SHMI57ng_CGGAGCTGTAGCGTCC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,7481
+SHMI57ng_CGTCAGGTCACGGTTA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3022
+SHMI57ng_CGTGAGCGTACGAAAT-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,2762
+SHMI57ng_CTAATGGGTCTGCAAT-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4134
+SHMI57ng_CTACCCACAAGGTTTC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3796
+SHMI57ng_CTCCTAGGTCCTAGCG-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,2540
+SHMI57ng_CTGAAGTAGGGAAACA-1,monocyte,SHMI57ng,NonSmoking,2890
+SHMI57ng_CTGATAGGTTGCCTCT-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,3058
+SHMI57ng_CTGATCCCAATGGACG-1,monocyte,SHMI57ng,NonSmoking,2779
+SHMI57ng_CTTGGCTAGGTGCAAC-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,2753
+SHMI57ng_GAACGGACATCGACGC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4149
+SHMI57ng_GACAGAGTCTCAAACG-1,monocyte,SHMI57ng,NonSmoking,3891
+SHMI57ng_GACCAATCAATCACAC-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,6515
+SHMI57ng_GACGCGTGTGGCTCCA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4456
+SHMI57ng_GACTACATCAGCCTAA-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,3819
+SHMI57ng_GATCAGTTCTCTAGGA-1,endothelial cell,SHMI57ng,NonSmoking,11221
+SHMI57ng_GATGAGGAGGTGCACA-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,12683
+SHMI57ng_GCAGTTAAGGGAAACA-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,10397
+SHMI57ng_GCATGATCAAGGACTG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3207
+SHMI57ng_GCCTCTATCAGTTGAC-1,monocyte,SHMI57ng,NonSmoking,3505
+SHMI57ng_GCGACCAGTTCGCGAC-1,endothelial cell,SHMI57ng,NonSmoking,3231
+SHMI57ng_GGAACTTGTTCGCGAC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3319
+SHMI57ng_GGACAAGTCTAAGCCA-1,club cell,SHMI57ng,NonSmoking,3732
+SHMI57ng_GGACAGATCTGCCCTA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,2749
+SHMI57ng_GGAGCAACAGTCAGCC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3315
+SHMI57ng_GGCGTGTCAGTCGATT-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,2882
+SHMI57ng_GGGACCTGTCTGATTG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4037
+SHMI57ng_GGGAGATGTACAGCAG-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,3279
+SHMI57ng_GGGTTGCAGCTCCTTC-1,monocyte,SHMI57ng,NonSmoking,3660
+SHMI57ng_GGTATTGCATAGTAAG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3363
+SHMI57ng_GGTATTGCATGGTCAT-1,fibroblast of lung,SHMI57ng,NonSmoking,2652
+SHMI57ng_GGTGAAGTCAATAAGG-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,2765
+SHMI57ng_GGTGCGTGTAAATGAC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,5696
+SHMI57ng_GTACTTTCACCTTGTC-1,monocyte,SHMI57ng,NonSmoking,3116
+SHMI57ng_GTAGGCCCATACGCTA-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,3602
+SHMI57ng_GTATTCTCACTTACGA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,6173
+SHMI57ng_GTCCTCATCTCGATGA-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,2998
+SHMI57ng_GTCTTCGTCAAACGGG-1,T cell,SHMI57ng,NonSmoking,10861
+SHMI57ng_GTGAAGGAGTACATGA-1,monocyte,SHMI57ng,NonSmoking,4007
+SHMI57ng_GTGAAGGTCCATGCTC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3062
+SHMI57ng_GTGCAGCGTAAGTAGT-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,3730
+SHMI57ng_GTGCAGCGTCCAAGTT-1,club cell,SHMI57ng,NonSmoking,5504
+SHMI57ng_GTGTGCGCACCGAATT-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,5117
+SHMI57ng_GTTAAGCTCCCTTGCA-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,5581
+SHMI57ng_TACAGTGTCCTTGGTC-1,endothelial cell,SHMI57ng,NonSmoking,5257
+SHMI57ng_TACCTTAGTATAGTAG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3464
+SHMI57ng_TACCTTATCCTCAATT-1,fibroblast of lung,SHMI57ng,NonSmoking,2604
+SHMI57ng_TACGGATTCAACTCTT-1,club cell,SHMI57ng,NonSmoking,4873
+SHMI57ng_TACTCGCAGGCTATCT-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4401
+SHMI57ng_TACTTACTCAAACAAG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3090
+SHMI57ng_TACTTACTCCTAGAAC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,2767
+SHMI57ng_TAGGCATAGGATGTAT-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,2688
+SHMI57ng_TATGCCCCAGACGTAG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4782
+SHMI57ng_TCACAAGCATGGATGG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3008
+SHMI57ng_TCAGATGTCTCGAGTA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,5078
+SHMI57ng_TCAGCAAGTAGTGAAT-1,T cell,SHMI57ng,NonSmoking,3657
+SHMI57ng_TCAGCTCCATCCTTGC-1,endothelial cell of lymphatic vessel,SHMI57ng,NonSmoking,20062
+SHMI57ng_TCAGGATGTCAACATC-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,3563
+SHMI57ng_TCATTACAGGGTCGAT-1,endothelial cell,SHMI57ng,NonSmoking,4010
+SHMI57ng_TCGAGGCTCAAGCCTA-1,monocyte,SHMI57ng,NonSmoking,3507
+SHMI57ng_TCGGGACGTGCACGAA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3875
+SHMI57ng_TCGGGACTCTTCGAGA-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,5474
+SHMI57ng_TCGTACCGTTCCACAA-1,club cell,SHMI57ng,NonSmoking,2741
+SHMI57ng_TGAGAGGGTGGTCCGT-1,monocyte,SHMI57ng,NonSmoking,2971
+SHMI57ng_TGCGCAGGTCGCGGTT-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4543
+SHMI57ng_TGCGTGGAGCGATATA-1,club cell,SHMI57ng,NonSmoking,3909
+SHMI57ng_TGCTACCTCCTCTAGC-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,3145
+SHMI57ng_TGGTTAGGTTCGGGCT-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,2773
+SHMI57ng_TGTTCCGAGGTGCAAC-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3092
+SHMI57ng_TTAACTCTCAATACCG-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,4429
+SHMI57ng_TTCTCAAAGTATTGGA-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,4627
+SHMI57ng_TTCTCCTAGTGGAGTC-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,3304
+SHMI57ng_TTCTCCTTCCCTAATT-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,6147
+SHMI57ng_TTCTTAGCAATCCAAC-1,monocyte,SHMI57ng,NonSmoking,3689
+SHMI57ng_TTCTTAGCATTTCACT-1,pulmonary alveolar type 2 cell,SHMI57ng,NonSmoking,3420
+SHMI57ng_TTGCCGTAGTGCAAGC-1,lung multiciliated epithelial cell,SHMI57ng,NonSmoking,3785
+SHMI57ng_TTTGTCACAAACGCGA-1,pulmonary alveolar type 1 cell,SHMI57ng,NonSmoking,3444
+ZM3KACng_AAACCTGAGCTCCTCT-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3726
+ZM3KACng_AACCATGCATACCATG-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3880
+ZM3KACng_AACCGCGCATTTGCTT-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,4236
+ZM3KACng_AACTCCCGTGTGTGCC-1,endothelial cell,ZM3KACng,NonSmoking,3087
+ZM3KACng_AACTCCCTCGTTGCCT-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,2676
+ZM3KACng_AAGCCGCTCCAACCAA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3554
+ZM3KACng_AATCGGTGTCACTGGC-1,fibroblast of lung,ZM3KACng,NonSmoking,13800
+ZM3KACng_ACACCGGAGTGTGAAT-1,monocyte,ZM3KACng,NonSmoking,7083
+ZM3KACng_ACACCGGAGTTCCACA-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,2548
+ZM3KACng_ACAGCCGAGGAATGGA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,5559
+ZM3KACng_ACAGCCGAGTTCGCAT-1,endothelial cell,ZM3KACng,NonSmoking,3997
+ZM3KACng_ACAGCCGGTTATTCTC-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,3869
+ZM3KACng_ACAGCTACAGATGAGC-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3763
+ZM3KACng_ACAGCTAGTGTATGGG-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3412
+ZM3KACng_ACATCAGCAGCGAACA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,4413
+ZM3KACng_ACCAGTAAGGCTCTTA-1,monocyte,ZM3KACng,NonSmoking,2602
+ZM3KACng_AGAATAGGTAGCGATG-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,4337
+ZM3KACng_AGAGCTTCATTAGCCA-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,3813
+ZM3KACng_AGATTGCTCGCGTTTC-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,3691
+ZM3KACng_AGATTGCTCGCTGATA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3228
+ZM3KACng_AGCATACAGATAGGAG-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,3118
+ZM3KACng_AGCCTAATCAGTTAGC-1,endothelial cell,ZM3KACng,NonSmoking,8723
+ZM3KACng_AGCGGTCCATATGGTC-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2673
+ZM3KACng_AGCTTGAAGAAACGAG-1,club cell,ZM3KACng,NonSmoking,2521
+ZM3KACng_AGTGTCAAGTGGGTTG-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,3527
+ZM3KACng_AGTTGGTCATTTCAGG-1,monocyte,ZM3KACng,NonSmoking,14459
+ZM3KACng_ATAGACCCAGATAATG-1,endothelial cell,ZM3KACng,NonSmoking,15370
+ZM3KACng_ATCCACCTCCTATGTT-1,fibroblast of lung,ZM3KACng,NonSmoking,3921
+ZM3KACng_ATGGGAGGTTCAGCGC-1,T cell,ZM3KACng,NonSmoking,2621
+ZM3KACng_ATTTCTGTCCGCATAA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3854
+ZM3KACng_ATTTCTGTCTTTACAC-1,endothelial cell,ZM3KACng,NonSmoking,3024
+ZM3KACng_CAACCAACAGCTCGCA-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,2650
+ZM3KACng_CAACCAAGTAAGTGTA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3850
+ZM3KACng_CACACTCAGTTGAGTA-1,monocyte,ZM3KACng,NonSmoking,9373
+ZM3KACng_CACATAGGTAGAAGGA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3715
+ZM3KACng_CACATAGGTCGCTTTC-1,fibroblast of lung,ZM3KACng,NonSmoking,2754
+ZM3KACng_CACTCCAAGTATCTCG-1,club cell,ZM3KACng,NonSmoking,2652
+ZM3KACng_CAGAATCGTAGCTTGT-1,endothelial cell,ZM3KACng,NonSmoking,3817
+ZM3KACng_CAGCATACAAGTTCTG-1,monocyte,ZM3KACng,NonSmoking,8908
+ZM3KACng_CAGCTGGTCCTAGAAC-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3297
+ZM3KACng_CATCGGGCATAACCTG-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,4757
+ZM3KACng_CATGGCGCATTGGCGC-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,5881
+ZM3KACng_CCCAGTTTCGCCCTTA-1,fibroblast of lung,ZM3KACng,NonSmoking,5608
+ZM3KACng_CCCTCCTCACAGACTT-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,6674
+ZM3KACng_CCGGGATGTCCGTGAC-1,monocyte,ZM3KACng,NonSmoking,6216
+ZM3KACng_CCGTACTCACAAGCCC-1,endothelial cell,ZM3KACng,NonSmoking,4111
+ZM3KACng_CCTACCAAGCTCCTTC-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,6844
+ZM3KACng_CCTCTGATCGGCCGAT-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,3253
+ZM3KACng_CCTTACGAGGATGGAA-1,endothelial cell,ZM3KACng,NonSmoking,3247
+ZM3KACng_CCTTACGCAATGACCT-1,fibroblast of lung,ZM3KACng,NonSmoking,4316
+ZM3KACng_CCTTCGAAGGGCACTA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,4130
+ZM3KACng_CGCGGTACAGCTCGCA-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,5389
+ZM3KACng_CGCGTTTAGTCAAGCG-1,endothelial cell,ZM3KACng,NonSmoking,4823
+ZM3KACng_CGCTATCAGTGGGCTA-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,3452
+ZM3KACng_CGGACTGCATGTTGAC-1,club cell,ZM3KACng,NonSmoking,2526
+ZM3KACng_CGTAGCGCAGCGTAAG-1,club cell,ZM3KACng,NonSmoking,2586
+ZM3KACng_CGTCACTAGGGCTTCC-1,club cell,ZM3KACng,NonSmoking,2523
+ZM3KACng_CGTCTACCACGTCAGC-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,4028
+ZM3KACng_CTACCCAGTACAGCAG-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,2537
+ZM3KACng_CTACCCATCAACCAAC-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,2910
+ZM3KACng_CTAGTGATCGACCAGC-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,3749
+ZM3KACng_CTCACACTCTGCCAGG-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,3329
+ZM3KACng_CTCAGAATCCTTTACA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,10054
+ZM3KACng_CTCATTAAGACTTGAA-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,7361
+ZM3KACng_CTCATTACACACTGCG-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2506
+ZM3KACng_CTCTAATTCTACCAGA-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,3066
+ZM3KACng_CTGAAACAGGTGGGTT-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2896
+ZM3KACng_CTGAAACAGTCCGTAT-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2841
+ZM3KACng_CTTAGGAAGGATGTAT-1,endothelial cell,ZM3KACng,NonSmoking,2511
+ZM3KACng_GAAACTCAGGTGCTTT-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,4531
+ZM3KACng_GAAGCAGCAGTAAGAT-1,endothelial cell of lymphatic vessel,ZM3KACng,NonSmoking,2601
+ZM3KACng_GACGCGTAGCAGACTG-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3660
+ZM3KACng_GACTACAAGCTAACAA-1,endothelial cell,ZM3KACng,NonSmoking,10822
+ZM3KACng_GACTGCGAGTACGACG-1,club cell,ZM3KACng,NonSmoking,2713
+ZM3KACng_GAGGTGAGTAGCGTCC-1,fibroblast of lung,ZM3KACng,NonSmoking,2913
+ZM3KACng_GATCGTAAGTACGTAA-1,endothelial cell,ZM3KACng,NonSmoking,2502
+ZM3KACng_GATGAGGTCGCAGGCT-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,3105
+ZM3KACng_GCAAACTGTCAATACC-1,monocyte,ZM3KACng,NonSmoking,5303
+ZM3KACng_GCACTCTGTATGAAAC-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,2873
+ZM3KACng_GCAGTTAAGATAGCAT-1,monocyte,ZM3KACng,NonSmoking,3091
+ZM3KACng_GCATGCGAGTGGCACA-1,endothelial cell,ZM3KACng,NonSmoking,4620
+ZM3KACng_GCCTCTAGTACTCAAC-1,endothelial cell,ZM3KACng,NonSmoking,2614
+ZM3KACng_GCTCCTATCTACCTGC-1,monocyte,ZM3KACng,NonSmoking,4367
+ZM3KACng_GGAATAAGTTTACTCT-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,2554
+ZM3KACng_GGGAGATTCAGCATGT-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,3047
+ZM3KACng_GGTGTTAAGTGTCCCG-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,6030
+ZM3KACng_GTAACTGGTCCGAACC-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,4060
+ZM3KACng_GTAACTGGTGTATGGG-1,monocyte,ZM3KACng,NonSmoking,8197
+ZM3KACng_GTACTCCAGAGCCTAG-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2757
+ZM3KACng_GTCATTTTCGGAAATA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2541
+ZM3KACng_GTCGTAAAGCTGGAAC-1,endothelial cell,ZM3KACng,NonSmoking,12758
+ZM3KACng_GTCGTAACATATACGC-1,monocyte,ZM3KACng,NonSmoking,4932
+ZM3KACng_GTGCTTCGTACAGTGG-1,club cell,ZM3KACng,NonSmoking,2917
+ZM3KACng_GTGGGTCTCGTCGTTC-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2595
+ZM3KACng_GTTAAGCTCTCCAACC-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,4331
+ZM3KACng_GTTCATTTCCTTGACC-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3003
+ZM3KACng_GTTTCTATCTGAAAGA-1,monocyte,ZM3KACng,NonSmoking,3314
+ZM3KACng_TACACGACACATTTCT-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,2642
+ZM3KACng_TACCTTAGTTAAGAAC-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,2710
+ZM3KACng_TACTCATGTCTCTCGT-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,4350
+ZM3KACng_TACTTACCATCCCACT-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,2780
+ZM3KACng_TACTTGTTCGTCTGCT-1,club cell,ZM3KACng,NonSmoking,3494
+ZM3KACng_TAGTGGTCAATAGAGT-1,T cell,ZM3KACng,NonSmoking,2516
+ZM3KACng_TCAATCTAGAGATGAG-1,endothelial cell,ZM3KACng,NonSmoking,2879
+ZM3KACng_TCAATCTCAATGGAAT-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3588
+ZM3KACng_TCAGGATCATGATCCA-1,club cell,ZM3KACng,NonSmoking,3021
+ZM3KACng_TCCACACGTCAACTGT-1,endothelial cell,ZM3KACng,NonSmoking,7883
+ZM3KACng_TCGAGGCAGCATGGCA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2541
+ZM3KACng_TCGGTAACACCATCCT-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,4779
+ZM3KACng_TCGTACCCACTATCTT-1,pulmonary alveolar type 1 cell,ZM3KACng,NonSmoking,2813
+ZM3KACng_TCTCATACATATGCTG-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,7848
+ZM3KACng_TCTCTAACATGGATGG-1,T cell,ZM3KACng,NonSmoking,5176
+ZM3KACng_TCTGAGATCAGGCAAG-1,endothelial cell,ZM3KACng,NonSmoking,3503
+ZM3KACng_TCTTCGGTCCATTCTA-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,3016
+ZM3KACng_TCTTTCCTCTTCGAGA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3686
+ZM3KACng_TGAAAGATCCGCGTTT-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3006
+ZM3KACng_TGACTTTCATGACATC-1,T cell,ZM3KACng,NonSmoking,4415
+ZM3KACng_TGAGCCGCACGTCTCT-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2777
+ZM3KACng_TGATTTCAGAATGTTG-1,monocyte,ZM3KACng,NonSmoking,2712
+ZM3KACng_TGCGTGGTCGTTTAGG-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,3422
+ZM3KACng_TGGCGCAAGTTACGGG-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,2526
+ZM3KACng_TGGTTAGTCCTCAATT-1,fibroblast of lung,ZM3KACng,NonSmoking,2590
+ZM3KACng_TTAGGCATCTCCTATA-1,club cell,ZM3KACng,NonSmoking,3736
+ZM3KACng_TTATGCTCACACTGCG-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,2844
+ZM3KACng_TTATGCTCACCAGGTC-1,monocyte,ZM3KACng,NonSmoking,3338
+ZM3KACng_TTCTCCTGTGGCAAAC-1,club cell,ZM3KACng,NonSmoking,4043
+ZM3KACng_TTGACTTGTTAAGACA-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,6009
+ZM3KACng_TTGCGTCTCCGCAGTG-1,pulmonary alveolar type 2 cell,ZM3KACng,NonSmoking,2862
+ZM3KACng_TTGGAACCAGGTCTCG-1,lung multiciliated epithelial cell,ZM3KACng,NonSmoking,2533

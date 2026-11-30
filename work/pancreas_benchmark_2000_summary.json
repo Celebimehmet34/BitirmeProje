@@ -1,0 +1,47 @@
+{
+  "source": "scIB human pancreas integration benchmark (Zenodo 18336458 / human_pancreas_norm_complexBatch.h5ad)",
+  "source_url": "https://zenodo.org/api/records/18336458/files/human_pancreas_norm_complexBatch.h5ad/content",
+  "source_sha256": "97e6dfd65553e4d10aa3ef5d904362970a75c677c31d70fabc9234191a09db8c",
+  "selection": "Exclude cell types with <50 cells total (t_cell, schwann, epsilon, mast); proportional largest-remainder sampling across tech x celltype",
+  "excluded_cell_types": {
+    "mast": 42,
+    "epsilon": 32,
+    "schwann": 25,
+    "t_cell": 7
+  },
+  "sample_size": 2000,
+  "seed": 20261124,
+  "source_shape": [
+    16382,
+    19093
+  ],
+  "benchmark_shape": [
+    2000,
+    19093
+  ],
+  "ensembl_mapped_genes": 17815,
+  "batch_counts": {
+    "celseq": 122,
+    "celseq2": 280,
+    "fluidigmc1": 77,
+    "inDrop1": 234,
+    "inDrop2": 210,
+    "inDrop3": 442,
+    "inDrop4": 159,
+    "smarter": 183,
+    "smartseq2": 293
+  },
+  "cell_type_counts": {
+    "alpha": 675,
+    "beta": 514,
+    "ductal": 262,
+    "acinar": 205,
+    "delta": 129,
+    "gamma": 85,
+    "activated_stellate": 56,
+    "endothelial": 40,
+    "quiescent_stellate": 24,
+    "macrophage": 10
+  },
+  "output": "C:\\BitProRap\\data\\pancreas_benchmark_2000.h5ad"
+}

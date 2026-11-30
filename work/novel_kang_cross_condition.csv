@@ -1,0 +1,11 @@
+direction,method,logreg_acc,logreg_macro_f1,knn5_acc,knn5_macro_f1
+ctrl->stim,Autoencoder (64D),0.9008,0.7394,0.874,0.7322
+ctrl->stim,scGPT,0.9008,0.8258,0.9127,0.8384
+ctrl->stim,Geneformer V2 104M,0.9524,0.9177,0.9494,0.8936
+ctrl->stim,scFoundation,0.8909,0.8078,0.9524,0.917
+ctrl->stim,scBERT (mean detected),0.8234,0.6386,0.6796,0.4528
+stim->ctrl,Autoencoder (64D),0.7298,0.636,0.7591,0.6184
+stim->ctrl,scGPT,0.8085,0.7271,0.9113,0.8519
+stim->ctrl,Geneformer V2 104M,0.9496,0.9103,0.8972,0.8251
+stim->ctrl,scFoundation,0.9173,0.836,0.9506,0.915
+stim->ctrl,scBERT (mean detected),0.7107,0.4507,0.6169,0.3673

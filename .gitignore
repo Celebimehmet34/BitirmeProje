@@ -1,0 +1,56 @@
+# Python environments & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.vscode/
+
+# Installed local dependency bundles & LaTeX/build caches
+work/gpu_deps/
+work/pilot_deps/
+work/scfoundation_deps/
+work/eval_deps/
+work/tectonic-cache/
+work/fontconfig/
+work/build-en/
+work/backups/
+work/scfoundation_official_check/
+
+# Pretrained model weights & cloned upstream repositories
+work/geneformer_v2_104m/
+work/scGPT_human/
+work/scBERT_assets/
+work/scGPT_source/
+work/scBERT_source/
+work/scFoundation_source/
+
+# Large raw datasets (download links are documented in data/README.md & work/prepare_tissue_benchmarks.py)
+data/lung_raw.h5ad
+data/pancreas_raw.h5ad
+data/kang_2018.h5ad
+data/hgnc_complete_set.txt
+data/kang_pilot_500.h5ad
+data/kang_pilot_500_manifest.csv
+data/kang_pilot_500_summary.json
+
+# Small technical pilot intermediate embeddings
+work/*_local_5_*
+work/*_local_10_*
+work/*_local_20_*
+work/*_local_500_*
+work/pilot_500_*
+work/model_input_validation.json
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz

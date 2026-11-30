@@ -1,0 +1,18 @@
+{
+  "model": "scFoundation",
+  "input": "c:\\BitProRap\\data\\lung_benchmark_2000.h5ad",
+  "cells": 2000,
+  "embedding_dimension": 3072,
+  "model_inference_seconds": 168.32,
+  "peak_gpu_memory_gb": 0.576,
+  "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "genes_matched_to_model": 18456,
+  "pool_type": "all",
+  "target_resolution": "t4",
+  "input_normalization": "raw counts to log1p(count/total*10000)",
+  "output": "C:\\BitProRap\\work\\scfoundation_local_lung_2000_embeddings.h5ad",
+  "cell_order_matches_input": true,
+  "all_values_finite": true,
+  "checkpoint_source": "genbio-ai/scFoundation Hugging Face mirror, not independently hash-matched to BioMap SharePoint",
+  "note": "Technical embedding pilot, not a cell-type performance benchmark."
+}

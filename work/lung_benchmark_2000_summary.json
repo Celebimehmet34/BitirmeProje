@@ -1,0 +1,47 @@
+{
+  "source": "CZ CELLxGENE normal adult human lung dataset (a9453b13-b3ce-4c57-acc3-438f9ea7d4d8)",
+  "source_url": "https://datasets.cellxgene.cziscience.com/a9453b13-b3ce-4c57-acc3-438f9ea7d4d8.h5ad",
+  "source_sha256": "152934386ed03f62927ec9f51a5f0669a6d8c26d064dafa88844f80054f5bc7e",
+  "selection": "Proportional largest-remainder sampling across donor_id x cell_type; raw integer counts from .raw.X; duplicate gene_symbols resolved by highest total count",
+  "sample_size": 2000,
+  "seed": 20262124,
+  "source_shape": [
+    39778,
+    30088
+  ],
+  "benchmark_shape": [
+    2000,
+    30074
+  ],
+  "ensembl_mapped_genes": 30074,
+  "batch_counts": {
+    "1A1DFBng": 152,
+    "9JQK55ng": 190,
+    "16E0F2ng": 181,
+    "101CV0ng": 172,
+    "A9LCTZng": 240,
+    "JVV9L8ng": 208,
+    "KJYDM1ng": 119,
+    "ODGS1Mng": 83,
+    "QZY9VQng": 221,
+    "S4ECX8ng": 182,
+    "SHMI57ng": 123,
+    "ZM3KACng": 129
+  },
+  "cell_type_counts": {
+    "pulmonary alveolar type 2 cell": 761,
+    "monocyte": 379,
+    "pulmonary alveolar type 1 cell": 340,
+    "endothelial cell": 209,
+    "lung multiciliated epithelial cell": 100,
+    "fibroblast of lung": 77,
+    "club cell": 70,
+    "T cell": 49,
+    "endothelial cell of lymphatic vessel": 15
+  },
+  "smoking_counts": {
+    "NonSmoking": 1437,
+    "Smoking": 563
+  },
+  "output": "C:\\BitProRap\\data\\lung_benchmark_2000.h5ad"
+}

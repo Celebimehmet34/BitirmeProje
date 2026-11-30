@@ -1,0 +1,191 @@
+{
+  "kang_2000": {
+    "model": "scFoundation",
+    "top_confusions": [
+      {
+        "count": 14,
+        "true": "CD8 T cells",
+        "pred": "NK cells"
+      },
+      {
+        "count": 13,
+        "true": "CD4 T cells",
+        "pred": "CD8 T cells"
+      },
+      {
+        "count": 10,
+        "true": "NK cells",
+        "pred": "CD8 T cells"
+      },
+      {
+        "count": 10,
+        "true": "CD8 T cells",
+        "pred": "CD4 T cells"
+      },
+      {
+        "count": 8,
+        "true": "FCGR3A+ Monocytes",
+        "pred": "CD14+ Monocytes"
+      }
+    ],
+    "focus_pair": "CD8 T cells -> NK cells (14 cells)",
+    "marker_gradient": {
+      "CD3D": {
+        "CD8 T cells_correct_mean": 2.155,
+        "CD8 T cells_misclassified_as_NK cells_mean": 0.745,
+        "NK cells_correct_mean": 0.099
+      },
+      "CD52": {
+        "CD8 T cells_correct_mean": 1.77,
+        "CD8 T cells_misclassified_as_NK cells_mean": 1.233,
+        "NK cells_correct_mean": 0.422
+      },
+      "CD2": {
+        "CD8 T cells_correct_mean": 1.998,
+        "CD8 T cells_misclassified_as_NK cells_mean": 1.063,
+        "NK cells_correct_mean": 0.544
+      },
+      "GNLY": {
+        "CD8 T cells_correct_mean": 2.591,
+        "CD8 T cells_misclassified_as_NK cells_mean": 2.891,
+        "NK cells_correct_mean": 4.708
+      },
+      "TYROBP": {
+        "CD8 T cells_correct_mean": 0.138,
+        "CD8 T cells_misclassified_as_NK cells_mean": 0.808,
+        "NK cells_correct_mean": 1.653
+      },
+      "CLIC3": {
+        "CD8 T cells_correct_mean": 0.435,
+        "CD8 T cells_misclassified_as_NK cells_mean": 0.564,
+        "NK cells_correct_mean": 1.853
+      }
+    }
+  },
+  "pancreas_2000": {
+    "model": "scFoundation",
+    "top_confusions": [
+      {
+        "count": 41,
+        "true": "acinar",
+        "pred": "ductal"
+      },
+      {
+        "count": 10,
+        "true": "gamma",
+        "pred": "delta"
+      },
+      {
+        "count": 10,
+        "true": "alpha",
+        "pred": "ductal"
+      },
+      {
+        "count": 8,
+        "true": "ductal",
+        "pred": "acinar"
+      },
+      {
+        "count": 7,
+        "true": "gamma",
+        "pred": "alpha"
+      }
+    ],
+    "focus_pair": "acinar -> ductal (41 cells)",
+    "marker_gradient": {
+      "REG1A": {
+        "acinar_correct_mean": 6.31,
+        "acinar_misclassified_as_ductal_mean": 5.647,
+        "ductal_correct_mean": 1.627
+      },
+      "CTRB2": {
+        "acinar_correct_mean": 5.096,
+        "acinar_misclassified_as_ductal_mean": 5.046,
+        "ductal_correct_mean": 0.569
+      },
+      "PRSS1": {
+        "acinar_correct_mean": 5.027,
+        "acinar_misclassified_as_ductal_mean": 4.752,
+        "ductal_correct_mean": 0.587
+      },
+      "SERPINA1": {
+        "acinar_correct_mean": 0.164,
+        "acinar_misclassified_as_ductal_mean": 0.162,
+        "ductal_correct_mean": 2.498
+      },
+      "KRT19": {
+        "acinar_correct_mean": 0.337,
+        "acinar_misclassified_as_ductal_mean": 0.675,
+        "ductal_correct_mean": 2.654
+      },
+      "SPP1": {
+        "acinar_correct_mean": 0.234,
+        "acinar_misclassified_as_ductal_mean": 0.231,
+        "ductal_correct_mean": 2.461
+      }
+    }
+  },
+  "lung_2000": {
+    "model": "scGPT",
+    "top_confusions": [
+      {
+        "count": 10,
+        "true": "pulmonary alveolar type 2 cell",
+        "pred": "endothelial cell"
+      },
+      {
+        "count": 9,
+        "true": "pulmonary alveolar type 1 cell",
+        "pred": "pulmonary alveolar type 2 cell"
+      },
+      {
+        "count": 9,
+        "true": "monocyte",
+        "pred": "endothelial cell"
+      },
+      {
+        "count": 8,
+        "true": "pulmonary alveolar type 2 cell",
+        "pred": "pulmonary alveolar type 1 cell"
+      },
+      {
+        "count": 8,
+        "true": "pulmonary alveolar type 2 cell",
+        "pred": "lung multiciliated epithelial cell"
+      }
+    ],
+    "focus_pair": "pulmonary alveolar type 2 cell -> endothelial cell (10 cells)",
+    "marker_gradient": {
+      "ZNF385B": {
+        "pulmonary alveolar type 2 cell_correct_mean": 2.694,
+        "pulmonary alveolar type 2 cell_misclassified_as_endothelial cell_mean": 2.476,
+        "endothelial cell_correct_mean": 0.776
+      },
+      "SFTPB": {
+        "pulmonary alveolar type 2 cell_correct_mean": 4.987,
+        "pulmonary alveolar type 2 cell_misclassified_as_endothelial cell_mean": 4.947,
+        "endothelial cell_correct_mean": 3.211
+      },
+      "SFTPA2": {
+        "pulmonary alveolar type 2 cell_correct_mean": 4.192,
+        "pulmonary alveolar type 2 cell_misclassified_as_endothelial cell_mean": 4.442,
+        "endothelial cell_correct_mean": 2.421
+      },
+      "LDB2": {
+        "pulmonary alveolar type 2 cell_correct_mean": 0.276,
+        "pulmonary alveolar type 2 cell_misclassified_as_endothelial cell_mean": 1.269,
+        "endothelial cell_correct_mean": 2.78
+      },
+      "CLDN5": {
+        "pulmonary alveolar type 2 cell_correct_mean": 0.222,
+        "pulmonary alveolar type 2 cell_misclassified_as_endothelial cell_mean": 1.092,
+        "endothelial cell_correct_mean": 2.47
+      },
+      "HLA-E": {
+        "pulmonary alveolar type 2 cell_correct_mean": 0.818,
+        "pulmonary alveolar type 2 cell_misclassified_as_endothelial cell_mean": 1.482,
+        "endothelial cell_correct_mean": 2.776
+      }
+    }
+  }
+}

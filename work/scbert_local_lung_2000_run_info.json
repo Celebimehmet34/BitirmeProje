@@ -1,0 +1,22 @@
+{
+  "model": "scBERT pretrained Panglao",
+  "input": "c:\\BitProRap\\data\\lung_benchmark_2000.h5ad",
+  "cells": 2000,
+  "embedding_dimension": 200,
+  "model_inference_seconds": 957.76,
+  "peak_gpu_memory_gb": 1.741,
+  "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "genes_matched_to_model": 16599,
+  "normalization": "normalize_total(10000), log1p(base=2), clip at 5, cast to integer",
+  "pooling_variants": [
+    "mean across all genes",
+    "mean across detected genes",
+    "max across all genes"
+  ],
+  "output": "C:\\BitProRap\\work\\scbert_local_lung_2000_embeddings.h5ad",
+  "cell_order_matches_input": true,
+  "all_values_finite": true,
+  "checkpoint_source": "GlyGen public mirror; matches official Weixin filename and byte count",
+  "gene_order_source": "Neurips_scbert_300.h5ad; its 16,906 gene order was checked against Panglao H5AD var_names",
+  "note": "Technical representation pilot; pooling remains a sensitivity choice because original scBERT fine-tunes a supervised head over all genes."
+}

@@ -1,0 +1,2694 @@
+{
+  "tag": "pancreas_2000",
+  "input": "c:\\BitProRap\\data\\pancreas_benchmark_2000.h5ad",
+  "n_cells": 2000,
+  "n_genes": 19093,
+  "n_classes": 10,
+  "n_batches": 9,
+  "class_counts": {
+    "alpha": 675,
+    "beta": 514,
+    "ductal": 262,
+    "acinar": 205,
+    "delta": 129,
+    "gamma": 85,
+    "activated_stellate": 56,
+    "endothelial": 40,
+    "quiescent_stellate": 24,
+    "macrophage": 10
+  },
+  "batch_counts": {
+    "inDrop3": 442,
+    "smartseq2": 293,
+    "celseq2": 280,
+    "inDrop1": 234,
+    "inDrop2": 210,
+    "smarter": 183,
+    "inDrop4": 159,
+    "celseq": 122,
+    "fluidigmc1": 77
+  },
+  "classifiers": [
+    "kNN-5",
+    "LogReg",
+    "SVM-RBF",
+    "MLP"
+  ],
+  "supervised_metrics": {
+    "Log1p + SVD (50D)": {
+      "eval_seconds": 30.26,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.965,
+          "macro_f1": 0.9123,
+          "balanced_accuracy": 0.8902,
+          "rare_class_mean_f1": 0.7678,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9306,
+              "recall": 0.9805,
+              "f1": 0.9549,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.7971,
+              "recall": 0.9821,
+              "f1": 0.88,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9724,
+              "recall": 0.9911,
+              "f1": 0.9817,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9768,
+              "recall": 0.9825,
+              "f1": 0.9796,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9758,
+              "recall": 0.938,
+              "f1": 0.9565,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9728,
+              "recall": 0.9542,
+              "f1": 0.9634,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.9333,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 1.0,
+              "recall": 0.8824,
+              "f1": 0.9375,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 1.0,
+              "recall": 0.4167,
+              "f1": 0.5882,
+              "support": 24
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.9575,
+          "macro_f1": 0.9399,
+          "balanced_accuracy": 0.9245,
+          "rare_class_mean_f1": 0.9285,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9389,
+              "recall": 0.8244,
+              "f1": 0.8779,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8793,
+              "recall": 0.9107,
+              "f1": 0.8947,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9838,
+              "recall": 0.9911,
+              "f1": 0.9875,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.975,
+              "recall": 0.9844,
+              "f1": 0.9797,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9609,
+              "recall": 0.9535,
+              "f1": 0.9572,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8681,
+              "recall": 0.9542,
+              "f1": 0.9091,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 1.0,
+              "recall": 0.9765,
+              "f1": 0.9881,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.8571,
+              "support": 24
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.9655,
+          "macro_f1": 0.9295,
+          "balanced_accuracy": 0.9076,
+          "rare_class_mean_f1": 0.8291,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9151,
+              "recall": 0.9463,
+              "f1": 0.9305,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8594,
+              "recall": 0.9821,
+              "f1": 0.9167,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9824,
+              "recall": 0.9896,
+              "f1": 0.986,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9768,
+              "recall": 0.9844,
+              "f1": 0.9806,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9538,
+              "recall": 0.9612,
+              "f1": 0.9575,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9528,
+              "recall": 0.9237,
+              "f1": 0.938,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.9333,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 1.0,
+              "recall": 0.9882,
+              "f1": 0.9941,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 1.0,
+              "recall": 0.625,
+              "f1": 0.7692,
+              "support": 24
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.969,
+          "macro_f1": 0.9527,
+          "balanced_accuracy": 0.942,
+          "rare_class_mean_f1": 0.9285,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9307,
+              "recall": 0.9171,
+              "f1": 0.9238,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8833,
+              "recall": 0.9464,
+              "f1": 0.9138,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9882,
+              "recall": 0.9896,
+              "f1": 0.9889,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9787,
+              "recall": 0.9844,
+              "f1": 0.9816,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9542,
+              "recall": 0.969,
+              "f1": 0.9615,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9396,
+              "recall": 0.9504,
+              "f1": 0.945,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.925,
+              "f1": 0.961,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 1.0,
+              "recall": 0.9882,
+              "f1": 0.9941,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.8571,
+              "support": 24
+            }
+          }
+        }
+      }
+    },
+    "HVG + PCA (50D)": {
+      "eval_seconds": 17.26,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.932,
+          "macro_f1": 0.8723,
+          "balanced_accuracy": 0.8476,
+          "rare_class_mean_f1": 0.7465,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9128,
+              "recall": 0.9707,
+              "f1": 0.9409,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.7778,
+              "recall": 1.0,
+              "f1": 0.875,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9233,
+              "recall": 0.963,
+              "f1": 0.9427,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9503,
+              "recall": 0.9669,
+              "f1": 0.9585,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9153,
+              "recall": 0.8372,
+              "f1": 0.8745,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9689,
+              "recall": 0.9504,
+              "f1": 0.9595,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.9737,
+              "recall": 0.925,
+              "f1": 0.9487,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9615,
+              "recall": 0.5882,
+              "f1": 0.7299,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 1.0,
+              "recall": 0.375,
+              "f1": 0.5455,
+              "support": 24
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.948,
+          "macro_f1": 0.9062,
+          "balanced_accuracy": 0.8806,
+          "rare_class_mean_f1": 0.8327,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9286,
+              "recall": 0.8244,
+              "f1": 0.8734,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8033,
+              "recall": 0.875,
+              "f1": 0.8376,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9682,
+              "recall": 0.9911,
+              "f1": 0.9795,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.973,
+              "recall": 0.9805,
+              "f1": 0.9767,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9683,
+              "recall": 0.9457,
+              "f1": 0.9569,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8706,
+              "recall": 0.9504,
+              "f1": 0.9088,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.85,
+              "f1": 0.9189,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9872,
+              "recall": 0.9059,
+              "f1": 0.9448,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9333,
+              "recall": 0.5833,
+              "f1": 0.7179,
+              "support": 24
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.9615,
+          "macro_f1": 0.9223,
+          "balanced_accuracy": 0.9006,
+          "rare_class_mean_f1": 0.8195,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9,
+              "recall": 0.922,
+              "f1": 0.9108,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8462,
+              "recall": 0.9821,
+              "f1": 0.9091,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9752,
+              "recall": 0.9896,
+              "f1": 0.9824,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9844,
+              "recall": 0.9825,
+              "f1": 0.9834,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9762,
+              "recall": 0.9535,
+              "f1": 0.9647,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9387,
+              "recall": 0.9351,
+              "f1": 0.9369,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.9333,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9877,
+              "recall": 0.9412,
+              "f1": 0.9639,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9375,
+              "recall": 0.625,
+              "f1": 0.75,
+              "support": 24
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.9575,
+          "macro_f1": 0.921,
+          "balanced_accuracy": 0.9057,
+          "rare_class_mean_f1": 0.8309,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9146,
+              "recall": 0.8878,
+              "f1": 0.901,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8548,
+              "recall": 0.9464,
+              "f1": 0.8983,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9808,
+              "recall": 0.9852,
+              "f1": 0.983,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9768,
+              "recall": 0.9844,
+              "f1": 0.9806,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9685,
+              "recall": 0.9535,
+              "f1": 0.9609,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9074,
+              "recall": 0.9351,
+              "f1": 0.9211,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.9333,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9762,
+              "recall": 0.9647,
+              "f1": 0.9704,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.8333,
+              "recall": 0.625,
+              "f1": 0.7143,
+              "support": 24
+            }
+          }
+        }
+      }
+    },
+    "Autoencoder (64D)": {
+      "eval_seconds": 53.1,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.925,
+          "macro_f1": 0.8583,
+          "balanced_accuracy": 0.8483,
+          "rare_class_mean_f1": 0.6924,
+          "per_class": {
+            "acinar": {
+              "precision": 0.8834,
+              "recall": 0.961,
+              "f1": 0.9206,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.7941,
+              "recall": 0.9643,
+              "f1": 0.871,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9478,
+              "recall": 0.9407,
+              "f1": 0.9442,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9609,
+              "recall": 0.9553,
+              "f1": 0.958,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.7838,
+              "recall": 0.8992,
+              "f1": 0.8375,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9351,
+              "recall": 0.9351,
+              "f1": 0.9351,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.9474,
+              "recall": 0.9,
+              "f1": 0.9231,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9672,
+              "recall": 0.6941,
+              "f1": 0.8082,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.8889,
+              "recall": 0.3333,
+              "f1": 0.4848,
+              "support": 24
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.9415,
+          "macro_f1": 0.8862,
+          "balanced_accuracy": 0.8717,
+          "rare_class_mean_f1": 0.75,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9267,
+              "recall": 0.8634,
+              "f1": 0.8939,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.7761,
+              "recall": 0.9286,
+              "f1": 0.8455,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9777,
+              "recall": 0.9763,
+              "f1": 0.977,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9618,
+              "recall": 0.9786,
+              "f1": 0.9701,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9417,
+              "recall": 0.876,
+              "f1": 0.9076,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8586,
+              "recall": 0.9504,
+              "f1": 0.9022,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.9333,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9744,
+              "recall": 0.8941,
+              "f1": 0.9325,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.75,
+              "recall": 0.375,
+              "f1": 0.5,
+              "support": 24
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.947,
+          "macro_f1": 0.894,
+          "balanced_accuracy": 0.8773,
+          "rare_class_mean_f1": 0.7631,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9208,
+              "recall": 0.9073,
+              "f1": 0.914,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.7826,
+              "recall": 0.9643,
+              "f1": 0.864,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9733,
+              "recall": 0.9719,
+              "f1": 0.9726,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9654,
+              "recall": 0.9767,
+              "f1": 0.971,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9091,
+              "recall": 0.9302,
+              "f1": 0.9195,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9158,
+              "recall": 0.9542,
+              "f1": 0.9346,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.9333,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9861,
+              "recall": 0.8353,
+              "f1": 0.9045,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.7857,
+              "recall": 0.4583,
+              "f1": 0.5789,
+              "support": 24
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.9485,
+          "macro_f1": 0.894,
+          "balanced_accuracy": 0.886,
+          "rare_class_mean_f1": 0.7631,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9397,
+              "recall": 0.9122,
+              "f1": 0.9257,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.7761,
+              "recall": 0.9286,
+              "f1": 0.8455,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9807,
+              "recall": 0.9763,
+              "f1": 0.9785,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9706,
+              "recall": 0.965,
+              "f1": 0.9678,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.9008,
+              "recall": 0.9147,
+              "f1": 0.9077,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9036,
+              "recall": 0.9656,
+              "f1": 0.9336,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.9722,
+              "recall": 0.875,
+              "f1": 0.9211,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9625,
+              "recall": 0.9059,
+              "f1": 0.9333,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.7143,
+              "recall": 0.4167,
+              "f1": 0.5263,
+              "support": 24
+            }
+          }
+        }
+      }
+    },
+    "scGPT": {
+      "eval_seconds": 46.75,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.792,
+          "macro_f1": 0.749,
+          "balanced_accuracy": 0.7317,
+          "rare_class_mean_f1": 0.9055,
+          "per_class": {
+            "acinar": {
+              "precision": 0.8971,
+              "recall": 0.8927,
+              "f1": 0.8949,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8814,
+              "recall": 0.9286,
+              "f1": 0.9043,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.7639,
+              "recall": 0.9156,
+              "f1": 0.8329,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.8495,
+              "recall": 0.7685,
+              "f1": 0.8069,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.2718,
+              "recall": 0.2171,
+              "f1": 0.2414,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9073,
+              "recall": 0.8969,
+              "f1": 0.9021,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.25,
+              "recall": 0.1059,
+              "f1": 0.1488,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.95,
+              "recall": 0.7917,
+              "f1": 0.8636,
+              "support": 24
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.822,
+          "macro_f1": 0.8043,
+          "balanced_accuracy": 0.7988,
+          "rare_class_mean_f1": 0.9445,
+          "per_class": {
+            "acinar": {
+              "precision": 0.8956,
+              "recall": 0.7951,
+              "f1": 0.8424,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8983,
+              "recall": 0.9464,
+              "f1": 0.9217,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.8684,
+              "recall": 0.9289,
+              "f1": 0.8976,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.8969,
+              "recall": 0.7782,
+              "f1": 0.8333,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.4,
+              "recall": 0.4341,
+              "f1": 0.4164,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8316,
+              "recall": 0.9237,
+              "f1": 0.8752,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.925,
+              "f1": 0.961,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.3913,
+              "recall": 0.4235,
+              "f1": 0.4068,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9524,
+              "recall": 0.8333,
+              "f1": 0.8889,
+              "support": 24
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.818,
+          "macro_f1": 0.7565,
+          "balanced_accuracy": 0.7226,
+          "rare_class_mean_f1": 0.8492,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9086,
+              "recall": 0.7756,
+              "f1": 0.8368,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8909,
+              "recall": 0.875,
+              "f1": 0.8829,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.8194,
+              "recall": 0.9615,
+              "f1": 0.8848,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.8896,
+              "recall": 0.8152,
+              "f1": 0.8508,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.4149,
+              "recall": 0.3023,
+              "f1": 0.3498,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.7915,
+              "recall": 0.9275,
+              "f1": 0.8541,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.825,
+              "f1": 0.9041,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.4255,
+              "recall": 0.2353,
+              "f1": 0.303,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9444,
+              "recall": 0.7083,
+              "f1": 0.8095,
+              "support": 24
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.8115,
+          "macro_f1": 0.7759,
+          "balanced_accuracy": 0.764,
+          "rare_class_mean_f1": 0.8923,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9071,
+              "recall": 0.8098,
+              "f1": 0.8557,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8621,
+              "recall": 0.8929,
+              "f1": 0.8772,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.8973,
+              "recall": 0.9185,
+              "f1": 0.9078,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.8909,
+              "recall": 0.7626,
+              "f1": 0.8218,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.3506,
+              "recall": 0.4729,
+              "f1": 0.4026,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8013,
+              "recall": 0.9389,
+              "f1": 0.8647,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.3012,
+              "recall": 0.2941,
+              "f1": 0.2976,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9474,
+              "recall": 0.75,
+              "f1": 0.8372,
+              "support": 24
+            }
+          }
+        }
+      }
+    },
+    "Geneformer V2 104M": {
+      "eval_seconds": 32.49,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.767,
+          "macro_f1": 0.718,
+          "balanced_accuracy": 0.6692,
+          "rare_class_mean_f1": 0.8339,
+          "per_class": {
+            "acinar": {
+              "precision": 0.7788,
+              "recall": 0.7902,
+              "f1": 0.7845,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8571,
+              "recall": 0.6429,
+              "f1": 0.7347,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.7851,
+              "recall": 0.8119,
+              "f1": 0.7983,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.7264,
+              "recall": 0.9144,
+              "f1": 0.8096,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.7031,
+              "recall": 0.3488,
+              "f1": 0.4663,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.7821,
+              "recall": 0.7672,
+              "f1": 0.7746,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.725,
+              "f1": 0.8406,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.6296,
+              "recall": 0.2,
+              "f1": 0.3036,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.7,
+              "f1": 0.8235,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9048,
+              "recall": 0.7917,
+              "f1": 0.8444,
+              "support": 24
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.891,
+          "macro_f1": 0.8683,
+          "balanced_accuracy": 0.8578,
+          "rare_class_mean_f1": 0.8912,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9112,
+              "recall": 0.7512,
+              "f1": 0.8235,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.9643,
+              "recall": 0.9643,
+              "f1": 0.9643,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9405,
+              "recall": 0.8904,
+              "f1": 0.9148,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9396,
+              "recall": 0.9689,
+              "f1": 0.954,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.6398,
+              "recall": 0.7984,
+              "f1": 0.7103,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8284,
+              "recall": 0.958,
+              "f1": 0.8885,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.9737,
+              "recall": 0.925,
+              "f1": 0.9487,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.7534,
+              "recall": 0.6471,
+              "f1": 0.6962,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.913,
+              "recall": 0.875,
+              "f1": 0.8936,
+              "support": 24
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.8585,
+          "macro_f1": 0.7908,
+          "balanced_accuracy": 0.7391,
+          "rare_class_mean_f1": 0.8117,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9325,
+              "recall": 0.7415,
+              "f1": 0.8261,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8889,
+              "recall": 0.7143,
+              "f1": 0.7921,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.8924,
+              "recall": 0.9096,
+              "f1": 0.901,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.8336,
+              "recall": 0.9747,
+              "f1": 0.8987,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.8316,
+              "recall": 0.6124,
+              "f1": 0.7054,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.7747,
+              "recall": 0.958,
+              "f1": 0.8567,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.725,
+              "f1": 0.8406,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.963,
+              "recall": 0.3059,
+              "f1": 0.4643,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.7,
+              "f1": 0.8235,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.8571,
+              "recall": 0.75,
+              "f1": 0.8,
+              "support": 24
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.858,
+          "macro_f1": 0.818,
+          "balanced_accuracy": 0.8012,
+          "rare_class_mean_f1": 0.8667,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9112,
+              "recall": 0.7512,
+              "f1": 0.8235,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.9123,
+              "recall": 0.9286,
+              "f1": 0.9204,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.918,
+              "recall": 0.8459,
+              "f1": 0.8805,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9345,
+              "recall": 0.9708,
+              "f1": 0.9523,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.4776,
+              "recall": 0.7442,
+              "f1": 0.5818,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8117,
+              "recall": 0.9542,
+              "f1": 0.8772,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.9706,
+              "recall": 0.825,
+              "f1": 0.8919,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.7391,
+              "recall": 0.4,
+              "f1": 0.5191,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9048,
+              "recall": 0.7917,
+              "f1": 0.8444,
+              "support": 24
+            }
+          }
+        }
+      }
+    },
+    "scFoundation": {
+      "eval_seconds": 82.6,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.8825,
+          "macro_f1": 0.8514,
+          "balanced_accuracy": 0.8289,
+          "rare_class_mean_f1": 0.9302,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9069,
+              "recall": 0.9024,
+              "f1": 0.9046,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.931,
+              "recall": 0.9643,
+              "f1": 0.9474,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.8571,
+              "recall": 0.9778,
+              "f1": 0.9135,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9275,
+              "recall": 0.8716,
+              "f1": 0.8987,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.7979,
+              "recall": 0.5814,
+              "f1": 0.6726,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.9213,
+              "recall": 0.9389,
+              "f1": 0.9301,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.925,
+              "f1": 0.961,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.5357,
+              "recall": 0.3529,
+              "f1": 0.4255,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9545,
+              "recall": 0.875,
+              "f1": 0.913,
+              "support": 24
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.9375,
+          "macro_f1": 0.9198,
+          "balanced_accuracy": 0.9145,
+          "rare_class_mean_f1": 0.9348,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9056,
+              "recall": 0.7951,
+              "f1": 0.8468,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.8983,
+              "recall": 0.9464,
+              "f1": 0.9217,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.982,
+              "recall": 0.9674,
+              "f1": 0.9746,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9804,
+              "recall": 0.9708,
+              "f1": 0.9756,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.8582,
+              "recall": 0.938,
+              "f1": 0.8963,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8241,
+              "recall": 0.9656,
+              "f1": 0.8893,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.975,
+              "f1": 0.9873,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9412,
+              "recall": 0.7529,
+              "f1": 0.8366,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9091,
+              "recall": 0.8333,
+              "f1": 0.8696,
+              "support": 24
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.929,
+          "macro_f1": 0.8888,
+          "balanced_accuracy": 0.8659,
+          "rare_class_mean_f1": 0.8793,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9091,
+              "recall": 0.7805,
+              "f1": 0.8399,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.9,
+              "recall": 0.9643,
+              "f1": 0.931,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9653,
+              "recall": 0.9881,
+              "f1": 0.9766,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9652,
+              "recall": 0.9708,
+              "f1": 0.968,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.8214,
+              "recall": 0.8915,
+              "f1": 0.855,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8361,
+              "recall": 0.9542,
+              "f1": 0.8913,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.9608,
+              "recall": 0.5765,
+              "f1": 0.7206,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8889,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9091,
+              "recall": 0.8333,
+              "f1": 0.8696,
+              "support": 24
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.915,
+          "macro_f1": 0.8919,
+          "balanced_accuracy": 0.8894,
+          "rare_class_mean_f1": 0.9584,
+          "per_class": {
+            "acinar": {
+              "precision": 0.9101,
+              "recall": 0.839,
+              "f1": 0.8731,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.931,
+              "recall": 0.9643,
+              "f1": 0.9474,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.9615,
+              "recall": 0.963,
+              "f1": 0.9623,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.9524,
+              "recall": 0.9339,
+              "f1": 0.943,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.7059,
+              "recall": 0.8372,
+              "f1": 0.766,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.8799,
+              "recall": 0.9504,
+              "f1": 0.9138,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 1.0,
+              "recall": 0.925,
+              "f1": 0.961,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.7273,
+              "recall": 0.5647,
+              "f1": 0.6358,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.9167,
+              "recall": 0.9167,
+              "f1": 0.9167,
+              "support": 24
+            }
+          }
+        }
+      }
+    },
+    "scBERT (mean all)": {
+      "eval_seconds": 64.34,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.331,
+          "macro_f1": 0.1746,
+          "balanced_accuracy": 0.1747,
+          "rare_class_mean_f1": 0.0,
+          "per_class": {
+            "acinar": {
+              "precision": 0.3168,
+              "recall": 0.4049,
+              "f1": 0.3555,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.389,
+              "recall": 0.4104,
+              "f1": 0.3994,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.3739,
+              "recall": 0.4066,
+              "f1": 0.3896,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.1757,
+              "recall": 0.1008,
+              "f1": 0.1281,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.2405,
+              "recall": 0.2672,
+              "f1": 0.2532,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.2727,
+              "recall": 0.075,
+              "f1": 0.1176,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.1373,
+              "recall": 0.0824,
+              "f1": 0.1029,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 24
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.4935,
+          "macro_f1": 0.2854,
+          "balanced_accuracy": 0.281,
+          "rare_class_mean_f1": 0.0,
+          "per_class": {
+            "acinar": {
+              "precision": 0.8151,
+              "recall": 0.5805,
+              "f1": 0.6781,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.3333,
+              "recall": 0.0179,
+              "f1": 0.0339,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.4574,
+              "recall": 0.4607,
+              "f1": 0.459,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.4487,
+              "recall": 0.6634,
+              "f1": 0.5353,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.1474,
+              "recall": 0.1085,
+              "f1": 0.125,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.6541,
+              "recall": 0.729,
+              "f1": 0.6895,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.5,
+              "recall": 0.25,
+              "f1": 0.3333,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 24
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.3905,
+          "macro_f1": 0.1726,
+          "balanced_accuracy": 0.1855,
+          "rare_class_mean_f1": 0.0,
+          "per_class": {
+            "acinar": {
+              "precision": 0.4324,
+              "recall": 0.4683,
+              "f1": 0.4496,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.381,
+              "recall": 0.4978,
+              "f1": 0.4316,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.3709,
+              "recall": 0.4611,
+              "f1": 0.4111,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.4409,
+              "recall": 0.4275,
+              "f1": 0.4341,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 24
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.511,
+          "macro_f1": 0.3427,
+          "balanced_accuracy": 0.3326,
+          "rare_class_mean_f1": 0.1538,
+          "per_class": {
+            "acinar": {
+              "precision": 0.6923,
+              "recall": 0.6146,
+              "f1": 0.6512,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.2432,
+              "recall": 0.1607,
+              "f1": 0.1935,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.5831,
+              "recall": 0.5407,
+              "f1": 0.5611,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.5284,
+              "recall": 0.5603,
+              "f1": 0.5439,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.2222,
+              "recall": 0.2791,
+              "f1": 0.2474,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.5427,
+              "recall": 0.6794,
+              "f1": 0.6034,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.1935,
+              "recall": 0.15,
+              "f1": 0.169,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.16,
+              "recall": 0.1412,
+              "f1": 0.15,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.6667,
+              "recall": 0.2,
+              "f1": 0.3077,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 24
+            }
+          }
+        }
+      }
+    },
+    "scBERT (mean detected)": {
+      "eval_seconds": 57.01,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.4195,
+          "macro_f1": 0.2201,
+          "balanced_accuracy": 0.2193,
+          "rare_class_mean_f1": 0.0,
+          "per_class": {
+            "acinar": {
+              "precision": 0.5529,
+              "recall": 0.561,
+              "f1": 0.5569,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.2,
+              "recall": 0.0357,
+              "f1": 0.0606,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.4735,
+              "recall": 0.517,
+              "f1": 0.4943,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.4003,
+              "recall": 0.4883,
+              "f1": 0.44,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.2237,
+              "recall": 0.1318,
+              "f1": 0.1659,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.37,
+              "recall": 0.3855,
+              "f1": 0.3776,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.1429,
+              "recall": 0.05,
+              "f1": 0.0741,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.0465,
+              "recall": 0.0235,
+              "f1": 0.0312,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 24
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.6225,
+          "macro_f1": 0.5104,
+          "balanced_accuracy": 0.4891,
+          "rare_class_mean_f1": 0.3958,
+          "per_class": {
+            "acinar": {
+              "precision": 0.8588,
+              "recall": 0.7122,
+              "f1": 0.7787,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.7358,
+              "recall": 0.6964,
+              "f1": 0.7156,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.609,
+              "recall": 0.5422,
+              "f1": 0.5737,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.59,
+              "recall": 0.8035,
+              "f1": 0.6804,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.128,
+              "recall": 0.124,
+              "f1": 0.126,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.7953,
+              "recall": 0.9046,
+              "f1": 0.8464,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.6774,
+              "recall": 0.525,
+              "f1": 0.5915,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.25,
+              "recall": 0.0833,
+              "f1": 0.125,
+              "support": 24
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.4535,
+          "macro_f1": 0.2051,
+          "balanced_accuracy": 0.2129,
+          "rare_class_mean_f1": 0.0,
+          "per_class": {
+            "acinar": {
+              "precision": 0.7345,
+              "recall": 0.4049,
+              "f1": 0.522,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.4374,
+              "recall": 0.5585,
+              "f1": 0.4906,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.3921,
+              "recall": 0.5623,
+              "f1": 0.462,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.5524,
+              "recall": 0.6031,
+              "f1": 0.5766,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 24
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.594,
+          "macro_f1": 0.5028,
+          "balanced_accuracy": 0.4912,
+          "rare_class_mean_f1": 0.4167,
+          "per_class": {
+            "acinar": {
+              "precision": 0.7635,
+              "recall": 0.5512,
+              "f1": 0.6402,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.6939,
+              "recall": 0.6071,
+              "f1": 0.6476,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.6623,
+              "recall": 0.6015,
+              "f1": 0.6304,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.6419,
+              "recall": 0.6381,
+              "f1": 0.64,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.2521,
+              "recall": 0.4729,
+              "f1": 0.3288,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.6885,
+              "recall": 0.8015,
+              "f1": 0.7407,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.4474,
+              "recall": 0.425,
+              "f1": 0.4359,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.1698,
+              "recall": 0.1059,
+              "f1": 0.1304,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.1389,
+              "recall": 0.2083,
+              "f1": 0.1667,
+              "support": 24
+            }
+          }
+        }
+      }
+    },
+    "scBERT (max)": {
+      "eval_seconds": 24.78,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.527,
+          "macro_f1": 0.2931,
+          "balanced_accuracy": 0.2822,
+          "rare_class_mean_f1": 0.0222,
+          "per_class": {
+            "acinar": {
+              "precision": 0.7973,
+              "recall": 0.5756,
+              "f1": 0.6686,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.15,
+              "recall": 0.1071,
+              "f1": 0.125,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.5576,
+              "recall": 0.6741,
+              "f1": 0.6103,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.5122,
+              "recall": 0.6109,
+              "f1": 0.5572,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.193,
+              "recall": 0.0853,
+              "f1": 0.1183,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.5451,
+              "recall": 0.5305,
+              "f1": 0.5377,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.3,
+              "recall": 0.15,
+              "f1": 0.2,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.1333,
+              "recall": 0.0471,
+              "f1": 0.0696,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.0476,
+              "recall": 0.0417,
+              "f1": 0.0444,
+              "support": 24
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.7725,
+          "macro_f1": 0.6061,
+          "balanced_accuracy": 0.5737,
+          "rare_class_mean_f1": 0.4337,
+          "per_class": {
+            "acinar": {
+              "precision": 0.8058,
+              "recall": 0.5463,
+              "f1": 0.6512,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.6047,
+              "recall": 0.4643,
+              "f1": 0.5253,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.8421,
+              "recall": 0.877,
+              "f1": 0.8592,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.8679,
+              "recall": 0.8949,
+              "f1": 0.8812,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.5,
+              "recall": 0.6434,
+              "f1": 0.5627,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.6646,
+              "recall": 0.8168,
+              "f1": 0.7329,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.6333,
+              "recall": 0.475,
+              "f1": 0.5429,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.5769,
+              "recall": 0.3529,
+              "f1": 0.438,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.8333,
+              "recall": 0.5,
+              "f1": 0.625,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.4444,
+              "recall": 0.1667,
+              "f1": 0.2424,
+              "support": 24
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.792,
+          "macro_f1": 0.5358,
+          "balanced_accuracy": 0.4927,
+          "rare_class_mean_f1": 0.1293,
+          "per_class": {
+            "acinar": {
+              "precision": 0.8814,
+              "recall": 0.761,
+              "f1": 0.8168,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.75,
+              "recall": 0.2679,
+              "f1": 0.3947,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.8052,
+              "recall": 0.9244,
+              "f1": 0.8607,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.8157,
+              "recall": 0.9125,
+              "f1": 0.8613,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.7404,
+              "recall": 0.5969,
+              "f1": 0.6609,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.6839,
+              "recall": 0.8092,
+              "f1": 0.7413,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.7647,
+              "recall": 0.325,
+              "f1": 0.4561,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.8421,
+              "recall": 0.1882,
+              "f1": 0.3077,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 1.0,
+              "recall": 0.1,
+              "f1": 0.1818,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.5,
+              "recall": 0.0417,
+              "f1": 0.0769,
+              "support": 24
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.7915,
+          "macro_f1": 0.6085,
+          "balanced_accuracy": 0.5722,
+          "rare_class_mean_f1": 0.3778,
+          "per_class": {
+            "acinar": {
+              "precision": 0.875,
+              "recall": 0.6488,
+              "f1": 0.7451,
+              "support": 205
+            },
+            "activated_stellate": {
+              "precision": 0.6667,
+              "recall": 0.4643,
+              "f1": 0.5474,
+              "support": 56
+            },
+            "alpha": {
+              "precision": 0.8507,
+              "recall": 0.92,
+              "f1": 0.884,
+              "support": 675
+            },
+            "beta": {
+              "precision": 0.8629,
+              "recall": 0.8696,
+              "f1": 0.8663,
+              "support": 514
+            },
+            "delta": {
+              "precision": 0.5755,
+              "recall": 0.6202,
+              "f1": 0.597,
+              "support": 129
+            },
+            "ductal": {
+              "precision": 0.6834,
+              "recall": 0.8321,
+              "f1": 0.7504,
+              "support": 262
+            },
+            "endothelial": {
+              "precision": 0.5333,
+              "recall": 0.4,
+              "f1": 0.4571,
+              "support": 40
+            },
+            "gamma": {
+              "precision": 0.6071,
+              "recall": 0.4,
+              "f1": 0.4823,
+              "support": 85
+            },
+            "macrophage": {
+              "precision": 0.8,
+              "recall": 0.4,
+              "f1": 0.5333,
+              "support": 10
+            },
+            "quiescent_stellate": {
+              "precision": 0.3333,
+              "recall": 0.1667,
+              "f1": 0.2222,
+              "support": 24
+            }
+          }
+        }
+      }
+    }
+  },
+  "unsupervised_and_bio_metrics": {
+    "Log1p + SVD (50D)": {
+      "ari_kmeans": 0.3333,
+      "nmi_kmeans": 0.5083,
+      "ari_ward": 0.3203,
+      "nmi_ward": 0.5055,
+      "asw_cell": 0.5665,
+      "avg_bio": 0.4694,
+      "asw_batch": 0.7587,
+      "graph_connectivity": 0.8407,
+      "ilisi_norm": 0.0549,
+      "avg_batch": 0.5514,
+      "overall_scib": 0.5022,
+      "knn_purity_15": 0.9417,
+      "cross_batch_purity_15": 0.9372,
+      "rare_class_asw": 0.6274
+    },
+    "HVG + PCA (50D)": {
+      "ari_kmeans": 0.2635,
+      "nmi_kmeans": 0.4442,
+      "ari_ward": 0.3188,
+      "nmi_ward": 0.5028,
+      "asw_cell": 0.5449,
+      "avg_bio": 0.4176,
+      "asw_batch": 0.7784,
+      "graph_connectivity": 0.823,
+      "ilisi_norm": 0.0578,
+      "avg_batch": 0.5531,
+      "overall_scib": 0.4718,
+      "knn_purity_15": 0.91,
+      "cross_batch_purity_15": 0.9021,
+      "rare_class_asw": 0.5893
+    },
+    "Autoencoder (64D)": {
+      "ari_kmeans": 0.353,
+      "nmi_kmeans": 0.5413,
+      "ari_ward": 0.3178,
+      "nmi_ward": 0.5052,
+      "asw_cell": 0.5282,
+      "avg_bio": 0.4742,
+      "asw_batch": 0.8349,
+      "graph_connectivity": 0.9928,
+      "ilisi_norm": 0.0828,
+      "avg_batch": 0.6368,
+      "overall_scib": 0.5392,
+      "knn_purity_15": 0.8907,
+      "cross_batch_purity_15": 0.8846,
+      "rare_class_asw": 0.5845
+    },
+    "Harmony (HVG+PCA)": {
+      "ari_kmeans": 0.4382,
+      "nmi_kmeans": 0.6301,
+      "ari_ward": 0.4246,
+      "nmi_ward": 0.6372,
+      "asw_cell": 0.5721,
+      "avg_bio": 0.5468,
+      "asw_batch": 0.8665,
+      "graph_connectivity": 0.98,
+      "ilisi_norm": 0.2537,
+      "avg_batch": 0.7001,
+      "overall_scib": 0.6081,
+      "knn_purity_15": 0.9342,
+      "cross_batch_purity_15": 0.9308,
+      "rare_class_asw": 0.5962
+    },
+    "scGPT": {
+      "ari_kmeans": 0.2935,
+      "nmi_kmeans": 0.4221,
+      "ari_ward": 0.2139,
+      "nmi_ward": 0.4002,
+      "asw_cell": 0.5105,
+      "avg_bio": 0.4087,
+      "asw_batch": 0.8317,
+      "graph_connectivity": 0.9064,
+      "ilisi_norm": 0.1035,
+      "avg_batch": 0.6139,
+      "overall_scib": 0.4908,
+      "knn_purity_15": 0.754,
+      "cross_batch_purity_15": 0.7775,
+      "rare_class_asw": 0.6278
+    },
+    "Geneformer V2 104M": {
+      "ari_kmeans": 0.2855,
+      "nmi_kmeans": 0.368,
+      "ari_ward": 0.1681,
+      "nmi_ward": 0.2622,
+      "asw_cell": 0.487,
+      "avg_bio": 0.3802,
+      "asw_batch": 0.8821,
+      "graph_connectivity": 0.6425,
+      "ilisi_norm": 0.0851,
+      "avg_batch": 0.5365,
+      "overall_scib": 0.4427,
+      "knn_purity_15": 0.7707,
+      "cross_batch_purity_15": 0.8502,
+      "rare_class_asw": 0.5807
+    },
+    "scFoundation": {
+      "ari_kmeans": 0.3296,
+      "nmi_kmeans": 0.5082,
+      "ari_ward": 0.3182,
+      "nmi_ward": 0.5,
+      "asw_cell": 0.5368,
+      "avg_bio": 0.4582,
+      "asw_batch": 0.8351,
+      "graph_connectivity": 0.8783,
+      "ilisi_norm": 0.0887,
+      "avg_batch": 0.6007,
+      "overall_scib": 0.5152,
+      "knn_purity_15": 0.8768,
+      "cross_batch_purity_15": 0.8799,
+      "rare_class_asw": 0.6114
+    },
+    "scBERT (mean all)": {
+      "ari_kmeans": 0.0226,
+      "nmi_kmeans": 0.0718,
+      "ari_ward": 0.0218,
+      "nmi_ward": 0.0799,
+      "asw_cell": 0.4159,
+      "avg_bio": 0.1701,
+      "asw_batch": 0.6473,
+      "graph_connectivity": 0.4085,
+      "ilisi_norm": 0.2502,
+      "avg_batch": 0.4353,
+      "overall_scib": 0.2762,
+      "knn_purity_15": 0.3708,
+      "cross_batch_purity_15": 0.2828,
+      "rare_class_asw": 0.4779
+    },
+    "scBERT (mean detected)": {
+      "ari_kmeans": 0.0342,
+      "nmi_kmeans": 0.0894,
+      "ari_ward": 0.0301,
+      "nmi_ward": 0.0784,
+      "asw_cell": 0.3965,
+      "avg_bio": 0.1734,
+      "asw_batch": 0.5899,
+      "graph_connectivity": 0.4419,
+      "ilisi_norm": 0.2276,
+      "avg_batch": 0.4198,
+      "overall_scib": 0.2719,
+      "knn_purity_15": 0.4016,
+      "cross_batch_purity_15": 0.3189,
+      "rare_class_asw": 0.4457
+    },
+    "scBERT (max)": {
+      "ari_kmeans": 0.0422,
+      "nmi_kmeans": 0.1042,
+      "ari_ward": 0.0409,
+      "nmi_ward": 0.1114,
+      "asw_cell": 0.4611,
+      "avg_bio": 0.2025,
+      "asw_batch": 0.8099,
+      "graph_connectivity": 0.5974,
+      "ilisi_norm": 0.2009,
+      "avg_batch": 0.5361,
+      "overall_scib": 0.3359,
+      "knn_purity_15": 0.4652,
+      "cross_batch_purity_15": 0.3974,
+      "rare_class_asw": 0.479
+    }
+  }
+}

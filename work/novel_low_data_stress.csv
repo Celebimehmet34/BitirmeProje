@@ -1,0 +1,61 @@
+method,train_fraction,logreg_macro_f1_mean,logreg_macro_f1_std,knn5_macro_f1_mean,knn5_macro_f1_std,tissue
+Autoencoder (64D),0.1,0.7727,0.0091,0.669,0.0086,kang_2000
+Autoencoder (64D),0.25,0.8356,0.0069,0.7668,0.0049,kang_2000
+Autoencoder (64D),0.5,0.8635,0.01,0.8099,0.0087,kang_2000
+Autoencoder (64D),1.0,0.8867,0.0,0.8301,0.0,kang_2000
+scGPT,0.1,0.8606,0.0086,0.7524,0.0164,kang_2000
+scGPT,0.25,0.9031,0.0078,0.8439,0.0138,kang_2000
+scGPT,0.5,0.9139,0.0032,0.8739,0.0086,kang_2000
+scGPT,1.0,0.9143,0.0,0.895,0.0,kang_2000
+Geneformer V2 104M,0.1,0.8174,0.015,0.6917,0.0132,kang_2000
+Geneformer V2 104M,0.25,0.9008,0.0052,0.8169,0.0081,kang_2000
+Geneformer V2 104M,0.5,0.9227,0.0064,0.869,0.01,kang_2000
+Geneformer V2 104M,1.0,0.93,0.0,0.8881,0.0,kang_2000
+scFoundation,0.1,0.8892,0.0282,0.8197,0.0308,kang_2000
+scFoundation,0.25,0.926,0.0062,0.9222,0.0044,kang_2000
+scFoundation,0.5,0.9259,0.0031,0.931,0.004,kang_2000
+scFoundation,1.0,0.9346,0.0,0.9395,0.0,kang_2000
+scBERT (mean detected),0.1,0.4096,0.0222,0.3613,0.024,kang_2000
+scBERT (mean detected),0.25,0.5105,0.0023,0.4081,0.0102,kang_2000
+scBERT (mean detected),0.5,0.5882,0.0004,0.4452,0.006,kang_2000
+scBERT (mean detected),1.0,0.6561,0.0,0.467,0.0,kang_2000
+Autoencoder (64D),0.1,0.804,0.0037,0.7243,0.0136,pancreas_2000
+Autoencoder (64D),0.25,0.9032,0.0065,0.8494,0.0152,pancreas_2000
+Autoencoder (64D),0.5,0.8919,0.0096,0.8869,0.0108,pancreas_2000
+Autoencoder (64D),1.0,0.9131,0.0,0.9113,0.0,pancreas_2000
+scGPT,0.1,0.7254,0.0189,0.5626,0.0095,pancreas_2000
+scGPT,0.25,0.7385,0.0128,0.6589,0.0081,pancreas_2000
+scGPT,0.5,0.7822,0.0115,0.7161,0.0021,pancreas_2000
+scGPT,1.0,0.8043,0.0,0.749,0.0,pancreas_2000
+Geneformer V2 104M,0.1,0.6327,0.0331,0.3989,0.0497,pancreas_2000
+Geneformer V2 104M,0.25,0.7672,0.016,0.5743,0.0308,pancreas_2000
+Geneformer V2 104M,0.5,0.8304,0.0093,0.6662,0.0143,pancreas_2000
+Geneformer V2 104M,1.0,0.8683,0.0,0.718,0.0,pancreas_2000
+scFoundation,0.1,0.8619,0.0087,0.598,0.0166,pancreas_2000
+scFoundation,0.25,0.8799,0.0025,0.7276,0.0196,pancreas_2000
+scFoundation,0.5,0.9141,0.0054,0.8042,0.0046,pancreas_2000
+scFoundation,1.0,0.9198,0.0,0.8514,0.0,pancreas_2000
+scBERT (mean detected),0.1,0.2749,0.0084,0.1741,0.0164,pancreas_2000
+scBERT (mean detected),0.25,0.3265,0.014,0.1957,0.0079,pancreas_2000
+scBERT (mean detected),0.5,0.4704,0.0191,0.207,0.0035,pancreas_2000
+scBERT (mean detected),1.0,0.5104,0.0,0.2201,0.0,pancreas_2000
+Autoencoder (64D),0.1,0.6315,0.0015,0.608,0.0044,lung_2000
+Autoencoder (64D),0.25,0.6638,0.0101,0.6374,0.0043,lung_2000
+Autoencoder (64D),0.5,0.7056,0.0068,0.6596,0.0008,lung_2000
+Autoencoder (64D),1.0,0.7135,0.0,0.6807,0.0,lung_2000
+scGPT,0.1,0.7269,0.0113,0.6351,0.0031,lung_2000
+scGPT,0.25,0.7781,0.0114,0.6835,0.0053,lung_2000
+scGPT,0.5,0.8371,0.0051,0.693,0.0039,lung_2000
+scGPT,1.0,0.8511,0.0,0.7284,0.0,lung_2000
+Geneformer V2 104M,0.1,0.6951,0.0117,0.617,0.0028,lung_2000
+Geneformer V2 104M,0.25,0.7604,0.0158,0.6792,0.0055,lung_2000
+Geneformer V2 104M,0.5,0.8071,0.0106,0.703,0.0061,lung_2000
+Geneformer V2 104M,1.0,0.8472,0.0,0.7368,0.0,lung_2000
+scFoundation,0.1,0.7489,0.004,0.6637,0.0111,lung_2000
+scFoundation,0.25,0.777,0.0074,0.7104,0.0033,lung_2000
+scFoundation,0.5,0.8235,0.0066,0.7376,0.0039,lung_2000
+scFoundation,1.0,0.8306,0.0,0.7962,0.0,lung_2000
+scBERT (mean detected),0.1,0.244,0.0035,0.1899,0.0105,lung_2000
+scBERT (mean detected),0.25,0.3293,0.001,0.2142,0.0036,lung_2000
+scBERT (mean detected),0.5,0.3848,0.0043,0.2436,0.0072,lung_2000
+scBERT (mean detected),1.0,0.4566,0.0,0.271,0.0,lung_2000

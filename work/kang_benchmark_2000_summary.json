@@ -1,0 +1,112 @@
+{
+  "source": "Kang et al. 2018 processed AnnData, Figshare file 34464122",
+  "source_url": "https://ndownloader.figshare.com/files/34464122",
+  "source_sha256": "e6a5adac64dcdeb36eaba27db49b63e0c64bb0ed4a64c6705971506b41c39830",
+  "hgnc_url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+  "hgnc_sha256": "3944cdad7affce5bc2c7d63d7079d7e68762ed28ef414fc287cc0f57c4b0d78f",
+  "selection": "Exclude Megakaryocytes; proportional largest-remainder sampling in each donor x cell-type stratum",
+  "sample_size": 2000,
+  "seed": 20261110,
+  "source_shape": [
+    24673,
+    15706
+  ],
+  "benchmark_shape": [
+    2000,
+    15706
+  ],
+  "donor_counts": {
+    "patient_101": 165,
+    "patient_107": 84,
+    "patient_1015": 415,
+    "patient_1016": 273,
+    "patient_1039": 81,
+    "patient_1244": 272,
+    "patient_1256": 336,
+    "patient_1488": 374
+  },
+  "cell_type_counts": {
+    "CD4 T cells": 916,
+    "CD14+ Monocytes": 466,
+    "B cells": 215,
+    "NK cells": 140,
+    "CD8 T cells": 132,
+    "FCGR3A+ Monocytes": 89,
+    "Dendritic cells": 42
+  },
+  "donor_by_cell_type_counts": {
+    "CD4 T cells": {
+      "patient_101": 67,
+      "patient_107": 31,
+      "patient_1015": 146,
+      "patient_1016": 78,
+      "patient_1039": 41,
+      "patient_1244": 163,
+      "patient_1256": 166,
+      "patient_1488": 224
+    },
+    "CD14+ Monocytes": {
+      "patient_101": 39,
+      "patient_107": 32,
+      "patient_1015": 129,
+      "patient_1016": 61,
+      "patient_1039": 24,
+      "patient_1244": 59,
+      "patient_1256": 64,
+      "patient_1488": 58
+    },
+    "B cells": {
+      "patient_101": 20,
+      "patient_107": 8,
+      "patient_1015": 67,
+      "patient_1016": 20,
+      "patient_1039": 5,
+      "patient_1244": 17,
+      "patient_1256": 36,
+      "patient_1488": 42
+    },
+    "NK cells": {
+      "patient_101": 12,
+      "patient_107": 6,
+      "patient_1015": 29,
+      "patient_1016": 15,
+      "patient_1039": 4,
+      "patient_1244": 17,
+      "patient_1256": 35,
+      "patient_1488": 22
+    },
+    "CD8 T cells": {
+      "patient_101": 7,
+      "patient_107": 1,
+      "patient_1015": 12,
+      "patient_1016": 81,
+      "patient_1039": 2,
+      "patient_1244": 3,
+      "patient_1256": 20,
+      "patient_1488": 6
+    },
+    "FCGR3A+ Monocytes": {
+      "patient_101": 15,
+      "patient_107": 4,
+      "patient_1015": 26,
+      "patient_1016": 14,
+      "patient_1039": 3,
+      "patient_1244": 5,
+      "patient_1256": 8,
+      "patient_1488": 14
+    },
+    "Dendritic cells": {
+      "patient_101": 5,
+      "patient_107": 2,
+      "patient_1015": 6,
+      "patient_1016": 4,
+      "patient_1039": 2,
+      "patient_1244": 8,
+      "patient_1256": 7,
+      "patient_1488": 8
+    }
+  },
+  "excluded_cell_type_reason": "Megakaryocytes have 111/132 cells from one donor, preventing a donor-held-out test for that class.",
+  "output": "C:\\BitProRap\\data\\kang_benchmark_2000.h5ad",
+  "manifest": "C:\\BitProRap\\work\\kang_benchmark_2000_manifest.csv"
+}

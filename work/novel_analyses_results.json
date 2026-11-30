@@ -1,0 +1,784 @@
+{
+  "fusion_analysis": {
+    "kang_2000": {
+      "Concat (scFoundation + Geneformer)": {
+        "dim": 3840,
+        "accuracy": 0.968,
+        "macro_f1": 0.9425,
+        "balanced_accuracy": 0.9423
+      },
+      "Concat (scGPT + Geneformer + scFoundation)": {
+        "dim": 4352,
+        "accuracy": 0.9655,
+        "macro_f1": 0.937,
+        "balanced_accuracy": 0.9369
+      },
+      "Concat (Autoencoder + scFoundation)": {
+        "dim": 3136,
+        "accuracy": 0.9625,
+        "macro_f1": 0.9343,
+        "balanced_accuracy": 0.9357
+      },
+      "Learnable Weighted Fusion (3 FMs)": {
+        "accuracy": 0.9705,
+        "macro_f1": 0.945,
+        "balanced_accuracy": 0.9426,
+        "mean_learned_weights": [
+          0.3039,
+          0.3615,
+          0.3346
+        ],
+        "models": [
+          "scGPT",
+          "Geneformer V2 104M",
+          "scFoundation"
+        ]
+      },
+      "Learnable Weighted Fusion (AE + 3 FMs)": {
+        "accuracy": 0.969,
+        "macro_f1": 0.9429,
+        "balanced_accuracy": 0.9393,
+        "mean_learned_weights": [
+          0.2147,
+          0.2485,
+          0.2872,
+          0.2496
+        ],
+        "models": [
+          "Autoencoder",
+          "scGPT",
+          "Geneformer V2 104M",
+          "scFoundation"
+        ]
+      }
+    },
+    "pancreas_2000": {
+      "Concat (scFoundation + Geneformer)": {
+        "dim": 3840,
+        "accuracy": 0.943,
+        "macro_f1": 0.9281,
+        "balanced_accuracy": 0.9238
+      },
+      "Concat (scGPT + Geneformer + scFoundation)": {
+        "dim": 4352,
+        "accuracy": 0.941,
+        "macro_f1": 0.9255,
+        "balanced_accuracy": 0.9206
+      },
+      "Concat (Autoencoder + scFoundation)": {
+        "dim": 3136,
+        "accuracy": 0.9335,
+        "macro_f1": 0.9169,
+        "balanced_accuracy": 0.9113
+      },
+      "Learnable Weighted Fusion (3 FMs)": {
+        "accuracy": 0.949,
+        "macro_f1": 0.9333,
+        "balanced_accuracy": 0.9205,
+        "mean_learned_weights": [
+          0.2914,
+          0.3396,
+          0.369
+        ],
+        "models": [
+          "scGPT",
+          "Geneformer V2 104M",
+          "scFoundation"
+        ]
+      },
+      "Learnable Weighted Fusion (AE + 3 FMs)": {
+        "accuracy": 0.945,
+        "macro_f1": 0.9401,
+        "balanced_accuracy": 0.929,
+        "mean_learned_weights": [
+          0.2166,
+          0.226,
+          0.2881,
+          0.2693
+        ],
+        "models": [
+          "Autoencoder",
+          "scGPT",
+          "Geneformer V2 104M",
+          "scFoundation"
+        ]
+      }
+    },
+    "lung_2000": {
+      "Concat (scFoundation + Geneformer)": {
+        "dim": 3840,
+        "accuracy": 0.938,
+        "macro_f1": 0.8775,
+        "balanced_accuracy": 0.8648
+      },
+      "Concat (scGPT + Geneformer + scFoundation)": {
+        "dim": 4352,
+        "accuracy": 0.9375,
+        "macro_f1": 0.8827,
+        "balanced_accuracy": 0.8721
+      },
+      "Concat (Autoencoder + scFoundation)": {
+        "dim": 3136,
+        "accuracy": 0.914,
+        "macro_f1": 0.8281,
+        "balanced_accuracy": 0.8539
+      },
+      "Learnable Weighted Fusion (3 FMs)": {
+        "accuracy": 0.944,
+        "macro_f1": 0.9011,
+        "balanced_accuracy": 0.8828,
+        "mean_learned_weights": [
+          0.2894,
+          0.3832,
+          0.3274
+        ],
+        "models": [
+          "scGPT",
+          "Geneformer V2 104M",
+          "scFoundation"
+        ]
+      },
+      "Learnable Weighted Fusion (AE + 3 FMs)": {
+        "accuracy": 0.9405,
+        "macro_f1": 0.8857,
+        "balanced_accuracy": 0.8629,
+        "mean_learned_weights": [
+          0.2084,
+          0.2443,
+          0.2965,
+          0.2508
+        ],
+        "models": [
+          "Autoencoder",
+          "scGPT",
+          "Geneformer V2 104M",
+          "scFoundation"
+        ]
+      }
+    }
+  },
+  "low_data_stress_test": [
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.7727,
+      "logreg_macro_f1_std": 0.0091,
+      "knn5_macro_f1_mean": 0.669,
+      "knn5_macro_f1_std": 0.0086,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.8356,
+      "logreg_macro_f1_std": 0.0069,
+      "knn5_macro_f1_mean": 0.7668,
+      "knn5_macro_f1_std": 0.0049,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.8635,
+      "logreg_macro_f1_std": 0.01,
+      "knn5_macro_f1_mean": 0.8099,
+      "knn5_macro_f1_std": 0.0087,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.8867,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.8301,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.8606,
+      "logreg_macro_f1_std": 0.0086,
+      "knn5_macro_f1_mean": 0.7524,
+      "knn5_macro_f1_std": 0.0164,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.9031,
+      "logreg_macro_f1_std": 0.0078,
+      "knn5_macro_f1_mean": 0.8439,
+      "knn5_macro_f1_std": 0.0138,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.9139,
+      "logreg_macro_f1_std": 0.0032,
+      "knn5_macro_f1_mean": 0.8739,
+      "knn5_macro_f1_std": 0.0086,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.9143,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.895,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.8174,
+      "logreg_macro_f1_std": 0.015,
+      "knn5_macro_f1_mean": 0.6917,
+      "knn5_macro_f1_std": 0.0132,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.9008,
+      "logreg_macro_f1_std": 0.0052,
+      "knn5_macro_f1_mean": 0.8169,
+      "knn5_macro_f1_std": 0.0081,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.9227,
+      "logreg_macro_f1_std": 0.0064,
+      "knn5_macro_f1_mean": 0.869,
+      "knn5_macro_f1_std": 0.01,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.93,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.8881,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.8892,
+      "logreg_macro_f1_std": 0.0282,
+      "knn5_macro_f1_mean": 0.8197,
+      "knn5_macro_f1_std": 0.0308,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.926,
+      "logreg_macro_f1_std": 0.0062,
+      "knn5_macro_f1_mean": 0.9222,
+      "knn5_macro_f1_std": 0.0044,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.9259,
+      "logreg_macro_f1_std": 0.0031,
+      "knn5_macro_f1_mean": 0.931,
+      "knn5_macro_f1_std": 0.004,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.9346,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.9395,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.4096,
+      "logreg_macro_f1_std": 0.0222,
+      "knn5_macro_f1_mean": 0.3613,
+      "knn5_macro_f1_std": 0.024,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.5105,
+      "logreg_macro_f1_std": 0.0023,
+      "knn5_macro_f1_mean": 0.4081,
+      "knn5_macro_f1_std": 0.0102,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.5882,
+      "logreg_macro_f1_std": 0.0004,
+      "knn5_macro_f1_mean": 0.4452,
+      "knn5_macro_f1_std": 0.006,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.6561,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.467,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "kang_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.804,
+      "logreg_macro_f1_std": 0.0037,
+      "knn5_macro_f1_mean": 0.7243,
+      "knn5_macro_f1_std": 0.0136,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.9032,
+      "logreg_macro_f1_std": 0.0065,
+      "knn5_macro_f1_mean": 0.8494,
+      "knn5_macro_f1_std": 0.0152,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.8919,
+      "logreg_macro_f1_std": 0.0096,
+      "knn5_macro_f1_mean": 0.8869,
+      "knn5_macro_f1_std": 0.0108,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.9131,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.9113,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.7254,
+      "logreg_macro_f1_std": 0.0189,
+      "knn5_macro_f1_mean": 0.5626,
+      "knn5_macro_f1_std": 0.0095,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.7385,
+      "logreg_macro_f1_std": 0.0128,
+      "knn5_macro_f1_mean": 0.6589,
+      "knn5_macro_f1_std": 0.0081,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.7822,
+      "logreg_macro_f1_std": 0.0115,
+      "knn5_macro_f1_mean": 0.7161,
+      "knn5_macro_f1_std": 0.0021,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.8043,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.749,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.6327,
+      "logreg_macro_f1_std": 0.0331,
+      "knn5_macro_f1_mean": 0.3989,
+      "knn5_macro_f1_std": 0.0497,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.7672,
+      "logreg_macro_f1_std": 0.016,
+      "knn5_macro_f1_mean": 0.5743,
+      "knn5_macro_f1_std": 0.0308,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.8304,
+      "logreg_macro_f1_std": 0.0093,
+      "knn5_macro_f1_mean": 0.6662,
+      "knn5_macro_f1_std": 0.0143,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.8683,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.718,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.8619,
+      "logreg_macro_f1_std": 0.0087,
+      "knn5_macro_f1_mean": 0.598,
+      "knn5_macro_f1_std": 0.0166,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.8799,
+      "logreg_macro_f1_std": 0.0025,
+      "knn5_macro_f1_mean": 0.7276,
+      "knn5_macro_f1_std": 0.0196,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.9141,
+      "logreg_macro_f1_std": 0.0054,
+      "knn5_macro_f1_mean": 0.8042,
+      "knn5_macro_f1_std": 0.0046,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.9198,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.8514,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.2749,
+      "logreg_macro_f1_std": 0.0084,
+      "knn5_macro_f1_mean": 0.1741,
+      "knn5_macro_f1_std": 0.0164,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.3265,
+      "logreg_macro_f1_std": 0.014,
+      "knn5_macro_f1_mean": 0.1957,
+      "knn5_macro_f1_std": 0.0079,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.4704,
+      "logreg_macro_f1_std": 0.0191,
+      "knn5_macro_f1_mean": 0.207,
+      "knn5_macro_f1_std": 0.0035,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.5104,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.2201,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "pancreas_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.6315,
+      "logreg_macro_f1_std": 0.0015,
+      "knn5_macro_f1_mean": 0.608,
+      "knn5_macro_f1_std": 0.0044,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.6638,
+      "logreg_macro_f1_std": 0.0101,
+      "knn5_macro_f1_mean": 0.6374,
+      "knn5_macro_f1_std": 0.0043,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.7056,
+      "logreg_macro_f1_std": 0.0068,
+      "knn5_macro_f1_mean": 0.6596,
+      "knn5_macro_f1_std": 0.0008,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "Autoencoder (64D)",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.7135,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.6807,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.7269,
+      "logreg_macro_f1_std": 0.0113,
+      "knn5_macro_f1_mean": 0.6351,
+      "knn5_macro_f1_std": 0.0031,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.7781,
+      "logreg_macro_f1_std": 0.0114,
+      "knn5_macro_f1_mean": 0.6835,
+      "knn5_macro_f1_std": 0.0053,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.8371,
+      "logreg_macro_f1_std": 0.0051,
+      "knn5_macro_f1_mean": 0.693,
+      "knn5_macro_f1_std": 0.0039,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scGPT",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.8511,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.7284,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.6951,
+      "logreg_macro_f1_std": 0.0117,
+      "knn5_macro_f1_mean": 0.617,
+      "knn5_macro_f1_std": 0.0028,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.7604,
+      "logreg_macro_f1_std": 0.0158,
+      "knn5_macro_f1_mean": 0.6792,
+      "knn5_macro_f1_std": 0.0055,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.8071,
+      "logreg_macro_f1_std": 0.0106,
+      "knn5_macro_f1_mean": 0.703,
+      "knn5_macro_f1_std": 0.0061,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "Geneformer V2 104M",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.8472,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.7368,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.7489,
+      "logreg_macro_f1_std": 0.004,
+      "knn5_macro_f1_mean": 0.6637,
+      "knn5_macro_f1_std": 0.0111,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.777,
+      "logreg_macro_f1_std": 0.0074,
+      "knn5_macro_f1_mean": 0.7104,
+      "knn5_macro_f1_std": 0.0033,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.8235,
+      "logreg_macro_f1_std": 0.0066,
+      "knn5_macro_f1_mean": 0.7376,
+      "knn5_macro_f1_std": 0.0039,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scFoundation",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.8306,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.7962,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 0.1,
+      "logreg_macro_f1_mean": 0.244,
+      "logreg_macro_f1_std": 0.0035,
+      "knn5_macro_f1_mean": 0.1899,
+      "knn5_macro_f1_std": 0.0105,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 0.25,
+      "logreg_macro_f1_mean": 0.3293,
+      "logreg_macro_f1_std": 0.001,
+      "knn5_macro_f1_mean": 0.2142,
+      "knn5_macro_f1_std": 0.0036,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 0.5,
+      "logreg_macro_f1_mean": 0.3848,
+      "logreg_macro_f1_std": 0.0043,
+      "knn5_macro_f1_mean": 0.2436,
+      "knn5_macro_f1_std": 0.0072,
+      "tissue": "lung_2000"
+    },
+    {
+      "method": "scBERT (mean detected)",
+      "train_fraction": 1.0,
+      "logreg_macro_f1_mean": 0.4566,
+      "logreg_macro_f1_std": 0.0,
+      "knn5_macro_f1_mean": 0.271,
+      "knn5_macro_f1_std": 0.0,
+      "tissue": "lung_2000"
+    }
+  ],
+  "kang_cross_condition_shift": [
+    {
+      "direction": "ctrl->stim",
+      "method": "Autoencoder (64D)",
+      "logreg_acc": 0.9008,
+      "logreg_macro_f1": 0.7394,
+      "knn5_acc": 0.874,
+      "knn5_macro_f1": 0.7322
+    },
+    {
+      "direction": "ctrl->stim",
+      "method": "scGPT",
+      "logreg_acc": 0.9008,
+      "logreg_macro_f1": 0.8258,
+      "knn5_acc": 0.9127,
+      "knn5_macro_f1": 0.8384
+    },
+    {
+      "direction": "ctrl->stim",
+      "method": "Geneformer V2 104M",
+      "logreg_acc": 0.9524,
+      "logreg_macro_f1": 0.9177,
+      "knn5_acc": 0.9494,
+      "knn5_macro_f1": 0.8936
+    },
+    {
+      "direction": "ctrl->stim",
+      "method": "scFoundation",
+      "logreg_acc": 0.8909,
+      "logreg_macro_f1": 0.8078,
+      "knn5_acc": 0.9524,
+      "knn5_macro_f1": 0.917
+    },
+    {
+      "direction": "ctrl->stim",
+      "method": "scBERT (mean detected)",
+      "logreg_acc": 0.8234,
+      "logreg_macro_f1": 0.6386,
+      "knn5_acc": 0.6796,
+      "knn5_macro_f1": 0.4528
+    },
+    {
+      "direction": "stim->ctrl",
+      "method": "Autoencoder (64D)",
+      "logreg_acc": 0.7298,
+      "logreg_macro_f1": 0.636,
+      "knn5_acc": 0.7591,
+      "knn5_macro_f1": 0.6184
+    },
+    {
+      "direction": "stim->ctrl",
+      "method": "scGPT",
+      "logreg_acc": 0.8085,
+      "logreg_macro_f1": 0.7271,
+      "knn5_acc": 0.9113,
+      "knn5_macro_f1": 0.8519
+    },
+    {
+      "direction": "stim->ctrl",
+      "method": "Geneformer V2 104M",
+      "logreg_acc": 0.9496,
+      "logreg_macro_f1": 0.9103,
+      "knn5_acc": 0.8972,
+      "knn5_macro_f1": 0.8251
+    },
+    {
+      "direction": "stim->ctrl",
+      "method": "scFoundation",
+      "logreg_acc": 0.9173,
+      "logreg_macro_f1": 0.836,
+      "knn5_acc": 0.9506,
+      "knn5_macro_f1": 0.915
+    },
+    {
+      "direction": "stim->ctrl",
+      "method": "scBERT (mean detected)",
+      "logreg_acc": 0.7107,
+      "logreg_macro_f1": 0.4507,
+      "knn5_acc": 0.6169,
+      "knn5_macro_f1": 0.3673
+    }
+  ]
+}
