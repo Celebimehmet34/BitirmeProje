@@ -11,6 +11,17 @@ Bu depo; `scGPT`, `Geneformer V2 104M`, `scFoundation` ve `scBERT` ön eğitimli
 - **İlk Kang PBMC Açıklamalı Karşılaştırma:** [`work/ACIKLAMALI_KARSILASTIRMA_TR.md`](work/ACIKLAMALI_KARSILASTIRMA_TR.md)
 - **Ara Rapor 1 (LaTeX / PDF):** [`arge.tex`](arge.tex), [`arge.pdf`](arge.pdf)
 
+## Web Arayüzü
+
+Tüm analizler, veri yükleme ve otomatik ön hazırlıkla birlikte web arayüzünden çalıştırılabilir:
+
+```bash
+pip install -r webapp/requirements.txt
+python webapp/run.py   # http://127.0.0.1:8000
+```
+
+Ayrıntılar: [`webapp/README.md`](webapp/README.md)
+
 ## Dizin Yapısı
 
 - `data/`: 3 dokuya ait 2.000'er hücrelik tabakalı benchmark dosyaları (`kang_benchmark_2000.h5ad`, `pancreas_benchmark_2000.h5ad`, `lung_benchmark_2000.h5ad`) ve veri kaynağı belgeleri ([`data/README.md`](data/README.md)). *(Ham büyük `.h5ad` dosyaları ve model ağırlıkları boyut nedeniyle repoya eklenmemiştir.)*

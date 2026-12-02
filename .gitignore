@@ -54,3 +54,6 @@ work/model_input_validation.json
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+
+# Web arayüzü çalışma verileri (yüklenen dosyalar, temsiller, sonuçlar)
+webapp/storage/
