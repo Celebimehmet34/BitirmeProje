@@ -70,6 +70,27 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     border-radius: 3px;
     color: #0f172a;
   }}
+  pre {{
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 7px 10px;
+    font-size: 8.2pt;
+    white-space: pre-wrap;
+    word-break: break-all;
+    margin: 6px 0 9px 0;
+  }}
+  pre code {{
+    background: transparent;
+    padding: 0;
+  }}
+  blockquote {{
+    border-left: 3px solid #163b5c;
+    background: #f8fafc;
+    margin: 8px 0;
+    padding: 6px 10px;
+    color: #1e293b;
+  }}
   a {{
     color: #1d4ed8;
     text-decoration: none;
