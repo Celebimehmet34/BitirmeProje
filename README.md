@@ -7,9 +7,9 @@ Bu depo; `scGPT`, `Geneformer V2 104M`, `scFoundation` ve `scBERT` ön eğitimli
 
 ## Raporlar ve Özetler
 
-- **Üç Doku Kapsamlı Karşılaştırma Raporu:** [`work/UC_DOKU_KARSILASTIRMA_RAPORU_TR.md`](work/UC_DOKU_KARSILASTIRMA_RAPORU_TR.md)
-- **İlk Kang PBMC Açıklamalı Karşılaştırma:** [`work/ACIKLAMALI_KARSILASTIRMA_TR.md`](work/ACIKLAMALI_KARSILASTIRMA_TR.md)
-- **Ara Rapor 1 (LaTeX / PDF):** [`arge.tex`](arge.tex), [`arge.pdf`](arge.pdf)
+- **Üç Doku Kapsamlı Karşılaştırma Raporu:** [`raporlar/UC_DOKU_KARSILASTIRMA_RAPORU_TR.md`](raporlar/UC_DOKU_KARSILASTIRMA_RAPORU_TR.md) ([PDF](raporlar/pdf/UC_DOKU_KARSILASTIRMA_RAPORU_TR.pdf))
+- **İlk Kang PBMC Açıklamalı Karşılaştırma:** [`raporlar/ACIKLAMALI_KARSILASTIRMA_TR.md`](raporlar/ACIKLAMALI_KARSILASTIRMA_TR.md)
+- **Ara Rapor 1 (LaTeX / PDF):** [`makale/arge.tex`](makale/arge.tex), [`makale/arge.pdf`](makale/arge.pdf), [`makale/kaynaklar.bib`](makale/kaynaklar.bib)
 
 ## Web Arayüzü
 
@@ -33,6 +33,8 @@ Ayrıntılar: [`webapp/README.md`](webapp/README.md)
   - `analyze_bio_and_costs.py`: Hata çiftleri ve biyolojik marker gen gradyanı analizi.
   - `*_comprehensive_results.json`, `*_summary.csv`, `novel_*.json/csv`: Üretilen tüm sayısal sonuçlar ve hazır hücre embedding dosyaları (`*_2000_embeddings.h5ad`).
 - `colab/`: İlk pilot Google Colab defterleri.
+- `raporlar/`: Türkçe raporlar (`.md`, `.html`); PDF çıktıları `raporlar/pdf/` altında.
+- `makale/`: Ara rapor LaTeX kaynağı (`arge.tex`), kaynakça (`kaynaklar.bib`), derlenmiş PDF ve logo.
 
 ## Hızlı Yeniden Çalıştırma (Hazır Embedding'lerle)
 

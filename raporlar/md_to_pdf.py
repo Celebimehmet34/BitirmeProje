@@ -151,7 +151,7 @@ def main():
     args = parser.parse_args()
 
     md_path = Path(args.input).resolve()
-    pdf_path = Path(args.output).resolve() if args.output else md_path.with_suffix(".pdf")
+    pdf_path = Path(args.output).resolve() if args.output else md_path.parent / "pdf" / md_path.with_suffix(".pdf").name
     convert_md_to_pdf(md_path, pdf_path)
     print(f"Created PDF: {pdf_path} ({pdf_path.stat().st_size} bytes)")
 

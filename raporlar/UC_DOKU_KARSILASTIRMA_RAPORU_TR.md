@@ -22,7 +22,7 @@ Bu rapor, ilk Kang PBMC pilot çalışmasının ([`ACIKLAMALI_KARSILASTIRMA_TR.m
   - `Harmony (HVG+PCA)` (`harmonypy==0.0.10`): Etiketsiz kümeleme ve batch entegrasyonu karşılaştırması için.
 - **Hazır Modeller (Foundation Models):** `scGPT` (512D), `Geneformer V2 104M` (768D), `scFoundation` (3.072D, uzun hücreler için FP16 autocast ile ≤0,66 GB VRAM), `scBERT` (200D; `mean all`, `mean detected`, `max` havuzlamaları).
 - **4 Sınıflandırıcı (Leave-One-Group-Out CV):** `kNN-5` (kosinüs), `LogReg` (L2 lineer probe), `SVM-RBF`, `MLP` (256→128).
-- **Kümeleme, Entegrasyon ve Biyolojik Anlamlılık ([`evaluate_benchmark.py`](evaluate_benchmark.py)):** `ARI`, `NMI`, `ASW_cell`, `AvgBIO`, `ASW_batch`, `Graph Connectivity`, `iLISI_norm`, `AvgBatch`, `Overall scIB (0.6·AvgBIO + 0.4·AvgBatch)`, `cross_batch_purity_15`, `rare_class_asw` ve `condition_asw_within_celltype`.
+- **Kümeleme, Entegrasyon ve Biyolojik Anlamlılık ([`evaluate_benchmark.py`](../work/evaluate_benchmark.py)):** `ARI`, `NMI`, `ASW_cell`, `AvgBIO`, `ASW_batch`, `Graph Connectivity`, `iLISI_norm`, `AvgBatch`, `Overall scIB (0.6·AvgBIO + 0.4·AvgBatch)`, `cross_batch_purity_15`, `rare_class_asw` ve `condition_asw_within_celltype`.
 
 ---
 
@@ -65,7 +65,7 @@ Bu rapor, ilk Kang PBMC pilot çalışmasının ([`ACIKLAMALI_KARSILASTIRMA_TR.m
 
 ---
 
-## 4. Özgün Analizler ([`run_novel_analyses.py`](run_novel_analyses.py) & [`analyze_bio_and_costs.py`](analyze_bio_and_costs.py))
+## 4. Özgün Analizler ([`run_novel_analyses.py`](../work/run_novel_analyses.py) & [`analyze_bio_and_costs.py`](../work/analyze_bio_and_costs.py))
 
 ### 4.1 Öğrenilebilir Ağırlıklı Temsil Füzyonu (Representation Fusion)
 
@@ -105,7 +105,7 @@ Bu rapor, ilk Kang PBMC pilot çalışmasının ([`ACIKLAMALI_KARSILASTIRMA_TR.m
 
 - Uyarılmamış (`ctrl`) hücrelerde eğitilip interferon-uyarılmış (`stim`) hücrelere genellemede (ve tersinde) **sıra tabanlı Geneformer** (`0,9177` / `0,9103` LogReg) ve **scFoundation** (`0,9170` / `0,9150` kNN-5), klasik `Autoencoder`'ı (`0,7394` / `0,6360`) **+18 ila +27 puan** geride bıraktı.
 
-### 4.4 Biyolojik Hata ve Marker Gen Gradyanı Analizi ([`biological_error_analysis.json`](biological_error_analysis.json))
+### 4.4 Biyolojik Hata ve Marker Gen Gradyanı Analizi ([`biological_error_analysis.json`](../work/biological_error_analysis.json))
 
 - **PBMC (`scFoundation`):** En sık karışma `CD8 T → NK` (14 hücre). Karışan bu hücrelerde T-hücre marker'ları (`CD3D`: `2,155 → 0,745 → 0,099`, `CD2`: `1,998 → 1,063 → 0,544`) düşerken sitotoksik NK marker'ları (`TYROBP`: `0,138 → 0,808 → 1,653`, `GNLY`: `2,591 → 2,891 → 4,708`) yükselmektedir; yani hatalar biyolojik olarak geçiş sınırındaki sitotoksik T/NK hücrelerinde yoğunlaşmaktadır.
 - **Akciğer (`scGPT`):** En sık karışma `AT2 → endotelyal hücre` (10 hücre); bu 10 hücrede endotelyal marker'lar (`CLDN5`: `0,222 → 1,092 → 2,470`, `LDB2`: `0,276 → 1,269 → 2,780`) belirgin biçimde yükselmiştir.
@@ -115,6 +115,6 @@ Bu rapor, ilk Kang PBMC pilot çalışmasının ([`ACIKLAMALI_KARSILASTIRMA_TR.m
 ## 5. Üretilen Ana Dosyalar
 
 - 3 Doku Benchmark Girdileri: [`../data/kang_benchmark_2000.h5ad`](../data/kang_benchmark_2000.h5ad), [`../data/pancreas_benchmark_2000.h5ad`](../data/pancreas_benchmark_2000.h5ad), [`../data/lung_benchmark_2000.h5ad`](../data/lung_benchmark_2000.h5ad)
-- Değerlendirme & Analiz Kodları: [`evaluate_benchmark.py`](evaluate_benchmark.py), [`prepare_tissue_benchmarks.py`](prepare_tissue_benchmarks.py), [`run_novel_analyses.py`](run_novel_analyses.py), [`analyze_bio_and_costs.py`](analyze_bio_and_costs.py)
-- Doku Bazlı Ölçümler: [`kang_2000_comprehensive_results.json`](kang_2000_comprehensive_results.json), [`pancreas_2000_comprehensive_results.json`](pancreas_2000_comprehensive_results.json), [`lung_2000_comprehensive_results.json`](lung_2000_comprehensive_results.json)
-- Özgün Analiz Çıktıları: [`novel_analyses_results.json`](novel_analyses_results.json), [`novel_low_data_stress.csv`](novel_low_data_stress.csv), [`novel_kang_cross_condition.csv`](novel_kang_cross_condition.csv), [`biological_error_analysis.json`](biological_error_analysis.json)
+- Değerlendirme & Analiz Kodları: [`evaluate_benchmark.py`](../work/evaluate_benchmark.py), [`prepare_tissue_benchmarks.py`](../work/prepare_tissue_benchmarks.py), [`run_novel_analyses.py`](../work/run_novel_analyses.py), [`analyze_bio_and_costs.py`](../work/analyze_bio_and_costs.py)
+- Doku Bazlı Ölçümler: [`kang_2000_comprehensive_results.json`](../work/kang_2000_comprehensive_results.json), [`pancreas_2000_comprehensive_results.json`](../work/pancreas_2000_comprehensive_results.json), [`lung_2000_comprehensive_results.json`](../work/lung_2000_comprehensive_results.json)
+- Özgün Analiz Çıktıları: [`novel_analyses_results.json`](../work/novel_analyses_results.json), [`novel_low_data_stress.csv`](../work/novel_low_data_stress.csv), [`novel_kang_cross_condition.csv`](../work/novel_kang_cross_condition.csv), [`biological_error_analysis.json`](../work/biological_error_analysis.json)

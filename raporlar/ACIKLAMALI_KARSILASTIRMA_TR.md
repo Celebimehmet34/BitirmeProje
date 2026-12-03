@@ -157,15 +157,15 @@ F1 ve makro ortalama tanımları [scikit-learn belgesinde](https://scikit-learn.
 ## Üretilen dosyalar
 
 - Ortak 2.000 hücrelik veri: [`../data/kang_benchmark_2000.h5ad`](../data/kang_benchmark_2000.h5ad)
-- Hücre seçim manifestosu: [`kang_benchmark_2000_manifest.csv`](kang_benchmark_2000_manifest.csv)
-- Örnekleme ve donör dağılımı: [`kang_benchmark_2000_summary.json`](kang_benchmark_2000_summary.json)
-- Genel ve sınıf bazında ölçümler: [`benchmark_2000_donor_holdout_results.json`](benchmark_2000_donor_holdout_results.json)
-- Hücre bazında tahminler: [`benchmark_2000_donor_holdout_predictions.csv`](benchmark_2000_donor_holdout_predictions.csv)
-- scGPT embedding: [`scgpt_local_2000_embeddings.h5ad`](scgpt_local_2000_embeddings.h5ad)
-- Geneformer embedding: [`geneformer_local_2000_embeddings.h5ad`](geneformer_local_2000_embeddings.h5ad)
-- scFoundation embedding: [`scfoundation_local_2000_embeddings.h5ad`](scfoundation_local_2000_embeddings.h5ad)
-- scBERT embedding ve alternatif havuzlamalar: [`scbert_local_2000_embeddings.h5ad`](scbert_local_2000_embeddings.h5ad)
-- Örnekleme kodu: [`make_kang_benchmark_2000.py`](make_kang_benchmark_2000.py)
-- Değerlendirme kodu: [`evaluate_pilot.py`](evaluate_pilot.py)
+- Hücre seçim manifestosu: [`kang_benchmark_2000_manifest.csv`](../work/kang_benchmark_2000_manifest.csv)
+- Örnekleme ve donör dağılımı: [`kang_benchmark_2000_summary.json`](../work/kang_benchmark_2000_summary.json)
+- Genel ve sınıf bazında ölçümler: [`benchmark_2000_donor_holdout_results.json`](../work/benchmark_2000_donor_holdout_results.json)
+- Hücre bazında tahminler: [`benchmark_2000_donor_holdout_predictions.csv`](../work/benchmark_2000_donor_holdout_predictions.csv)
+- scGPT embedding: [`scgpt_local_2000_embeddings.h5ad`](../work/scgpt_local_2000_embeddings.h5ad)
+- Geneformer embedding: [`geneformer_local_2000_embeddings.h5ad`](../work/geneformer_local_2000_embeddings.h5ad)
+- scFoundation embedding: [`scfoundation_local_2000_embeddings.h5ad`](../work/scfoundation_local_2000_embeddings.h5ad)
+- scBERT embedding ve alternatif havuzlamalar: [`scbert_local_2000_embeddings.h5ad`](../work/scbert_local_2000_embeddings.h5ad)
+- Örnekleme kodu: [`make_kang_benchmark_2000.py`](../work/make_kang_benchmark_2000.py)
+- Değerlendirme kodu: [`evaluate_pilot.py`](../work/evaluate_pilot.py)
 
 Özgün veri kaynağı: [Kang 2018 işlenmiş AnnData, Figshare dosyası 34464122](https://ndownloader.figshare.com/files/34464122). Örnekleme tohumu `20261110` olarak sabitlendi; kaynak veri ve HGNC eşleme dosyasının SHA-256 özetleri `kang_benchmark_2000_summary.json` içinde kayıtlıdır.
