@@ -36,9 +36,21 @@ from evaluate_benchmark import fit_transform_autoencoder, normalize_log1p, selec
 
 
 class WeightedFusionClassifier(nn.Module):
-    """Project multiple model embeddings to a shared dimension and combine with learnable weights."""
+    """Project multiple model embeddings to a shared dimension and combine them with softmax weights.
 
-    def __init__(self, dims: list[int], num_classes: int, proj_dim: int = 128, dropout: float = 0.2):
+    learn_weights=False keeps the weights fixed at 1/M (equal-weight ablation): the projection
+    layers and classifier head are identical, so any difference isolates the effect of learning
+    the weights.
+    """
+
+    def __init__(
+        self,
+        dims: list[int],
+        num_classes: int,
+        proj_dim: int = 128,
+        dropout: float = 0.2,
+        learn_weights: bool = True,
+    ):
         super().__init__()
         self.projectors = nn.ModuleList(
             [
@@ -51,7 +63,10 @@ class WeightedFusionClassifier(nn.Module):
                 for d in dims
             ]
         )
-        self.logits = nn.Parameter(torch.zeros(len(dims)))
+        if learn_weights:
+            self.logits = nn.Parameter(torch.zeros(len(dims)))
+        else:
+            self.register_buffer("logits", torch.zeros(len(dims)))
         self.head = nn.Linear(proj_dim, num_classes)
 
     def forward(self, xs: list[torch.Tensor]):
@@ -83,6 +98,71 @@ def load_tissue_bundle(tag: str, input_path: Path, batch_key: str):
     return adata, embs
 
 
+FUSION_SEEDS = (42, 43, 44)
+FUSION_PROJ_DIMS = (64, 128)
+FUSION_MAX_EPOCHS = 60
+
+
+def _standardised_tensors(emb_list: list[np.ndarray], fit_idx: np.ndarray, *apply_idx: np.ndarray):
+    """Fit one StandardScaler per representation on fit_idx and return tensors for each index set."""
+    scalers = [StandardScaler().fit(m[fit_idx]) for m in emb_list]
+    return [
+        [torch.from_numpy(sc.transform(m[idx]).astype(np.float32)) for sc, m in zip(scalers, emb_list)]
+        for idx in (fit_idx, *apply_idx)
+    ]
+
+
+def _train_fusion_model(
+    tr_xs: list[torch.Tensor],
+    y_tr: np.ndarray,
+    n_classes: int,
+    proj_dim: int,
+    schedule_epochs: int,
+    stop_epoch: int,
+    learn_weights: bool,
+    device: torch.device,
+    val: tuple[list[torch.Tensor], np.ndarray] | None = None,
+):
+    """Train a fusion model for stop_epoch epochs of a cosine schedule spanning schedule_epochs.
+
+    If val is given, the validation Macro-F1 is recorded after every epoch so that the number of
+    epochs can be chosen without looking at the test group.
+    """
+    model = WeightedFusionClassifier(
+        [x.shape[1] for x in tr_xs], n_classes, proj_dim=proj_dim, learn_weights=learn_weights
+    ).to(device)
+    opt = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=1e-3)
+    sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=schedule_epochs)
+    loss_fn = nn.CrossEntropyLoss()
+    loader = DataLoader(
+        TensorDataset(*tr_xs, torch.from_numpy(y_tr).long()), batch_size=min(128, len(y_tr)), shuffle=True
+    )
+    val_scores = []
+    for _ in range(stop_epoch):
+        model.train()
+        for batch in loader:
+            *bx, by = batch
+            opt.zero_grad(set_to_none=True)
+            logits, _ = model([t.to(device) for t in bx])
+            loss_fn(logits, by.to(device)).backward()
+            opt.step()
+        sched.step()
+        if val is not None:
+            val_xs, y_val = val
+            model.eval()
+            with torch.inference_mode():
+                pred = model([t.to(device) for t in val_xs])[0].argmax(dim=1).cpu().numpy()
+            val_scores.append(f1_score(y_val, pred, labels=np.unique(y_val), average="macro", zero_division=0))
+    model.eval()
+    return model, val_scores
+
+
+def _predict_fusion(model, xs: list[torch.Tensor], device: torch.device):
+    with torch.inference_mode():
+        logits, w = model([t.to(device) for t in xs])
+    return logits.argmax(dim=1).cpu().numpy(), w.cpu().numpy()
+
+
 def train_eval_learnable_fusion(
     emb_list: list[np.ndarray],
     labels: np.ndarray,
@@ -90,7 +170,9 @@ def train_eval_learnable_fusion(
     seed: int = 42,
     proj_dim: int = 128,
     epochs: int = 45,
+    learn_weights: bool = True,
 ):
+    """Single-seed LOGO evaluation with fixed hyperparameters (used by the web app)."""
     set_all_seeds(seed)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     le = LabelEncoder()
@@ -100,48 +182,104 @@ def train_eval_learnable_fusion(
 
     preds = np.empty(len(labels), dtype=object)
     fold_weights = []
-
     for fold_idx, (train_idx, test_idx) in enumerate(folds):
         set_all_seeds(seed + fold_idx)
-        scalers = [StandardScaler() for _ in emb_list]
-        tr_xs = [torch.from_numpy(sc.fit_transform(m[train_idx]).astype(np.float32)) for sc, m in zip(scalers, emb_list)]
-        te_xs = [torch.from_numpy(sc.transform(m[test_idx]).astype(np.float32)) for sc, m in zip(scalers, emb_list)]
-        y_tr = torch.from_numpy(y_int[train_idx]).long()
-
-        model = WeightedFusionClassifier([m.shape[1] for m in emb_list], n_classes, proj_dim=proj_dim).to(device)
-        opt = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=1e-3)
-        sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=epochs)
-        loss_fn = nn.CrossEntropyLoss()
-
-        ds = TensorDataset(*tr_xs, y_tr)
-        loader = DataLoader(ds, batch_size=min(128, len(train_idx)), shuffle=True)
-        model.train()
-        for _ in range(epochs):
-            for batch in loader:
-                *bx, by = batch
-                bx = [t.to(device) for t in bx]
-                by = by.to(device)
-                opt.zero_grad(set_to_none=True)
-                logits, _ = model(bx)
-                loss = loss_fn(logits, by)
-                loss.backward()
-                opt.step()
-            sched.step()
-
-        model.eval()
-        with torch.inference_mode():
-            logits_te, w = model([t.to(device) for t in te_xs])
-            pred_int = logits_te.argmax(dim=1).cpu().numpy()
-            preds[test_idx] = le.inverse_transform(pred_int)
-            fold_weights.append(w.cpu().numpy().tolist())
+        tr_xs, te_xs = _standardised_tensors(emb_list, train_idx, test_idx)
+        model, _ = _train_fusion_model(
+            tr_xs, y_int[train_idx], n_classes, proj_dim, epochs, epochs, learn_weights, device
+        )
+        pred_int, w = _predict_fusion(model, te_xs, device)
+        preds[test_idx] = le.inverse_transform(pred_int)
+        fold_weights.append(w.tolist())
 
     classes = sorted(np.unique(labels).tolist())
+    weights_key = "mean_learned_weights" if learn_weights else "fixed_weights"
     return {
         "accuracy": round(float(accuracy_score(labels, preds)), 4),
         "macro_f1": round(float(f1_score(labels, preds, labels=classes, average="macro", zero_division=0)), 4),
         "balanced_accuracy": round(float(balanced_accuracy_score(labels, preds)), 4),
-        "mean_learned_weights": [round(float(x), 4) for x in np.mean(fold_weights, axis=0)],
+        weights_key: [round(float(x), 4) for x in np.mean(fold_weights, axis=0)],
     }
+
+
+def train_eval_fusion_tuned(
+    emb_list: list[np.ndarray],
+    labels: np.ndarray,
+    batches: np.ndarray,
+    seeds=FUSION_SEEDS,
+    proj_dims=FUSION_PROJ_DIMS,
+    max_epochs: int = FUSION_MAX_EPOCHS,
+    learn_weights: bool = True,
+):
+    """LOGO evaluation of the fusion model, repeated over several seeds.
+
+    In each outer fold, one training group is held out as an inner validation group. The projection
+    size (from proj_dims) and the number of epochs (1..max_epochs) are chosen by validation Macro-F1,
+    and the model is then retrained on all training groups with the chosen settings. The test group
+    is never used for any choice.
+    """
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    le = LabelEncoder()
+    y_int = le.fit_transform(labels)
+    n_classes = len(le.classes_)
+    classes = sorted(np.unique(labels).tolist())
+    folds = list(LeaveOneGroupOut().split(np.zeros(len(labels)), labels, batches))
+
+    per_seed, all_weights, selections = [], [], []
+    for seed in seeds:
+        preds = np.empty(len(labels), dtype=object)
+        for fold_idx, (train_idx, test_idx) in enumerate(folds):
+            rng = np.random.default_rng(seed * 1000 + fold_idx)
+            val_group = rng.choice(np.unique(batches[train_idx]))
+            inner_tr = train_idx[batches[train_idx] != val_group]
+            inner_val = train_idx[batches[train_idx] == val_group]
+
+            in_tr_xs, in_val_xs = _standardised_tensors(emb_list, inner_tr, inner_val)
+            best = None  # (val_f1, proj_dim, epochs)
+            for proj_dim in proj_dims:
+                set_all_seeds(seed + fold_idx)
+                _, scores = _train_fusion_model(
+                    in_tr_xs, y_int[inner_tr], n_classes, proj_dim, max_epochs, max_epochs, learn_weights,
+                    device, val=(in_val_xs, y_int[inner_val]),
+                )
+                ep = int(np.argmax(scores)) + 1  # first epoch reaching the best validation score
+                if best is None or scores[ep - 1] > best[0]:
+                    best = (float(scores[ep - 1]), proj_dim, ep)
+
+            set_all_seeds(seed + fold_idx)
+            tr_xs, te_xs = _standardised_tensors(emb_list, train_idx, test_idx)
+            model, _ = _train_fusion_model(
+                tr_xs, y_int[train_idx], n_classes, best[1], max_epochs, best[2], learn_weights, device
+            )
+            pred_int, w = _predict_fusion(model, te_xs, device)
+            preds[test_idx] = le.inverse_transform(pred_int)
+            all_weights.append(w.tolist())
+            selections.append({
+                "seed": int(seed),
+                "test_group": str(batches[test_idx][0]),
+                "validation_group": str(val_group),
+                "validation_macro_f1": round(best[0], 4),
+                "proj_dim": int(best[1]),
+                "epochs": int(best[2]),
+            })
+        per_seed.append({
+            "seed": int(seed),
+            "accuracy": float(accuracy_score(labels, preds)),
+            "macro_f1": float(f1_score(labels, preds, labels=classes, average="macro", zero_division=0)),
+            "balanced_accuracy": float(balanced_accuracy_score(labels, preds)),
+        })
+
+    out = {}
+    for key in ("macro_f1", "accuracy", "balanced_accuracy"):
+        vals = [r[key] for r in per_seed]
+        out[key] = round(float(np.mean(vals)), 4)
+        out[f"{key}_std"] = round(float(np.std(vals)), 4)
+    out["per_seed"] = [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()} for r in per_seed]
+    out["mean_learned_weights" if learn_weights else "fixed_weights"] = [
+        round(float(x), 4) for x in np.mean(all_weights, axis=0)
+    ]
+    out["hyperparameter_selection"] = selections
+    return out
 
 
 def eval_concat_logreg(emb_list: list[np.ndarray], labels: np.ndarray, batches: np.ndarray, seed: int = 42):
@@ -188,17 +326,20 @@ def run_fusion_analysis(adata, embs, batch_key: str, seed: int = 42):
         if all(k in pool for k in keys):
             results[cname] = eval_concat_logreg([pool[k] for k in keys], labels, batches, seed=seed)
 
-    if all(k in embs for k in ("scGPT", "Geneformer V2 104M", "scFoundation")):
-        keys_3 = ["scGPT", "Geneformer V2 104M", "scFoundation"]
-        w_res = train_eval_learnable_fusion([embs[k] for k in keys_3], labels, batches, seed=seed)
-        w_res["models"] = keys_3
-        results["Learnable Weighted Fusion (3 FMs)"] = w_res
-
-    if all(k in pool for k in ("Autoencoder", "scGPT", "Geneformer V2 104M", "scFoundation")):
-        keys_4 = ["Autoencoder", "scGPT", "Geneformer V2 104M", "scFoundation"]
-        w4 = train_eval_learnable_fusion([pool[k] for k in keys_4], labels, batches, seed=seed)
-        w4["models"] = keys_4
-        results["Learnable Weighted Fusion (AE + 3 FMs)"] = w4
+    fusion_sets = [
+        ("3 FMs", ["scGPT", "Geneformer V2 104M", "scFoundation"]),
+        ("AE + 3 FMs", ["Autoencoder", "scGPT", "Geneformer V2 104M", "scFoundation"]),
+    ]
+    for set_name, keys in fusion_sets:
+        if not all(k in pool for k in keys):
+            continue
+        # Learnable weights vs. the same architecture with weights fixed at 1/M (ablation).
+        # Both are tuned on an inner validation group and repeated over FUSION_SEEDS.
+        for prefix, learn in (("Learnable Weighted Fusion", True), ("Equal-Weight Fusion", False)):
+            print(f"  {prefix} ({set_name})", flush=True)
+            res = train_eval_fusion_tuned([pool[k] for k in keys], labels, batches, learn_weights=learn)
+            res["models"] = keys
+            results[f"{prefix} ({set_name})"] = res
     return results
 
 
@@ -209,15 +350,24 @@ def run_low_data_stress_test(adata, embs, batch_key: str, fractions=(0.1, 0.25, 
     classes = sorted(np.unique(labels).tolist())
     folds = list(LeaveOneGroupOut().split(np.zeros(len(labels)), labels, batches))
 
-    # Add HVG+PCA (full unsupervised projection of top 2000 HVGs for fair stress curve)
+    # Autoencoder baseline, fitted per fold: HVG selection, scaling and AE training use only the
+    # training groups of that fold, so the held-out group is never seen (no leakage). The AE uses
+    # all training-fold cells without labels; only the labelled cells given to the classifier are
+    # subsampled. This matches the fold-clean AE used in run_fusion_analysis.
     log1p_csr = normalize_log1p(adata)
-    all_idx = np.arange(adata.n_obs)
-    x_hvg = select_hvg_dense(log1p_csr, all_idx, n_hvgs=2000)
-    z_ae, _ = fit_transform_autoencoder(x_hvg, all_idx, None, latent_dim=64, epochs=50, seed=42)
-    methods = {"Autoencoder (64D)": z_ae, **embs}
+    ae_fold_mats = []
+    for f_i, (tr, te) in enumerate(folds):
+        x_hvg = select_hvg_dense(log1p_csr, tr, n_hvgs=2000)
+        z_tr, z_te = fit_transform_autoencoder(x_hvg, tr, te, latent_dim=64, epochs=50, seed=42 + f_i)
+        fold_mat = np.zeros((adata.n_obs, z_tr.shape[1]), dtype=np.float32)
+        fold_mat[tr] = z_tr
+        fold_mat[te] = z_te
+        ae_fold_mats.append(fold_mat)
+    # A list holds one matrix per fold; a single array is shared by all folds (frozen FM embeddings).
+    methods = {"Autoencoder (64D)": ae_fold_mats, **embs}
 
     rows = []
-    for m_name, mat in methods.items():
+    for m_name, method_mat in methods.items():
         le = LabelEncoder()
         y_int = le.fit_transform(labels)
         for frac in fractions:
@@ -226,7 +376,8 @@ def run_low_data_stress_test(adata, embs, batch_key: str, fractions=(0.1, 0.25, 
                 rng = np.random.default_rng(s)
                 preds_lr = np.empty(len(labels), dtype=object)
                 preds_knn = np.empty(len(labels), dtype=object)
-                for tr, te in folds:
+                for f_i, (tr, te) in enumerate(folds):
+                    mat = method_mat[f_i] if isinstance(method_mat, list) else method_mat
                     if frac < 1.0:
                         # Stratified subsample within training fold (keep >=1 per class if available)
                         keep_tr = []
@@ -293,7 +444,21 @@ def run_kang_cross_condition(adata, embs, seed: int = 42):
     return out
 
 
+ANALYSES = ("fusion", "stress", "cross")
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--analyses",
+        nargs="+",
+        choices=ANALYSES,
+        default=list(ANALYSES),
+        help="Analyses to run. Results of analyses that are not run are kept from the existing output file.",
+    )
+    args = parser.parse_args()
+    selected = set(args.analyses)
+
     tissues = [
         ("kang_2000", ROOT / "data" / "kang_benchmark_2000.h5ad", "replicate"),
         ("pancreas_2000", ROOT / "data" / "pancreas_benchmark_2000.h5ad", "batch"),
@@ -308,25 +473,29 @@ def main():
         if not embs:
             print(f"[SKIP] No FM embeddings found yet for {tag}", flush=True)
             continue
-        print(f"=== Running novel analyses on {tag} ({len(embs)} FMs loaded) ===", flush=True)
-        all_fusion[tag] = run_fusion_analysis(adata, embs, bkey)
-        stress_rows = run_low_data_stress_test(adata, embs, bkey)
-        for r in stress_rows:
-            r["tissue"] = tag
-        all_stress.extend(stress_rows)
-        if tag == "kang_2000" and "label" in adata.obs:
+        print(f"=== Running {sorted(selected)} on {tag} ({len(embs)} FMs loaded) ===", flush=True)
+        if "fusion" in selected:
+            all_fusion[tag] = run_fusion_analysis(adata, embs, bkey)
+        if "stress" in selected:
+            stress_rows = run_low_data_stress_test(adata, embs, bkey)
+            for r in stress_rows:
+                r["tissue"] = tag
+            all_stress.extend(stress_rows)
+        if "cross" in selected and tag == "kang_2000" and "label" in adata.obs:
             kang_cond = run_kang_cross_condition(adata, embs)
 
-    out = {
-        "fusion_analysis": all_fusion,
-        "low_data_stress_test": all_stress,
-        "kang_cross_condition_shift": kang_cond,
-    }
     out_path = ROOT / "work" / "novel_analyses_results.json"
+    out = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {}
+    if "fusion" in selected:
+        out["fusion_analysis"] = all_fusion
+    if "stress" in selected:
+        out["low_data_stress_test"] = all_stress
+    if "cross" in selected:
+        out["kang_cross_condition_shift"] = kang_cond
     out_path.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
-    if all_stress:
+    if "stress" in selected and all_stress:
         pd.DataFrame(all_stress).to_csv(ROOT / "work" / "novel_low_data_stress.csv", index=False)
-    if kang_cond:
+    if "cross" in selected and kang_cond:
         pd.DataFrame(kang_cond).to_csv(ROOT / "work" / "novel_kang_cross_condition.csv", index=False)
     print(f"Saved: {out_path}", flush=True)
 
