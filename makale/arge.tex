@@ -429,7 +429,7 @@ Package versions, random seeds, pretrained weight identifiers, data splits, and 
 
 \subsection{Feasibility}
 \label{subsec:fizibilite}
-Feasibility is assessed by considering the available software infrastructure, the hardware of the team's personal computers, and the report submission schedule. The following assessment distinguishes documented capabilities from conditions that require pilot measurements.
+Feasibility is assessed by considering the available software infrastructure, the hardware of the team's personal computers, and the 12-week project schedule. The following assessment distinguishes documented capabilities from conditions that require pilot measurements.
 
 \subsubsection{Software Feasibility}
 \label{subsubsec:yazilim_fizibilitesi}
@@ -471,7 +471,7 @@ The execution priorities are to validate the four models on a small subset, extr
 
 \subsubsection{Time Feasibility (Gantt)}
 \label{subsubsec:zaman_fizibilitesi}
-The project started on 9 October 2026. Interim Report 1 is due on 6 November, and Interim Report 2 is due on 4 December. The final report deadline is provisionally set to 31 December 2026. The schedule covers 12 weeks. Figure~\ref{fig:gantt} shows the planned work periods; its bars indicate planned work and do not constitute a record of completed experiments.
+The project runs for 12 weeks, from 9 October to 31 December 2026. The work is divided into twelve work packages (WP1--WP12) and six milestones (M1--M6). Figure~\ref{fig:gantt} shows the planned period of each work package and the week of each milestone, and Table~\ref{tab:haftalar} gives the calendar dates of the weeks. As of Week~8, WP1--WP6 have been completed and WP7 is in progress.
 
 \begin{figure}[htbp]
 \centering
@@ -479,34 +479,36 @@ The project started on 9 October 2026. Interim Report 1 is due on 6 November, an
 \setlength{\tabcolsep}{2pt}
 \renewcommand{\arraystretch}{1.35}
 \newcommand{\gbar}{\rule{0.8\linewidth}{1.05ex}}
+\newcommand{\gms}[1]{$\diamond$\,{\scriptsize #1}}
 \footnotesize
-\begin{tabularx}{\linewidth}{@{}p{5.3cm}*{12}{>{\centering\arraybackslash}X}@{}}
+\begin{tabularx}{\linewidth}{@{}p{6.1cm}*{12}{>{\centering\arraybackslash}X}@{}}
 \toprule
 \textbf{Work package} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
 \midrule
-Literature, aim, and scope & \gbar & \gbar & \gbar & \gbar & & & & & & & & \\
-System analysis and feasibility & & \gbar & \gbar & \gbar & & & & & & & & \\
-Interim Report 1 preparation & & & \gbar & \gbar & \gbar & & & & & & & \\
-Data selection, splits, and setup & & & \gbar & \gbar & \gbar & & & & & & & \\
-Pilot and representation extraction & & & & & \gbar & \gbar & \gbar & & & & & \\
-Baseline and individual-model tests & & & & & & \gbar & \gbar & \gbar & & & & \\
-Fusion development and experiments & & & & & & & \gbar & \gbar & \gbar & \gbar & & \\
-Selected-model fine-tuning & & & & & & & & \gbar & \gbar & \gbar & & \\
-Interim Report 2 preparation & & & & & & & & \gbar & \gbar & & & \\
-Repetitions and contribution analysis & & & & & & & & & & \gbar & \gbar & \\
-Final report and final checks & & & & & & & & & & & \gbar & \gbar \\
+WP1 Literature review and research questions & \gbar & \gbar & \gbar & \gbar & & & & & & & & \\
+WP2 Requirements analysis and feasibility & & \gbar & \gbar & \gbar & & & & & & & & \\
+WP3 Dataset selection, acquisition, and QC & & & \gbar & \gbar & \gbar & & & & & & & \\
+WP4 Model environments and pilot extraction & & & & \gbar & \gbar & \gbar & & & & & & \\
+WP5 Benchmark sets and representation extraction & & & & & \gbar & \gbar & \gbar & & & & & \\
+WP6 Baselines and single-model evaluation & & & & & & \gbar & \gbar & \gbar & & & & \\
+WP7 Fusion module and ablation experiments & & & & & & & \gbar & \gbar & \gbar & & & \\
+WP8 Larger datasets and further comparison methods & & & & & & & & & \gbar & \gbar & \gbar & \\
+WP9 Fine-tuning of selected models & & & & & & & & & \gbar & \gbar & \gbar & \\
+WP10 Repeated runs and computational cost analysis & & & & & & & & & & \gbar & \gbar & \\
+WP11 Error analysis and interpretation of results & & & & & & & & & & & \gbar & \gbar \\
+WP12 Final evaluation and documentation & & & & & & & & & & & & \gbar \\
 \midrule
-\textbf{Report submission} & & & & & $\diamond$ & & & & $\diamond$ & & & $\diamond$ \\
+\textbf{Milestones} & & & & \gms{M1} & & \gms{M2} & & \gms{M3} & \gms{M4} & & \gms{M5} & \gms{M6} \\
 \bottomrule
 \end{tabularx}
 \endgroup
-\caption{Gantt schedule for 9 October--31 December 2026. Bars indicate planned work periods; diamonds indicate report submissions.}
+\caption{Gantt schedule for 9 October--31 December 2026. Bars indicate planned work periods; diamonds indicate milestones (Table~\ref{tab:milestones}).}
 \label{fig:gantt}
 \end{figure}
 
 \begin{table}[htbp]
 \centering
-\caption{Week ranges and submission dates in the Gantt schedule}
+\caption{Calendar dates of the weeks in the Gantt schedule}
 \label{tab:haftalar}
 \small
 \begin{tabularx}{\linewidth}{@{}cXcX@{}}
@@ -521,13 +523,30 @@ Final report and final checks & & & & & & & & & & & \gbar & \gbar \\
 6 & 13--19 November & 12 & 25--31 December \\
 \bottomrule
 \end{tabularx}
-\vspace{6pt}
-\parbox{\linewidth}{\footnotesize Submissions: Interim Report 1 -- 6 November (start of Week 5); Interim Report 2 -- 4 December (start of Week 9); Final Report -- 31 December (end of Week 12; provisional).}
 \end{table}
 
-The submission dates and their corresponding week ranges are listed in Table~\ref{tab:haftalar}. The first submission will establish the scope, literature review, requirements, and feasibility assessment with supporting references. For the second submission, the objective is to document data preparation, the representation extraction workflow, the system design, and the initial comparisons available at that stage. Fusion comparisons, feasible fine-tuning experiments, repeated runs, and cost analysis are planned before the final submission. These are intended outputs rather than claims of performance that has already been measured.
+Each milestone is defined by a completion criterion that can be checked from the stored outputs (Table~\ref{tab:milestones}). The milestones follow the dependencies between the work packages: representations can only be extracted after the datasets and model environments have been verified, and fusion requires aligned representations of a common set of cells. Fine-tuning (WP9) and the extension to larger datasets and further comparison methods (WP8) are scheduled after the frozen-representation comparison, so that their results can be compared with an established reference under the same evaluation protocol.
 
-Representation extraction depends on data preparation and installation, while fusion requires aligned outputs for a common set of cells. To reduce the impact of failed or interrupted runs, work will be divided into smaller units and intermediate outputs will be saved. The final two weeks are reserved for analysis and reporting. The two students will share model setup and literature review tasks and evaluate the results jointly. If delays occur, mandatory comparisons will be prioritised by reducing optional tasks and hyperparameter searches.
+\begin{table}[htbp]
+\centering
+\caption{Milestones and their completion criteria}
+\label{tab:milestones}
+\small
+\begin{tabularx}{\linewidth}{@{}c>{\centering\arraybackslash}p{1.1cm}X@{}}
+\toprule
+\textbf{Milestone} & \textbf{Week} & \textbf{Completion criterion} \\
+\midrule
+M1 & 4 & Research questions, requirements, candidate datasets, and models are defined \\
+M2 & 6 & All four models produce finite cell representations with correct cell order on the pilot subset \\
+M3 & 8 & Representations of all models are stored for the benchmark set, and baseline and single-model results are available \\
+M4 & 9 & Learnable weighted fusion is compared with equal-weight fusion, concatenation, and the best single model \\
+M5 & 11 & Experiments on larger datasets, further comparison methods, and feasible fine-tuning runs are completed with three seeds \\
+M6 & 12 & Final results, ablations, error analysis, and cost records are verified and documented \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+To reduce the impact of failed or interrupted runs, work is divided into smaller units and intermediate outputs are saved. The two students share model setup and literature review tasks and evaluate the results jointly. If delays occur, the comparisons required by the research questions are prioritised by reducing optional tasks and hyperparameter searches.
 
 
 % =====================================================================
@@ -650,7 +669,7 @@ scBERT was designed to be fine-tuned with a supervised classification head and d
 
 \subsubsection{Baseline Representations}
 \label{subsubsec:baselines}
-Baselines test whether the foundation models provide information beyond what simpler methods extract from the same counts \cite{boiarsky2024,kedzierska2025}. All baselines start from library-size normalised and log-transformed counts, $\tilde{c}_{ij} = \log\!\left(1 + 10^{4} c_{ij} / \sum_{j'} c_{ij'}\right)$, where $c_{ij}$ is the count of gene $j$ in cell $i$.
+Baselines test whether the foundation models provide information beyond what simpler methods extract from the same counts \cite{boiarsky2024,kedzierska2025}. All baselines start from the standard preprocessing in which the counts of each cell are normalised to a total of 10,000 and log-transformed \cite{wolf2018}.
 \begin{itemize}[leftmargin=*,itemsep=3pt]
   \item \textbf{log1p + SVD:} truncated singular value decomposition of the normalised matrix with 50 components.
   \item \textbf{HVG + PCA:} principal component analysis \cite{jolliffe2016} with 50 components on the 2,000 most highly variable genes \cite{wolf2018}.
@@ -661,12 +680,12 @@ In the classification experiments, all data-dependent steps of the baselines (ge
 
 \subsubsection{Learnable Weighted Representation Fusion}
 \label{subsubsec:fusion}
-Let $\mathbf{x}_i^{(m)} \in \mathbb{R}^{d_m}$ denote the representation of cell $i$ from method $m \in \{1,\dots,M\}$. Because the dimensions $d_m$ and value scales differ between models (Table~\ref{tab:fm_inputs}), each representation is first standardised with the mean $\boldsymbol{\mu}_m$ and standard deviation $\boldsymbol{\sigma}_m$ of the training cells and projected to a shared dimension $p$:
+Let $\mathbf{x}_i^{(m)}$ denote the representation of cell $i$ from method $m \in \{1,\dots,M\}$. Because the dimensions and value scales differ between models (Table~\ref{tab:fm_inputs}), each representation is first standardised with the mean and standard deviation of the training cells. It is then passed through a projection block $\phi_m$, consisting of a linear layer, layer normalisation \cite{ba2016}, a GELU activation, and dropout, which maps it to a shared dimension $p$:
 \begin{equation}
-\mathbf{h}_i^{(m)} = \operatorname{Dropout}\!\Big(\operatorname{GELU}\big(\operatorname{LN}\big(\mathbf{W}_m \,\tfrac{\mathbf{x}_i^{(m)} - \boldsymbol{\mu}_m}{\boldsymbol{\sigma}_m} + \mathbf{b}_m\big)\big)\Big) \in \mathbb{R}^{p},
+\mathbf{h}_i^{(m)} = \phi_m\big(\mathbf{x}_i^{(m)}\big) \in \mathbb{R}^{p}.
 \label{eq:proj}
 \end{equation}
-where $\operatorname{LN}$ denotes layer normalisation \cite{ba2016} and the division is element-wise. The projected representations are combined with weights obtained from a learnable vector $\boldsymbol{\beta} \in \mathbb{R}^{M}$ that is shared by all cells:
+The projected representations are combined with weights obtained from a learnable vector $\boldsymbol{\beta} \in \mathbb{R}^{M}$ that is shared by all cells:
 \begin{equation}
 \alpha_m = \frac{\exp(\beta_m)}{\sum_{k=1}^{M} \exp(\beta_k)}, \qquad
 \mathbf{z}_i = \sum_{m=1}^{M} \alpha_m \mathbf{h}_i^{(m)},
@@ -690,21 +709,20 @@ Cell type classification is evaluated with leave-one-group-out cross-validation.
 \caption{Leave-one-group-out evaluation of a representation set}
 \label{alg:logo}
 \begin{algorithmic}[1]
-\Require Aligned representations $\{\mathbf{X}^{(m)}\}_{m=1}^{M}$ of $N$ cells, labels $\mathbf{y}$, group identifiers $\mathbf{g}$
-\Ensure Out-of-fold predictions $\hat{\mathbf{y}}$ and Macro-F1
-\For{each group $k$ in $\operatorname{unique}(\mathbf{g})$}
-  \State $\mathcal{T} \gets \{i : g_i \neq k\}$; \quad $\mathcal{E} \gets \{i : g_i = k\}$ \Comment{training and test cells}
-  \State Fit all data-dependent steps (HVG selection, SVD/PCA, autoencoder, scalers) on $\mathcal{T}$ only
-  \State Transform the cells in $\mathcal{T}$ and $\mathcal{E}$ with the fitted steps
-  \If{$M = 1$ or the method is concatenation}
-    \State Train classifier $f$ (kNN, LogReg, SVM-RBF, or MLP) on $\mathcal{T}$
+\Require stored representations, cell type labels, and the group (donor or technology) of each cell
+\Ensure a predicted label for every cell and the Macro-F1 score
+\For{each group $k$}
+  \State training cells $\gets$ cells not in group $k$; \quad test cells $\gets$ cells in group $k$
+  \State fit data-dependent steps (HVG selection, SVD/PCA, autoencoder, scaling) on the training cells only
+  \If{single representation or concatenation}
+    \State train a classifier (kNN, LogReg, SVM-RBF, or MLP) on the training cells
   \Else
-    \State Hold out one group of $\mathcal{T}$ for validation; select $p$ and the number of epochs by validation Macro-F1
-    \State Initialise $\boldsymbol{\beta} \gets \mathbf{0}$ and train fusion model $f$ (Eqs.~\eqref{eq:proj}--\eqref{eq:head}) on all of $\mathcal{T}$ with the selected settings
+    \State hold out one training group for validation; choose $p$ and the number of epochs
+    \State train the fusion model (Eqs.~\eqref{eq:proj}--\eqref{eq:head}) on all training cells with the chosen settings
   \EndIf
-  \State $\hat{\mathbf{y}}_{\mathcal{E}} \gets f(\mathcal{E})$
+  \State predict the labels of the test cells
 \EndFor
-\State \Return $\hat{\mathbf{y}}$ and $\operatorname{MacroF1}(\mathbf{y}, \hat{\mathbf{y}})$
+\State \Return the predictions and their Macro-F1 score
 \end{algorithmic}
 \end{algorithm}
 
@@ -712,12 +730,7 @@ Cell type classification is evaluated with leave-one-group-out cross-validation.
 A single classifier can favour some representation geometries over others, so each representation is evaluated with four classifiers of increasing flexibility, all implemented in scikit-learn \cite{pedregosa2011}: a $k$-nearest-neighbour classifier \cite{cover1967} with $k = 5$, cosine distance, and distance weighting; L2-regularised logistic regression ($C = 1$), which acts as a linear probe; a support vector machine with an RBF kernel \cite{cortes1995} ($C = 2$); and a multilayer perceptron with hidden layers of 256 and 128 units. Features are standardised with training-fold statistics for all classifiers except kNN. Fixed default hyperparameters are used at this stage so that differences reflect the representations rather than tuning effort. Additional classifiers can be added through the same interface.
 
 \paragraph{Classification metrics.}
-Macro-F1 is the primary metric, as specified in Section~\ref{subsec:sistem_analizi}:
-\begin{equation}
-\text{Macro-F1} = \frac{1}{C} \sum_{c=1}^{C} \frac{2\,P_c R_c}{P_c + R_c},
-\label{eq:macrof1}
-\end{equation}
-where $C$ is the number of cell types and $P_c$ and $R_c$ are the precision and recall of class $c$. Accuracy, balanced accuracy, per-class F1 scores, and confusion matrices are reported as supporting information.
+As specified in Section~\ref{subsec:sistem_analizi}, the primary metric is Macro-F1, the unweighted mean of the per-class F1 scores, which gives rare and common cell types equal weight. Accuracy, balanced accuracy, per-class F1 scores, and confusion matrices are reported as supporting information.
 
 \paragraph{Label-free evaluation.}
 To assess the structure of the representations independently of a trained classifier, cluster and integration metrics are computed on L2-normalised representations following the scIB benchmark \cite{luecken2022}. Biological conservation is measured by the adjusted Rand index (ARI) \cite{hubert1985} and normalised mutual information (NMI) between the cell type labels and $k$-means clusters with $k$ equal to the number of cell types, and by the cell type silhouette width (ASW) \cite{rousseeuw1987}; their mean is denoted AvgBIO. Batch mixing is measured by the batch silhouette width within cell types, graph connectivity, and the normalised integration local inverse Simpson's index (iLISI) \cite{korsunsky2019}; their mean is denoted AvgBatch. The overall score is $0.6\,\text{AvgBIO} + 0.4\,\text{AvgBatch}$, as in scIB \cite{luecken2022}.
