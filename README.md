@@ -8,6 +8,7 @@ Bu depo; `scGPT`, `Geneformer V2 104M`, `scFoundation` ve `scBERT` ön eğitimli
 ## Raporlar ve Özetler
 
 - **Üç Doku Kapsamlı Karşılaştırma Raporu:** [`raporlar/UC_DOKU_KARSILASTIRMA_RAPORU_TR.md`](raporlar/UC_DOKU_KARSILASTIRMA_RAPORU_TR.md) ([PDF](raporlar/pdf/UC_DOKU_KARSILASTIRMA_RAPORU_TR.pdf))
+- **Proje ve Arayüz Rehberi:** [`raporlar/PROJE_VE_ARAYUZ_REHBERI_TR.md`](raporlar/PROJE_VE_ARAYUZ_REHBERI_TR.md) ([PDF](raporlar/pdf/PROJE_VE_ARAYUZ_REHBERI_TR.pdf))
 - **İlk Kang PBMC Açıklamalı Karşılaştırma:** [`raporlar/ACIKLAMALI_KARSILASTIRMA_TR.md`](raporlar/ACIKLAMALI_KARSILASTIRMA_TR.md)
 - **Ara Rapor 1 (LaTeX / PDF):** [`makale/arge.tex`](makale/arge.tex), [`makale/arge.pdf`](makale/arge.pdf), [`makale/kaynaklar.bib`](makale/kaynaklar.bib)
 
