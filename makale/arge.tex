@@ -34,6 +34,10 @@
 \usepackage{listings}
 \usepackage{tcolorbox}
 \tcbuselibrary{skins,breakable}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,babel}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
 \usepackage[hidelinks]{hyperref}
 \usepackage[capitalise]{cleveref}
 \usepackage{csquotes}
@@ -185,7 +189,7 @@
 
 \newcommand{\txtOgrenciNo}{\iftoggle{TURKCE}{Öğrenci No}{Student ID}}
 \newcommand{\txtDanismanEt}{\iftoggle{TURKCE}{Danışman}{Advisor}}
-\newcommand{\txtAyYil}{\iftoggle{TURKCE}{Kasım 2026}{November 2026}}
+\newcommand{\txtAyYil}{\iftoggle{TURKCE}{Aralık 2026}{December 2026}}
 
 % =====================================================================
 %   BAŞLIK / YAZAR BİLGİLERİ
@@ -195,7 +199,7 @@
 \title{\vspace{-1.2cm}
   {\color{anacolor}\rule{\linewidth}{1.3pt}}\\[10pt]
   {\Huge\bfseries\color{anacolor} Investigation and Comparison of Representation Learning Methods for Single-Cell RNA Sequencing Data}\\[6pt]
-  {\large\color{vurgucolor} Interim Report 1}\\[10pt]
+  {\large\color{vurgucolor} Interim Report 2}\\[10pt]
   {\color{anacolor}\rule{\linewidth}{1.3pt}}\\[4pt]
   {\normalsize \txtBolum\ -- \txtRaporTuru}
 }
@@ -235,7 +239,7 @@
 {\color{anacolor}\rule{0.85\linewidth}{1.4pt}}\\[1.6cm]
 
 {\Large \txtRaporTuru}\\[6pt]
-{\large Interim Report 1}\\[2.2cm]
+{\large Interim Report 2}\\[2.2cm]
 
 \begin{tabular}{c}
 \large \textbf{Mehmet ÇELEBİ} \\
@@ -264,7 +268,7 @@ Research Asst. Dr. Sultan Sevgi TURGUT ÖGME
 \iffalse
 \section*{Summary}
 \addcontentsline{toc}{section}{Summary}
-Write a 150--250-word summary of the project objective, methodology, and principal findings. Describe the contribution using concrete evidence and quantitative performance measures where available. Complete this section for the final report; it is excluded from interim reports. 
+Write a 150--250-word summary of the project objective, methodology, and principal findings. Describe the contribution using concrete evidence and quantitative performance measures where available. Complete this section for the final report; it is excluded from interim reports.
 
 \vspace{6pt}
 \noindent\textbf{Keywords:} Keyword 1, Keyword 2, Keyword 3
@@ -312,11 +316,11 @@ Cell type classification is planned as the primary downstream task. The study wi
   \item Does fusion with learnable weights improve performance over the strongest individual model and simple representation fusion baselines?
 \end{enumerate}
 
-The scope includes the assessment of publicly accessible human scRNA-seq datasets with cell type labels, model-specific preprocessing, cell representation extraction, and comparative experiments. Pancreatic and peripheral blood mononuclear cell (PBMC) datasets are candidate data sources. For example, the scFoundation study provides access information for the Baron, Segerstolpe, and Zheng68K datasets \cite{hao2024}. The final dataset versions, cell counts, and annotation granularity will be determined after the availability of raw counts, sample metadata, and suitable usage conditions has been assessed. This report does not claim that dataset acquisition or experimental evaluation has been completed.
+The scope includes the assessment of publicly accessible human scRNA-seq datasets with cell type labels, model-specific preprocessing, cell representation extraction, and comparative experiments. The current benchmark set consists of three datasets from different tissues: interferon-$\beta$-stimulated and control peripheral blood mononuclear cells (PBMCs) \cite{kang2018}, a human pancreas dataset combining nine sequencing technologies \cite{luecken2022}, and normal adult lung tissue \cite{lukassen2020}. These datasets are described in Section~\ref{subsec:materyal_veri}. Further and larger datasets will be added under the same protocol as the project progresses; the final dataset list, cell counts, and annotation granularity will therefore be reported with the experimental results. Data acquisition and representation extraction have been completed for the current benchmark set, and the comparative evaluation is in progress. Its results will be presented in a subsequent report.
 
 The foundation models will not be pretrained from scratch. New wet-laboratory experiments, clinical deployment, and an extensive perturbation prediction benchmark are outside the mandatory scope. Clustering and visualisations of batch effects may be considered as supporting analyses if time permits. The expected outputs include reproducible experiment files, comparisons of individual models and fusion methods, an assessment of feasible fine-tuning settings, performance tables, and computational cost records. Any improvement from fusion is a hypothesis to be tested rather than an assumed outcome.
 
-Interim Report 1 presents the aim and scope, a literature review supported by references, system requirements, and a feasibility assessment. Detailed system design and experimental results will be presented in subsequent reports.
+Interim Report 1 presented the aim and scope, a literature review supported by references, system requirements, and a feasibility assessment. Interim Report 2 retains these sections and adds the system design in Section~\ref{sec:tasarim}. Experimental results will be presented in subsequent reports.
 
 \subsection{Literature Review}
 \label{subsec:literatur}
@@ -414,7 +418,7 @@ The outputs will include cell representation matrices, training/validation/test 
 \paragraph{Evaluation and prevention of data leakage.}
 Training a classifier on labelled data using the outputs of a frozen foundation model will be referred to as \emph{probing}. This setting will be distinguished from zero-shot use without task-specific training. Full fine-tuning also updates the foundation model weights, whereas the initial fusion experiments will retain frozen foundation models.
 
-Training, validation, and test splits will be shared across all comparison settings. Where the metadata permit, group-based splitting will prevent cells from the same donor or sample from appearing in different splits. If group information is unavailable, stratified splitting by cell type will be used and the limitation will be stated. The suitability of evaluating classes with very few observations will also be assessed. PCA, data-dependent feature selection and scaling, projections, and classifiers will be fitted using training data only. Hyperparameters will be selected using validation data. Per-cell transformations and fixed gene statistics inherited from pretraining will be specified separately.
+Training, validation, and test splits will be shared across all comparison settings. Where the metadata permit, group-based splitting will prevent cells from the same donor or sample from appearing in different splits. If group information is unavailable, stratified splitting by cell type will be used and the limitation will be stated. The suitability of evaluating classes with very few observations will also be assessed. PCA, data-dependent feature selection and scaling, projections, and classifiers will be fitted using training data only. Hyperparameters of the fusion module will be selected on a validation group drawn from the training groups, whereas the baseline classifiers will use fixed default settings. Per-cell transformations and fixed gene statistics inherited from pretraining will be specified separately.
 
 Test data will not be used to select models or fusion weights. Potential overlap between evaluation and pretraining data will be investigated using published dataset lists where possible. If overlap cannot be established, the evaluation data will not be described as definitively unseen. Independent benchmarks also identify pretraining overlap as a limitation when interpreting results \cite{kedzierska2025}.
 
@@ -529,24 +533,202 @@ Representation extraction depends on data preparation and installation, while fu
 % =====================================================================
 %   BÖLÜM-3: SİSTEM TASARIMI
 % =====================================================================
-% Ara Rapor 1: Bölüm 3, 4 ve 5 yerleri korunarak devre dışıdır.
-\iffalse
+% Ara Rapor 2: Bölüm 3 etkin; Bölüm 4 ve 5 yerleri korunarak devre dışıdır.
 \newpage
 \section{System Design}
 \label{sec:tasarim}
+\markboth{System Design}{}
 
 \subsection{Overview of the System and Proposed Method}
 \label{subsec:onerilen_metot}
-Describe the proposed methodology and provide block diagrams illustrating the flow of data through the system.
+The system is designed as a modular evaluation pipeline in which every representation method, whether a pretrained foundation model or a baseline, is treated as an interchangeable component that maps the same set of cells to a cell-by-feature matrix. All downstream steps operate only on these stored matrices. Figure~\ref{fig:system} shows the general structure of the pipeline and the flow of data between its stages.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={draw, rounded corners=2pt, align=center, fill=acikgri, inner sep=4pt, text width=#1},
+  box/.default=4.6cm,
+  arr/.style={-{Stealth[length=2mm]}, semithick}
+]
+\node[box=11cm] (src) {\textbf{Public scRNA-seq datasets}\\raw counts, cell type labels, donor/batch metadata};
+\node[box=11cm, below=5mm of src] (prep) {\textbf{Data preparation}\\gene identifier mapping, class filtering, group-stratified subsampling, integrity checks};
+\node[box=11cm, below=5mm of prep] (bench) {\textbf{Common benchmark set}\\one \texttt{.h5ad} file per dataset + cell manifest + selection record};
+\node[box=7.3cm, anchor=north, minimum height=15mm] (fm) at ([xshift=-3.95cm, yshift=-7mm]bench.south) {\textbf{Frozen foundation models}\\model-specific preprocessing, one model at a time\\scGPT \textbar{} Geneformer \textbar{} scFoundation \textbar{} scBERT};
+\node[box=7.3cm, anchor=north, minimum height=15mm] (base) at ([xshift=3.95cm, yshift=-7mm]bench.south) {\textbf{Baseline representations}\\fitted on training groups where data-dependent\\log1p+SVD \textbar{} HVG+PCA \textbar{} Autoencoder \textbar{} Harmony};
+\node[box=11cm, anchor=north, yshift=-7mm] (store) at (fm.south -| bench.south) {\textbf{Representation store}\\cell-aligned embedding matrices with run records (\texttt{.h5ad} + \texttt{.json})};
+\node[box=4.8cm, anchor=north, minimum height=17mm] (sup) at ([xshift=-5.2cm, yshift=-7mm]store.south) {\textbf{Single-representation classification}\\leave-one-group-out CV\\kNN, LogReg, SVM-RBF, MLP};
+\node[box=4.8cm, anchor=north, minimum height=17mm] (fus) at ([yshift=-7mm]store.south) {\textbf{Representation fusion}\\concatenation + LogReg\\learnable weighted fusion};
+\node[box=4.8cm, anchor=north, minimum height=17mm] (uns) at ([xshift=5.2cm, yshift=-7mm]store.south) {\textbf{Label-free evaluation}\\clustering, batch integration,\\structure-preservation metrics};
+\node[box=15.2cm, anchor=north, yshift=-7mm] (out) at (fus.south) {\textbf{Outputs:} out-of-fold predictions, metric tables, learned fusion weights, runtime and memory records, error analyses};
+\draw[arr] (src) -- (prep);
+\draw[arr] (prep) -- (bench);
+\draw[arr] (fm.north |- bench.south) -- (fm.north);
+\draw[arr] (base.north |- bench.south) -- (base.north);
+\draw[arr] (fm.south) -- (fm.south |- store.north);
+\draw[arr] (base.south) -- (base.south |- store.north);
+\draw[arr] (sup.north |- store.south) -- (sup.north);
+\draw[arr] (store.south) -- (fus.north);
+\draw[arr] (uns.north |- store.south) -- (uns.north);
+\draw[arr] (sup.south) -- (sup.south |- out.north);
+\draw[arr] (fus.south) -- (out.north);
+\draw[arr] (uns.south) -- (uns.south |- out.north);
+\end{tikzpicture}
+\caption{General structure of the proposed system. New datasets enter at the top, new representation methods are added in the middle row, and all evaluation and fusion steps read only from the representation store.}
+\label{fig:system}
+\end{figure}
+
+The pipeline consists of six stages:
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item \textbf{Data preparation.} Each source dataset is checked for raw integer counts, gene identifiers, labels, and grouping metadata, and is reduced to a common benchmark set (Section~\ref{subsec:materyal_veri}).
+  \item \textbf{Representation extraction.} Each foundation model receives the same cells, prepared according to its official preprocessing requirements, and produces one vector per cell with frozen weights (Section~\ref{subsubsec:fm_extraction}).
+  \item \textbf{Baseline representations.} Classical and non-pretrained representations are computed on the same cells to test whether large-scale pretraining adds value beyond simpler methods (Section~\ref{subsubsec:baselines}).
+  \item \textbf{Representation store.} All matrices are saved with stable cell identifiers, so that every method is evaluated on exactly the same cells and the expensive extraction step is performed once.
+  \item \textbf{Evaluation and fusion.} Stored representations are evaluated individually with several classifiers, combined by fusion methods, and assessed without labels for clustering and batch integration (Sections~\ref{subsubsec:fusion} and~\ref{subsubsec:evaluation}).
+  \item \textbf{Reporting.} Predictions, metrics, fusion weights, and resource records are written to machine-readable files from which the tables and figures of the experimental results are generated.
+\end{enumerate}
+
+This separation is the main design decision of the system. Because downstream steps depend only on a cell-by-feature matrix aligned to a cell manifest, adding a further dataset or comparison method does not require changes to the evaluation code. The same separation also keeps the evaluation stage independent of the hardware and software environment of each foundation model, as planned in Section~\ref{subsubsec:yazilim_fizibilitesi}.
 
 \subsection{Material and Dataset}
 \label{subsec:materyal_veri}
-Describe the dataset source, size, features, and preprocessing steps.
+\paragraph{Data requirements.}
+A dataset is admitted to the benchmark if it is publicly accessible human scRNA-seq data with (i) raw integer UMI or read counts, (ii) gene symbols or Ensembl identifiers, (iii) curated cell type labels, and (iv) a grouping variable such as donor or sequencing technology. Raw counts are required because Geneformer, scFoundation, and scBERT each apply their own normalisation, and Geneformer explicitly requires unnormalised input \cite{geneformerDocs}. The grouping variable is required for the group-held-out evaluation described in Section~\ref{subsubsec:evaluation}.
+
+\paragraph{Current benchmark datasets.}
+At the current stage of the project, three datasets from different tissues and with different sources of technical variation are used (Table~\ref{tab:datasets}). The Kang PBMC dataset contains interferon-$\beta$-stimulated and control cells from eight donors \cite{kang2018}. The human pancreas dataset combines nine sequencing technologies and was compiled for the scIB integration benchmark \cite{luecken2022}. The human lung dataset contains normal adult lung tissue from twelve donors \cite{lukassen2020} and was obtained through CZ CELLxGENE Discover \cite{cellxgene2025}. Together, they cover donor-level variation, a strong technology-driven batch effect, and a biological perturbation.
+
+\begin{table}[htbp]
+\centering
+\caption{Datasets in the current benchmark set}
+\label{tab:datasets}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{2.25cm}>{\raggedright\arraybackslash}p{2.35cm}>{\centering\arraybackslash}p{1.2cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Dataset} & \textbf{Source} & \textbf{Source size (cells $\times$ genes)} & \textbf{Held-out group (count)} & \textbf{Cell types} & \textbf{Excluded classes} \\
+\midrule
+PBMC & Kang et al.\ \cite{kang2018} & 24,673 $\times$ 15,706 & Donor (8) & 7 & Megakaryocytes \\
+Pancreas & scIB benchmark \cite{luecken2022} & 16,382 $\times$ 19,093 & Technology (9) & 10 & Mast, epsilon, Schwann, T cells \\
+Lung & Lukassen et al.\ \cite{lukassen2020} & 39,778 $\times$ 30,088 & Donor (12) & 9 & None \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Selection and reduction.}
+The source datasets are not used in full at this stage. From each dataset, a subset of 2,000 cells is drawn by proportional stratified sampling over every group $\times$ cell type combination, using the largest-remainder method to convert proportional quotas into integer cell counts. This preserves the class and group composition of the source, and the random seed of each draw is fixed and recorded. Classes that cannot be evaluated reliably are removed before sampling. In the PBMC dataset, 111 of the 132 megakaryocytes come from a single donor, which prevents a donor-held-out test for this class. In the pancreas dataset, four cell types with fewer than 50 cells in total are removed. In the lung dataset, duplicate gene symbols are merged by retaining the entry with the highest total count, which reduces the gene count from 30,088 to 30,074. Where a model requires Ensembl identifiers, gene symbols are mapped using the HGNC reference table or the identifiers supplied with the source dataset.
+
+The 2,000-cell size is a constraint of the current development stage, which runs on a laptop GPU with 4~GB of memory, and is not a property of the method. Because the sampling, extraction, and evaluation steps take the dataset and sample size as parameters, larger subsets and additional datasets will be added under the same protocol in later stages. The final list of datasets and their sizes will be reported with the experimental results.
+
+\paragraph{Data structures and storage.}
+Each benchmark dataset is stored as an AnnData (\texttt{.h5ad}) file \cite{wolf2018}. Its expression matrix holds raw counts in sparse form. The cell annotation table (\texttt{obs}) contains the cell type label, the grouping variable, total counts, and dataset-specific fields such as stimulation condition, and the gene annotation table (\texttt{var}) contains gene symbols and, where available, Ensembl identifiers. Each dataset is accompanied by a cell manifest in CSV format that lists the selected cell identifiers, and by a JSON selection record that contains the source URL, the SHA-256 checksum of the downloaded file, the random seed, the selection rule, and the excluded classes. Representations are stored in the same format: one \texttt{.h5ad} file per model and dataset, with the cell representation matrix in \texttt{X}, alternative pooling variants in \texttt{obsm}, and the cell annotations copied from the benchmark file. A JSON run record stores the checkpoint source, preprocessing settings, pooling choice, device, and runtime of each extraction.
 
 \subsection{Methods Used}
 \label{subsec:kullanilan_yontemler}
-Explain the artificial intelligence models, algorithms, and mathematical formulations used in the project.
 
+\subsubsection{Representation Extraction from Foundation Models}
+\label{subsubsec:fm_extraction}
+The four foundation models introduced in Section~\ref{subsec:literatur} are used with their published pretrained weights and without weight updates. Each model has its own gene vocabulary, input encoding, and way of forming a cell-level vector, so the preprocessing in Table~\ref{tab:fm_inputs} is applied separately to the shared raw counts. Genes that are not in a model's vocabulary are dropped for that model only, and the resulting coverage is recorded. The models are run one at a time on the GPU with half-precision (FP16) inference where supported, in line with the plan in Section~\ref{subsubsec:donanim_fizibilitesi}.
+
+\begin{table}[htbp]
+\centering
+\caption{Model-specific input preparation and cell representation settings}
+\label{tab:fm_inputs}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1cm}@{}}
+\toprule
+\textbf{Model} & \textbf{Input preparation} & \textbf{Cell vector} & \textbf{Dim.} \\
+\midrule
+scGPT \cite{cui2024} & Whole-human checkpoint; genes matched to the model vocabulary; official embedding routine with at most 1,200 genes per cell & Cell (\texttt{<cls>}) token output of the official routine & 512 \\
+Geneformer \cite{theodoris2023,geneformerHF} & V2 checkpoint with 104M parameters; raw counts with Ensembl identifiers, scaled by cell total and pretraining gene medians, then rank-ordered and truncated to 4,094 genes \cite{geneformerDocs} & Final-layer \texttt{<cls>} token & 768 \\
+scFoundation \cite{hao2024} & Counts aligned to the official 19,264-gene index; $\log(1+10^{4}\,c/\text{total})$ with two count-depth tokens appended & Concatenation of the two depth-token states with max- and mean-pooled gene states & 3,072 \\
+scBERT \cite{yang2022} & Counts aligned to the 16,906-gene panel; total-count normalisation, $\log_2(1+x)$, values clipped at 5 and binned & Mean over all gene states (mean over detected genes and maximum kept as sensitivity variants) & 200 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+scBERT was designed to be fine-tuned with a supervised classification head and does not provide a pretrained cell-level token. Its cell vector is therefore formed by pooling gene-level outputs, and the pooling choice is treated as a sensitivity parameter rather than a fixed property of the model. Fine-tuning experiments, which update model weights, are kept separate from these frozen-representation experiments, as stated in Section~\ref{subsec:sistem_analizi}.
+
+\subsubsection{Baseline Representations}
+\label{subsubsec:baselines}
+Baselines test whether the foundation models provide information beyond what simpler methods extract from the same counts \cite{boiarsky2024,kedzierska2025}. All baselines start from library-size normalised and log-transformed counts, $\tilde{c}_{ij} = \log\!\left(1 + 10^{4} c_{ij} / \sum_{j'} c_{ij'}\right)$, where $c_{ij}$ is the count of gene $j$ in cell $i$.
+\begin{itemize}[leftmargin=*,itemsep=3pt]
+  \item \textbf{log1p + SVD:} truncated singular value decomposition of the normalised matrix with 50 components.
+  \item \textbf{HVG + PCA:} principal component analysis \cite{jolliffe2016} with 50 components on the 2,000 most highly variable genes \cite{wolf2018}.
+  \item \textbf{Autoencoder:} a symmetric fully connected autoencoder \cite{hinton2006} with layer sizes $2000 \rightarrow 512 \rightarrow 128 \rightarrow 64$ and a mirrored decoder, using layer normalisation, GELU activations, and a mean squared reconstruction loss. Its 64-dimensional bottleneck is used as the cell representation. It is a non-pretrained neural baseline of comparable training cost to the fusion module.
+  \item \textbf{Harmony:} batch correction of the HVG + PCA representation with respect to the grouping variable \cite{korsunsky2019}. Because it uses the batch labels directly, it is used only in the label-free integration evaluation.
+\end{itemize}
+In the classification experiments, all data-dependent steps of the baselines (gene selection, scaling, SVD/PCA, and autoencoder training) are fitted on the training groups of each fold only.
+
+\subsubsection{Learnable Weighted Representation Fusion}
+\label{subsubsec:fusion}
+Let $\mathbf{x}_i^{(m)} \in \mathbb{R}^{d_m}$ denote the representation of cell $i$ from method $m \in \{1,\dots,M\}$. Because the dimensions $d_m$ and value scales differ between models (Table~\ref{tab:fm_inputs}), each representation is first standardised with the mean $\boldsymbol{\mu}_m$ and standard deviation $\boldsymbol{\sigma}_m$ of the training cells and projected to a shared dimension $p$:
+\begin{equation}
+\mathbf{h}_i^{(m)} = \operatorname{Dropout}\!\Big(\operatorname{GELU}\big(\operatorname{LN}\big(\mathbf{W}_m \,\tfrac{\mathbf{x}_i^{(m)} - \boldsymbol{\mu}_m}{\boldsymbol{\sigma}_m} + \mathbf{b}_m\big)\big)\Big) \in \mathbb{R}^{p},
+\label{eq:proj}
+\end{equation}
+where $\operatorname{LN}$ denotes layer normalisation \cite{ba2016} and the division is element-wise. The projected representations are combined with weights obtained from a learnable vector $\boldsymbol{\beta} \in \mathbb{R}^{M}$ that is shared by all cells:
+\begin{equation}
+\alpha_m = \frac{\exp(\beta_m)}{\sum_{k=1}^{M} \exp(\beta_k)}, \qquad
+\mathbf{z}_i = \sum_{m=1}^{M} \alpha_m \mathbf{h}_i^{(m)},
+\label{eq:fusion}
+\end{equation}
+and a linear classification head produces the class probabilities:
+\begin{equation}
+\hat{\mathbf{y}}_i = \operatorname{softmax}\!\left(\mathbf{W}_c \mathbf{z}_i + \mathbf{b}_c\right).
+\label{eq:head}
+\end{equation}
+The vector $\boldsymbol{\beta}$ is initialised to zero, so all methods start with equal weight $1/M$. The projections, fusion weights, and classifier are trained jointly with the cross-entropy loss using the AdamW optimiser \cite{loshchilov2019} and a cosine learning-rate schedule. The dropout rate (0.2), learning rate ($10^{-3}$), weight decay ($10^{-3}$), and mini-batch size (128) are fixed. The projection dimension $p \in \{64, 128\}$ and the number of training epochs (at most 60) are selected separately in each fold. For this purpose, one of the training groups is held out as an inner validation group, the model is trained on the remaining training groups, and the setting with the highest validation Macro-F1 is chosen. The model is then retrained on all training groups with the chosen setting, so the test group is never used for any choice. The complete procedure is repeated with three random seeds, which also change the choice of validation group, and results are reported as mean and standard deviation. The softmax constraint keeps the weights positive and summing to one, which makes them comparable across folds. As stated in Section~\ref{subsec:literatur}, the learned weights are interpreted together with ablation experiments and not as a direct measure of importance.
+
+The fusion module is compared with (i) the best single representation, (ii) direct concatenation of the standardised representations followed by logistic regression, and (iii) the same architecture with the weights fixed to $1/M$. The last comparison isolates the effect of learning the weights from the effect of the projection layers. The set of fused inputs is a parameter of the module, so combinations of foundation models with each other and with baselines (for example, the autoencoder) can be tested without architectural changes.
+
+\subsubsection{Evaluation Protocol}
+\label{subsubsec:evaluation}
+\paragraph{Group-held-out cross-validation.}
+Cell type classification is evaluated with leave-one-group-out cross-validation. For a dataset with $G$ groups, $G$ folds are formed and each fold holds out all cells of one donor or technology as the test set. A model is therefore never tested on cells from a group seen during training, which avoids optimistic estimates caused by donor- or batch-specific signals \cite{luecken2022}. The predictions of all folds are pooled before the metrics are computed. The procedure, which is identical for single representations and for fusion, is given in Algorithm~\ref{alg:logo}.
+
+\begin{algorithm}[htbp]
+\caption{Leave-one-group-out evaluation of a representation set}
+\label{alg:logo}
+\begin{algorithmic}[1]
+\Require Aligned representations $\{\mathbf{X}^{(m)}\}_{m=1}^{M}$ of $N$ cells, labels $\mathbf{y}$, group identifiers $\mathbf{g}$
+\Ensure Out-of-fold predictions $\hat{\mathbf{y}}$ and Macro-F1
+\For{each group $k$ in $\operatorname{unique}(\mathbf{g})$}
+  \State $\mathcal{T} \gets \{i : g_i \neq k\}$; \quad $\mathcal{E} \gets \{i : g_i = k\}$ \Comment{training and test cells}
+  \State Fit all data-dependent steps (HVG selection, SVD/PCA, autoencoder, scalers) on $\mathcal{T}$ only
+  \State Transform the cells in $\mathcal{T}$ and $\mathcal{E}$ with the fitted steps
+  \If{$M = 1$ or the method is concatenation}
+    \State Train classifier $f$ (kNN, LogReg, SVM-RBF, or MLP) on $\mathcal{T}$
+  \Else
+    \State Hold out one group of $\mathcal{T}$ for validation; select $p$ and the number of epochs by validation Macro-F1
+    \State Initialise $\boldsymbol{\beta} \gets \mathbf{0}$ and train fusion model $f$ (Eqs.~\eqref{eq:proj}--\eqref{eq:head}) on all of $\mathcal{T}$ with the selected settings
+  \EndIf
+  \State $\hat{\mathbf{y}}_{\mathcal{E}} \gets f(\mathcal{E})$
+\EndFor
+\State \Return $\hat{\mathbf{y}}$ and $\operatorname{MacroF1}(\mathbf{y}, \hat{\mathbf{y}})$
+\end{algorithmic}
+\end{algorithm}
+
+\paragraph{Classifiers.}
+A single classifier can favour some representation geometries over others, so each representation is evaluated with four classifiers of increasing flexibility, all implemented in scikit-learn \cite{pedregosa2011}: a $k$-nearest-neighbour classifier \cite{cover1967} with $k = 5$, cosine distance, and distance weighting; L2-regularised logistic regression ($C = 1$), which acts as a linear probe; a support vector machine with an RBF kernel \cite{cortes1995} ($C = 2$); and a multilayer perceptron with hidden layers of 256 and 128 units. Features are standardised with training-fold statistics for all classifiers except kNN. Fixed default hyperparameters are used at this stage so that differences reflect the representations rather than tuning effort. Additional classifiers can be added through the same interface.
+
+\paragraph{Classification metrics.}
+Macro-F1 is the primary metric, as specified in Section~\ref{subsec:sistem_analizi}:
+\begin{equation}
+\text{Macro-F1} = \frac{1}{C} \sum_{c=1}^{C} \frac{2\,P_c R_c}{P_c + R_c},
+\label{eq:macrof1}
+\end{equation}
+where $C$ is the number of cell types and $P_c$ and $R_c$ are the precision and recall of class $c$. Accuracy, balanced accuracy, per-class F1 scores, and confusion matrices are reported as supporting information.
+
+\paragraph{Label-free evaluation.}
+To assess the structure of the representations independently of a trained classifier, cluster and integration metrics are computed on L2-normalised representations following the scIB benchmark \cite{luecken2022}. Biological conservation is measured by the adjusted Rand index (ARI) \cite{hubert1985} and normalised mutual information (NMI) between the cell type labels and $k$-means clusters with $k$ equal to the number of cell types, and by the cell type silhouette width (ASW) \cite{rousseeuw1987}; their mean is denoted AvgBIO. Batch mixing is measured by the batch silhouette width within cell types, graph connectivity, and the normalised integration local inverse Simpson's index (iLISI) \cite{korsunsky2019}; their mean is denoted AvgBatch. The overall score is $0.6\,\text{AvgBIO} + 0.4\,\text{AvgBatch}$, as in scIB \cite{luecken2022}.
+
+\paragraph{Additional analyses and extension.}
+The same stored representations support further analyses without new extraction runs. These include training on fractions of the training cells to measure data efficiency, training on control cells and testing on stimulated cells (and the reverse) in the Kang dataset, and examining marker gene expression in misclassified cells. The protocol is designed so that new comparison methods, such as other foundation models or integration methods, can be added as further entries in the representation store and evaluated with the same folds, classifiers, and metrics. Fine-tuning experiments will use the same folds so that their results remain comparable with the frozen-representation results.
+
+% =====================================================================
+%   BÖLÜM-4 ve BÖLÜM-5: Ara Rapor 2'de devre dışıdır.
+% =====================================================================
+\iffalse
 % =====================================================================
 %   BÖLÜM-4: DENEYSEL SONUÇLAR
 % =====================================================================
