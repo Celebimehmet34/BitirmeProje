@@ -38,7 +38,7 @@
   ],
   "supervised_metrics": {
     "Log1p + SVD (50D)": {
-      "eval_seconds": 58.25,
+      "eval_seconds": 27.03,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.8905,
@@ -291,7 +291,7 @@
       }
     },
     "HVG + PCA (50D)": {
-      "eval_seconds": 33.97,
+      "eval_seconds": 16.04,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.889,
@@ -544,7 +544,7 @@
       }
     },
     "Autoencoder (64D)": {
-      "eval_seconds": 89.22,
+      "eval_seconds": 62.81,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.871,
@@ -797,7 +797,7 @@
       }
     },
     "scGPT": {
-      "eval_seconds": 44.07,
+      "eval_seconds": 31.02,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.895,
@@ -1050,7 +1050,7 @@
       }
     },
     "Geneformer V2 104M": {
-      "eval_seconds": 29.48,
+      "eval_seconds": 25.25,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.8925,
@@ -1303,7 +1303,7 @@
       }
     },
     "scFoundation": {
-      "eval_seconds": 100.96,
+      "eval_seconds": 84.65,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.9135,
@@ -1556,7 +1556,7 @@
       }
     },
     "scBERT (mean all)": {
-      "eval_seconds": 40.87,
+      "eval_seconds": 39.83,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.3855,
@@ -1809,7 +1809,7 @@
       }
     },
     "scBERT (mean detected)": {
-      "eval_seconds": 40.23,
+      "eval_seconds": 39.39,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.5105,
@@ -2062,7 +2062,7 @@
       }
     },
     "scBERT (max)": {
-      "eval_seconds": 28.15,
+      "eval_seconds": 26.63,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.533,
@@ -2313,6 +2313,512 @@
           }
         }
       }
+    },
+    "GenePT": {
+      "eval_seconds": 108.84,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.65,
+          "macro_f1": 0.4773,
+          "balanced_accuracy": 0.4923,
+          "rare_class_mean_f1": 0.0988,
+          "per_class": {
+            "T cell": {
+              "precision": 0.1222,
+              "recall": 0.2245,
+              "f1": 0.1583,
+              "support": 49
+            },
+            "club cell": {
+              "precision": 0.3846,
+              "recall": 0.0714,
+              "f1": 0.1205,
+              "support": 70
+            },
+            "endothelial cell": {
+              "precision": 0.3093,
+              "recall": 0.7799,
+              "f1": 0.4429,
+              "support": 209
+            },
+            "endothelial cell of lymphatic vessel": {
+              "precision": 0.0278,
+              "recall": 0.0667,
+              "f1": 0.0392,
+              "support": 15
+            },
+            "fibroblast of lung": {
+              "precision": 0.439,
+              "recall": 0.4675,
+              "f1": 0.4528,
+              "support": 77
+            },
+            "lung multiciliated epithelial cell": {
+              "precision": 0.8544,
+              "recall": 0.88,
+              "f1": 0.867,
+              "support": 100
+            },
+            "monocyte": {
+              "precision": 0.9329,
+              "recall": 0.7335,
+              "f1": 0.8213,
+              "support": 379
+            },
+            "pulmonary alveolar type 1 cell": {
+              "precision": 0.8526,
+              "recall": 0.4765,
+              "f1": 0.6113,
+              "support": 340
+            },
+            "pulmonary alveolar type 2 cell": {
+              "precision": 0.8411,
+              "recall": 0.7306,
+              "f1": 0.782,
+              "support": 761
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.874,
+          "macro_f1": 0.6982,
+          "balanced_accuracy": 0.6794,
+          "rare_class_mean_f1": 0.2907,
+          "per_class": {
+            "T cell": {
+              "precision": 0.6757,
+              "recall": 0.5102,
+              "f1": 0.5814,
+              "support": 49
+            },
+            "club cell": {
+              "precision": 0.6949,
+              "recall": 0.5857,
+              "f1": 0.6357,
+              "support": 70
+            },
+            "endothelial cell": {
+              "precision": 0.7913,
+              "recall": 0.7799,
+              "f1": 0.7855,
+              "support": 209
+            },
+            "endothelial cell of lymphatic vessel": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 15
+            },
+            "fibroblast of lung": {
+              "precision": 0.7833,
+              "recall": 0.6104,
+              "f1": 0.6861,
+              "support": 77
+            },
+            "lung multiciliated epithelial cell": {
+              "precision": 0.84,
+              "recall": 0.84,
+              "f1": 0.84,
+              "support": 100
+            },
+            "monocyte": {
+              "precision": 0.9149,
+              "recall": 0.9367,
+              "f1": 0.9257,
+              "support": 379
+            },
+            "pulmonary alveolar type 1 cell": {
+              "precision": 0.9021,
+              "recall": 0.8941,
+              "f1": 0.8981,
+              "support": 340
+            },
+            "pulmonary alveolar type 2 cell": {
+              "precision": 0.9067,
+              "recall": 0.958,
+              "f1": 0.9316,
+              "support": 761
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.801,
+          "macro_f1": 0.5176,
+          "balanced_accuracy": 0.514,
+          "rare_class_mean_f1": 0.0,
+          "per_class": {
+            "T cell": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 49
+            },
+            "club cell": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 70
+            },
+            "endothelial cell": {
+              "precision": 0.6356,
+              "recall": 0.7512,
+              "f1": 0.6886,
+              "support": 209
+            },
+            "endothelial cell of lymphatic vessel": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 15
+            },
+            "fibroblast of lung": {
+              "precision": 0.9355,
+              "recall": 0.3766,
+              "f1": 0.537,
+              "support": 77
+            },
+            "lung multiciliated epithelial cell": {
+              "precision": 0.835,
+              "recall": 0.86,
+              "f1": 0.8473,
+              "support": 100
+            },
+            "monocyte": {
+              "precision": 0.9304,
+              "recall": 0.847,
+              "f1": 0.8867,
+              "support": 379
+            },
+            "pulmonary alveolar type 1 cell": {
+              "precision": 0.8412,
+              "recall": 0.8412,
+              "f1": 0.8412,
+              "support": 340
+            },
+            "pulmonary alveolar type 2 cell": {
+              "precision": 0.7816,
+              "recall": 0.9501,
+              "f1": 0.8577,
+              "support": 761
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.8175,
+          "macro_f1": 0.6111,
+          "balanced_accuracy": 0.6025,
+          "rare_class_mean_f1": 0.153,
+          "per_class": {
+            "T cell": {
+              "precision": 0.3061,
+              "recall": 0.3061,
+              "f1": 0.3061,
+              "support": 49
+            },
+            "club cell": {
+              "precision": 0.6042,
+              "recall": 0.4143,
+              "f1": 0.4915,
+              "support": 70
+            },
+            "endothelial cell": {
+              "precision": 0.617,
+              "recall": 0.6938,
+              "f1": 0.6532,
+              "support": 209
+            },
+            "endothelial cell of lymphatic vessel": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 15
+            },
+            "fibroblast of lung": {
+              "precision": 0.6418,
+              "recall": 0.5584,
+              "f1": 0.5972,
+              "support": 77
+            },
+            "lung multiciliated epithelial cell": {
+              "precision": 0.8351,
+              "recall": 0.81,
+              "f1": 0.8223,
+              "support": 100
+            },
+            "monocyte": {
+              "precision": 0.8543,
+              "recall": 0.9129,
+              "f1": 0.8827,
+              "support": 379
+            },
+            "pulmonary alveolar type 1 cell": {
+              "precision": 0.8806,
+              "recall": 0.8029,
+              "f1": 0.84,
+              "support": 340
+            },
+            "pulmonary alveolar type 2 cell": {
+              "precision": 0.891,
+              "recall": 0.9238,
+              "f1": 0.9071,
+              "support": 761
+            }
+          }
+        }
+      }
+    },
+    "scVI (30D)": {
+      "eval_seconds": 10.5,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.899,
+          "macro_f1": 0.7518,
+          "balanced_accuracy": 0.7335,
+          "rare_class_mean_f1": 0.3361,
+          "per_class": {
+            "T cell": {
+              "precision": 0.5806,
+              "recall": 0.3673,
+              "f1": 0.45,
+              "support": 49
+            },
+            "club cell": {
+              "precision": 0.8219,
+              "recall": 0.8571,
+              "f1": 0.8392,
+              "support": 70
+            },
+            "endothelial cell": {
+              "precision": 0.861,
+              "recall": 0.7703,
+              "f1": 0.8131,
+              "support": 209
+            },
+            "endothelial cell of lymphatic vessel": {
+              "precision": 0.6667,
+              "recall": 0.1333,
+              "f1": 0.2222,
+              "support": 15
+            },
+            "fibroblast of lung": {
+              "precision": 0.9,
+              "recall": 0.7013,
+              "f1": 0.7883,
+              "support": 77
+            },
+            "lung multiciliated epithelial cell": {
+              "precision": 0.7982,
+              "recall": 0.91,
+              "f1": 0.8505,
+              "support": 100
+            },
+            "monocyte": {
+              "precision": 0.926,
+              "recall": 0.9578,
+              "f1": 0.9416,
+              "support": 379
+            },
+            "pulmonary alveolar type 1 cell": {
+              "precision": 0.8825,
+              "recall": 0.95,
+              "f1": 0.915,
+              "support": 340
+            },
+            "pulmonary alveolar type 2 cell": {
+              "precision": 0.938,
+              "recall": 0.954,
+              "f1": 0.9459,
+              "support": 761
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.917,
+          "macro_f1": 0.7894,
+          "balanced_accuracy": 0.7661,
+          "rare_class_mean_f1": 0.4414,
+          "per_class": {
+            "T cell": {
+              "precision": 0.5952,
+              "recall": 0.5102,
+              "f1": 0.5495,
+              "support": 49
+            },
+            "club cell": {
+              "precision": 0.7639,
+              "recall": 0.7857,
+              "f1": 0.7746,
+              "support": 70
+            },
+            "endothelial cell": {
+              "precision": 0.9171,
+              "recall": 0.8469,
+              "f1": 0.8806,
+              "support": 209
+            },
+            "endothelial cell of lymphatic vessel": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "f1": 0.3333,
+              "support": 15
+            },
+            "fibroblast of lung": {
+              "precision": 0.9833,
+              "recall": 0.7662,
+              "f1": 0.8613,
+              "support": 77
+            },
+            "lung multiciliated epithelial cell": {
+              "precision": 0.8257,
+              "recall": 0.9,
+              "f1": 0.8612,
+              "support": 100
+            },
+            "monocyte": {
+              "precision": 0.9354,
+              "recall": 0.9551,
+              "f1": 0.9452,
+              "support": 379
+            },
+            "pulmonary alveolar type 1 cell": {
+              "precision": 0.9266,
+              "recall": 0.9647,
+              "f1": 0.9452,
+              "support": 340
+            },
+            "pulmonary alveolar type 2 cell": {
+              "precision": 0.9423,
+              "recall": 0.9658,
+              "f1": 0.9539,
+              "support": 761
+            }
+          }
+        },
+        "SVM-RBF": {
+          "accuracy": 0.9135,
+          "macro_f1": 0.7778,
+          "balanced_accuracy": 0.7511,
+          "rare_class_mean_f1": 0.405,
+          "per_class": {
+            "T cell": {
+              "precision": 0.6579,
+              "recall": 0.5102,
+              "f1": 0.5747,
+              "support": 49
+            },
+            "club cell": {
+              "precision": 0.8485,
+              "recall": 0.8,
+              "f1": 0.8235,
+              "support": 70
+            },
+            "endothelial cell": {
+              "precision": 0.8969,
+              "recall": 0.8325,
+              "f1": 0.8635,
+              "support": 209
+            },
+            "endothelial cell of lymphatic vessel": {
+              "precision": 1.0,
+              "recall": 0.1333,
+              "f1": 0.2353,
+              "support": 15
+            },
+            "fibroblast of lung": {
+              "precision": 0.9815,
+              "recall": 0.6883,
+              "f1": 0.8092,
+              "support": 77
+            },
+            "lung multiciliated epithelial cell": {
+              "precision": 0.8142,
+              "recall": 0.92,
+              "f1": 0.8638,
+              "support": 100
+            },
+            "monocyte": {
+              "precision": 0.9421,
+              "recall": 0.9446,
+              "f1": 0.9433,
+              "support": 379
+            },
+            "pulmonary alveolar type 1 cell": {
+              "precision": 0.9129,
+              "recall": 0.9559,
+              "f1": 0.9339,
+              "support": 340
+            },
+            "pulmonary alveolar type 2 cell": {
+              "precision": 0.931,
+              "recall": 0.975,
+              "f1": 0.9525,
+              "support": 761
+            }
+          }
+        },
+        "MLP": {
+          "accuracy": 0.917,
+          "macro_f1": 0.7756,
+          "balanced_accuracy": 0.7561,
+          "rare_class_mean_f1": 0.3619,
+          "per_class": {
+            "T cell": {
+              "precision": 0.5676,
+              "recall": 0.4286,
+              "f1": 0.4884,
+              "support": 49
+            },
+            "club cell": {
+              "precision": 0.8429,
+              "recall": 0.8429,
+              "f1": 0.8429,
+              "support": 70
+            },
+            "endothelial cell": {
+              "precision": 0.8955,
+              "recall": 0.8612,
+              "f1": 0.878,
+              "support": 209
+            },
+            "endothelial cell of lymphatic vessel": {
+              "precision": 1.0,
+              "recall": 0.1333,
+              "f1": 0.2353,
+              "support": 15
+            },
+            "fibroblast of lung": {
+              "precision": 0.9355,
+              "recall": 0.7532,
+              "f1": 0.8345,
+              "support": 77
+            },
+            "lung multiciliated epithelial cell": {
+              "precision": 0.8182,
+              "recall": 0.9,
+              "f1": 0.8571,
+              "support": 100
+            },
+            "monocyte": {
+              "precision": 0.9235,
+              "recall": 0.9551,
+              "f1": 0.939,
+              "support": 379
+            },
+            "pulmonary alveolar type 1 cell": {
+              "precision": 0.932,
+              "recall": 0.9676,
+              "f1": 0.9495,
+              "support": 340
+            },
+            "pulmonary alveolar type 2 cell": {
+              "precision": 0.9483,
+              "recall": 0.9632,
+              "f1": 0.9557,
+              "support": 761
+            }
+          }
+        }
+      }
     }
   },
   "unsupervised_and_bio_metrics": {
@@ -2485,6 +2991,40 @@
       "cross_batch_purity_15": 0.3908,
       "rare_class_asw": 0.4171,
       "condition_asw_within_celltype": 0.5216
+    },
+    "GenePT": {
+      "ari_kmeans": 0.2336,
+      "nmi_kmeans": 0.3208,
+      "ari_ward": 0.2841,
+      "nmi_ward": 0.3802,
+      "asw_cell": 0.507,
+      "avg_bio": 0.3538,
+      "asw_batch": 0.8571,
+      "graph_connectivity": 0.8578,
+      "ilisi_norm": 0.3327,
+      "avg_batch": 0.6826,
+      "overall_scib": 0.4853,
+      "knn_purity_15": 0.5537,
+      "cross_batch_purity_15": 0.5362,
+      "rare_class_asw": 0.4701,
+      "condition_asw_within_celltype": 0.5404
+    },
+    "scVI (30D)": {
+      "ari_kmeans": 0.602,
+      "nmi_kmeans": 0.7234,
+      "ari_ward": 0.5621,
+      "nmi_ward": 0.6988,
+      "asw_cell": 0.5931,
+      "avg_bio": 0.6395,
+      "asw_batch": 0.8649,
+      "graph_connectivity": 0.9757,
+      "ilisi_norm": 0.4071,
+      "avg_batch": 0.7492,
+      "overall_scib": 0.6834,
+      "knn_purity_15": 0.9076,
+      "cross_batch_purity_15": 0.9063,
+      "rare_class_asw": 0.5522,
+      "condition_asw_within_celltype": 0.5119
     }
   }
 }

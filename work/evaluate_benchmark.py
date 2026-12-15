@@ -232,6 +232,12 @@ def evaluate_classification(
             train_x, test_x = fit_transform_autoencoder(
                 x_hvg, train_idx, test_idx, latent_dim=ae_dim, epochs=ae_epochs, seed=seed + fold_idx
             )
+        elif isinstance(matrix, dict) and matrix.get("type") == "precomputed_oof":
+            oof = matrix["folds"][fold_idx]
+            if not np.array_equal(oof["train_idx"], train_idx) or not np.array_equal(oof["test_idx"], test_idx):
+                raise ValueError(f"Fold split mismatch for precomputed OOF representation: {repr_name}")
+            train_x = oof["train_x"]
+            test_x = oof["test_x"]
         else:
             train_x = matrix[train_idx]
             test_x = matrix[test_idx]
@@ -424,6 +430,7 @@ def main():
     parser.add_argument("--batch-key", default="replicate")
     parser.add_argument("--condition-key", default="label")
     parser.add_argument("--emb", action="append", default=[], help="Model embeddings as NAME=PATH")
+    parser.add_argument("--scvi-oof", default="", help="Optional .npz containing leak-free per-fold scVI embeddings")
     parser.add_argument("--n-hvgs", type=int, default=2000)
     parser.add_argument("--ae-dim", type=int, default=64)
     parser.add_argument("--ae-epochs", type=int, default=60)
@@ -489,8 +496,30 @@ def main():
                     supervised_inputs[display] = m2
                     unsupervised_matrices[display] = m2
         else:
-            supervised_inputs[name] = mat
-            unsupervised_matrices[name] = mat
+            if name.lower().startswith("scvi"):
+                # Batch-aware scVI uses batch covariates across cells, so only use it in
+                # unsupervised scIB metrics unless leak-free per-fold OOF embeddings are given.
+                unsupervised_matrices[name] = mat
+                if args.scvi_oof:
+                    oof_data = np.load(args.scvi_oof)
+                    n_oof = int(oof_data["n_folds"][0])
+                    if n_oof != len(folds):
+                        raise ValueError(f"scVI OOF fold count mismatch: {n_oof} vs {len(folds)}")
+                    supervised_inputs[name] = {
+                        "type": "precomputed_oof",
+                        "folds": [
+                            {
+                                "train_idx": oof_data[f"fold_{i}_train_idx"],
+                                "test_idx": oof_data[f"fold_{i}_test_idx"],
+                                "train_x": oof_data[f"fold_{i}_train"],
+                                "test_x": oof_data[f"fold_{i}_test"],
+                            }
+                            for i in range(n_oof)
+                        ],
+                    }
+            else:
+                supervised_inputs[name] = mat
+                unsupervised_matrices[name] = mat
 
     # 2. Run Supervised Evaluation
     supervised_results = {}
