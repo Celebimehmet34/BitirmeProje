@@ -95,6 +95,45 @@ FOUNDATION_MODELS = {
         "input": "16.906 genlik sabit panel, log2(1+CP10K), 5'te kesme, tam sayı düzeyleri.",
         "pooling": "Gen vektörlerinin ortalaması / tespit edilen genlerin ortalaması / max (200D)",
     },
+    "genept": {
+        "display": "GenePT",
+        "script": "run_genept_local.py",
+        "prefix": "genept",
+        "dim": 1536,
+        "needs_cuda": False,
+        "assets": [
+            "genept_assets/GenePT_emebdding_v2/GenePT_gene_embedding_ada_text.pickle",
+        ],
+        "input": "Gen sembolleri; log1p(CP10K) ile ağırlıklandırılmış LLM gen embedding ortalaması (GenePT-w).",
+        "pooling": "İfade-ağırlıklı ortalama (1.536D)",
+    },
+    "cellplm": {
+        "display": "CellPLM",
+        "script": "run_cellplm_local.py",
+        "prefix": "cellplm",
+        "dim": 512,
+        "needs_cuda": False,
+        "assets": [
+            "cellplm_assets/ckpt/ckpt/20231027_85M.best.ckpt",
+            "CellPLM_source",
+        ],
+        "input": "Ensembl kimlikleri (otomatik dönüşüm destekli); hücre-token transformer (85M).",
+        "pooling": "Hücre gömme başlığı (512D)",
+    },
+    "geneformer_v1": {
+        "display": "Geneformer V1 10M",
+        "script": "run_geneformer_v1_local.py",
+        "prefix": "geneformer_v1",
+        "dim": 256,
+        "needs_cuda": True,
+        "needs_ensembl": True,
+        "assets": [
+            "geneformer_v1_30m/Geneformer-V1-10M",
+            "geneformer_v1_30m/geneformer/gene_dictionaries_30m/token_dictionary_gc30M.pkl",
+        ],
+        "input": "Ensembl kimlikleri; 30M korpus medyan-normalize sıra kodlaması (maks. 2.048 token).",
+        "pooling": "Sondan bir önceki katman ortalama havuzlama (256D)",
+    },
 }
 
 # Embeddings the project already produced for its three benchmark tissues.
@@ -125,5 +164,32 @@ BUILTIN_DATASETS = {
         "condition_key": "smoking",
         "embedding_tag": "lung_2000",
         "description": "12 donör, 9 hücre tipi (nadir sınıflar içerir).",
+    },
+    "ts_liver": {
+        "name": "Karaciğer (Tabula Sapiens) – 2.000 hücre",
+        "file": DATA / "ts_liver_benchmark_2000.h5ad",
+        "label_key": "cell_type",
+        "batch_key": "batch",
+        "condition_key": None,
+        "embedding_tag": "ts_liver_2000",
+        "description": "Tabula Sapiens insan karaciğer alt kümesi; 3 donör×yöntem batch'i, 10 hücre tipi.",
+    },
+    "immune_human": {
+        "name": "İmmün Sistem (scIB) – 2.000 hücre",
+        "file": DATA / "immune_human_benchmark_2000.h5ad",
+        "label_key": "cell_type",
+        "batch_key": "batch",
+        "condition_key": None,
+        "embedding_tag": "immune_human_2000",
+        "description": "scIB (Luecken 2022) insan immün atlası; 10 farklı batch/çalışma, 15 hücre tipi.",
+    },
+    "pbmc68k": {
+        "name": "PBMC 68k (Zheng 2017) – 10.000 hücre alt küme",
+        "file": DATA / "pbmc68k_benchmark_10000.h5ad",
+        "label_key": "cell_type",
+        "batch_key": None,
+        "condition_key": None,
+        "embedding_tag": "pbmc68k_10000",
+        "description": "65.877 hücrelik 10x PBMC 68k veri setinin tabakalı 10.000 hücrelik alt kümesi; 11 hücre tipi.",
     },
 }

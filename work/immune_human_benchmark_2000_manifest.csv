@@ -1,0 +1,2001 @@
+index,cell_type,batch,n_counts
+AAGACCTTCCGTAGGC-1-Oetjen_A,NKT cells,Oetjen_A,3900.0
+AATCCAGTCTACTTAC-1-Oetjen_A,Plasma cells,Oetjen_A,4618.0
+ACACCAAGTTTCGCTC-1-Oetjen_A,NK cells,Oetjen_A,4104.0
+ACATACGAGCTAGGCA-1-Oetjen_A,CD4+ T cells,Oetjen_A,3882.0
+ACATACGTCAAACCAC-1-Oetjen_A,CD16+ Monocytes,Oetjen_A,6978.0
+ACCCACTGTGATAAAC-1-Oetjen_A,Megakaryocyte progenitors,Oetjen_A,10465.0
+ACCTTTATCGGAAATA-1-Oetjen_A,Erythrocytes,Oetjen_A,14572.0
+ACGATGTTCCGCGTTT-1-Oetjen_A,NKT cells,Oetjen_A,3770.0
+ACGGGTCTCGGCTTGG-1-Oetjen_A,CD8+ T cells,Oetjen_A,3879.0
+ACTGAACAGCAGCCTC-1-Oetjen_A,CD8+ T cells,Oetjen_A,3906.0
+ACTTGTTTCTAACGGT-1-Oetjen_A,NKT cells,Oetjen_A,3465.0
+AGAATAGTCCCTAACC-1-Oetjen_A,NKT cells,Oetjen_A,3940.0
+AGACGTTGTCTAGTGT-1-Oetjen_A,CD4+ T cells,Oetjen_A,4288.0
+AGACGTTTCACCGTAA-1-Oetjen_A,Erythrocytes,Oetjen_A,9513.0
+AGCATACGTGGACGAT-1-Oetjen_A,CD10+ B cells,Oetjen_A,12370.0
+AGCATACGTTAAGTAG-1-Oetjen_A,Erythroid progenitors,Oetjen_A,34289.0
+AGCGTATCACGCCAGT-1-Oetjen_A,Plasmacytoid dendritic cells,Oetjen_A,4608.0
+AGCTCCTAGCAACGGT-1-Oetjen_A,CD4+ T cells,Oetjen_A,3589.0
+AGCTCCTGTACTCTCC-1-Oetjen_A,NKT cells,Oetjen_A,3623.0
+AGCTCCTGTAGCGCTC-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,4607.0
+AGCTCTCGTAATCGTC-1-Oetjen_A,NKT cells,Oetjen_A,3424.0
+AGGCCACTCGCCTGAG-1-Oetjen_A,HSPCs,Oetjen_A,12961.0
+AGTCTTTTCTGCAAGT-1-Oetjen_A,HSPCs,Oetjen_A,7494.0
+AGTCTTTTCTTGGGTA-1-Oetjen_A,CD4+ T cells,Oetjen_A,4243.0
+AGTGAGGAGGCTCATT-1-Oetjen_A,NKT cells,Oetjen_A,4043.0
+AGTGTCAGTATCTGCA-1-Oetjen_A,Erythrocytes,Oetjen_A,12139.0
+AGTTGGTGTAGAAGGA-1-Oetjen_A,HSPCs,Oetjen_A,11840.0
+ATAACGCCACGAAATA-1-Oetjen_A,CD10+ B cells,Oetjen_A,16369.0
+ATAAGAGTCCTCAATT-1-Oetjen_A,NKT cells,Oetjen_A,3840.0
+ATAGACCAGTGTCCAT-1-Oetjen_A,NK cells,Oetjen_A,4595.0
+ATAGACCGTTCACCTC-1-Oetjen_A,HSPCs,Oetjen_A,8143.0
+ATCATGGCAGTGACAG-1-Oetjen_A,CD4+ T cells,Oetjen_A,4370.0
+ATCGAGTGTAACGCGA-1-Oetjen_A,CD10+ B cells,Oetjen_A,11560.0
+ATCGAGTGTGGTAACG-1-Oetjen_A,NKT cells,Oetjen_A,3794.0
+ATCTACTCAAGCCTAT-1-Oetjen_A,Erythrocytes,Oetjen_A,9466.0
+ATTGGACTCAGTCCCT-1-Oetjen_A,CD4+ T cells,Oetjen_A,3887.0
+ATTGGTGCAGGAACGT-1-Oetjen_A,Monocyte progenitors,Oetjen_A,11740.0
+CAACCTCGTGTTTGTG-1-Oetjen_A,CD10+ B cells,Oetjen_A,15919.0
+CAAGAAAGTGTGAATA-1-Oetjen_A,CD4+ T cells,Oetjen_A,4139.0
+CAAGAAATCACTATTC-1-Oetjen_A,CD4+ T cells,Oetjen_A,3676.0
+CACACTCTCACGACTA-1-Oetjen_A,HSPCs,Oetjen_A,9544.0
+CACCACTTCCTCAATT-1-Oetjen_A,CD4+ T cells,Oetjen_A,4621.0
+CACTCCATCCCAGGTG-1-Oetjen_A,CD16+ Monocytes,Oetjen_A,5339.0
+CAGAGAGAGTACGTTC-1-Oetjen_A,CD4+ T cells,Oetjen_A,4109.0
+CAGCGACGTTCAGACT-1-Oetjen_A,CD8+ T cells,Oetjen_A,5049.0
+CAGCTGGTCGTTGACA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,3335.0
+CAGGTGCGTTGTACAC-1-Oetjen_A,Monocyte progenitors,Oetjen_A,4555.0
+CAGGTGCTCAGGCGAA-1-Oetjen_A,Erythroid progenitors,Oetjen_A,22407.0
+CAGGTGCTCTACTATC-1-Oetjen_A,CD4+ T cells,Oetjen_A,4139.0
+CATATTCGTTCTCATT-1-Oetjen_A,Monocyte-derived dendritic cells,Oetjen_A,9709.0
+CATCGAAGTTAAGGGC-1-Oetjen_A,Monocyte-derived dendritic cells,Oetjen_A,8152.0
+CATGCCTTCACCGTAA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,6217.0
+CCCAATCGTTAAGATG-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,3653.0
+CCCTCCTGTATCGCAT-1-Oetjen_A,NKT cells,Oetjen_A,6576.0
+CCGTTCAGTCGCCATG-1-Oetjen_A,CD20+ B cells,Oetjen_A,4077.0
+CCTTTCTAGCGCCTTG-1-Oetjen_A,Erythroid progenitors,Oetjen_A,18615.0
+CGACCTTCATGGTTGT-1-Oetjen_A,HSPCs,Oetjen_A,9919.0
+CGACCTTCATTAGCCA-1-Oetjen_A,Monocyte progenitors,Oetjen_A,8392.0
+CGAGCCACATCGGAAG-1-Oetjen_A,CD4+ T cells,Oetjen_A,3950.0
+CGATGTACAAACAACA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,8461.0
+CGCCAAGAGTTGTAGA-1-Oetjen_A,Monocyte-derived dendritic cells,Oetjen_A,11118.0
+CGCTGGATCCATGCTC-1-Oetjen_A,Erythrocytes,Oetjen_A,20198.0
+CGCTTCATCAGGCGAA-1-Oetjen_A,Erythroid progenitors,Oetjen_A,55156.0
+CGGACACTCCCATTAT-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,3697.0
+CGGACGTAGAGCAATT-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,4688.0
+CGGAGCTCACTTAACG-1-Oetjen_A,CD4+ T cells,Oetjen_A,3922.0
+CGGAGCTCATACGCCG-1-Oetjen_A,NKT cells,Oetjen_A,4531.0
+CGGTTAAAGAGCTTCT-1-Oetjen_A,HSPCs,Oetjen_A,11763.0
+CGTAGCGAGATACACA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,4894.0
+CGTCACTAGTTACGGG-1-Oetjen_A,NKT cells,Oetjen_A,4701.0
+CGTCACTCAATCAGAA-1-Oetjen_A,Erythroid progenitors,Oetjen_A,30594.0
+CGTCAGGCAATCAGAA-1-Oetjen_A,HSPCs,Oetjen_A,9956.0
+CGTCCATCAATGGAAT-1-Oetjen_A,Megakaryocyte progenitors,Oetjen_A,18470.0
+CGTCTACTCCGTAGGC-1-Oetjen_A,CD4+ T cells,Oetjen_A,4973.0
+CGTGTAATCTATCCTA-1-Oetjen_A,NKT cells,Oetjen_A,3937.0
+CGTTAGACATGGTCTA-1-Oetjen_A,NKT cells,Oetjen_A,3797.0
+CGTTGGGAGTACACCT-1-Oetjen_A,CD16+ Monocytes,Oetjen_A,6181.0
+CGTTGGGCACCTCGTT-1-Oetjen_A,Erythroid progenitors,Oetjen_A,27700.0
+CTAGAGTTCGTGACAT-1-Oetjen_A,CD4+ T cells,Oetjen_A,3569.0
+CTCACACGTGCCTTGG-1-Oetjen_A,Erythrocytes,Oetjen_A,12092.0
+CTCGAAATCGTTTAGG-1-Oetjen_A,NKT cells,Oetjen_A,3423.0
+CTCGGAGAGAAACCGC-1-Oetjen_A,Monocyte progenitors,Oetjen_A,3718.0
+CTCGGGAAGAGGTTAT-1-Oetjen_A,Monocyte progenitors,Oetjen_A,3614.0
+CTCGTCAGTACTCTCC-1-Oetjen_A,CD4+ T cells,Oetjen_A,5281.0
+CTCGTCATCTCCAGGG-1-Oetjen_A,HSPCs,Oetjen_A,16410.0
+CTGCCTACAAGCGAGT-1-Oetjen_A,NKT cells,Oetjen_A,3691.0
+CTGCCTACAGCGTAAG-1-Oetjen_A,NKT cells,Oetjen_A,3562.0
+CTGTTTATCAGGATCT-1-Oetjen_A,CD20+ B cells,Oetjen_A,4635.0
+CTTTGCGCAGCTGTTA-1-Oetjen_A,CD4+ T cells,Oetjen_A,4891.0
+GAAATGATCAGAGCTT-1-Oetjen_A,CD4+ T cells,Oetjen_A,4265.0
+GAAGCAGCATTTGCTT-1-Oetjen_A,CD8+ T cells,Oetjen_A,4348.0
+GACCTGGGTTCCGTCT-1-Oetjen_A,HSPCs,Oetjen_A,21708.0
+GACGTTACAGGCGATA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,3671.0
+GACTAACCACACATGT-1-Oetjen_A,NKT cells,Oetjen_A,4936.0
+GACTAACTCTTGTATC-1-Oetjen_A,NKT cells,Oetjen_A,4251.0
+GAGTCCGCAGTCAGCC-1-Oetjen_A,CD4+ T cells,Oetjen_A,4588.0
+GATCAGTAGAGCAATT-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,4402.0
+GATCGCGAGTTAGCGG-1-Oetjen_A,HSPCs,Oetjen_A,18420.0
+GATCTAGGTCTTCGTC-1-Oetjen_A,Monocyte progenitors,Oetjen_A,6590.0
+GATGAAATCTAGCACA-1-Oetjen_A,CD4+ T cells,Oetjen_A,4406.0
+GCACATATCATGTGGT-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,8892.0
+GCATACATCGGTTAAC-1-Oetjen_A,CD4+ T cells,Oetjen_A,3840.0
+GCATGCGCATTCCTGC-1-Oetjen_A,Monocyte-derived dendritic cells,Oetjen_A,12397.0
+GCATGCGGTTGGAGGT-1-Oetjen_A,Plasma cells,Oetjen_A,3692.0
+GCCTCTATCTGCGGCA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,3571.0
+GCGCAGTTCACTGGGC-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,6781.0
+GCGCGATCAATGTTGC-1-Oetjen_A,CD4+ T cells,Oetjen_A,4370.0
+GCTGCGAGTAAGGATT-1-Oetjen_A,Monocyte-derived dendritic cells,Oetjen_A,12882.0
+GGAACTTGTAGAAAGG-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,5753.0
+GGATTACAGTGTGGCA-1-Oetjen_A,Erythrocytes,Oetjen_A,9916.0
+GGCCGATGTTGTACAC-1-Oetjen_A,Monocyte progenitors,Oetjen_A,4735.0
+GGGACCTAGGAGTAGA-1-Oetjen_A,CD10+ B cells,Oetjen_A,7873.0
+GGGAGATAGTGCCATT-1-Oetjen_A,HSPCs,Oetjen_A,10338.0
+GGGAGATGTGTCAATC-1-Oetjen_A,CD4+ T cells,Oetjen_A,4522.0
+GGGTTGCAGCCACCTG-1-Oetjen_A,CD16+ Monocytes,Oetjen_A,4804.0
+GGTATTGAGAGCCTAG-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,3989.0
+GGTGCGTCATCCCATC-1-Oetjen_A,Plasmacytoid dendritic cells,Oetjen_A,4961.0
+GTAGGCCCAAGGTTTC-1-Oetjen_A,CD4+ T cells,Oetjen_A,4386.0
+GTATTCTTCGTGGTCG-1-Oetjen_A,CD4+ T cells,Oetjen_A,4419.0
+GTCAAGTTCTTCAACT-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,5539.0
+GTTTCTATCGAATCCA-1-Oetjen_A,HSPCs,Oetjen_A,5650.0
+TAAGAGATCGCTTAGA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,6798.0
+TAAGTGCCATAGACTC-1-Oetjen_A,CD4+ T cells,Oetjen_A,4051.0
+TACAGTGGTACAGACG-1-Oetjen_A,Megakaryocyte progenitors,Oetjen_A,28005.0
+TACTCGCAGACTAGAT-1-Oetjen_A,NKT cells,Oetjen_A,5292.0
+TAGGCATAGAGTCGGT-1-Oetjen_A,CD4+ T cells,Oetjen_A,3708.0
+TCAACGAAGCTGTTCA-1-Oetjen_A,Plasmacytoid dendritic cells,Oetjen_A,5094.0
+TCAATCTCAAACAACA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,5718.0
+TCACGAACATGGTCTA-1-Oetjen_A,CD4+ T cells,Oetjen_A,3755.0
+TCAGATGTCAGCGACC-1-Oetjen_A,Monocyte progenitors,Oetjen_A,3483.0
+TCATTTGCAAGTCTAC-1-Oetjen_A,CD4+ T cells,Oetjen_A,3732.0
+TCCCGATCACATGGGA-1-Oetjen_A,Erythrocytes,Oetjen_A,13117.0
+TCGCGTTAGTAGTGCG-1-Oetjen_A,CD20+ B cells,Oetjen_A,3497.0
+TCGGGACTCAACACAC-1-Oetjen_A,CD8+ T cells,Oetjen_A,4110.0
+TCGGTAACATGAGCGA-1-Oetjen_A,Monocyte progenitors,Oetjen_A,18639.0
+TCGTAGACACTCTGTC-1-Oetjen_A,NKT cells,Oetjen_A,5133.0
+TCTATTGGTATGCTTG-1-Oetjen_A,HSPCs,Oetjen_A,10814.0
+TCTGAGACACCGAATT-1-Oetjen_A,CD4+ T cells,Oetjen_A,4271.0
+TCTTTCCCAATCCAAC-1-Oetjen_A,Monocyte progenitors,Oetjen_A,3897.0
+TGACAACGTCTAGCCG-1-Oetjen_A,Erythrocytes,Oetjen_A,38517.0
+TGAGAGGCAATCCAAC-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,3652.0
+TGAGCCGTCCCAGGTG-1-Oetjen_A,CD4+ T cells,Oetjen_A,3806.0
+TGAGGGAGTAGCTCCG-1-Oetjen_A,NKT cells,Oetjen_A,3825.0
+TGATTTCCAAGTCATC-1-Oetjen_A,CD8+ T cells,Oetjen_A,3685.0
+TGCCCATGTTTGACAC-1-Oetjen_A,CD4+ T cells,Oetjen_A,3590.0
+TGGCCAGAGCTAAACA-1-Oetjen_A,NKT cells,Oetjen_A,3846.0
+TGGCTGGGTTCAGACT-1-Oetjen_A,Erythrocytes,Oetjen_A,12832.0
+TGGCTGGTCAAGCCTA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,4221.0
+TGTGTTTAGCGTAATA-1-Oetjen_A,CD14+ Monocytes,Oetjen_A,4983.0
+TGTGTTTTCCGTTGCT-1-Oetjen_A,CD4+ T cells,Oetjen_A,4394.0
+TTCGAAGTCACTATTC-1-Oetjen_A,Erythroid progenitors,Oetjen_A,5208.0
+TTCTCAACATCGGTTA-1-Oetjen_A,Megakaryocyte progenitors,Oetjen_A,18152.0
+TTGCCGTAGACATAAC-1-Oetjen_A,Erythrocytes,Oetjen_A,17614.0
+TTGCCGTGTTCTCATT-1-Oetjen_A,Monocyte progenitors,Oetjen_A,6363.0
+TTGCGTCTCTCGTTTA-1-Oetjen_A,CD4+ T cells,Oetjen_A,4153.0
+AAAGCAAAGGAACTGC-1-Oetjen_P,Erythrocytes,Oetjen_P,10530.0
+AAAGCAAGTACTCAAC-1-Oetjen_P,Megakaryocyte progenitors,Oetjen_P,28281.0
+AACCATGGTCCGCTGA-1-Oetjen_P,CD10+ B cells,Oetjen_P,10624.0
+AACCGCGGTCTTCGTC-1-Oetjen_P,Monocyte progenitors,Oetjen_P,20539.0
+AACTCCCAGAAGGACA-1-Oetjen_P,CD8+ T cells,Oetjen_P,4655.0
+AACTTTCTCAATCTCT-1-Oetjen_P,Monocyte-derived dendritic cells,Oetjen_P,16006.0
+AAGACCTTCCTTCAAT-1-Oetjen_P,Erythrocytes,Oetjen_P,9903.0
+AATCGGTTCAGTTAGC-1-Oetjen_P,Erythrocytes,Oetjen_P,10039.0
+ACAGCCGTCAGAAATG-1-Oetjen_P,Erythrocytes,Oetjen_P,33702.0
+ACCCACTAGGCGACAT-1-Oetjen_P,CD4+ T cells,Oetjen_P,4836.0
+ACGCCAGCAGCATGAG-1-Oetjen_P,NKT cells,Oetjen_P,6217.0
+ACGCCAGGTTGGGACA-1-Oetjen_P,Erythrocytes,Oetjen_P,11993.0
+ACGGGTCAGCACACAG-1-Oetjen_P,Erythrocytes,Oetjen_P,9901.0
+ACGGGTCAGCGGCTTC-1-Oetjen_P,CD10+ B cells,Oetjen_P,12541.0
+ACGGGTCCAGCATACT-1-Oetjen_P,CD8+ T cells,Oetjen_P,4911.0
+ACTTACTAGAATGTGT-1-Oetjen_P,Erythrocytes,Oetjen_P,15084.0
+ACTTTCATCGCCTGAG-1-Oetjen_P,Erythrocytes,Oetjen_P,7693.0
+AGAGCGAAGCTTTGGT-1-Oetjen_P,Megakaryocyte progenitors,Oetjen_P,25195.0
+AGCGTATGTATCACCA-1-Oetjen_P,Erythrocytes,Oetjen_P,10397.0
+AGCGTCGTCCAACCAA-1-Oetjen_P,Erythroid progenitors,Oetjen_P,5307.0
+AGCTCCTGTAGAGCTG-1-Oetjen_P,Monocyte-derived dendritic cells,Oetjen_P,12237.0
+AGCTCCTGTCACACGC-1-Oetjen_P,CD4+ T cells,Oetjen_P,6507.0
+AGCTCCTGTCACTTCC-1-Oetjen_P,Plasmacytoid dendritic cells,Oetjen_P,4552.0
+AGCTTGAGTGGGTATG-1-Oetjen_P,CD4+ T cells,Oetjen_P,4981.0
+AGGGATGTCTCTGAGA-1-Oetjen_P,CD4+ T cells,Oetjen_P,5072.0
+AGTGAGGCAGCGTTCG-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,12037.0
+AGTGTCAGTACAGTGG-1-Oetjen_P,CD16+ Monocytes,Oetjen_P,4795.0
+ATAACGCAGAGTAAGG-1-Oetjen_P,NKT cells,Oetjen_P,4510.0
+ATCATCTCATGATCCA-1-Oetjen_P,CD4+ T cells,Oetjen_P,8266.0
+ATCATCTGTACAGTTC-1-Oetjen_P,Erythrocytes,Oetjen_P,9364.0
+ATCATGGGTCACCCAG-1-Oetjen_P,Erythrocytes,Oetjen_P,10270.0
+ATCTACTGTGTTGGGA-1-Oetjen_P,CD8+ T cells,Oetjen_P,5523.0
+ATGAGGGCAGCAGTTT-1-Oetjen_P,CD4+ T cells,Oetjen_P,5469.0
+ATGCGATTCCTAAGTG-1-Oetjen_P,Erythroid progenitors,Oetjen_P,26416.0
+ATGTGTGAGAGCCTAG-1-Oetjen_P,CD8+ T cells,Oetjen_P,4883.0
+ATGTGTGTCCATTCTA-1-Oetjen_P,CD8+ T cells,Oetjen_P,8251.0
+ATTGGACGTATAATGG-1-Oetjen_P,Erythrocytes,Oetjen_P,11484.0
+CAACCAAGTCAGAATA-1-Oetjen_P,Erythrocytes,Oetjen_P,7952.0
+CAACCTCCAGGACGTA-1-Oetjen_P,Erythroid progenitors,Oetjen_P,49023.0
+CAAGATCCAGATTGCT-1-Oetjen_P,CD4+ T cells,Oetjen_P,4829.0
+CACAAACTCACCGGGT-1-Oetjen_P,Erythrocytes,Oetjen_P,38736.0
+CACACCTCACATTAGC-1-Oetjen_P,Erythroid progenitors,Oetjen_P,34635.0
+CACACTCGTACACCGC-1-Oetjen_P,Erythrocytes,Oetjen_P,12314.0
+CACATAGCATAGTAAG-1-Oetjen_P,CD8+ T cells,Oetjen_P,4886.0
+CACCTTGAGGATGGTC-1-Oetjen_P,HSPCs,Oetjen_P,6768.0
+CAGAATCTCGTACGGC-1-Oetjen_P,Erythrocytes,Oetjen_P,9122.0
+CAGATCATCTTCGAGA-1-Oetjen_P,CD8+ T cells,Oetjen_P,4915.0
+CAGCATAGTTAAAGAC-1-Oetjen_P,CD8+ T cells,Oetjen_P,5078.0
+CAGCTGGTCTTTAGTC-1-Oetjen_P,Erythroid progenitors,Oetjen_P,31162.0
+CAGGTGCAGTCACGCC-1-Oetjen_P,Erythrocytes,Oetjen_P,14128.0
+CAGGTGCCATCGATTG-1-Oetjen_P,CD8+ T cells,Oetjen_P,5773.0
+CAGTAACGTCCGAGTC-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,4630.0
+CAGTCCTAGATATGCA-1-Oetjen_P,HSPCs,Oetjen_P,9992.0
+CAGTCCTTCTCACATT-1-Oetjen_P,Erythrocytes,Oetjen_P,12895.0
+CATCAAGAGATGCGAC-1-Oetjen_P,CD8+ T cells,Oetjen_P,5385.0
+CATCAAGCATTGGCGC-1-Oetjen_P,CD4+ T cells,Oetjen_P,5025.0
+CCACTACTCTGCTGCT-1-Oetjen_P,CD4+ T cells,Oetjen_P,4752.0
+CCAGCGAAGGATTCGG-1-Oetjen_P,Erythrocytes,Oetjen_P,9001.0
+CCAGCGAAGGTAGCTG-1-Oetjen_P,Erythrocytes,Oetjen_P,7169.0
+CCGTACTGTACAGTTC-1-Oetjen_P,Erythrocytes,Oetjen_P,15558.0
+CCTACCACAGTGAGTG-1-Oetjen_P,Erythrocytes,Oetjen_P,9793.0
+CCTAGCTAGCGCCTTG-1-Oetjen_P,CD8+ T cells,Oetjen_P,5715.0
+CCTTACGGTAGCAAAT-1-Oetjen_P,HSPCs,Oetjen_P,8862.0
+CCTTCCCAGGCCGAAT-1-Oetjen_P,Erythrocytes,Oetjen_P,10900.0
+CCTTCCCCAGGACCCT-1-Oetjen_P,CD4+ T cells,Oetjen_P,5798.0
+CCTTCCCGTGGTTTCA-1-Oetjen_P,Erythrocytes,Oetjen_P,13474.0
+CCTTCGATCGGATGGA-1-Oetjen_P,Erythrocytes,Oetjen_P,6565.0
+CGACTTCAGTGTCTCA-1-Oetjen_P,Erythrocytes,Oetjen_P,12216.0
+CGAGCACCATGCCACG-1-Oetjen_P,Erythrocytes,Oetjen_P,9763.0
+CGATGTAGTATAATGG-1-Oetjen_P,CD4+ T cells,Oetjen_P,4853.0
+CGCCAAGCAGCCACCA-1-Oetjen_P,CD4+ T cells,Oetjen_P,7701.0
+CGCTGGAGTGGACGAT-1-Oetjen_P,Erythrocytes,Oetjen_P,8630.0
+CGCTGGATCGTGGGAA-1-Oetjen_P,CD8+ T cells,Oetjen_P,4690.0
+CGCTTCACACGGCCAT-1-Oetjen_P,CD4+ T cells,Oetjen_P,4578.0
+CGGACACGTAACGCGA-1-Oetjen_P,Erythrocytes,Oetjen_P,13897.0
+CGTCAGGAGCAATATG-1-Oetjen_P,Erythrocytes,Oetjen_P,8503.0
+CGTCAGGTCATAAAGG-1-Oetjen_P,Plasma cells,Oetjen_P,10526.0
+CGTCTACGTCAACTGT-1-Oetjen_P,Erythrocytes,Oetjen_P,13921.0
+CGTTAGAGTGCGAAAC-1-Oetjen_P,CD8+ T cells,Oetjen_P,5092.0
+CGTTCTGTCCGTAGGC-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,6901.0
+CTAATGGTCGTCTGAA-1-Oetjen_P,Erythroid progenitors,Oetjen_P,30108.0
+CTACGTCGTACTTCTT-1-Oetjen_P,CD8+ T cells,Oetjen_P,4785.0
+CTAGAGTCACATCTTT-1-Oetjen_P,CD8+ T cells,Oetjen_P,5538.0
+CTCAGAACAACCGCCA-1-Oetjen_P,NKT cells,Oetjen_P,6464.0
+CTCATTAAGTGGCACA-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,10032.0
+CTCCTAGAGCCTTGAT-1-Oetjen_P,Megakaryocyte progenitors,Oetjen_P,16395.0
+CTCCTAGTCCTGCCAT-1-Oetjen_P,Erythrocytes,Oetjen_P,4644.0
+CTCGAAAGTCGACTAT-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,5725.0
+CTCGAAAGTGAGTGAC-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,5727.0
+CTCGTACAGATTACCC-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,4852.0
+CTCGTCAAGCAGACTG-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,7259.0
+CTCGTCACATCTGGTA-1-Oetjen_P,Erythrocytes,Oetjen_P,9697.0
+CTCGTCATCCACGTGG-1-Oetjen_P,Erythrocytes,Oetjen_P,12875.0
+CTGAAGTGTGTGTGCC-1-Oetjen_P,CD8+ T cells,Oetjen_P,4612.0
+CTGCTGTTCCATTCTA-1-Oetjen_P,Erythrocytes,Oetjen_P,22251.0
+CTGGTCTTCTCGTATT-1-Oetjen_P,Erythrocytes,Oetjen_P,13560.0
+CTTCTCTCAGGGATTG-1-Oetjen_P,Erythrocytes,Oetjen_P,9235.0
+CTTTGCGGTCGGATCC-1-Oetjen_P,Monocyte progenitors,Oetjen_P,18808.0
+GAAGCAGGTTGGACCC-1-Oetjen_P,Monocyte-derived dendritic cells,Oetjen_P,29485.0
+GAATAAGCAAGACACG-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,6106.0
+GAATAAGTCTGATTCT-1-Oetjen_P,CD4+ T cells,Oetjen_P,5425.0
+GACGTGCTCACGGTTA-1-Oetjen_P,HSPCs,Oetjen_P,8614.0
+GACGTTAAGGCTACGA-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,5787.0
+GACTAACGTCGCGGTT-1-Oetjen_P,Erythrocytes,Oetjen_P,8187.0
+GACTGCGCACGCTTTC-1-Oetjen_P,Erythrocytes,Oetjen_P,19019.0
+GAGCAGAGTAGGCTGA-1-Oetjen_P,Monocyte progenitors,Oetjen_P,25462.0
+GAGGTGAAGATGTGGC-1-Oetjen_P,CD20+ B cells,Oetjen_P,4676.0
+GATCGATTCTCGAGTA-1-Oetjen_P,Erythrocytes,Oetjen_P,14057.0
+GATCGTAAGACGCACA-1-Oetjen_P,Erythrocytes,Oetjen_P,13366.0
+GATCGTACAGAGTGTG-1-Oetjen_P,CD16+ Monocytes,Oetjen_P,7532.0
+GATGAAAAGATGTGGC-1-Oetjen_P,Erythrocytes,Oetjen_P,29096.0
+GATGAAAGTTTACTCT-1-Oetjen_P,Monocyte progenitors,Oetjen_P,22512.0
+GCACTCTCAATGGACG-1-Oetjen_P,CD8+ T cells,Oetjen_P,4980.0
+GCACTCTCACCATCCT-1-Oetjen_P,CD8+ T cells,Oetjen_P,5383.0
+GCAGCCAGTCTGGAGA-1-Oetjen_P,Plasmacytoid dendritic cells,Oetjen_P,6043.0
+GCAGTTAGTCTAACGT-1-Oetjen_P,Monocyte progenitors,Oetjen_P,12062.0
+GCATGATTCAGGTAAA-1-Oetjen_P,CD8+ T cells,Oetjen_P,6128.0
+GCCTCTACAGGATTGG-1-Oetjen_P,Erythrocytes,Oetjen_P,12185.0
+GCGCAACAGAATGTTG-1-Oetjen_P,CD8+ T cells,Oetjen_P,5208.0
+GCGCAGTGTCAACATC-1-Oetjen_P,CD8+ T cells,Oetjen_P,5596.0
+GCGCAGTGTCATGCAT-1-Oetjen_P,Erythrocytes,Oetjen_P,9499.0
+GCGCCAACATGCTGGC-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,5790.0
+GCGCGATAGGCCATAG-1-Oetjen_P,Erythrocytes,Oetjen_P,5854.0
+GCTGGGTGTGGGTCAA-1-Oetjen_P,Erythrocytes,Oetjen_P,9697.0
+GCTTGAACACGTCAGC-1-Oetjen_P,Erythrocytes,Oetjen_P,6560.0
+GGAACTTTCGAATGCT-1-Oetjen_P,CD8+ T cells,Oetjen_P,4927.0
+GGACAAGCACATGTGT-1-Oetjen_P,Erythrocytes,Oetjen_P,11621.0
+GGCGACTAGCCTTGAT-1-Oetjen_P,CD8+ T cells,Oetjen_P,4710.0
+GGCGTGTAGCGGATCA-1-Oetjen_P,Erythrocytes,Oetjen_P,8676.0
+GGGACCTGTCGCATAT-1-Oetjen_P,CD4+ T cells,Oetjen_P,6044.0
+GGGATGATCGGCTTGG-1-Oetjen_P,Erythrocytes,Oetjen_P,10455.0
+GGGCACTAGACAGGCT-1-Oetjen_P,Erythrocytes,Oetjen_P,15232.0
+GGGTTGCAGGAGTTTA-1-Oetjen_P,Erythrocytes,Oetjen_P,10459.0
+GGTATTGGTAGGCATG-1-Oetjen_P,Erythroid progenitors,Oetjen_P,31778.0
+GGTGAAGGTTGGTTTG-1-Oetjen_P,Plasma cells,Oetjen_P,12393.0
+GGTGTTACATATGGTC-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,5514.0
+GTAACGTGTCTAACGT-1-Oetjen_P,CD4+ T cells,Oetjen_P,7085.0
+GTAACGTGTTCATGGT-1-Oetjen_P,CD8+ T cells,Oetjen_P,5841.0
+GTCAAGTAGACTTTCG-1-Oetjen_P,Erythrocytes,Oetjen_P,15897.0
+GTCACGGAGCCACGCT-1-Oetjen_P,Erythrocytes,Oetjen_P,17054.0
+GTCCTCAGTAAATACG-1-Oetjen_P,CD8+ T cells,Oetjen_P,4684.0
+GTGCATATCAGCTTAG-1-Oetjen_P,Erythroid progenitors,Oetjen_P,37366.0
+GTGCGGTTCTTCAACT-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,4988.0
+GTGCTTCCATATGAGA-1-Oetjen_P,Erythrocytes,Oetjen_P,14002.0
+GTGCTTCGTTAAGTAG-1-Oetjen_P,Erythrocytes,Oetjen_P,7840.0
+GTTAAGCTCGAACTGT-1-Oetjen_P,Erythrocytes,Oetjen_P,7606.0
+GTTCGGGAGGACCACA-1-Oetjen_P,Monocyte progenitors,Oetjen_P,16541.0
+TAAACCGCAGTGGGAT-1-Oetjen_P,CD8+ T cells,Oetjen_P,5274.0
+TAAACCGGTGAACCTT-1-Oetjen_P,CD4+ T cells,Oetjen_P,4732.0
+TAAGAGAAGTGGGCTA-1-Oetjen_P,CD8+ T cells,Oetjen_P,4748.0
+TACCTATAGCAATATG-1-Oetjen_P,NKT cells,Oetjen_P,6436.0
+TACCTATCACATTCGA-1-Oetjen_P,CD4+ T cells,Oetjen_P,5177.0
+TACCTTATCGGATGTT-1-Oetjen_P,Erythroid progenitors,Oetjen_P,13427.0
+TACCTTATCGGCGCAT-1-Oetjen_P,Erythrocytes,Oetjen_P,10055.0
+TACGGTACATTCCTCG-1-Oetjen_P,CD8+ T cells,Oetjen_P,5278.0
+TACTCATCAATGACCT-1-Oetjen_P,Monocyte-derived dendritic cells,Oetjen_P,13728.0
+TACTCGCCATCTATGG-1-Oetjen_P,CD8+ T cells,Oetjen_P,4900.0
+TAGACCACAAGCCTAT-1-Oetjen_P,CD8+ T cells,Oetjen_P,4705.0
+TAGAGCTGTTGCTCCT-1-Oetjen_P,Erythrocytes,Oetjen_P,25668.0
+TAGCCGGCAAGGACTG-1-Oetjen_P,Erythrocytes,Oetjen_P,8029.0
+TAGTGGTGTCAGGACA-1-Oetjen_P,Erythrocytes,Oetjen_P,15137.0
+TAGTGGTTCATATCGG-1-Oetjen_P,CD8+ T cells,Oetjen_P,8538.0
+TATCAGGAGTCGAGTG-1-Oetjen_P,Erythrocytes,Oetjen_P,8056.0
+TCAGCAAGTAAAGTCA-1-Oetjen_P,Erythrocytes,Oetjen_P,10087.0
+TCAGCAATCATAACCG-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,18097.0
+TCAGCAATCGTAGATC-1-Oetjen_P,Erythroid progenitors,Oetjen_P,37194.0
+TCAGCTCCATCGGACC-1-Oetjen_P,Erythrocytes,Oetjen_P,11926.0
+TCAGGTAGTGTGACCC-1-Oetjen_P,CD20+ B cells,Oetjen_P,5468.0
+TCCACACAGGTCGGAT-1-Oetjen_P,Erythrocytes,Oetjen_P,12353.0
+TCCACACAGTCTCGGC-1-Oetjen_P,Erythrocytes,Oetjen_P,14314.0
+TCGAGGCCATGGGACA-1-Oetjen_P,Erythrocytes,Oetjen_P,6255.0
+TCGGTAAGTCAAAGAT-1-Oetjen_P,CD8+ T cells,Oetjen_P,5663.0
+TCTATTGAGGCGTACA-1-Oetjen_P,Erythrocytes,Oetjen_P,9262.0
+TCTGGAAAGCTTATCG-1-Oetjen_P,CD8+ T cells,Oetjen_P,5524.0
+TGACTTTGTAGAGGAA-1-Oetjen_P,CD8+ T cells,Oetjen_P,4675.0
+TGAGCCGTCATACGGT-1-Oetjen_P,Erythroid progenitors,Oetjen_P,42755.0
+TGATTTCCATCTATGG-1-Oetjen_P,Erythroid progenitors,Oetjen_P,47749.0
+TGCACCTCACAACGCC-1-Oetjen_P,CD8+ T cells,Oetjen_P,5264.0
+TGCCCATAGCTCCTTC-1-Oetjen_P,HSPCs,Oetjen_P,10421.0
+TGCGCAGAGACCCACC-1-Oetjen_P,Erythrocytes,Oetjen_P,12328.0
+TGGTTAGAGGCCCTCA-1-Oetjen_P,Erythroid progenitors,Oetjen_P,15784.0
+TTAACTCCAACAACCT-1-Oetjen_P,CD8+ T cells,Oetjen_P,5999.0
+TTAGGCAAGTCCCACG-1-Oetjen_P,Megakaryocyte progenitors,Oetjen_P,12786.0
+TTAGGCACAAAGGAAG-1-Oetjen_P,Erythrocytes,Oetjen_P,9913.0
+TTATGCTAGCTCTCGG-1-Oetjen_P,Erythroid progenitors,Oetjen_P,29758.0
+TTCCCAGTCGGTGTCG-1-Oetjen_P,Erythrocytes,Oetjen_P,5104.0
+TTCTCCTAGACGCTTT-1-Oetjen_P,Erythroid progenitors,Oetjen_P,34946.0
+TTCTCCTAGGTAAACT-1-Oetjen_P,HSPCs,Oetjen_P,7845.0
+TTCTCCTCAAGCCGTC-1-Oetjen_P,CD8+ T cells,Oetjen_P,4652.0
+TTGAACGCACGTCAGC-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,6355.0
+TTGAACGCAGATCCAT-1-Oetjen_P,Monocyte progenitors,Oetjen_P,13696.0
+TTGCGTCCAGACGCAA-1-Oetjen_P,CD8+ T cells,Oetjen_P,5100.0
+TTGTAGGCAATCTACG-1-Oetjen_P,CD14+ Monocytes,Oetjen_P,4743.0
+TTTATGCTCGGCTTGG-1-Oetjen_P,Erythrocytes,Oetjen_P,9749.0
+TTTGCGCAGAGACTAT-1-Oetjen_P,Erythrocytes,Oetjen_P,13454.0
+TTTGCGCCACCAGATT-1-Oetjen_P,HSPCs,Oetjen_P,14076.0
+AAACCTGGTTGCTCCT-1-Oetjen_U,Plasma cells,Oetjen_U,8871.0
+AAACGGGTCAGTTTGG-1-Oetjen_U,CD4+ T cells,Oetjen_U,2889.0
+AAACGGGTCGGCGCAT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3357.0
+AAAGATGTCACATACG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3456.0
+AACCGCGAGGCTACGA-1-Oetjen_U,CD4+ T cells,Oetjen_U,2691.0
+AACTCAGCAGCAGTTT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3694.0
+AACTTTCTCACAGGCC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3936.0
+AAGACCTCAATGTTGC-1-Oetjen_U,NK cells,Oetjen_U,3339.0
+AAGCCGCTCCTTCAAT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3376.0
+AAGGAGCGTGCAACGA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3784.0
+AAGGCAGGTTGGTTTG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3197.0
+AAGGTTCTCGACGGAA-1-Oetjen_U,CD4+ T cells,Oetjen_U,5214.0
+AAGTCTGCAACGATGG-1-Oetjen_U,Erythrocytes,Oetjen_U,11087.0
+AAGTCTGTCACTTATC-1-Oetjen_U,CD4+ T cells,Oetjen_U,4462.0
+ACACCAAAGAGTACCG-1-Oetjen_U,Megakaryocyte progenitors,Oetjen_U,23232.0
+ACACCCTGTTCTGTTT-1-Oetjen_U,NKT cells,Oetjen_U,3113.0
+ACACCGGCAGCCTGTG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3692.0
+ACCCACTTCGTGGACC-1-Oetjen_U,NK cells,Oetjen_U,3218.0
+ACGATACTCGCCATAA-1-Oetjen_U,CD4+ T cells,Oetjen_U,4551.0
+ACGCCGATCAGCGATT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4049.0
+ACGGCCACAGATGAGC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3695.0
+ACGGGCTAGACAGACC-1-Oetjen_U,NKT cells,Oetjen_U,9971.0
+ACGGGTCGTCCGAGTC-1-Oetjen_U,CD20+ B cells,Oetjen_U,5879.0
+ACTATCTTCACGCGGT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4057.0
+ACTGAACCACCTCGGA-1-Oetjen_U,Monocyte-derived dendritic cells,Oetjen_U,9176.0
+ACTGAGTAGAAGGCCT-1-Oetjen_U,NKT cells,Oetjen_U,3116.0
+ACTGATGTCACCGTAA-1-Oetjen_U,CD4+ T cells,Oetjen_U,4562.0
+ACTGCTCGTTATCCGA-1-Oetjen_U,CD20+ B cells,Oetjen_U,5713.0
+ACTTACTGTCTCACCT-1-Oetjen_U,CD10+ B cells,Oetjen_U,16909.0
+ACTTACTTCAGGCAAG-1-Oetjen_U,CD4+ T cells,Oetjen_U,2936.0
+ACTTACTTCCGCGGTA-1-Oetjen_U,CD20+ B cells,Oetjen_U,3640.0
+ACTTGTTTCATAACCG-1-Oetjen_U,CD4+ T cells,Oetjen_U,4220.0
+ACTTGTTTCGAGAGCA-1-Oetjen_U,CD4+ T cells,Oetjen_U,4079.0
+ACTTTCAAGCCCAGCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4174.0
+AGATCTGAGTGTGGCA-1-Oetjen_U,CD4+ T cells,Oetjen_U,2853.0
+AGATCTGCATCCGTGG-1-Oetjen_U,CD4+ T cells,Oetjen_U,2954.0
+AGCCTAAGTCTGCGGT-1-Oetjen_U,CD20+ B cells,Oetjen_U,3221.0
+AGCCTAAGTTTGGGCC-1-Oetjen_U,CD4+ T cells,Oetjen_U,4365.0
+AGCCTAATCCATGAAC-1-Oetjen_U,CD20+ B cells,Oetjen_U,8640.0
+AGCCTAATCCTTAATC-1-Oetjen_U,Monocyte progenitors,Oetjen_U,15107.0
+AGCTCCTTCCCGGATG-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,13738.0
+AGCTCTCAGTACACCT-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,3777.0
+AGGCCACGTACAGTGG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3232.0
+AGGCCACGTTCGCGAC-1-Oetjen_U,Monocyte progenitors,Oetjen_U,5610.0
+AGGTCCGGTATATCCG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3638.0
+ATAAGAGTCTAACTTC-1-Oetjen_U,Megakaryocyte progenitors,Oetjen_U,11883.0
+ATCACGACAATCGAAA-1-Oetjen_U,CD16+ Monocytes,Oetjen_U,4986.0
+ATCATCTTCGAATGCT-1-Oetjen_U,CD8+ T cells,Oetjen_U,2637.0
+ATCGAGTAGGTAGCTG-1-Oetjen_U,Monocyte-derived dendritic cells,Oetjen_U,6920.0
+ATGCGATAGCGATAGC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3738.0
+ATTGGACTCATGTAGC-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,4822.0
+ATTTCTGGTAATCACC-1-Oetjen_U,CD10+ B cells,Oetjen_U,12218.0
+CACAAACAGCACCGTC-1-Oetjen_U,CD8+ T cells,Oetjen_U,4783.0
+CACACCTGTCTCCACT-1-Oetjen_U,CD8+ T cells,Oetjen_U,2954.0
+CACAGGCAGTGTGGCA-1-Oetjen_U,CD4+ T cells,Oetjen_U,2936.0
+CACAGTAGTTTGGCGC-1-Oetjen_U,CD8+ T cells,Oetjen_U,3670.0
+CACAGTATCTCGAGTA-1-Oetjen_U,CD4+ T cells,Oetjen_U,4977.0
+CACATAGCAGATAATG-1-Oetjen_U,Megakaryocyte progenitors,Oetjen_U,24204.0
+CACCAGGCACAGGCCT-1-Oetjen_U,Monocyte progenitors,Oetjen_U,4007.0
+CACTCCATCCGGCACA-1-Oetjen_U,CD20+ B cells,Oetjen_U,6239.0
+CAGAATCTCTGTCTCG-1-Oetjen_U,CD4+ T cells,Oetjen_U,4076.0
+CAGCTAAAGCTATGCT-1-Oetjen_U,CD10+ B cells,Oetjen_U,9917.0
+CAGGTGCAGAGAGCTC-1-Oetjen_U,CD4+ T cells,Oetjen_U,4839.0
+CATATGGGTGGAAAGA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3331.0
+CATATGGTCTTTAGGG-1-Oetjen_U,CD4+ T cells,Oetjen_U,4916.0
+CATATTCCAGCCTGTG-1-Oetjen_U,CD8+ T cells,Oetjen_U,3606.0
+CATCAAGAGCAGCCTC-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,5383.0
+CATCAGAGTTCAGCGC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3187.0
+CATTCGCTCCAGGGCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,2954.0
+CCACGGATCCAGAGGA-1-Oetjen_U,CD8+ T cells,Oetjen_U,2986.0
+CCGTGGATCAGCTTAG-1-Oetjen_U,Plasma cells,Oetjen_U,7740.0
+CCTACCAAGCAGACTG-1-Oetjen_U,HSPCs,Oetjen_U,11235.0
+CCTACCAAGGACTGGT-1-Oetjen_U,CD4+ T cells,Oetjen_U,2570.0
+CCTACCACAAGGGTCA-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,2949.0
+CCTACCACAGGGAGAG-1-Oetjen_U,CD8+ T cells,Oetjen_U,2776.0
+CCTTCGATCAGCTTAG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3832.0
+CGAACATTCTTAACCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3392.0
+CGAATGTGTGACGCCT-1-Oetjen_U,CD16+ Monocytes,Oetjen_U,7522.0
+CGACTTCCATTGGGCC-1-Oetjen_U,Erythrocytes,Oetjen_U,11036.0
+CGAGCACCAGATCCAT-1-Oetjen_U,CD20+ B cells,Oetjen_U,2931.0
+CGATTGATCAACACTG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3803.0
+CGATTGATCATCTGTT-1-Oetjen_U,CD20+ B cells,Oetjen_U,2743.0
+CGCGTTTAGATTACCC-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,5323.0
+CGCTATCCACAGTCGC-1-Oetjen_U,CD20+ B cells,Oetjen_U,2742.0
+CGGACTGGTTGCGCAC-1-Oetjen_U,Monocyte progenitors,Oetjen_U,10644.0
+CGGCTAGCATCCGTGG-1-Oetjen_U,CD4+ T cells,Oetjen_U,2809.0
+CGGCTAGGTTCGGGCT-1-Oetjen_U,CD8+ T cells,Oetjen_U,3423.0
+CGGGTCAGTCCAGTAT-1-Oetjen_U,CD10+ B cells,Oetjen_U,22019.0
+CGGTTAATCATCTGCC-1-Oetjen_U,Monocyte progenitors,Oetjen_U,2828.0
+CGTAGCGAGCGTCTAT-1-Oetjen_U,CD16+ Monocytes,Oetjen_U,4754.0
+CGTAGGCAGCACGCCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4154.0
+CGTCAGGCAAGACGTG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3393.0
+CGTGTCTGTGCATCTA-1-Oetjen_U,NKT cells,Oetjen_U,2753.0
+CTAACTTAGACTAGGC-1-Oetjen_U,CD4+ T cells,Oetjen_U,2648.0
+CTAATGGTCTACCTGC-1-Oetjen_U,CD20+ B cells,Oetjen_U,3867.0
+CTACACCCAAACGCGA-1-Oetjen_U,CD20+ B cells,Oetjen_U,3417.0
+CTACATTGTAATCACC-1-Oetjen_U,CD4+ T cells,Oetjen_U,6904.0
+CTAGAGTAGGAGCGAG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3725.0
+CTAGAGTTCTTTACGT-1-Oetjen_U,NKT cells,Oetjen_U,2666.0
+CTAGTGAAGGCATGTG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3089.0
+CTCAGAAGTATCACCA-1-Oetjen_U,Erythroid progenitors,Oetjen_U,11400.0
+CTCATTATCTGTTGAG-1-Oetjen_U,CD4+ T cells,Oetjen_U,4338.0
+CTCGAAACAGAAGCAC-1-Oetjen_U,CD4+ T cells,Oetjen_U,4007.0
+CTCTACGAGCTAGCCC-1-Oetjen_U,CD20+ B cells,Oetjen_U,6283.0
+CTGATAGGTATCAGTC-1-Oetjen_U,HSPCs,Oetjen_U,11122.0
+CTGGTCTCACGTGAGA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3500.0
+CTGGTCTTCATGCTCC-1-Oetjen_U,CD20+ B cells,Oetjen_U,2718.0
+CTTAGGATCGTAGGTT-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,3134.0
+GAACATCCACATGACT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3387.0
+GAACATCCAGCCTGTG-1-Oetjen_U,CD4+ T cells,Oetjen_U,4792.0
+GAACATCCAGGACGTA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3639.0
+GAACATCTCAACCATG-1-Oetjen_U,Erythroid progenitors,Oetjen_U,20422.0
+GAAGCAGCAGGTGCCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4018.0
+GAATAAGAGTTCCACA-1-Oetjen_U,CD8+ T cells,Oetjen_U,3303.0
+GAATAAGGTAAACCTC-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,6751.0
+GAATAAGTCTCAACTT-1-Oetjen_U,NKT cells,Oetjen_U,4581.0
+GAATGAAAGCCAGGAT-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,3103.0
+GACGTGCAGATCCCGC-1-Oetjen_U,HSPCs,Oetjen_U,8376.0
+GACGTGCAGTCTCCTC-1-Oetjen_U,HSPCs,Oetjen_U,7953.0
+GACGTTACACACATGT-1-Oetjen_U,CD20+ B cells,Oetjen_U,2676.0
+GACTAACGTGGGTCAA-1-Oetjen_U,CD20+ B cells,Oetjen_U,2626.0
+GAGTCCGGTAAATACG-1-Oetjen_U,CD4+ T cells,Oetjen_U,4282.0
+GAGTCCGTCTGACCTC-1-Oetjen_U,Plasmacytoid dendritic cells,Oetjen_U,6164.0
+GATCGATAGTCTCCTC-1-Oetjen_U,NK cells,Oetjen_U,2750.0
+GATCGATGTGCCTGCA-1-Oetjen_U,Erythrocytes,Oetjen_U,12412.0
+GATGAAATCTTACCTA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3880.0
+GCACTCTGTTCAGTAC-1-Oetjen_U,CD8+ T cells,Oetjen_U,2937.0
+GCAGCCAGTCTCTCTG-1-Oetjen_U,Plasmacytoid dendritic cells,Oetjen_U,4684.0
+GCAGTTAAGAAACCAT-1-Oetjen_U,CD20+ B cells,Oetjen_U,3618.0
+GCAGTTAGTCGGCTCA-1-Oetjen_U,Erythroid progenitors,Oetjen_U,8279.0
+GCATGATGTCAGTGGA-1-Oetjen_U,Monocyte-derived dendritic cells,Oetjen_U,12487.0
+GCCAAATAGTATCGAA-1-Oetjen_U,CD4+ T cells,Oetjen_U,2908.0
+GCGACCAAGCACCGCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3226.0
+GCGACCAGTGAGGGTT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4462.0
+GCGAGAATCACCACCT-1-Oetjen_U,CD8+ T cells,Oetjen_U,2799.0
+GCGCAGTAGTCGAGTG-1-Oetjen_U,CD20+ B cells,Oetjen_U,3393.0
+GCGCCAACAGTATAAG-1-Oetjen_U,CD4+ T cells,Oetjen_U,3004.0
+GCGCGATCAGGTGGAT-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,3657.0
+GCTCCTACACGCGAAA-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,3965.0
+GCTCCTAGTAAGTGGC-1-Oetjen_U,Erythroid progenitors,Oetjen_U,9236.0
+GCTTGAACAGAAGCAC-1-Oetjen_U,CD4+ T cells,Oetjen_U,2822.0
+GGACAGATCAGAGACG-1-Oetjen_U,NKT cells,Oetjen_U,2610.0
+GGACATTTCAAAGACA-1-Oetjen_U,CD4+ T cells,Oetjen_U,4237.0
+GGACGTCCAATCAGAA-1-Oetjen_U,CD4+ T cells,Oetjen_U,5667.0
+GGATGTTTCGATGAGG-1-Oetjen_U,HSPCs,Oetjen_U,4180.0
+GGATTACGTCACTGGC-1-Oetjen_U,CD4+ T cells,Oetjen_U,2739.0
+GGCGACTGTCAGTGGA-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,7585.0
+GGCGTGTTCGGAGGTA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3271.0
+GGCGTGTTCGGTTCGG-1-Oetjen_U,Megakaryocyte progenitors,Oetjen_U,17189.0
+GGCTCGATCACAGTAC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3908.0
+GGGCACTAGGCCCTCA-1-Oetjen_U,Erythrocytes,Oetjen_U,11110.0
+GGGCATCAGAAGATTC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3130.0
+GGGCATCGTCACAAGG-1-Oetjen_U,CD4+ T cells,Oetjen_U,2799.0
+GGGCATCGTCATATGC-1-Oetjen_U,Erythrocytes,Oetjen_U,12153.0
+GGTATTGCAATCGGTT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3462.0
+GGTATTGGTTCACCTC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3118.0
+GGTGAAGGTGTGAATA-1-Oetjen_U,CD20+ B cells,Oetjen_U,4164.0
+GGTGCGTAGCAATCTC-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,5496.0
+GTAGTCAAGACCCACC-1-Oetjen_U,CD4+ T cells,Oetjen_U,4550.0
+GTATTCTTCCGAGCCA-1-Oetjen_U,Erythrocytes,Oetjen_U,9671.0
+GTCAAGTTCTGAGGGA-1-Oetjen_U,NKT cells,Oetjen_U,3659.0
+GTGAAGGAGATCCTGT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4185.0
+GTGTTAGTCTTAGCCC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3012.0
+GTTAAGCGTCATATGC-1-Oetjen_U,CD4+ T cells,Oetjen_U,2732.0
+GTTCTCGCAAGTTCTG-1-Oetjen_U,CD4+ T cells,Oetjen_U,2830.0
+TAAGCGTGTCTACCTC-1-Oetjen_U,CD20+ B cells,Oetjen_U,2792.0
+TACCTATCAAACAACA-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,5210.0
+TACGGGCCACAGGCCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4173.0
+TACGGGCCAGGTGCCT-1-Oetjen_U,CD8+ T cells,Oetjen_U,3675.0
+TACGGTAAGCGTGTCC-1-Oetjen_U,CD20+ B cells,Oetjen_U,2505.0
+TACGGTAAGTTCGATC-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,4169.0
+TACTCATTCTCGTATT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3520.0
+TACTTACTCTGACCTC-1-Oetjen_U,CD4+ T cells,Oetjen_U,4750.0
+TAGCCGGAGGCAAAGA-1-Oetjen_U,Monocyte progenitors,Oetjen_U,6182.0
+TAGCCGGCAGACAAGC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3712.0
+TAGTGGTAGATAGTCA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3745.0
+TAGTGGTAGCAGGCTA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3521.0
+TAGTGGTCACGTCTCT-1-Oetjen_U,Monocyte progenitors,Oetjen_U,18518.0
+TATCAGGAGTCATGCT-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,4074.0
+TATCTCACATTACGAC-1-Oetjen_U,Monocyte progenitors,Oetjen_U,4451.0
+TATGCCCTCCGAATGT-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,3486.0
+TCACGAACACAACGCC-1-Oetjen_U,CD20+ B cells,Oetjen_U,3514.0
+TCAGCAAAGTGAAGTT-1-Oetjen_U,Monocyte-derived dendritic cells,Oetjen_U,3114.0
+TCAGCAACAAGCTGTT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3232.0
+TCAGGTATCTCGATGA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3211.0
+TCGCGAGGTTCAACCA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3818.0
+TCGGGACTCGATGAGG-1-Oetjen_U,CD4+ T cells,Oetjen_U,4211.0
+TCTTCGGCACGGATAG-1-Oetjen_U,CD4+ T cells,Oetjen_U,5888.0
+TCTTCGGCACTTCTGC-1-Oetjen_U,NKT cells,Oetjen_U,2870.0
+TCTTTCCGTCACAAGG-1-Oetjen_U,CD4+ T cells,Oetjen_U,2628.0
+TGACAACTCTACCTGC-1-Oetjen_U,CD4+ T cells,Oetjen_U,3129.0
+TGACGGCGTTCGGGCT-1-Oetjen_U,CD20+ B cells,Oetjen_U,4612.0
+TGACTTTAGACCTTTG-1-Oetjen_U,CD4+ T cells,Oetjen_U,2731.0
+TGAGCATGTGTGGCTC-1-Oetjen_U,CD20+ B cells,Oetjen_U,2780.0
+TGAGGGAAGCACAGGT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3586.0
+TGCCAAAGTCTTGATG-1-Oetjen_U,CD4+ T cells,Oetjen_U,4655.0
+TGCCAAAGTGAGTATA-1-Oetjen_U,CD8+ T cells,Oetjen_U,3824.0
+TGCCAAATCCGTTGCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4831.0
+TGCCCTACAGACGCCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3764.0
+TGCCCTAGTACGCACC-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,6327.0
+TGCGGGTCAGACAGGT-1-Oetjen_U,HSPCs,Oetjen_U,12480.0
+TGCGGGTTCTTTCCTC-1-Oetjen_U,CD20+ B cells,Oetjen_U,3236.0
+TGCTACCAGACTAGAT-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,3338.0
+TGGCCAGTCACAACGT-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,2615.0
+TGGGAAGAGGTCGGAT-1-Oetjen_U,Erythroid progenitors,Oetjen_U,10688.0
+TGGTTAGTCCTTTACA-1-Oetjen_U,CD4+ T cells,Oetjen_U,4152.0
+TGGTTCCCAATAAGCA-1-Oetjen_U,CD4+ T cells,Oetjen_U,2685.0
+TGTGTTTAGGCAATTA-1-Oetjen_U,CD20+ B cells,Oetjen_U,3509.0
+TTAGGCAAGTTTCCTT-1-Oetjen_U,CD8+ T cells,Oetjen_U,4171.0
+TTAGTTCGTGTGTGCC-1-Oetjen_U,Megakaryocyte progenitors,Oetjen_U,51104.0
+TTATGCTAGTTTAGGA-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,3891.0
+TTCTACAAGTGGGCTA-1-Oetjen_U,CD4+ T cells,Oetjen_U,4144.0
+TTCTACATCGGATGGA-1-Oetjen_U,CD16+ Monocytes,Oetjen_U,6245.0
+TTCTCAATCCAACCAA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3459.0
+TTCTCCTGTAAACACA-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,3982.0
+TTCTTAGAGTGGGTTG-1-Oetjen_U,CD8+ T cells,Oetjen_U,2811.0
+TTCTTAGCATTCGACA-1-Oetjen_U,CD14+ Monocytes,Oetjen_U,10643.0
+TTGCCGTGTCGGGTCT-1-Oetjen_U,NK cells,Oetjen_U,3925.0
+TTGCCGTGTGGTCCGT-1-Oetjen_U,CD4+ T cells,Oetjen_U,4209.0
+TTGCGTCCAGTATCTG-1-Oetjen_U,CD16+ Monocytes,Oetjen_U,5105.0
+TTTACTGAGGGAACGG-1-Oetjen_U,Erythroid progenitors,Oetjen_U,11482.0
+TTTGCGCAGTACGTAA-1-Oetjen_U,CD4+ T cells,Oetjen_U,3164.0
+TTTGTCACATTGAGCT-1-Oetjen_U,CD4+ T cells,Oetjen_U,3497.0
+AAACGGGAGAAGGTTT-1-Freytag,NK cells,Freytag,2084.0
+AAAGATGTCAGCGATT-1-Freytag,CD4+ T cells,Freytag,3093.0
+AAAGATGTCTCTAGGA-1-Freytag,CD4+ T cells,Freytag,3145.0
+AACCGCGAGTGACTCT-1-Freytag,CD20+ B cells,Freytag,6204.0
+AACCGCGAGTTGTCGT-1-Freytag,CD4+ T cells,Freytag,3516.0
+AACGTTGAGCCGATTT-1-Freytag,CD4+ T cells,Freytag,3324.0
+AACTCAGTCTTCGGTC-1-Freytag,CD20+ B cells,Freytag,3628.0
+AACTGGTTCTCGTTTA-1-Freytag,CD8+ T cells,Freytag,4748.0
+AACTTTCTCGTACGGC-1-Freytag,CD20+ B cells,Freytag,2567.0
+AATCCAGCAGTACACT-1-Freytag,CD4+ T cells,Freytag,3087.0
+ACACCCTAGTGAAGTT-1-Freytag,CD14+ Monocytes,Freytag,3062.0
+ACAGCCGGTCAGTGGA-1-Freytag,CD8+ T cells,Freytag,3473.0
+ACAGCTAAGCCAGGAT-1-Freytag,NK cells,Freytag,2234.0
+ACATCAGCACCGCTAG-1-Freytag,NKT cells,Freytag,2647.0
+ACCAGTACATGACGGA-1-Freytag,CD20+ B cells,Freytag,3964.0
+ACCTTTAAGGCGCTCT-1-Freytag,CD14+ Monocytes,Freytag,3022.0
+ACCTTTACATTATCTC-1-Freytag,NKT cells,Freytag,2651.0
+ACGCCGACAATCGGTT-1-Freytag,NK cells,Freytag,2567.0
+ACGGGCTAGTAGGTGC-1-Freytag,CD4+ T cells,Freytag,3785.0
+ACTGCTCGTCCGAATT-1-Freytag,CD4+ T cells,Freytag,3554.0
+ACTTTCATCGTTTGCC-1-Freytag,NK cells,Freytag,2274.0
+AGAGTGGGTCGTCTTC-1-Freytag,CD14+ Monocytes,Freytag,8587.0
+AGCAGCCTCCACTCCA-1-Freytag,CD4+ T cells,Freytag,7130.0
+AGCATACCAATACGCT-1-Freytag,CD20+ B cells,Freytag,5091.0
+AGCATACTCGCTTAGA-1-Freytag,NK cells,Freytag,2212.0
+AGCGTCGGTTAAGATG-1-Freytag,NK cells,Freytag,2846.0
+AGGGTGACAACTGGCC-1-Freytag,CD16+ Monocytes,Freytag,5398.0
+AGGTCCGTCATGTGGT-1-Freytag,CD4+ T cells,Freytag,3133.0
+AGTAGTCAGGTGCAAC-1-Freytag,CD14+ Monocytes,Freytag,3544.0
+AGTCTTTTCCACGTTC-1-Freytag,CD4+ T cells,Freytag,4739.0
+AGTGGGACAACTGCTA-1-Freytag,NKT cells,Freytag,2283.0
+AGTGGGATCAACCATG-1-Freytag,Megakaryocyte progenitors,Freytag,871.0
+ATAAGAGCAGGCAGTA-1-Freytag,CD4+ T cells,Freytag,4028.0
+ATCATGGAGTGTACGG-1-Freytag,CD20+ B cells,Freytag,2553.0
+CAACCAAGTGCGGTAA-1-Freytag,NKT cells,Freytag,3372.0
+CAAGATCGTACTTCTT-1-Freytag,CD20+ B cells,Freytag,3954.0
+CAAGTTGGTCACCTAA-1-Freytag,NK cells,Freytag,2000.0
+CACAGGCTCCTACAGA-1-Freytag,CD4+ T cells,Freytag,2950.0
+CACATAGTCTGTGCAA-1-Freytag,CD8+ T cells,Freytag,3595.0
+CACCTTGGTCTGGTCG-1-Freytag,NK cells,Freytag,1234.0
+CAGAATCGTGAAGGCT-1-Freytag,CD4+ T cells,Freytag,1227.0
+CAGATCATCACTTACT-1-Freytag,NK cells,Freytag,3054.0
+CAGCTAAGTGCAGACA-1-Freytag,NKT cells,Freytag,1323.0
+CATATGGGTAGCGTCC-1-Freytag,CD4+ T cells,Freytag,3603.0
+CATCAAGCACATCCGG-1-Freytag,CD4+ T cells,Freytag,3588.0
+CATCAAGGTTCACGGC-1-Freytag,NKT cells,Freytag,3682.0
+CATCCACTCCTATGTT-1-Freytag,NKT cells,Freytag,5130.0
+CATCGAACAGGAATGC-1-Freytag,CD4+ T cells,Freytag,867.0
+CATGACAGTAATCGTC-1-Freytag,CD8+ T cells,Freytag,3409.0
+CATGACAGTAGCGCTC-1-Freytag,CD4+ T cells,Freytag,7882.0
+CATTCGCAGCTTATCG-1-Freytag,NK cells,Freytag,2255.0
+CATTCGCCATCCGTGG-1-Freytag,CD4+ T cells,Freytag,1417.0
+CCACGGACATCGATGT-1-Freytag,CD4+ T cells,Freytag,1664.0
+CCACTACAGAAAGTGG-1-Freytag,NKT cells,Freytag,3498.0
+CCACTACCAAGCCCAC-1-Freytag,NKT cells,Freytag,3073.0
+CCAGCGACAAGCTGGA-1-Freytag,CD4+ T cells,Freytag,2562.0
+CCATTCGAGCACACAG-1-Freytag,NK cells,Freytag,2206.0
+CCCAATCGTCTCTTTA-1-Freytag,CD14+ Monocytes,Freytag,4944.0
+CCCAATCTCAGCTGGC-1-Freytag,CD20+ B cells,Freytag,3226.0
+CCCATACGTATCGCAT-1-Freytag,CD20+ B cells,Freytag,5156.0
+CCGTACTCAACGCACC-1-Freytag,NK cells,Freytag,2005.0
+CCGTGGAAGACCCACC-1-Freytag,CD4+ T cells,Freytag,2084.0
+CCTACACCAAGTTGTC-1-Freytag,NKT cells,Freytag,2545.0
+CCTACACGTTGGGACA-1-Freytag,CD4+ T cells,Freytag,3842.0
+CCTATTACAAACAACA-1-Freytag,CD16+ Monocytes,Freytag,5486.0
+CCTATTACAGTCGATT-1-Freytag,NK cells,Freytag,2085.0
+CCTCAGTAGTCAAGCG-1-Freytag,CD14+ Monocytes,Freytag,1053.0
+CCTCTGAGTACTCAAC-1-Freytag,CD14+ Monocytes,Freytag,2867.0
+CCTCTGATCGAGGTAG-1-Freytag,NKT cells,Freytag,2869.0
+CCTTACGCAGGCTGAA-1-Freytag,NKT cells,Freytag,2399.0
+CCTTACGGTTGGAGGT-1-Freytag,NK cells,Freytag,2291.0
+CGAACATAGGCTATCT-1-Freytag,CD8+ T cells,Freytag,2350.0
+CGAACATGTAAACACA-1-Freytag,CD4+ T cells,Freytag,4464.0
+CGAATGTAGACGCAAC-1-Freytag,NKT cells,Freytag,3464.0
+CGAGCACAGATTACCC-1-Freytag,CD8+ T cells,Freytag,1527.0
+CGAGCCAAGCGATCCC-1-Freytag,NK cells,Freytag,5019.0
+CGATCGGCACTTGGAT-1-Freytag,CD4+ T cells,Freytag,3163.0
+CGATGTACACAGCGTC-1-Freytag,CD4+ T cells,Freytag,3454.0
+CGCTGGAAGTGAACGC-1-Freytag,CD14+ Monocytes,Freytag,2642.0
+CGGACTGTCCTCGCAT-1-Freytag,NKT cells,Freytag,2786.0
+CGGAGCTGTGTGGCTC-1-Freytag,CD14+ Monocytes,Freytag,7137.0
+CGGAGCTGTTGTGGCC-1-Freytag,CD4+ T cells,Freytag,3214.0
+CGGAGTCAGGGAACGG-1-Freytag,CD4+ T cells,Freytag,2622.0
+CGGCTAGAGTACTTGC-1-Freytag,CD4+ T cells,Freytag,3271.0
+CGGGTCATCGAGAACG-1-Freytag,NKT cells,Freytag,2592.0
+CGTAGCGAGAGGGATA-1-Freytag,NK cells,Freytag,2639.0
+CGTCACTCACATCCGG-1-Freytag,CD20+ B cells,Freytag,3688.0
+CGTCTACCAGTCAGCC-1-Freytag,CD20+ B cells,Freytag,4688.0
+CGTGAGCCACATCCGG-1-Freytag,NK cells,Freytag,2128.0
+CGTGAGCGTCGCCATG-1-Freytag,CD4+ T cells,Freytag,2426.0
+CTACATTCAGCGATCC-1-Freytag,CD14+ Monocytes,Freytag,5102.0
+CTACGTCTCCGGGTGT-1-Freytag,CD20+ B cells,Freytag,2816.0
+CTAGCCTTCCGGCACA-1-Freytag,CD4+ T cells,Freytag,3209.0
+CTCGAGGCAGCTGCAC-1-Freytag,CD4+ T cells,Freytag,3392.0
+CTCGTACAGACGCAAC-1-Freytag,CD4+ T cells,Freytag,3412.0
+CTCGTACCACGGTGTC-1-Freytag,CD4+ T cells,Freytag,4152.0
+CTCTACGCATGGTAGG-1-Freytag,CD14+ Monocytes,Freytag,3247.0
+CTCTGGTGTCTGCCAG-1-Freytag,NKT cells,Freytag,2840.0
+CTGAAGTCAGACACTT-1-Freytag,CD14+ Monocytes,Freytag,11189.0
+CTGAAGTTCTTGCCGT-1-Freytag,CD4+ T cells,Freytag,5155.0
+CTGATCCTCGCCAAAT-1-Freytag,NK cells,Freytag,2107.0
+CTGCCTAAGAATAGGG-1-Freytag,CD14+ Monocytes,Freytag,4109.0
+CTGCCTATCTTCTGGC-1-Freytag,CD4+ T cells,Freytag,3887.0
+CTGGTCTAGAAGATTC-1-Freytag,CD4+ T cells,Freytag,2638.0
+CTGGTCTTCCCACTTG-1-Freytag,CD4+ T cells,Freytag,3228.0
+CTGTGCTCAACACCTA-1-Freytag,CD20+ B cells,Freytag,3578.0
+CTGTGCTCAAGGCTCC-1-Freytag,CD8+ T cells,Freytag,2886.0
+CTTCTCTCACCGGAAA-1-Freytag,CD4+ T cells,Freytag,4742.0
+CTTTGCGAGCCACGTC-1-Freytag,NK cells,Freytag,2296.0
+GAAACTCCAGATCCAT-1-Freytag,NKT cells,Freytag,5268.0
+GAAATGATCAGGCAAG-1-Freytag,CD20+ B cells,Freytag,4639.0
+GAACATCTCAGGTTCA-1-Freytag,CD14+ Monocytes,Freytag,2540.0
+GAATAAGTCGCTAGCG-1-Freytag,CD8+ T cells,Freytag,4132.0
+GACACGCAGATCTGAA-1-Freytag,NK cells,Freytag,1590.0
+GACACGCTCTCACATT-1-Freytag,NKT cells,Freytag,2770.0
+GACCTGGTCCCTTGCA-1-Freytag,NKT cells,Freytag,2645.0
+GACGGCTGTCCGAGTC-1-Freytag,CD20+ B cells,Freytag,3554.0
+GACGTTACATTAGCCA-1-Freytag,CD4+ T cells,Freytag,4053.0
+GACTACAGTACCGGCT-1-Freytag,CD4+ T cells,Freytag,4186.0
+GACTGCGTCCAAATGC-1-Freytag,CD4+ T cells,Freytag,1073.0
+GAGGTGACAGGCAGTA-1-Freytag,CD14+ Monocytes,Freytag,1820.0
+GAGTCCGGTCTCTCTG-1-Freytag,NK cells,Freytag,2373.0
+GATCGCGGTTCACCTC-1-Freytag,CD4+ T cells,Freytag,2944.0
+GATTCAGCAGCTGGCT-1-Freytag,CD4+ T cells,Freytag,2878.0
+GCAATCATCAACACAC-1-Freytag,CD14+ Monocytes,Freytag,4532.0
+GCACTCTAGTGAATTG-1-Freytag,CD4+ T cells,Freytag,4416.0
+GCGAGAATCAGTCAGT-1-Freytag,CD20+ B cells,Freytag,2700.0
+GCGCAACAGAATGTTG-1-Freytag,CD4+ T cells,Freytag,4795.0
+GCGCAACGTAGTGAAT-1-Freytag,CD4+ T cells,Freytag,3945.0
+GCGCGATCATCCCATC-1-Freytag,CD4+ T cells,Freytag,3047.0
+GCGGGTTGTCCATCCT-1-Freytag,NK cells,Freytag,1975.0
+GCTCCTACAAGTACCT-1-Freytag,CD8+ T cells,Freytag,3273.0
+GCTCTGTCAGCTGGCT-1-Freytag,CD8+ T cells,Freytag,4423.0
+GCTGCGAAGTCGCCGT-1-Freytag,CD8+ T cells,Freytag,4906.0
+GCTGCGAGTTCTGAAC-1-Freytag,CD4+ T cells,Freytag,3245.0
+GCTTGAACAGCCAATT-1-Freytag,NKT cells,Freytag,2780.0
+GGAGCAACACATTTCT-1-Freytag,CD4+ T cells,Freytag,2377.0
+GGATGTTCAGTACACT-1-Freytag,NK cells,Freytag,1959.0
+GGCCGATCATGCCTAA-1-Freytag,CD14+ Monocytes,Freytag,2737.0
+GGCGACTCAATTCCTT-1-Freytag,CD4+ T cells,Freytag,3042.0
+GGGACCTGTGTGAATA-1-Freytag,CD20+ B cells,Freytag,5486.0
+GGGTTGCAGCAATCTC-1-Freytag,CD4+ T cells,Freytag,3512.0
+GGTGCGTGTCGCGTGT-1-Freytag,CD4+ T cells,Freytag,4542.0
+GTAACGTGTTGTCGCG-1-Freytag,NKT cells,Freytag,4197.0
+GTACGTATCTAACTCT-1-Freytag,CD4+ T cells,Freytag,1611.0
+GTACTTTGTAGCCTAT-1-Freytag,NK cells,Freytag,2311.0
+GTAGGCCGTGCAACTT-1-Freytag,CD4+ T cells,Freytag,4517.0
+GTATTCTAGAGTGAGA-1-Freytag,CD4+ T cells,Freytag,1715.0
+GTATTCTAGTCCGGTC-1-Freytag,NK cells,Freytag,1050.0
+GTCATTTGTCGCATAT-1-Freytag,CD20+ B cells,Freytag,3691.0
+GTCCTCAGTACCGTAT-1-Freytag,CD8+ T cells,Freytag,3767.0
+GTCCTCATCGCGTTTC-1-Freytag,CD4+ T cells,Freytag,1987.0
+GTGCAGCTCTGCTGTC-1-Freytag,CD4+ T cells,Freytag,3657.0
+GTTAAGCGTCTGATTG-1-Freytag,CD4+ T cells,Freytag,2932.0
+GTTCATTTCGGCGCAT-1-Freytag,NKT cells,Freytag,2421.0
+GTTCTCGAGCTGCAAG-1-Freytag,CD4+ T cells,Freytag,3444.0
+GTTCTCGCACAAGACG-1-Freytag,NK cells,Freytag,7096.0
+TAAACCGAGAGGTAGA-1-Freytag,CD14+ Monocytes,Freytag,6270.0
+TACACGAGTTGGAGGT-1-Freytag,CD20+ B cells,Freytag,6739.0
+TACGGATCACGGACAA-1-Freytag,CD14+ Monocytes,Freytag,1411.0
+TACGGTATCGGATGTT-1-Freytag,CD14+ Monocytes,Freytag,2207.0
+TAGACCAAGCCAGTAG-1-Freytag,CD4+ T cells,Freytag,4007.0
+TAGCCGGAGTCCGGTC-1-Freytag,CD4+ T cells,Freytag,3121.0
+TATCTCAAGGAGTCTG-1-Freytag,NK cells,Freytag,2690.0
+TATGCCCCACATTTCT-1-Freytag,CD4+ T cells,Freytag,4951.0
+TATGCCCTCTCACATT-1-Freytag,CD4+ T cells,Freytag,3303.0
+TATTACCGTTTGCATG-1-Freytag,CD4+ T cells,Freytag,2545.0
+TCACGAAAGTCCTCCT-1-Freytag,CD20+ B cells,Freytag,2812.0
+TCACGAAGTGCGATAG-1-Freytag,CD8+ T cells,Freytag,3605.0
+TCAGGATAGCTGCCCA-1-Freytag,CD20+ B cells,Freytag,3815.0
+TCATTTGCATTGGGCC-1-Freytag,CD4+ T cells,Freytag,3693.0
+TCCACACTCGGCGGTT-1-Freytag,CD20+ B cells,Freytag,3290.0
+TCGGTAATCAGGCGAA-1-Freytag,CD14+ Monocytes,Freytag,9170.0
+TCGTACCAGCGTTGCC-1-Freytag,NKT cells,Freytag,3121.0
+TCTTCGGAGACGACGT-1-Freytag,CD8+ T cells,Freytag,3329.0
+TCTTTCCTCACGCGGT-1-Freytag,CD8+ T cells,Freytag,3122.0
+TCTTTCCTCCAAAGTC-1-Freytag,CD4+ T cells,Freytag,8270.0
+TGACAACGTCACAAGG-1-Freytag,CD4+ T cells,Freytag,2970.0
+TGAGAGGAGTATCGAA-1-Freytag,CD14+ Monocytes,Freytag,3471.0
+TGAGCATTCCGATATG-1-Freytag,CD4+ T cells,Freytag,3296.0
+TGAGCCGTCACAATGC-1-Freytag,CD20+ B cells,Freytag,3478.0
+TGAGGGATCTGCGGCA-1-Freytag,CD14+ Monocytes,Freytag,3114.0
+TGATTTCGTGGTGTAG-1-Freytag,CD4+ T cells,Freytag,1799.0
+TGCGGGTCAATACGCT-1-Freytag,CD4+ T cells,Freytag,2639.0
+TGCGTGGCAAGAGTCG-1-Freytag,CD4+ T cells,Freytag,2864.0
+TGCTACCCATAGAAAC-1-Freytag,NKT cells,Freytag,3114.0
+TGGCTGGAGCCCAATT-1-Freytag,CD8+ T cells,Freytag,2675.0
+TGGCTGGGTAAGTAGT-1-Freytag,NK cells,Freytag,1712.0
+TGTTCCGGTTCCCTTG-1-Freytag,NKT cells,Freytag,2491.0
+TTATGCTAGTTCGATC-1-Freytag,Plasmacytoid dendritic cells,Freytag,4988.0
+TTCCCAGAGACAGAGA-1-Freytag,CD14+ Monocytes,Freytag,4746.0
+TTCGGTCAGTGTGGCA-1-Freytag,CD14+ Monocytes,Freytag,3532.0
+TTCTCAAAGCGTGAGT-1-Freytag,CD14+ Monocytes,Freytag,2653.0
+TTCTCAATCTGTGCAA-1-Freytag,NKT cells,Freytag,2817.0
+TTCTCCTGTCGCATAT-1-Freytag,CD4+ T cells,Freytag,3980.0
+TTGAACGTCAACGGGA-1-Freytag,CD4+ T cells,Freytag,3440.0
+TTGACTTTCTACTCAT-1-Freytag,CD14+ Monocytes,Freytag,3036.0
+TTGCGTCAGCGAAGGG-1-Freytag,CD4+ T cells,Freytag,4070.0
+TTTACTGAGCGCTTAT-1-Freytag,CD20+ B cells,Freytag,6052.0
+TTTGGTTAGTGAACGC-1-Freytag,CD20+ B cells,Freytag,1725.0
+AAAGGATTCTGCGGGT-1-10X,NKT cells,10X,4487.0
+AAAGGTAGTGCTATTG-1-10X,CD4+ T cells,10X,5154.0
+AAAGGTAGTTGTCATG-1-10X,CD4+ T cells,10X,4595.0
+AAAGTCCAGACCAAGC-1-10X,Monocyte-derived dendritic cells,10X,15939.0
+AAAGTGAAGGTACATA-1-10X,CD14+ Monocytes,10X,12523.0
+AACACACAGCTGACTT-1-10X,CD4+ T cells,10X,4784.0
+AACAGGGTCCATGATG-1-10X,CD20+ B cells,10X,5730.0
+AACCACAAGCGTATGG-1-10X,CD4+ T cells,10X,7341.0
+AACCACACAAATGCTC-1-10X,CD4+ T cells,10X,3541.0
+AACCTGAGTGCAATAA-1-10X,CD4+ T cells,10X,6478.0
+AACCTTTGTGCCGTTG-1-10X,NKT cells,10X,19985.0
+AACGAAATCAAGAATG-1-10X,NK cells,10X,4234.0
+AACGGGATCGTTCTCG-1-10X,CD4+ T cells,10X,6924.0
+AACGTCAGTACGTGTT-1-10X,CD14+ Monocytes,10X,10952.0
+AAGAACACATCTTTCA-1-10X,NKT cells,10X,7773.0
+AAGCATCGTCAGACGA-1-10X,CD14+ Monocytes,10X,7077.0
+AAGCGTTCATGGAAGC-1-10X,CD14+ Monocytes,10X,9084.0
+AAGGAATTCCTTATGT-1-10X,NKT cells,10X,5196.0
+AAGGAATTCTATGCCC-1-10X,CD14+ Monocytes,10X,3930.0
+AAGTACCGTCCTGAAT-1-10X,CD20+ B cells,10X,3550.0
+AATCGACCAAAGGCGT-1-10X,CD14+ Monocytes,10X,10544.0
+AATCGACCATCGAAGG-1-10X,CD20+ B cells,10X,3043.0
+AATGCCACAAAGTGTA-1-10X,CD4+ T cells,10X,5548.0
+ACAACCAAGCCTCTTC-1-10X,CD4+ T cells,10X,5483.0
+ACACAGTTCCTCTAAT-1-10X,CD14+ Monocytes,10X,5583.0
+ACACCAACATGACAGG-1-10X,CD20+ B cells,10X,5210.0
+ACACCAAGTCGGTGTC-1-10X,CD4+ T cells,10X,4714.0
+ACACTGACATTCACCC-1-10X,CD4+ T cells,10X,2345.0
+ACACTGAGTAGTACGG-1-10X,CD14+ Monocytes,10X,9903.0
+ACATCCCGTGGCTTGC-1-10X,CD14+ Monocytes,10X,8027.0
+ACCAACAGTACCCACG-1-10X,CD4+ T cells,10X,2967.0
+ACCACAATCCATTCGC-1-10X,CD14+ Monocytes,10X,14843.0
+ACCCTCAAGGCCCGTT-1-10X,NKT cells,10X,2799.0
+ACCCTCATCGACACCG-1-10X,CD20+ B cells,10X,6166.0
+ACCTACCAGACCATTC-1-10X,CD20+ B cells,10X,4581.0
+ACCTACCGTTGCTAGT-1-10X,CD14+ Monocytes,10X,12280.0
+ACGCACGAGAACGCGT-1-10X,CD14+ Monocytes,10X,13741.0
+ACGCACGCAAGTGACG-1-10X,CD4+ T cells,10X,5694.0
+ACGGAAGTCGGCATTA-1-10X,CD20+ B cells,10X,3577.0
+ACGGGTCTCCTACGGG-1-10X,CD14+ Monocytes,10X,11930.0
+ACGGTCGCAGCTGGTC-1-10X,CD8+ T cells,10X,5664.0
+ACGGTCGGTCTACGTA-1-10X,CD4+ T cells,10X,4469.0
+ACGTAACGTAGACAGC-1-10X,NKT cells,10X,3905.0
+ACGTAACTCAGCGGAA-1-10X,CD14+ Monocytes,10X,13006.0
+ACGTACACAGTCGTTA-1-10X,CD14+ Monocytes,10X,9820.0
+ACGTACAGTCTTTATC-1-10X,CD14+ Monocytes,10X,9148.0
+ACTACGAGTGATCATC-1-10X,CD14+ Monocytes,10X,9286.0
+ACTACGAGTGATCGTT-1-10X,CD8+ T cells,10X,5389.0
+ACTATCTGTAAGATCA-1-10X,CD20+ B cells,10X,4480.0
+ACTATGGTCACCGGTG-1-10X,CD20+ B cells,10X,8103.0
+ACTGATGAGCCGGATA-1-10X,NK cells,10X,3414.0
+ACTTAGGTCTAGGCAT-1-10X,CD14+ Monocytes,10X,13671.0
+ACTTATCTCTCGGTCT-1-10X,Plasmacytoid dendritic cells,10X,9537.0
+ACTTCGCAGCCTAGGA-1-10X,CD16+ Monocytes,10X,11136.0
+ACTTTGTCACCTGAAT-1-10X,CD4+ T cells,10X,15225.0
+AGAAATGAGGCGCTCT-1-10X,CD4+ T cells,10X,5798.0
+AGAAATGCACGCAAAG-1-10X,CD14+ Monocytes,10X,4155.0
+AGAACAATCATCGACA-1-10X,CD4+ T cells,10X,12207.0
+AGACACTGTCCAAAGG-1-10X,CD20+ B cells,10X,3864.0
+AGACAGGCAACAAGTA-1-10X,CD14+ Monocytes,10X,7066.0
+AGACCATAGAGAGTGA-1-10X,CD4+ T cells,10X,4401.0
+AGACCATCAACTGAAA-1-10X,NK cells,10X,5417.0
+AGACCATGTGCGAGTA-1-10X,NKT cells,10X,4590.0
+AGACTCACAAGTGATA-1-10X,CD4+ T cells,10X,5447.0
+AGACTCACATGGGATG-1-10X,CD14+ Monocytes,10X,11966.0
+AGAGAATGTCATACCA-1-10X,CD4+ T cells,10X,6126.0
+AGAGAATGTGCCTAAT-1-10X,CD4+ T cells,10X,6129.0
+AGAGCAGCACCAGACC-1-10X,NK cells,10X,3692.0
+AGAGCAGTCGCTATTT-1-10X,CD14+ Monocytes,10X,4798.0
+AGAGCCCAGCCATATC-1-10X,NK cells,10X,5287.0
+AGAGCCCAGTACCCTA-1-10X,CD4+ T cells,10X,1926.0
+AGAGCCCAGTATGCAA-1-10X,CD14+ Monocytes,10X,5273.0
+AGATGAATCTACTATC-1-10X,CD16+ Monocytes,10X,10226.0
+AGATGCTTCATTCGGA-1-10X,NKT cells,10X,4867.0
+AGCATCAGTGTCATGT-1-10X,CD4+ T cells,10X,4192.0
+AGCATCATCCGTGTCT-1-10X,CD4+ T cells,10X,4474.0
+AGCCACGCACTCCGAG-1-10X,CD4+ T cells,10X,6174.0
+AGCCAGCGTGGCGCTT-1-10X,CD20+ B cells,10X,4257.0
+AGCGATTCAGTCTACA-1-10X,NK cells,10X,5308.0
+AGCGCCAAGTATGATG-1-10X,CD16+ Monocytes,10X,9807.0
+AGCGCTGCAGCTGTAT-1-10X,NKT cells,10X,5612.0
+AGCGCTGCAGTAACAA-1-10X,CD14+ Monocytes,10X,8332.0
+AGCGCTGTCTAGGAAA-1-10X,CD14+ Monocytes,10X,10744.0
+AGCGTATAGCTCCACG-1-10X,CD8+ T cells,10X,6518.0
+AGCTACACACCAGCTG-1-10X,NKT cells,10X,5982.0
+AGCTACATCGAACGCC-1-10X,CD4+ T cells,10X,5150.0
+AGCTTCCCATATCGGT-1-10X,CD4+ T cells,10X,5265.0
+AGGATCTAGACCACGA-1-10X,CD14+ Monocytes,10X,14427.0
+AGGCATTCACAGGATG-1-10X,CD4+ T cells,10X,6676.0
+AGGCATTGTCCAGCCA-1-10X,CD4+ T cells,10X,7490.0
+AGGCATTGTGGTTCTA-1-10X,CD8+ T cells,10X,7129.0
+AGGCCACTCGTTGTGA-1-10X,CD4+ T cells,10X,5015.0
+AGGCCACTCTGTGCGG-1-10X,CD20+ B cells,10X,4598.0
+AGGGAGTCAGCTGTAT-1-10X,CD14+ Monocytes,10X,7885.0
+AGGGCTCGTAGGACCA-1-10X,CD20+ B cells,10X,3075.0
+AGGGTTTTCGGATTAC-1-10X,CD14+ Monocytes,10X,10848.0
+AGGTAGGAGAAATGGG-1-10X,CD8+ T cells,10X,5274.0
+AGGTAGGCAGAAATCA-1-10X,NKT cells,10X,4788.0
+AGGTAGGGTGGCAACA-1-10X,NKT cells,10X,3957.0
+AGGTCATGTCGATTCA-1-10X,CD4+ T cells,10X,2438.0
+AGGTCATTCCGGTTCT-1-10X,CD8+ T cells,10X,7142.0
+AGGTCTACAGGCACAA-1-10X,CD14+ Monocytes,10X,8597.0
+AGGTGTTAGGATTCAA-1-10X,CD4+ T cells,10X,1870.0
+AGGTTACCACCCAATA-1-10X,NK cells,10X,6332.0
+AGGTTACTCCTACTGC-1-10X,NKT cells,10X,4078.0
+AGGTTGTCAGTAGAAT-1-10X,CD14+ Monocytes,10X,6300.0
+AGTAACCAGTTGCTCA-1-10X,CD4+ T cells,10X,5190.0
+AGTACTGCAGCTTCCT-1-10X,CD4+ T cells,10X,4567.0
+AGTACTGGTTACAGCT-1-10X,CD14+ Monocytes,10X,10780.0
+AGTAGCTGTTAAGTCC-1-10X,CD4+ T cells,10X,4079.0
+AGTCACAAGCGTGTTT-1-10X,NK cells,10X,12741.0
+AGTGCCGAGTAGACCG-1-10X,CD14+ Monocytes,10X,9731.0
+AGTGTTGCATCCTTCG-1-10X,CD4+ T cells,10X,1609.0
+AGTTCGAAGATGAAGG-1-10X,CD20+ B cells,10X,3746.0
+AGTTCGACATGTTACG-1-10X,Monocyte-derived dendritic cells,10X,16862.0
+AGTTCGATCTAGCCTC-1-10X,CD4+ T cells,10X,6057.0
+ATACCGAGTAGGCTCC-1-10X,NK cells,10X,4266.0
+ATAGACCGTGAGTGAC-1-10X,CD14+ Monocytes,10X,8405.0
+ATAGAGACAATTCTCT-1-10X,NKT cells,10X,4018.0
+ATATCCTCAGACCTAT-1-10X,CD4+ T cells,10X,6538.0
+ATCACAGCAGTTTCGA-1-10X,Monocyte-derived dendritic cells,10X,22778.0
+ATCACGAGTAGTCGGA-1-10X,CD14+ Monocytes,10X,8728.0
+ATCATTCAGGGAACAA-1-10X,CD14+ Monocytes,10X,6400.0
+ATCATTCTCATCTATC-1-10X,CD4+ T cells,10X,6046.0
+ATCATTCTCTTACGGA-1-10X,CD4+ T cells,10X,5764.0
+ATCCATTCACACCTGG-1-10X,NKT cells,10X,3850.0
+ATCCGTCCATGGCCCA-1-10X,CD20+ B cells,10X,4154.0
+ATCCGTCGTCGGCCTA-1-10X,CD4+ T cells,10X,4722.0
+ATCCTATAGATGCGAC-1-10X,CD14+ Monocytes,10X,7172.0
+ATCCTATTCTCTGCCA-1-10X,NK cells,10X,3995.0
+ATGACCATCTTTGCAT-1-10X,CD16+ Monocytes,10X,10799.0
+ATGAGGGTCCTGTAAG-1-10X,CD14+ Monocytes,10X,7377.0
+ATGCGATCATATGGCT-1-10X,CD20+ B cells,10X,4400.0
+ATGCGATGTGGCATCC-1-10X,CD14+ Monocytes,10X,4061.0
+ATGGATCCAGGTCAAG-1-10X,CD4+ T cells,10X,5201.0
+ATGGGTTAGGCACAAC-1-10X,CD14+ Monocytes,10X,12375.0
+ATTACTCAGCAGCAGT-1-10X,CD8+ T cells,10X,5057.0
+ATTACTCGTAGGCAAC-1-10X,CD4+ T cells,10X,7450.0
+ATTATCCCATACCATG-1-10X,CD4+ T cells,10X,5902.0
+ATTCACTAGTCGAAAT-1-10X,CD20+ B cells,10X,6584.0
+ATTCAGGCAGTCAGAG-1-10X,CD4+ T cells,10X,5907.0
+ATTCCTAGTCCGAAGA-1-10X,CD14+ Monocytes,10X,6146.0
+ATTCGTTAGTCGGCAA-1-10X,CD4+ T cells,10X,6219.0
+ATTCTACAGCAAGTGC-1-10X,NKT cells,10X,4731.0
+ATTCTTGAGAGAGCGG-1-10X,CD14+ Monocytes,10X,4559.0
+ATTTACCCAAACCATC-1-10X,CD4+ T cells,10X,5839.0
+ATTTACCCATGAATAG-1-10X,CD4+ T cells,10X,4564.0
+ATTTCACGTAACCAGG-1-10X,CD14+ Monocytes,10X,7064.0
+ATTTCTGAGAGATCGC-1-10X,CD14+ Monocytes,10X,4044.0
+CAAAGAAAGGTAGATT-1-10X,CD16+ Monocytes,10X,9599.0
+CAACAACTCTCTCCGA-1-10X,CD20+ B cells,10X,7560.0
+CAACAGTAGCAAGGAA-1-10X,CD8+ T cells,10X,7143.0
+CAACCAAAGACGCCCT-1-10X,CD4+ T cells,10X,4715.0
+CAACCTCCAAGCGAAC-1-10X,NK cells,10X,2130.0
+CAACCTCTCTGGTGCG-1-10X,CD20+ B cells,10X,5820.0
+CAACGGCCATCCAACA-1-10X,NK cells,10X,6125.0
+CACAGATAGATAGCAT-1-10X,CD4+ T cells,10X,5098.0
+CACAGGCTCTTGTGCC-1-10X,CD4+ T cells,10X,5737.0
+CACATGACATGAGAAT-1-10X,CD8+ T cells,10X,8294.0
+CACATGATCGAACCTA-1-10X,NKT cells,10X,6255.0
+CACGAATAGACCTTTG-1-10X,CD14+ Monocytes,10X,22307.0
+CACGAATGTTCATCGA-1-10X,CD20+ B cells,10X,3553.0
+CACGGGTAGCTGAGCA-1-10X,CD4+ T cells,10X,5816.0
+CACGGGTCAATAAGGT-1-10X,NKT cells,10X,4949.0
+CACGGGTTCTAGACCA-1-10X,CD20+ B cells,10X,4511.0
+CACTGAAAGCGTTACT-1-10X,NKT cells,10X,15110.0
+CACTGGGGTACATTGC-1-10X,CD14+ Monocytes,10X,13185.0
+CACTGTCTCAGACCTA-1-10X,CD4+ T cells,10X,6119.0
+CACTTCGGTGTCCTAA-1-10X,CD14+ Monocytes,10X,9701.0
+CAGCAATGTGAGATCG-1-10X,CD4+ T cells,10X,4375.0
+CAGCACGAGATGACCG-1-10X,CD14+ Monocytes,10X,1917.0
+CAGCAGCAGTTGGCGA-1-10X,CD4+ T cells,10X,5931.0
+CAGCAGCCAATGCAAA-1-10X,CD14+ Monocytes,10X,17219.0
+CAGCAGCCAGCTTTGA-1-10X,CD20+ B cells,10X,7446.0
+CAGCCAGCACAGACGA-1-10X,CD4+ T cells,10X,6055.0
+CAGGGCTCAAGTGCTT-1-10X,CD4+ T cells,10X,5120.0
+CAGGGCTCATGTGCCG-1-10X,CD20+ B cells,10X,4451.0
+CAGGGCTTCCGATTAG-1-10X,CD8+ T cells,10X,9924.0
+CAGGTATGTTAGGCTT-1-10X,CD20+ B cells,10X,3869.0
+CATACAGGTTTCCCAC-1-10X,CD14+ Monocytes,10X,2968.0
+CATCCACGTAAGGTCG-1-10X,NKT cells,10X,4678.0
+CATCGCTCACGGGTAA-1-10X,CD14+ Monocytes,10X,9291.0
+CATCGTCAGCGATCGA-1-10X,CD4+ T cells,10X,7087.0
+CATCGTCCATACGCAT-1-10X,CD14+ Monocytes,10X,2781.0
+CATGCAACACGCCACA-1-10X,CD20+ B cells,10X,5068.0
+CATGCAAGTGCGAACA-1-10X,CD14+ Monocytes,10X,12563.0
+CATGCCTCAAGGGTCA-1-10X,CD20+ B cells,10X,2666.0
+CATGCGGTCTCTTCAA-1-10X,CD4+ T cells,10X,5713.0
+CATGCTCAGGCAGTCA-1-10X,NK cells,10X,4925.0
+CATGCTCGTCCAGCCA-1-10X,CD20+ B cells,10X,6985.0
+CATTCCGTCTAGGCAT-1-10X,CD4+ T cells,10X,4968.0
+CATTCTACAAGAGGCT-1-10X,CD20+ B cells,10X,3089.0
+CATTCTATCATTTGTC-1-10X,CD14+ Monocytes,10X,11123.0
+CATTGAGCAGGGTCTC-1-10X,CD4+ T cells,10X,5109.0
+CATTGTTCAGAATGTA-1-10X,NKT cells,10X,5240.0
+CCAATTTGTATCAGCT-1-10X,NK cells,10X,4138.0
+CCAATTTTCACGGAGA-1-10X,CD14+ Monocytes,10X,5524.0
+CCACACTGTTATGACC-1-10X,NK cells,10X,5144.0
+CCACACTTCTAGCCAA-1-10X,CD4+ T cells,10X,5141.0
+CCATCACTCCACCTGT-1-10X,CD14+ Monocytes,10X,6001.0
+CCCATTGTCGTCCTTG-1-10X,NK cells,10X,4916.0
+CCCGAAGAGCTTTGTG-1-10X,NKT cells,10X,3114.0
+CCCTCAACACGTTCGG-1-10X,CD20+ B cells,10X,5404.0
+CCCTCAACATCGTGGC-1-10X,NKT cells,10X,5337.0
+CCCTCTCCAACGACTT-1-10X,CD14+ Monocytes,10X,1989.0
+CCCTCTCTCATGGTAC-1-10X,CD14+ Monocytes,10X,12492.0
+CCCTGATAGTTCTCTT-1-10X,NKT cells,10X,5165.0
+CCGAACGCAGTAGTGG-1-10X,NKT cells,10X,4505.0
+CCGAACGCATTCTGTT-1-10X,Monocyte-derived dendritic cells,10X,16995.0
+CCGAACGGTTTACACG-1-10X,CD14+ Monocytes,10X,10962.0
+CCGATCTAGTACTGGG-1-10X,CD20+ B cells,10X,1863.0
+CCGCAAGCAGTTGTTG-1-10X,CD14+ Monocytes,10X,12342.0
+CCGGTAGTCGGTTCAA-1-10X,CD8+ T cells,10X,4919.0
+CCGTGAGCACTCCTGT-1-10X,CD4+ T cells,10X,4071.0
+CCGTGAGTCCGACATA-1-10X,CD14+ Monocytes,10X,7996.0
+CCTAAGATCGCTAATG-1-10X,CD14+ Monocytes,10X,12766.0
+CCTACGTTCGCGGTAC-1-10X,CD20+ B cells,10X,4438.0
+CCTATCGAGAACTGAT-1-10X,CD14+ Monocytes,10X,3673.0
+CCTCAGTCATCGGCCA-1-10X,CD14+ Monocytes,10X,5688.0
+CCTCATGAGAGTGTTA-1-10X,CD16+ Monocytes,10X,14627.0
+CCTCTAGCAAGACGAC-1-10X,CD4+ T cells,10X,3958.0
+CCTCTAGTCTCTATGT-1-10X,CD14+ Monocytes,10X,10425.0
+CCTTCAGCAGCCTTCT-1-10X,NKT cells,10X,5342.0
+CCTTGTGGTATGACAA-1-10X,Plasmacytoid dendritic cells,10X,13605.0
+CCTTGTGTCACCCTCA-1-10X,CD14+ Monocytes,10X,10316.0
+CGAAGGAAGCAACTCT-1-10X,CD16+ Monocytes,10X,20971.0
+CGAAGTTGTAGAGACC-1-10X,CD4+ T cells,10X,7503.0
+CGAGAAGAGATGCTTC-1-10X,NKT cells,10X,9994.0
+CGAGGAAAGCCTAGGA-1-10X,CD14+ Monocytes,10X,3587.0
+CGAGGCTCATGTACGT-1-10X,CD4+ T cells,10X,4783.0
+CGAGTGCGTCACTACA-1-10X,CD14+ Monocytes,10X,3190.0
+CGATGGCCAAGGACAC-1-10X,CD14+ Monocytes,10X,10685.0
+CGATGGCTCGAGTCTA-1-10X,NK cells,10X,4761.0
+CGCAGGTTCGACGATT-1-10X,CD20+ B cells,10X,5540.0
+CGCAGGTTCTAGACCA-1-10X,CD20+ B cells,10X,3053.0
+CGCATAAGTGGCTGAA-1-10X,NK cells,10X,4633.0
+CGCGTGAAGCCTTCTC-1-10X,CD16+ Monocytes,10X,11921.0
+CGGAACCCACCCAACG-1-10X,CD4+ T cells,10X,5416.0
+CGGACACAGTAGGAAG-1-10X,NK cells,10X,3215.0
+CGGAGAAAGCACGATG-1-10X,CD20+ B cells,10X,9762.0
+CGGCAGTGTTCACCGG-1-10X,CD14+ Monocytes,10X,4703.0
+CGGGACTTCCAGTGCG-1-10X,CD4+ T cells,10X,4794.0
+CGGGCATAGATGACAT-1-10X,CD20+ B cells,10X,3472.0
+CGGGCATAGGTACCTT-1-10X,NK cells,10X,4525.0
+CGGTCAGTCTACACTT-1-10X,CD4+ T cells,10X,6546.0
+CGTAATGGTTATTCCT-1-10X,CD14+ Monocytes,10X,11032.0
+CGTAATGTCAGTCTTT-1-10X,CD4+ T cells,10X,4395.0
+CGTAGTAAGTAATCCC-1-10X,CD14+ Monocytes,10X,4194.0
+CGTCCATGTCTTTCAT-1-10X,CD4+ T cells,10X,5463.0
+CGTCCATGTTGGTACT-1-10X,CD20+ B cells,10X,4489.0
+CGTGAATCAGGGAGAG-1-10X,CD14+ Monocytes,10X,7516.0
+CGTGATATCTTCTCAA-1-10X,NKT cells,10X,5640.0
+CGTGCTTCACAATTCG-1-10X,CD20+ B cells,10X,5429.0
+CGTGCTTGTCAGACTT-1-10X,CD16+ Monocytes,10X,7359.0
+CGTTAGACACTAACGT-1-10X,CD4+ T cells,10X,6209.0
+CGTTCTGAGATACATG-1-10X,CD14+ Monocytes,10X,18000.0
+CGTTCTGTCTTACACT-1-10X,CD4+ T cells,10X,7169.0
+CGTTGGGGTATGGGAC-1-10X,CD4+ T cells,10X,3821.0
+CTAACCCCAACGACTT-1-10X,CD4+ T cells,10X,5436.0
+CTAACCCGTCCAAGAG-1-10X,NK cells,10X,2118.0
+CTACAGAAGCTCCCTT-1-10X,CD14+ Monocytes,10X,2204.0
+CTAGACACAACGAGGT-1-10X,CD4+ T cells,10X,6085.0
+CTAGACACAAGAGGTC-1-10X,CD20+ B cells,10X,12369.0
+CTAGACATCGCTTGAA-1-10X,CD14+ Monocytes,10X,16280.0
+CTAGGTACAATCGCCG-1-10X,CD14+ Monocytes,10X,11316.0
+CTATCTATCAACTCTT-1-10X,CD14+ Monocytes,10X,6987.0
+CTCAAGAGTGCAGATG-1-10X,CD14+ Monocytes,10X,8539.0
+CTCAATTTCGCACGAC-1-10X,NKT cells,10X,3839.0
+CTCAGAATCACTGAAC-1-10X,CD14+ Monocytes,10X,5598.0
+CTCAGGGAGTTGTACC-1-10X,CD14+ Monocytes,10X,4625.0
+CTCAGGGCATCACGGC-1-10X,CD14+ Monocytes,10X,10502.0
+CTCAGGGGTGTTTACG-1-10X,CD14+ Monocytes,10X,8423.0
+CTCATCGTCATCCCGT-1-10X,NK cells,10X,3202.0
+CTCATCGTCCACTAGA-1-10X,CD16+ Monocytes,10X,15416.0
+CTCATTAGTAGCTGAG-1-10X,CD16+ Monocytes,10X,8933.0
+CTCCCAAAGGTTGGTG-1-10X,CD20+ B cells,10X,5652.0
+CTCCTCCCAAGAAATC-1-10X,CD4+ T cells,10X,4806.0
+CTCTCGATCTGAGTCA-1-10X,CD14+ Monocytes,10X,8151.0
+CTCTGGTTCTCAGAAC-1-10X,CD14+ Monocytes,10X,10021.0
+CTGAGCGAGTGATAGT-1-10X,CD14+ Monocytes,10X,10064.0
+CTGAGCGCATCCAACA-1-10X,CD14+ Monocytes,10X,9818.0
+CTGAGCGTCACGGTCG-1-10X,CD4+ T cells,10X,3973.0
+CTGAGGCAGATTTGCC-1-10X,CD4+ T cells,10X,2699.0
+CTGATCCTCATACGGT-1-10X,CD4+ T cells,10X,5681.0
+CTGCAGGAGAGCAGCT-1-10X,NKT cells,10X,6442.0
+CTGCCATAGGGAGGTG-1-10X,CD14+ Monocytes,10X,15729.0
+CTGCGAGGTTCGGTTA-1-10X,CD20+ B cells,10X,3496.0
+CTGGACGCAGTACTAC-1-10X,CD20+ B cells,10X,4203.0
+CTGGCAGCAACCGGAA-1-10X,CD16+ Monocytes,10X,7205.0
+CTGTAGAGTTATTCTC-1-10X,CD14+ Monocytes,10X,11683.0
+CTGTATTAGACCAGCA-1-10X,CD14+ Monocytes,10X,3077.0
+CTGTATTAGATGAAGG-1-10X,CD14+ Monocytes,10X,16305.0
+CTGTGAACAGGTTACT-1-10X,CD14+ Monocytes,10X,11481.0
+CTTACCGAGCGTACAG-1-10X,NK cells,10X,2957.0
+CTTCAATGTGGATCGA-1-10X,CD4+ T cells,10X,3087.0
+CTTCAATGTTGTGGAG-1-10X,CD4+ T cells,10X,3652.0
+CTTGAGAAGGGTATAT-1-10X,CD4+ T cells,10X,5709.0
+CTTGATTAGTGTTGTC-1-10X,Monocyte-derived dendritic cells,10X,15592.0
+CTTGATTCATGGATCT-1-10X,CD14+ Monocytes,10X,4960.0
+CTTGATTGTAACCCTA-1-10X,CD4+ T cells,10X,8309.0
+GAAACCTTCGATGGAG-1-10X,CD14+ Monocytes,10X,6184.0
+GAAATGAAGATTGATG-1-10X,CD4+ T cells,10X,6857.0
+GAACACTCAGGCTTGC-1-10X,CD4+ T cells,10X,5720.0
+GAACTGTAGGTACTGG-1-10X,CD20+ B cells,10X,6331.0
+GAACTGTCACCATATG-1-10X,CD8+ T cells,10X,5793.0
+GAAGAATCATCTTCGC-1-10X,CD20+ B cells,10X,12025.0
+GAAGCGACAATCAGCT-1-10X,CD14+ Monocytes,10X,9711.0
+GAAGCGAGTGGCCACT-1-10X,CD4+ T cells,10X,8817.0
+GAATCGTAGGAACGCT-1-10X,CD20+ B cells,10X,4008.0
+GAATCGTAGGTTCTTG-1-10X,CD4+ T cells,10X,2508.0
+GACACGCGTGAATATG-1-10X,CD14+ Monocytes,10X,5919.0
+GACAGCCCAATAGTCC-1-10X,CD14+ Monocytes,10X,9318.0
+GACATCACATGGAATA-1-10X,CD14+ Monocytes,10X,11940.0
+GACCCAGCACGACTAT-1-10X,CD14+ Monocytes,10X,13261.0
+GACCCTTAGCATGATA-1-10X,NK cells,10X,3680.0
+GACCCTTAGCCGTTAT-1-10X,CD14+ Monocytes,10X,13231.0
+GACCGTGAGCATATGA-1-10X,CD14+ Monocytes,10X,11523.0
+GACCGTGTCATTCATC-1-10X,CD20+ B cells,10X,3708.0
+GACGCTGAGCCTCTCT-1-10X,CD4+ T cells,10X,4924.0
+GACTATGCAAGAGTTA-1-10X,CD4+ T cells,10X,5645.0
+GACTGATGTTCACGAT-1-10X,CD20+ B cells,10X,24658.0
+GACTGATTCTAACACG-1-10X,CD20+ B cells,10X,7216.0
+GACTTCCAGAACAGGA-1-10X,CD20+ B cells,10X,8205.0
+GAGACTTGTGAATGAT-1-10X,CD4+ T cells,10X,6274.0
+GAGATGGTCCCAGCGA-1-10X,CD8+ T cells,10X,6629.0
+GAGCCTGCAATATCCG-1-10X,CD4+ T cells,10X,5848.0
+GAGCCTGCAGCTGTCG-1-10X,CD20+ B cells,10X,3776.0
+GAGCTGCCAAGTTCCA-1-10X,CD14+ Monocytes,10X,4009.0
+GAGGGATGTAGCTGCC-1-10X,CD4+ T cells,10X,5231.0
+GAGTCTACATCCTAAG-1-10X,CD14+ Monocytes,10X,8638.0
+GAGTTACTCTCAAAGC-1-10X,CD14+ Monocytes,10X,9098.0
+GAGTTACTCTGGCTGG-1-10X,CD4+ T cells,10X,5704.0
+GAGTTGTGTACAGTAA-1-10X,CD20+ B cells,10X,4174.0
+GATAGCTCATGTTTGG-1-10X,NK cells,10X,3529.0
+GATAGCTGTGGCTCTG-1-10X,NKT cells,10X,4200.0
+GATCAGTGTTGAATCC-1-10X,CD20+ B cells,10X,3379.0
+GATCATGCATACCGTA-1-10X,CD4+ T cells,10X,7024.0
+GATCCCTAGCTCGTGC-1-10X,CD4+ T cells,10X,2087.0
+GATCCCTAGTACCATC-1-10X,CD4+ T cells,10X,5813.0
+GATGATCAGCGCCTCA-1-10X,NKT cells,10X,3311.0
+GATGCTATCTACTCAT-1-10X,CD14+ Monocytes,10X,6500.0
+GATGGAGTCAAGCCTA-1-10X,CD14+ Monocytes,10X,7862.0
+GATTCGAAGGGTAATT-1-10X,CD14+ Monocytes,10X,9933.0
+GATTCGAGTACGACAG-1-10X,CD4+ T cells,10X,6330.0
+GATTGGTAGGAACTAT-1-10X,CD16+ Monocytes,10X,12403.0
+GATTGGTGTCTCGGGT-1-10X,CD20+ B cells,10X,3948.0
+GATTTCTCAACTCCAA-1-10X,CD20+ B cells,10X,3821.0
+GATTTCTCATGAAGGC-1-10X,CD14+ Monocytes,10X,11088.0
+GCAACATTCGTGTCAA-1-10X,CD14+ Monocytes,10X,5594.0
+GCACGGTAGTTAGTGA-1-10X,HSPCs,10X,17320.0
+GCACGTGCACTGGCCA-1-10X,CD20+ B cells,10X,4400.0
+GCACGTGCAGCTATAC-1-10X,CD14+ Monocytes,10X,2945.0
+GCACTAAAGACGTCGA-1-10X,CD14+ Monocytes,10X,5781.0
+GCACTAATCAATCTTC-1-10X,CD4+ T cells,10X,5341.0
+GCAGCCAAGCATGTTC-1-10X,CD14+ Monocytes,10X,9151.0
+GCAGCTGTCTACACTT-1-10X,NKT cells,10X,2900.0
+GCAGTTACAAAGTGTA-1-10X,NKT cells,10X,4945.0
+GCAGTTATCAGAACCT-1-10X,CD20+ B cells,10X,4796.0
+GCATCGGTCAGGCGAA-1-10X,CD20+ B cells,10X,3787.0
+GCATGATCAGAGTCAG-1-10X,CD20+ B cells,10X,4602.0
+GCATTAGCAGCCGTTG-1-10X,CD20+ B cells,10X,5499.0
+GCCAGCAGTGCCTAAT-1-10X,Plasmacytoid dendritic cells,10X,10740.0
+GCCAGCATCTCCAAGA-1-10X,CD14+ Monocytes,10X,4574.0
+GCCATGGCACAACGCC-1-10X,CD20+ B cells,10X,4148.0
+GCCCAGACAACATACC-1-10X,CD20+ B cells,10X,7274.0
+GCCCAGATCACGGGAA-1-10X,CD4+ T cells,10X,6955.0
+GCCCGAACATTACTCT-1-10X,CD4+ T cells,10X,5435.0
+GCCGATGAGACAGCTG-1-10X,CD20+ B cells,10X,2006.0
+GCCGATGTCGTTCATT-1-10X,CD4+ T cells,10X,6125.0
+GCGAGAAAGGTTGACG-1-10X,CD4+ T cells,10X,4989.0
+GCTGAATCATATAGCC-1-10X,CD4+ T cells,10X,6700.0
+GCTGCAGCAAGGGCAT-1-10X,CD20+ B cells,10X,6026.0
+GCTGCAGTCATAGGCT-1-10X,CD4+ T cells,10X,10659.0
+GCTGCAGTCGCTACAA-1-10X,CD4+ T cells,10X,5971.0
+GCTTCACGTAGTACGG-1-10X,CD4+ T cells,10X,11230.0
+GCTTGGGGTGGACTAG-1-10X,CD4+ T cells,10X,6990.0
+GCTTTCGAGGAATGTT-1-10X,CD20+ B cells,10X,5592.0
+GGACGTCCATAGAGGC-1-10X,CD14+ Monocytes,10X,10960.0
+GGACGTCTCAGTGATC-1-10X,NK cells,10X,3281.0
+GGAGATGCAACTGCTA-1-10X,CD20+ B cells,10X,5159.0
+GGAGGTACAACCCTCT-1-10X,NKT cells,10X,4009.0
+GGCGTCACAGAAGTGC-1-10X,CD14+ Monocytes,10X,7387.0
+GGCGTCAGTGCAACAG-1-10X,NKT cells,10X,9778.0
+GGCGTCATCGACGAGA-1-10X,NK cells,10X,4273.0
+GGCTTGGAGAGGTTTA-1-10X,NK cells,10X,5142.0
+GGCTTGGCAACGACAG-1-10X,CD4+ T cells,10X,5928.0
+GGCTTGGTCCAACTGA-1-10X,CD16+ Monocytes,10X,8499.0
+GGCTTTCGTGCACAAG-1-10X,CD14+ Monocytes,10X,10294.0
+GGCTTTCTCTGGTGCG-1-10X,NK cells,10X,3786.0
+GGGAAGTCAGAAGCTG-1-10X,CD4+ T cells,10X,6893.0
+GGGACCTGTGGCACTC-1-10X,CD14+ Monocytes,10X,10705.0
+GGGACCTGTTATTCTC-1-10X,CD20+ B cells,10X,4394.0
+GGGACTCTCGTGGCGT-1-10X,NKT cells,10X,5122.0
+GGGAGTAAGGTTTGAA-1-10X,CD14+ Monocytes,10X,7909.0
+GGGAGTATCCTAACAG-1-10X,CD20+ B cells,10X,3595.0
+GGGATCCTCACTGATG-1-10X,NK cells,10X,4215.0
+GGGCGTTTCGGCTATA-1-10X,CD14+ Monocytes,10X,6718.0
+GGGCTACGTCGTTATG-1-10X,CD14+ Monocytes,10X,9657.0
+GGGCTCACAAATAAGC-1-10X,NK cells,10X,4349.0
+GGGTCACTCCGTGGCA-1-10X,CD14+ Monocytes,10X,19793.0
+GGGTTATCAGGCTCTG-1-10X,NK cells,10X,3057.0
+GGGTTATGTCTCGCGA-1-10X,CD16+ Monocytes,10X,8634.0
+GGTCACGAGTCCCAGC-1-10X,CD14+ Monocytes,10X,9817.0
+GGTCACGGTACAGGTG-1-10X,CD4+ T cells,10X,6421.0
+GGTGAAGGTTGCCGAC-1-10X,NKT cells,10X,5156.0
+GGTGGCTCAGGTACGA-1-10X,CD4+ T cells,10X,2834.0
+GGTGGCTTCAACTACG-1-10X,CD16+ Monocytes,10X,8279.0
+GGTGTTACAAGGCGTA-1-10X,NK cells,10X,3682.0
+GGTTCTCAGACCATTC-1-10X,CD4+ T cells,10X,5309.0
+GGTTCTCCATAGCACT-1-10X,CD4+ T cells,10X,6534.0
+GGTTGTAGTCTCACGG-1-10X,CD4+ T cells,10X,4645.0
+GTAAGTCGTCTGTTAG-1-10X,CD14+ Monocytes,10X,7306.0
+GTAGATCGTATATGGA-1-10X,CD14+ Monocytes,10X,8764.0
+GTAGATCTCCCGATCT-1-10X,CD14+ Monocytes,10X,9279.0
+GTAGCTAGTACCTATG-1-10X,CD14+ Monocytes,10X,3673.0
+GTAGGAGAGTGGAAGA-1-10X,CD20+ B cells,10X,6384.0
+GTATTTCCAAGGCCTC-1-10X,CD14+ Monocytes,10X,12462.0
+GTATTTCCACCTCTGT-1-10X,CD4+ T cells,10X,6272.0
+GTATTTCGTCAGACGA-1-10X,CD14+ Monocytes,10X,12882.0
+GTCAAGTAGCTCGACC-1-10X,CD14+ Monocytes,10X,9118.0
+GTCACTCAGAGTGTGC-1-10X,CD14+ Monocytes,10X,2918.0
+GTCACTCGTCACATTG-1-10X,CD14+ Monocytes,10X,8138.0
+GTCAGCGAGAGGGTCT-1-10X,NKT cells,10X,4032.0
+GTCATGAAGGTGGTTG-1-10X,CD14+ Monocytes,10X,8947.0
+GTCATGAGTTCGTAAC-1-10X,CD14+ Monocytes,10X,6241.0
+GTCATGATCTTAGTTC-1-10X,CD8+ T cells,10X,4719.0
+GTCCACTCAAGTATAG-1-10X,NK cells,10X,4274.0
+GTCGCGACAGCGCGTT-1-10X,CD14+ Monocytes,10X,4013.0
+GTCTGTCGTGGGAGAG-1-10X,CD20+ B cells,10X,2867.0
+GTCTTTACACTGGAAG-1-10X,CD14+ Monocytes,10X,3732.0
+GTCTTTATCTCGACCT-1-10X,CD4+ T cells,10X,3570.0
+GTGACGCAGTGATGGC-1-10X,CD14+ Monocytes,10X,3191.0
+GTGACGCTCCCATAAG-1-10X,NKT cells,10X,3682.0
+GTGAGGATCGCTCTCA-1-10X,CD14+ Monocytes,10X,7160.0
+GTGCACGGTGTCCATA-1-10X,CD4+ T cells,10X,5002.0
+GTGCAGCAGTGGACTG-1-10X,CD8+ T cells,10X,5194.0
+GTGCAGCCATCGAACT-1-10X,CD14+ Monocytes,10X,13110.0
+GTGGAGACACCCAAGC-1-10X,CD14+ Monocytes,10X,7928.0
+GTGGAGATCCTAACAG-1-10X,CD20+ B cells,10X,5631.0
+GTGGGAAAGGACACTG-1-10X,CD14+ Monocytes,10X,6024.0
+GTGTAACCACCGAATT-1-10X,CD14+ Monocytes,10X,4933.0
+GTGTGGCAGTCACAGG-1-10X,CD20+ B cells,10X,5117.0
+GTTACAGGTTTATGCG-1-10X,CD4+ T cells,10X,6675.0
+GTTACCCCAACAGCCC-1-10X,NK cells,10X,5058.0
+GTTACCCCACAAACGG-1-10X,NKT cells,10X,3589.0
+GTTAGTGGTATATGGA-1-10X,NKT cells,10X,3302.0
+GTTATGGCACCTGATA-1-10X,CD4+ T cells,10X,6338.0
+GTTCATTCAGACCTAT-1-10X,CD4+ T cells,10X,5901.0
+GTTCGCTCATTGAAGA-1-10X,NKT cells,10X,4729.0
+GTTGAACCATCGGAAG-1-10X,Monocyte-derived dendritic cells,10X,12885.0
+GTTGCGGAGGTTCACT-1-10X,CD8+ T cells,10X,6522.0
+GTTGCTCGTACGGATG-1-10X,CD14+ Monocytes,10X,6759.0
+GTTGCTCTCCGGTAAT-1-10X,CD14+ Monocytes,10X,12924.0
+GTTGTAGGTGATTAGA-1-10X,CD20+ B cells,10X,6118.0
+GTTGTAGTCGCAGTTA-1-10X,CD14+ Monocytes,10X,10110.0
+GTTGTCCGTGGACTGA-1-10X,CD4+ T cells,10X,2973.0
+GTTGTGACAGTACTAC-1-10X,NKT cells,10X,6141.0
+GTTGTGATCCCTAGGG-1-10X,CD14+ Monocytes,10X,9230.0
+GTTTACTAGGCAATGC-1-10X,CD20+ B cells,10X,1965.0
+GTTTGGATCGCACGGT-1-10X,CD14+ Monocytes,10X,6609.0
+TAACACGCACAAGTTC-1-10X,Plasmacytoid dendritic cells,10X,12328.0
+TAACTTCAGTCCCAAT-1-10X,CD14+ Monocytes,10X,9447.0
+TAAGCACAGCCACTCG-1-10X,CD4+ T cells,10X,10915.0
+TAAGCCAGTAAGTCAA-1-10X,CD14+ Monocytes,10X,6398.0
+TAAGCGTAGCGCCGTT-1-10X,NKT cells,10X,5409.0
+TAAGTCGAGCGTGTTT-1-10X,CD14+ Monocytes,10X,10071.0
+TACAACGTCAGATTGC-1-10X,CD4+ T cells,10X,5180.0
+TACAGGTCAAGGGCAT-1-10X,NKT cells,10X,2948.0
+TACCCACAGGTTCAGG-1-10X,CD4+ T cells,10X,4516.0
+TACCCACTCCGTGGCA-1-10X,CD14+ Monocytes,10X,3022.0
+TACCCACTCTCGAGTA-1-10X,CD4+ T cells,10X,3001.0
+TACCGAACAAGCGATG-1-10X,CD14+ Monocytes,10X,9945.0
+TACCGAACATCTCATT-1-10X,CD14+ Monocytes,10X,4540.0
+TACCGAATCCACTTTA-1-10X,CD4+ T cells,10X,5900.0
+TACCGAATCTTACACT-1-10X,NK cells,10X,3864.0
+TACCGGGCATCGGAGA-1-10X,CD14+ Monocytes,10X,11054.0
+TACCTCGTCGGTCTGG-1-10X,CD8+ T cells,10X,4445.0
+TACTGCCGTTAAGGGC-1-10X,CD14+ Monocytes,10X,9848.0
+TACTTACCACGCGGTT-1-10X,CD4+ T cells,10X,3255.0
+TACTTCACAATTTCTC-1-10X,CD20+ B cells,10X,6292.0
+TACTTCATCGTCACCT-1-10X,NKT cells,10X,5549.0
+TAGATCGAGTAAACAC-1-10X,CD8+ T cells,10X,6088.0
+TAGGGTTAGGTTCCGC-1-10X,CD14+ Monocytes,10X,3649.0
+TAGGTTGGTAGGGAGG-1-10X,CD14+ Monocytes,10X,8957.0
+TATATCCAGGTTATAG-1-10X,NK cells,10X,4740.0
+TATCCTACAAACCACT-1-10X,CD14+ Monocytes,10X,9141.0
+TATCCTATCAGCCCAG-1-10X,HSPCs,10X,18069.0
+TATCCTATCCGTGACG-1-10X,CD4+ T cells,10X,6442.0
+TATCGCCAGTCATTGC-1-10X,CD14+ Monocytes,10X,11910.0
+TATCGCCCAGAGGCTA-1-10X,Monocyte-derived dendritic cells,10X,14502.0
+TATTCCATCATGGATC-1-10X,NK cells,10X,9072.0
+TATTGCTGTACTGTTG-1-10X,CD4+ T cells,10X,6623.0
+TATTGGGGTATACAGA-1-10X,CD16+ Monocytes,10X,7494.0
+TCAAGACTCCGAAATC-1-10X,CD20+ B cells,10X,3895.0
+TCAAGTGGTCGCTTAA-1-10X,CD14+ Monocytes,10X,5118.0
+TCAATTCGTTGAGAGC-1-10X,CD4+ T cells,10X,6605.0
+TCACACCGTAACGATA-1-10X,CD20+ B cells,10X,2143.0
+TCACACCTCGACGACC-1-10X,Monocyte-derived dendritic cells,10X,14385.0
+TCACGCTAGATACATG-1-10X,CD4+ T cells,10X,4746.0
+TCACGCTCATCTGGGC-1-10X,CD14+ Monocytes,10X,12215.0
+TCACGCTGTTCGGTCG-1-10X,CD14+ Monocytes,10X,11221.0
+TCACTATCACAATTCG-1-10X,CD14+ Monocytes,10X,5428.0
+TCACTATTCCGATAAC-1-10X,CD14+ Monocytes,10X,9219.0
+TCACTCGCAATTCTTC-1-10X,NKT cells,10X,7363.0
+TCAGCAAAGTGCCGAA-1-10X,NKT cells,10X,4393.0
+TCAGGGCCAATGTCTG-1-10X,CD20+ B cells,10X,3907.0
+TCAGTCCAGTTGTCAC-1-10X,CD14+ Monocytes,10X,9139.0
+TCAGTGAAGATGAACT-1-10X,Plasma cells,10X,16913.0
+TCAGTGACATGACGTT-1-10X,CD4+ T cells,10X,6747.0
+TCAGTTTGTACTTGTG-1-10X,CD4+ T cells,10X,5193.0
+TCATCATTCGTTACCC-1-10X,CD14+ Monocytes,10X,5862.0
+TCATCCGTCTCAAAGC-1-10X,NKT cells,10X,2290.0
+TCATGTTGTACGGTTT-1-10X,CD20+ B cells,10X,6949.0
+TCATGTTTCCTCACTG-1-10X,CD4+ T cells,10X,7491.0
+TCATTGTAGCGCTTCG-1-10X,CD4+ T cells,10X,6932.0
+TCCAGAAAGTTCCGTA-1-10X,CD4+ T cells,10X,4159.0
+TCCAGAACACGATTCA-1-10X,CD14+ Monocytes,10X,5946.0
+TCCATCGTCCCAGGAC-1-10X,CD20+ B cells,10X,5679.0
+TCCATGCGTAGATTGA-1-10X,CD14+ Monocytes,10X,10875.0
+TCCATGCTCGCATTGA-1-10X,NKT cells,10X,4497.0
+TCCCACAAGCTCATAC-1-10X,CD14+ Monocytes,10X,14141.0
+TCCCACACAGGTAGTG-1-10X,CD16+ Monocytes,10X,9597.0
+TCCCACATCGCATAGT-1-10X,CD4+ T cells,10X,4874.0
+TCCCAGTTCATGTCAG-1-10X,CD20+ B cells,10X,7071.0
+TCCCATGCAAGCGAAC-1-10X,CD14+ Monocytes,10X,8867.0
+TCCGAAACATGGGTCC-1-10X,CD4+ T cells,10X,6495.0
+TCCGAAACATTCTTCA-1-10X,CD14+ Monocytes,10X,5237.0
+TCCGATCGTGTGTCGC-1-10X,NKT cells,10X,4328.0
+TCCGTGTCAACACACT-1-10X,CD20+ B cells,10X,4203.0
+TCCGTGTGTGGCTAGA-1-10X,CD20+ B cells,10X,3935.0
+TCCTCGACAACTGGTT-1-10X,CD14+ Monocytes,10X,16659.0
+TCCTCTTAGCCGTCGT-1-10X,Monocyte-derived dendritic cells,10X,18811.0
+TCCTGCAAGCAGGCTA-1-10X,CD4+ T cells,10X,4274.0
+TCCTGCACAGTTCCAA-1-10X,CD14+ Monocytes,10X,8634.0
+TCCTTTCAGCATTTCG-1-10X,CD4+ T cells,10X,4428.0
+TCCTTTCTCCTACAAG-1-10X,CD4+ T cells,10X,6523.0
+TCGAACACAACAGATA-1-10X,CD4+ T cells,10X,6581.0
+TCGAACAGTCGTCATA-1-10X,CD4+ T cells,10X,9438.0
+TCGAACATCGCGCCAA-1-10X,NK cells,10X,5502.0
+TCGACCTCACCTCTAC-1-10X,NKT cells,10X,2131.0
+TCGATTTTCACCTGTC-1-10X,CD16+ Monocytes,10X,9190.0
+TCGCACTCAAATTGGA-1-10X,CD8+ T cells,10X,4156.0
+TCGGGTGTCATAAGGA-1-10X,NK cells,10X,2795.0
+TCGTAGACAAGCGGAT-1-10X,CD14+ Monocytes,10X,4747.0
+TCGTGCTTCGCAATTG-1-10X,CD14+ Monocytes,10X,9999.0
+TCGTGGGGTCTAGTGT-1-10X,NKT cells,10X,6831.0
+TCGTGGGGTGAACTAA-1-10X,CD20+ B cells,10X,3105.0
+TCGTGGGTCCTACGGG-1-10X,CD4+ T cells,10X,3892.0
+TCTAACTCAGACACAG-1-10X,NK cells,10X,5428.0
+TCTACATTCATCGACA-1-10X,CD14+ Monocytes,10X,7518.0
+TCTACATTCCACTGAA-1-10X,CD4+ T cells,10X,4356.0
+TCTACATTCCTTCACG-1-10X,CD4+ T cells,10X,6681.0
+TCTACCGTCCCTCTAG-1-10X,CD14+ Monocytes,10X,7213.0
+TCTATCATCGGTCTAA-1-10X,NK cells,10X,4450.0
+TCTCAGCCAGTTAGAA-1-10X,CD20+ B cells,10X,4700.0
+TCTCCGAAGCGACTAG-1-10X,NKT cells,10X,6590.0
+TCTGGCTCATCGATCA-1-10X,CD14+ Monocytes,10X,21195.0
+TGAATCGCACATACGT-1-10X,CD4+ T cells,10X,6218.0
+TGACGCGTCGGAGTGA-1-10X,CD20+ B cells,10X,3141.0
+TGAGACTGTTCTCCAC-1-10X,CD4+ T cells,10X,7186.0
+TGAGCGCCAACGACTT-1-10X,CD14+ Monocytes,10X,12294.0
+TGAGCGCGTGGCTTGC-1-10X,CD14+ Monocytes,10X,10602.0
+TGATGCAGTCTTCAAG-1-10X,CD14+ Monocytes,10X,3193.0
+TGATGGTGTAAGCAAT-1-10X,CD4+ T cells,10X,4888.0
+TGATGGTGTCTAGGCC-1-10X,NKT cells,10X,5067.0
+TGATTTCGTCGTTCAA-1-10X,CD4+ T cells,10X,6626.0
+TGCAGATAGCGCCTCA-1-10X,CD4+ T cells,10X,4385.0
+TGCAGATGTTCTAAGC-1-10X,NKT cells,10X,4396.0
+TGCAGGCAGCATCAGG-1-10X,CD14+ Monocytes,10X,8252.0
+TGCAGGCTCCGCAGTG-1-10X,CD4+ T cells,10X,4370.0
+TGCAGTAAGTAACAGT-1-10X,CD16+ Monocytes,10X,6049.0
+TGCATCCAGTGGTGGT-1-10X,NK cells,10X,4201.0
+TGCATGAAGGAGGGTG-1-10X,CD8+ T cells,10X,4413.0
+TGCGATAAGCGTCTCG-1-10X,NKT cells,10X,4914.0
+TGCTCCATCTAGAGCT-1-10X,CD20+ B cells,10X,5944.0
+TGCTTCGAGGTCCTGC-1-10X,CD14+ Monocytes,10X,4341.0
+TGCTTCGGTTAAACAG-1-10X,CD20+ B cells,10X,3459.0
+TGCTTGCCAGTCTGGC-1-10X,CD16+ Monocytes,10X,3133.0
+TGGAGAGAGAGCCCAA-1-10X,CD4+ T cells,10X,7106.0
+TGGAGGACAGCGTACC-1-10X,CD20+ B cells,10X,6971.0
+TGGAGGATCTGAACGT-1-10X,CD4+ T cells,10X,5701.0
+TGGATGTAGAGGCGGA-1-10X,CD4+ T cells,10X,10403.0
+TGGCGTGTCTCCTGCA-1-10X,CD14+ Monocytes,10X,6121.0
+TGGGAAGAGGAGAGTA-1-10X,NK cells,10X,9571.0
+TGGGAGACACGACTAT-1-10X,CD4+ T cells,10X,4024.0
+TGGGAGATCAGACCCG-1-10X,CD14+ Monocytes,10X,2086.0
+TGGGAGATCCGCAGTG-1-10X,CD4+ T cells,10X,3934.0
+TGGGATTAGACTCTAC-1-10X,CD4+ T cells,10X,4278.0
+TGGGCTGTCATTGTGG-1-10X,CD14+ Monocytes,10X,6451.0
+TGGGTTATCTCCGAAA-1-10X,Monocyte-derived dendritic cells,10X,20492.0
+TGGTGATAGATCCCGC-1-10X,CD4+ T cells,10X,4510.0
+TGTAAGCCAATACCTG-1-10X,CD4+ T cells,10X,4717.0
+TGTAAGCTCTGGTGCG-1-10X,CD20+ B cells,10X,6920.0
+TGTAGACTCCCATTCG-1-10X,CD4+ T cells,10X,7040.0
+TGTCCTGAGCGACTTT-1-10X,CD4+ T cells,10X,4028.0
+TGTCCTGGTATCGGTT-1-10X,NKT cells,10X,6429.0
+TGTGAGTAGGTTGTTC-1-10X,CD14+ Monocytes,10X,7437.0
+TGTGTGAAGAGGCTGT-1-10X,CD8+ T cells,10X,5477.0
+TGTTACTAGATGACAT-1-10X,Megakaryocyte progenitors,10X,2705.0
+TGTTACTGTTGAGAGC-1-10X,CD14+ Monocytes,10X,9096.0
+TGTTACTTCTACAGGT-1-10X,Monocyte-derived dendritic cells,10X,23182.0
+TGTTCATGTGAGCGAT-1-10X,NKT cells,10X,7220.0
+TGTTCCGAGAGCGACT-1-10X,CD14+ Monocytes,10X,21759.0
+TGTTCCGAGGTTGGTG-1-10X,CD20+ B cells,10X,5473.0
+TGTTCTATCACGAGGA-1-10X,CD4+ T cells,10X,4042.0
+TGTTGGACATTCGGGC-1-10X,CD4+ T cells,10X,6130.0
+TTAATCCCACCCTTGT-1-10X,CD14+ Monocytes,10X,13032.0
+TTACAGGCACTACGGC-1-10X,CD4+ T cells,10X,3070.0
+TTACGTTAGATGCAGC-1-10X,NKT cells,10X,5397.0
+TTATTGCTCATGTCAG-1-10X,CD4+ T cells,10X,7306.0
+TTATTGCTCGCTGCGA-1-10X,CD4+ T cells,10X,5099.0
+TTCCAATTCTCTGCCA-1-10X,CD4+ T cells,10X,5955.0
+TTCGCTGTCGCGTGAC-1-10X,NKT cells,10X,10417.0
+TTCTAACCAGCAAGAC-1-10X,CD4+ T cells,10X,4331.0
+TTCTAACGTGCATGAG-1-10X,Plasmacytoid dendritic cells,10X,9861.0
+TTCTAACGTTGGACCC-1-10X,CD14+ Monocytes,10X,7113.0
+TTCTTGAAGCTCACTA-1-10X,CD14+ Monocytes,10X,9199.0
+TTGACCCTCCGCTTAC-1-10X,CD14+ Monocytes,10X,13287.0
+TTGAGTGCATCGTCCT-1-10X,CD14+ Monocytes,10X,3450.0
+TTGCATTGTTGCATGT-1-10X,NK cells,10X,4177.0
+TTGCGTCTCTTCCAGC-1-10X,CD4+ T cells,10X,11145.0
+TTGGGCGCACAGTATC-1-10X,CD4+ T cells,10X,5357.0
+TTGTGGAAGATGTTAG-1-10X,CD14+ Monocytes,10X,8417.0
+TTGTTCATCTGCTGAA-1-10X,CD14+ Monocytes,10X,8883.0
+TTGTTGTGTAGTGCGA-1-10X,CD20+ B cells,10X,4084.0
+TTTACCAAGACTTGTC-1-10X,CD4+ T cells,10X,4736.0
+TTTACCAGTACCCAGC-1-10X,CD16+ Monocytes,10X,8152.0
+TTTACTGCAGTAACGG-1-10X,CD14+ Monocytes,10X,15620.0
+TTTACTGTCGTGAGAG-1-10X,CD14+ Monocytes,10X,11447.0
+TTTATGCGTGTCCACG-1-10X,NKT cells,10X,4750.0
+TTTCACACACTATGTG-1-10X,CD14+ Monocytes,10X,3134.0
+TTTCAGTCACACAGCC-1-10X,CD14+ Monocytes,10X,2455.0
+TTTCAGTGTCAACCTA-1-10X,CD14+ Monocytes,10X,10790.0
+TTTCATGCAACTGAAA-1-10X,CD14+ Monocytes,10X,11557.0
+TTTCGATAGAGCAACC-1-10X,CD20+ B cells,10X,4963.0
+TTTCGATGTGTTCGAT-1-10X,CD20+ B cells,10X,4825.0
+TTTGATCAGAGGGTAA-1-10X,CD4+ T cells,10X,5174.0
+TTTGATCCACTACAGT-1-10X,CD14+ Monocytes,10X,12570.0
+TTTGGTTCAAGCGATG-1-10X,CD14+ Monocytes,10X,3113.0
+TTTGGTTGTTGCCGAC-1-10X,CD4+ T cells,10X,6690.0
+AAACGGGGTTCCGTCT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5805.0
+AACACGTCAAGCCGTC-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,4577.0
+AACTGGTGTAACGTTC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4221.0
+ACCCACTAGTTACGGG-1-Sun_sample1_CS,CD16+ Monocytes,Sun_sample1_CS,4320.0
+ACGCCAGCATGTCGAT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5101.0
+ACGCCAGTCGAACGGA-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,7574.0
+ACGCCAGTCTCCAGGG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4009.0
+ACGGCCAAGGTACTCT-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,7935.0
+ACGTCAACATCTACGA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4362.0
+ACTGAACGTTCGTTGA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5156.0
+ACTGATGTCATGCAAC-1-Sun_sample1_CS,NK cells,Sun_sample1_CS,2683.0
+ACTTACTCAAACGCGA-1-Sun_sample1_CS,NK cells,Sun_sample1_CS,3519.0
+AGAATAGCAGCTGTTA-1-Sun_sample1_CS,NK cells,Sun_sample1_CS,3207.0
+AGAGCGACACACTGCG-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,3131.0
+AGCATACAGGAGTCTG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4021.0
+AGCGGTCTCGTACCGG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,3247.0
+AGGCCACTCGGTGTTA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,2973.0
+AGTGGGATCGCGGATC-1-Sun_sample1_CS,CD20+ B cells,Sun_sample1_CS,3588.0
+AGTTGGTCATTACGAC-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,2916.0
+AGTTGGTTCTCGATGA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5259.0
+ATAAGAGCAATGTAAG-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,4659.0
+ATCATGGAGAATAGGG-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,2138.0
+ATCGAGTAGAAGAAGC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5180.0
+ATCTACTTCTTGCATT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,3874.0
+ATGCGATCATGCCTAA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,2797.0
+ATTATCCTCCACGCAG-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3761.0
+CAAGAAAAGTTCGCAT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5782.0
+CACAGGCGTAGCCTAT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4982.0
+CACCTTGAGAATGTGT-1-Sun_sample1_CS,CD20+ B cells,Sun_sample1_CS,6347.0
+CAGCGACTCCTAGGGC-1-Sun_sample1_CS,Monocyte-derived dendritic cells,Sun_sample1_CS,13143.0
+CCCATACAGTCCTCCT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4397.0
+CCGTTCATCCAAACTG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,2989.0
+CCTTCGACAGACAAGC-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3760.0
+CCTTCGAGTGTTAAGA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4247.0
+CGAACATTCGTACGGC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4792.0
+CGACCTTAGAGAACAG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4647.0
+CGAGAAGGTGTTTGTG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4238.0
+CGATGTAGTAGCTAAA-1-Sun_sample1_CS,NK cells,Sun_sample1_CS,3045.0
+CGCCAAGTCAGTGTTG-1-Sun_sample1_CS,NK cells,Sun_sample1_CS,3259.0
+CGCCAAGTCTGCTGCT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5278.0
+CGCGGTAAGGCGCTCT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5116.0
+CGCTTCATCGATCCCT-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,9212.0
+CGGGTCAAGAGGACGG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4576.0
+CGTCAGGCACCGGAAA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,2988.0
+CGTGAGCTCATGTAGC-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,3210.0
+CGTGTCTCACCGAATT-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,1114.0
+CGTTAGAAGCCAACAG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5102.0
+CTAACTTAGGCTAGAC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,6243.0
+CTCGGAGTCCCAAGTA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4706.0
+CTCGTACTCGTACCGG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,2956.0
+CTCTGGTTCGTTACGA-1-Sun_sample1_CS,NK cells,Sun_sample1_CS,2786.0
+CTGATCCCAAGAGTCG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4006.0
+CTGCCTAAGCTAAACA-1-Sun_sample1_CS,CD20+ B cells,Sun_sample1_CS,3856.0
+GAAACTCCATGGATGG-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3851.0
+GAACCTAGTATATGAG-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3433.0
+GAACGGATCACGAAGG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5197.0
+GAACGGATCGTGGTCG-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3565.0
+GCAGTTATCACAAACC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4453.0
+GCATACAGTAGAGTGC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,3844.0
+GCATGCGTCCAAAGTC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4412.0
+GCGAGAAAGTAGGCCA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4828.0
+GCGCAACGTCCGTCAG-1-Sun_sample1_CS,CD20+ B cells,Sun_sample1_CS,6238.0
+GCTCCTACAGCTGCTG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4033.0
+GCTGCAGGTACGAAAT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4978.0
+GCTGCGATCCACGAAT-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,4439.0
+GCTGGGTTCGTTTGCC-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,4260.0
+GGATTACGTGCACTTA-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,7513.0
+GGCGACTAGTGCTGCC-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3790.0
+GGCGTGTCACGTAAGG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4285.0
+GGTATTGAGACTGTAA-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3994.0
+GGTGCGTAGTAGTGCG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5687.0
+GGTGTTAGTAATAGCA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4753.0
+GTACTCCGTACCGGCT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,6220.0
+GTAGTCATCACAGTAC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4601.0
+GTCACGGGTCTTCTCG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,6121.0
+GTGTTAGCATAGGATA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5552.0
+GTGTTAGGTTTGGCGC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5269.0
+GTTCTCGGTTCGTGAT-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3822.0
+TACACGAGTCTAGGTT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4260.0
+TACCTATCACGAAACG-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3155.0
+TACTTGTAGTGTCCAT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5342.0
+TAGGCATTCTGCAAGT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,6271.0
+TCACAAGAGTGTACCT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4730.0
+TCAGCAATCACTATTC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4256.0
+TCAGCAATCAGCTCTC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4829.0
+TCAGCTCGTGCACCAC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4281.0
+TCGGGACTCACTCTTA-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3776.0
+TCGTAGAAGTACGACG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,6173.0
+TCTCTAATCTGCCCTA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4325.0
+TCTTCGGGTGCATCTA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4587.0
+TCTTTCCTCAGCGACC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5120.0
+TGCACCTAGGTGCTAG-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,3374.0
+TGCGGGTTCGCTGATA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4497.0
+TGGGCGTAGGCAAAGA-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5177.0
+TGTGTTTCAAGAGGCT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5332.0
+TTGACTTTCTCATTCA-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3274.0
+TTGGCAAAGGCCCTTG-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4156.0
+TTTATGCAGTGTGGCA-1-Sun_sample1_CS,CD14+ Monocytes,Sun_sample1_CS,3470.0
+TTTATGCTCTGTTTGT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,3982.0
+TTTCCTCAGTTAGCGG-1-Sun_sample1_CS,NKT cells,Sun_sample1_CS,3240.0
+TTTGGTTGTTCAGCGC-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,4547.0
+TTTGTCACATGGTCAT-1-Sun_sample1_CS,CD4+ T cells,Sun_sample1_CS,5167.0
+AAACCTGCATTTGCTT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5931.0
+AACTCAGCACTCTGTC-1-Sun_sample2_KC,CD20+ B cells,Sun_sample2_KC,3436.0
+AACTCTTAGTTGAGAT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5047.0
+AAGCCGCGTGAGTATA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4735.0
+AAGGTTCGTGATGTGG-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,2601.0
+AAGTCTGAGCTCCTCT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4440.0
+AAGTCTGTCCCTAATT-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,3177.0
+ACACCAAAGCGTGTCC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,10096.0
+ACACCCTAGGATATAC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4670.0
+ACACTGACAGGTGGAT-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,6514.0
+ACCGTAACAGTATAAG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,1929.0
+ACCGTAAGTTCGTCTC-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,2507.0
+ACCGTAATCTGAAAGA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,5179.0
+ACGAGGAGTAAGGGCT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,3560.0
+ACTGATGTCGTGGTCG-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,10526.0
+ACTGCTCAGAGTACAT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,1970.0
+ACTTACTAGGTTACCT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,2393.0
+AGAGCGATCACCCTCA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,4319.0
+AGAGCTTAGTGTTTGC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5704.0
+AGAGTGGAGATATGGT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4278.0
+AGAGTGGAGGATGGTC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4046.0
+AGCTTGAAGTGGTAAT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5404.0
+AGCTTGAGTCATATGC-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,4143.0
+AGGCCACCACAGAGGT-1-Sun_sample2_KC,CD16+ Monocytes,Sun_sample2_KC,8004.0
+AGGTCATTCTCTGAGA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,2049.0
+AGGTCCGTCCCATTTA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5959.0
+AGTCTTTCATGACGGA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,5682.0
+AGTGAGGGTGTGACCC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,1240.0
+AGTGGGAAGGGAACGG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4583.0
+ATAGACCGTCTCTTTA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,6713.0
+ATCACGAAGAGGGCTT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4292.0
+ATCATGGAGCGTTCCG-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,4911.0
+ATTACTCAGAGGGCTT-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,3110.0
+ATTACTCCATGCCTAA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5442.0
+ATTGGTGGTTCGTTGA-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,3393.0
+CAAGAAAGTGCACTTA-1-Sun_sample2_KC,CD20+ B cells,Sun_sample2_KC,3559.0
+CACACCTTCATATCGG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,3760.0
+CACCACTTCGGTCCGA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5857.0
+CACCAGGTCGCCTGAG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,6050.0
+CAGCAGCGTGTTCTTT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4410.0
+CAGCATAGTCGGCACT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,3738.0
+CATATGGAGATCGGGT-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,4626.0
+CATATTCTCGTTGACA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5537.0
+CATCGGGAGATACACA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,6198.0
+CATCGGGTCTGCTGCT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,2617.0
+CATTCGCAGTTAACGA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4074.0
+CATTCGCCAGGTCCAC-1-Sun_sample2_KC,CD20+ B cells,Sun_sample2_KC,2460.0
+CCAATCCAGTATTGGA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,2134.0
+CCAATCCCAACACCCG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,6735.0
+CCAGCGAAGTACGACG-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,4801.0
+CCCAATCAGGGTGTTG-1-Sun_sample2_KC,CD16+ Monocytes,Sun_sample2_KC,6836.0
+CCGTGGAAGCTAGTCT-1-Sun_sample2_KC,CD20+ B cells,Sun_sample2_KC,2444.0
+CCGTTCAAGGTGCACA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,5089.0
+CCTCTGAGTCACACGC-1-Sun_sample2_KC,CD8+ T cells,Sun_sample2_KC,5875.0
+CGAATGTCATTATCTC-1-Sun_sample2_KC,CD8+ T cells,Sun_sample2_KC,4868.0
+CGAGCCACAAGAGGCT-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,5413.0
+CGAGCCAGTACATCCA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,3974.0
+CGATCGGAGCACAGGT-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,3412.0
+CGATTGAGTATCGCAT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,6370.0
+CGCCAAGCACCAGTTA-1-Sun_sample2_KC,CD20+ B cells,Sun_sample2_KC,3541.0
+CGGACGTCAAATACAG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4637.0
+CGGGTCAGTCATCGGC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,2044.0
+CGTAGCGAGGTGATAT-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,4545.0
+CGTAGGCCACATGTGT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,1699.0
+CGTCAGGAGAGTTGGC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,1231.0
+CGTCTACGTTCCATGA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,2767.0
+CTAATGGGTGCGCTTG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,3860.0
+CTAATGGTCAGAGACG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4726.0
+CTACACCTCATAAAGG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4322.0
+CTCCTAGGTACATCCA-1-Sun_sample2_KC,CD8+ T cells,Sun_sample2_KC,9969.0
+CTGAAGTTCAGTGTTG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,7673.0
+CTGATCCAGTTAGGTA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4567.0
+CTGATCCCACAGCCCA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,6008.0
+CTGCGGAGTCTTCGTC-1-Sun_sample2_KC,CD20+ B cells,Sun_sample2_KC,4051.0
+CTTAACTAGATATGCA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4845.0
+CTTAGGACACAGCGTC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,2124.0
+CTTGGCTTCTGCAGTA-1-Sun_sample2_KC,CD8+ T cells,Sun_sample2_KC,6242.0
+GAAATGAGTGCCTGTG-1-Sun_sample2_KC,CD20+ B cells,Sun_sample2_KC,2933.0
+GAATAAGGTCATCGGC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,6211.0
+GACGGCTCACGGCTAC-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,1746.0
+GACGTGCAGGCCATAG-1-Sun_sample2_KC,CD16+ Monocytes,Sun_sample2_KC,5669.0
+GACTAACTCCTCGCAT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5707.0
+GATCGCGTCTACGAGT-1-Sun_sample2_KC,CD8+ T cells,Sun_sample2_KC,4689.0
+GATGAAATCACCCGAG-1-Sun_sample2_KC,CD16+ Monocytes,Sun_sample2_KC,8516.0
+GCACATATCACCGGGT-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,1950.0
+GCGCAACGTTGTACAC-1-Sun_sample2_KC,CD16+ Monocytes,Sun_sample2_KC,7223.0
+GCGCAGTAGTGTACTC-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,8428.0
+GCGCGATAGGCAATTA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5025.0
+GCTCCTACACCCAGTG-1-Sun_sample2_KC,CD16+ Monocytes,Sun_sample2_KC,9920.0
+GCTCTGTGTGGTACAG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5839.0
+GCTTGAAGTTCCTCCA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,4735.0
+GGCCGATGTCGCGAAA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,4788.0
+GGCTGGTGTAACGTTC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,6411.0
+GGTGTTAGTAGCGATG-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,10658.0
+GTACGTACATGCTGGC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5491.0
+GTCAAGTTCGAACTGT-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,3686.0
+GTCGGGTTCAATCTCT-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,5509.0
+GTGCGGTTCAGTCCCT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,3938.0
+GTGTGCGGTTTAAGCC-1-Sun_sample2_KC,CD20+ B cells,Sun_sample2_KC,3465.0
+GTTTCTAGTTCACGGC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4812.0
+TAAGTGCAGACTGGGT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,7006.0
+TACTTGTTCATCGCTC-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,3263.0
+TCAGATGGTTTGTTTC-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,3399.0
+TCAGCAAAGTAATCCC-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,4406.0
+TCAGGTATCAGTCAGT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4326.0
+TCCCGATAGCAGGTCA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,1935.0
+TCGCGAGCAGTCGATT-1-Sun_sample2_KC,CD20+ B cells,Sun_sample2_KC,3056.0
+TCGGTAATCATTGCCC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,7092.0
+TCGTAGATCCTAGTGA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,2680.0
+TCTGAGATCGGTTAAC-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,3220.0
+TGACAACCACAGCGTC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4419.0
+TGACAACGTCAGAAGC-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,1051.0
+TGACGGCAGAACAACT-1-Sun_sample2_KC,NK cells,Sun_sample2_KC,3124.0
+TGAGCATTCAATCTCT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,6180.0
+TGAGCATTCGCAAGCC-1-Sun_sample2_KC,CD16+ Monocytes,Sun_sample2_KC,5733.0
+TGATTTCCAGCTCGCA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4977.0
+TGCCCATAGCGTAGTG-1-Sun_sample2_KC,NKT cells,Sun_sample2_KC,3542.0
+TGCCCTAGTATGGTTC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4727.0
+TGCGTGGTCGGTCTAA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,4138.0
+TGCTGCTTCCGCGGTA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,2882.0
+TGGCGCAAGTCCATAC-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,1504.0
+TGGCGCAGTCATGCAT-1-Sun_sample2_KC,NKT cells,Sun_sample2_KC,2389.0
+TGTATTCTCCTGTAGA-1-Sun_sample2_KC,NKT cells,Sun_sample2_KC,4442.0
+TTAGGACAGAGAACAG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5798.0
+TTAGGACGTCGCTTCT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,3605.0
+TTCCCAGCAAGCGAGT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,5013.0
+TTCTCCTGTATTAGCC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4116.0
+TTCTTAGCAAAGAATC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,1861.0
+TTCTTAGGTCTGGTCG-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,2020.0
+TTGACTTAGAAGGCCT-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4539.0
+TTGCCGTCACGAAGCA-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,2706.0
+TTGCGTCTCCTCAATT-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,6163.0
+TTGGAACGTATAGTAG-1-Sun_sample2_KC,CD14+ Monocytes,Sun_sample2_KC,6853.0
+TTTCCTCTCTGTGCAA-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4961.0
+TTTGCGCCATCACAAC-1-Sun_sample2_KC,CD4+ T cells,Sun_sample2_KC,4795.0
+AACCATGGTCTGCGGT-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,2445.0
+AACGTTGCATCGACGC-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,2164.0
+AACTCTTAGCCACGCT-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,4190.0
+AACTCTTTCATGTCTT-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,2715.0
+AAGACCTCACTCGACG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2352.0
+ACACCCTAGGTGTTAA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2226.0
+ACGAGCCAGTGTACTC-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,2702.0
+ACGAGCCTCTGTCCGT-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,5132.0
+ACGAGGAGTACGACCC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4118.0
+ACGATACAGTGTTTGC-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,2951.0
+ACGCAGCCAGTCGTGC-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,4940.0
+ACGGAGAGTCGTGGCT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3297.0
+ACGGGTCGTTGGTAAA-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,2469.0
+ACTGCTCGTGGACGAT-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,3544.0
+ACTGTCCAGATCCCGC-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,4204.0
+ACTTACTCAAACTGTC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2829.0
+ACTTTCATCCCGACTT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2857.0
+AGAATAGTCCGCATAA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4469.0
+AGAGCTTAGGGATCTG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2243.0
+AGAGTGGCATGGGACA-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,8284.0
+AGCGTCGGTCAGTGGA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3525.0
+AGCTCCTTCTCGAGTA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3589.0
+AGTAGTCCATGGGAAC-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,6864.0
+AGTGTCATCCAGAAGG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4167.0
+AGTTGGTCAGCTGTAT-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,3462.0
+AGTTGGTGTTGATTCG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3720.0
+ATCCGAATCCTATTCA-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,2669.0
+ATCGAGTCACGAAACG-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,4883.0
+ATGAGGGAGGAGTCTG-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,1582.0
+ATGGGAGAGCGATATA-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,2443.0
+ATTACTCGTCTAGCCG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2761.0
+ATTGGTGTCCGCATAA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3394.0
+CAACCAAAGTGGAGTC-1-Sun_sample3_TB,CD20+ B cells,Sun_sample3_TB,2586.0
+CAACCTCGTTATGTGC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4502.0
+CAAGGCCCAGGAATCG-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,3001.0
+CACACAAGTGTGGCTC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3620.0
+CACAGGCGTGTGGCTC-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,3064.0
+CACATAGCAGGATCGA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,1565.0
+CACATAGGTTGTACAC-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,3403.0
+CACTCCATCAAGCCTA-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,4014.0
+CAGATCAAGAGACTTA-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,2580.0
+CAGCGACTCTGCGTAA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2938.0
+CAGTAACAGTAGGTGC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3472.0
+CATATGGGTGTCGCTG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4171.0
+CATATTCAGTGAAGAG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2735.0
+CATATTCGTTCAACCA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,3456.0
+CATCAAGAGCGGCTTC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3996.0
+CATTATCAGATCCCAT-1-Sun_sample3_TB,CD16+ Monocytes,Sun_sample3_TB,2836.0
+CCATGTCTCCCTCAGT-1-Sun_sample3_TB,CD20+ B cells,Sun_sample3_TB,4836.0
+CCGTGGACAGTCAGCC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3613.0
+CCTTACGGTGCTAGCC-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,3364.0
+CCTTTCTAGCTAGGCA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3342.0
+CGAATGTAGGACACCA-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,2644.0
+CGAATGTAGGTGATTA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3616.0
+CGACTTCTCTCTGTCG-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,4406.0
+CGAGAAGCAGATCCAT-1-Sun_sample3_TB,CD20+ B cells,Sun_sample3_TB,2281.0
+CGAGCACAGGAGCGTT-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,3976.0
+CGATGGCTCACGGTTA-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,1321.0
+CGGACTGAGCCGTCGT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3973.0
+CGGACTGGTGAAGGCT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3170.0
+CGGTTAAAGCGCCTTG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4420.0
+CGTCACTAGCTGCGAA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,4282.0
+CGTCACTGTACCGCTG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3035.0
+CGTCAGGCAGTTCATG-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,4355.0
+CTACCCACACCTCGTT-1-Sun_sample3_TB,CD16+ Monocytes,Sun_sample3_TB,5577.0
+CTAGCCTTCGCAAGCC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3780.0
+CTCGGAGCATAGGATA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,1209.0
+CTCGGAGTCTCAAACG-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,4961.0
+CTCGGAGTCTCATTCA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,4000.0
+CTCGGGACACATCCAA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3964.0
+CTCGTCATCACCACCT-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,2903.0
+CTGAAGTTCATCATTC-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,3722.0
+CTGCGGATCCTTGCCA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,3727.0
+CTGCTGTCATCGGACC-1-Sun_sample3_TB,Plasmacytoid dendritic cells,Sun_sample3_TB,6961.0
+CTGCTGTGTTATGCGT-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,3911.0
+CTGCTGTGTTGCGTTA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,5577.0
+CTGGTCTTCGGAGCAA-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,2374.0
+CTTACCGAGGGCTTGA-1-Sun_sample3_TB,CD20+ B cells,Sun_sample3_TB,4095.0
+CTTGGCTAGATGCGAC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3379.0
+GAAATGATCCAGAGGA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4370.0
+GAACATCGTCAACTGT-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,3042.0
+GAATAAGAGGAATCGC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3340.0
+GACAGAGCACCGCTAG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3590.0
+GATCTAGGTGCGGTAA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3350.0
+GATGAGGGTAAGTGTA-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,2563.0
+GATGCTACAAACTGTC-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,3210.0
+GCAAACTGTGACGGTA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3671.0
+GCAGCCAAGAGTCGGT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4697.0
+GCATACAAGAAAGTGG-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,4660.0
+GCATACAAGAGCCCAA-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,3138.0
+GCATACACAGACGCAA-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,3161.0
+GCATGATGTTTACTCT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3480.0
+GCATGCGAGCTCCCAG-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,4373.0
+GCATGCGGTCCGTGAC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2728.0
+GCCAAATGTTGTACAC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4060.0
+GCTCTGTGTACGCACC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3105.0
+GGAACTTTCTCGTATT-1-Sun_sample3_TB,CD20+ B cells,Sun_sample3_TB,4537.0
+GGACAAGTCAACACGT-1-Sun_sample3_TB,CD16+ Monocytes,Sun_sample3_TB,6244.0
+GGACAGACAAATTGCC-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,2427.0
+GGCGTGTCACATGGGA-1-Sun_sample3_TB,Monocyte-derived dendritic cells,Sun_sample3_TB,2415.0
+GGCTCGAAGCCGTCGT-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,2246.0
+GTCAAGTTCTACTCAT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3466.0
+GTCACGGAGGCTAGAC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4291.0
+GTCACGGGTTCTGAAC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3508.0
+GTCGGGTAGTGGGATC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3801.0
+GTCGGGTGTACCATCA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,4412.0
+GTCTCGTGTCCGTGAC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2893.0
+GTGCTTCGTGCACCAC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,1325.0
+GTTCATTCAGGAATGC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4025.0
+TACCTATCATGCCTAA-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,3908.0
+TACCTTACAGCTCGCA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2366.0
+TAGCCGGAGCTGATAA-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3687.0
+TAGTTGGAGCCGATTT-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,1712.0
+TAGTTGGTCGATGAGG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2474.0
+TATGCCCAGAACTCGG-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,1000.0
+TCAATCTGTCAGAGGT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2284.0
+TCAATCTTCAGTCAGT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4381.0
+TCACAAGCAAGGTGTG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,4409.0
+TCACGAACAGTCGTGC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,5397.0
+TCAGGATCAAACAACA-1-Sun_sample3_TB,CD16+ Monocytes,Sun_sample3_TB,4396.0
+TCGAGGCTCACCCGAG-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,3199.0
+TCGCGAGCACATGGGA-1-Sun_sample3_TB,NKT cells,Sun_sample3_TB,2770.0
+TCGCGTTGTGACCAAG-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,1552.0
+TCTCATACAGGGTACA-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,3144.0
+TGACAACAGAAACCGC-1-Sun_sample3_TB,Monocyte-derived dendritic cells,Sun_sample3_TB,9879.0
+TGACGGCAGGCTCTTA-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,3444.0
+TGAGCCGTCTGCGGCA-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,1585.0
+TGCCAAACAAGTTGTC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3732.0
+TGCGTGGCAACAACCT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,2993.0
+TGCGTGGCATCAGTAC-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,1210.0
+TGCTACCCAAACTGTC-1-Sun_sample3_TB,NK cells,Sun_sample3_TB,2469.0
+TGGTTCCAGTGTTGAA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,5559.0
+TGGTTCCGTATTACCG-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,4123.0
+TGGTTCCGTCGTGGCT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3757.0
+TGTATTCCACGAGGTA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,1698.0
+TGTTCCGCAAGCGAGT-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3027.0
+TTAGGCAAGGTTCCTA-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,1245.0
+TTCTACACAGCCAGAA-1-Sun_sample3_TB,CD16+ Monocytes,Sun_sample3_TB,3907.0
+TTCTACAGTTATTCTC-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,3794.0
+TTCTACAGTTCCATGA-1-Sun_sample3_TB,CD8+ T cells,Sun_sample3_TB,1380.0
+TTGACTTAGTGAACGC-1-Sun_sample3_TB,CD14+ Monocytes,Sun_sample3_TB,5999.0
+TTGCGTCGTTGATTGC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3596.0
+TTTGTCACAACTTGAC-1-Sun_sample3_TB,CD4+ T cells,Sun_sample3_TB,3766.0
+AAACCTGCAGTCTTCC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2920.0
+AAACCTGCATACTCTT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3746.0
+AAACGGGCAAGGTTTC-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,3856.0
+AACCGCGTCAGAGGTG-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,2676.0
+AACTCTTAGAAGGGTA-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,5700.0
+AACTGGTCAATGGAGC-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,1975.0
+AACTTTCGTATGCTTG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3241.0
+AAGCCGCCATTCCTGC-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,3030.0
+ACAGCCGTCTAACTTC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3359.0
+ACATCAGAGCGACGTA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3613.0
+ACATCAGCAAGACACG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3025.0
+ACATGGTTCAAAGTAG-1-Sun_sample4_TC,CD20+ B cells,Sun_sample4_TC,2080.0
+ACCCACTCATATGAGA-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2058.0
+ACGAGCCAGACTGGGT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3072.0
+ACGATACCATTATCTC-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2212.0
+ACGGCCAGTTGGTAAA-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,4773.0
+ACGGGTCAGAACTGTA-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,1683.0
+ACTATCTCAATCTACG-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,3351.0
+ACTTACTAGTCGAGTG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3310.0
+AGAGCGAAGTCGCCGT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,3308.0
+AGCAGCCTCTGCCCTA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,5218.0
+AGCGTATTCCCGGATG-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,2189.0
+AGCTTGAGTAGTGAAT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,4137.0
+AGGGTGAAGGGTCGAT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3357.0
+AGGTCATGTATTAGCC-1-Sun_sample4_TC,CD8+ T cells,Sun_sample4_TC,3857.0
+AGTGGGATCATTGCCC-1-Sun_sample4_TC,CD20+ B cells,Sun_sample4_TC,2965.0
+AGTGTCACAGGTGCCT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2556.0
+AGTTGGTAGGCCCTCA-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,3230.0
+ATAACGCCAGCTCCGA-1-Sun_sample4_TC,CD8+ T cells,Sun_sample4_TC,3338.0
+ATAGACCAGCTAAGAT-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,1676.0
+ATAGACCCACCTCGGA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3211.0
+ATCGAGTCAGGAATGC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2874.0
+ATCTGCCTCCACGACG-1-Sun_sample4_TC,CD8+ T cells,Sun_sample4_TC,4630.0
+ATGTGTGAGGACATTA-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,1623.0
+ATGTGTGGTTACCGAT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3227.0
+ATGTGTGTCGGAAACG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,4110.0
+ATTGGACAGAGGTTAT-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,2385.0
+ATTGGACAGCCTCGTG-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2009.0
+CAACCAATCCACGAAT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2639.0
+CAACCTCCAACGATGG-1-Sun_sample4_TC,CD20+ B cells,Sun_sample4_TC,3402.0
+CAAGATCCATGGTCTA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3216.0
+CACACTCTCTGAGTGT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,1968.0
+CACATTTTCACGGTTA-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,1412.0
+CACCAGGTCGCAGGCT-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,5384.0
+CACCTTGTCACTATTC-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2696.0
+CACTCCATCCACGACG-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,2111.0
+CAGATCAGTAAATACG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,4562.0
+CAGCTGGGTGCATCTA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3593.0
+CATGACAGTGCAACTT-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,3092.0
+CATGCCTGTACGCTGC-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2351.0
+CCAATCCGTGCCTGCA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2822.0
+CCACCTACACCAACCG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,4373.0
+CCAGCGACAAACTGCT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,3864.0
+CCAGCGATCGGCCGAT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2802.0
+CCATGTCTCGGTCTAA-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,1808.0
+CCGGGATGTCGCCATG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3668.0
+CCGGGATGTTGATTGC-1-Sun_sample4_TC,CD8+ T cells,Sun_sample4_TC,4436.0
+CCGTTCAGTATTAGCC-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,1655.0
+CCTACACCAGCATACT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,4988.0
+CCTACACGTCGACTAT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2783.0
+CGAGAAGAGTTTAGGA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3311.0
+CGATGTATCATTTGGG-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2619.0
+CGCTGGACACCAGTTA-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,1141.0
+CGGACGTCAGGCTCAC-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2586.0
+CGTTCTGAGTGGGCTA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3649.0
+CTAAGACTCAGGTAAA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2380.0
+CTACATTTCTGTACGA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3243.0
+CTACCCACAATCCGAT-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,2569.0
+CTACGTCAGGACAGCT-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,2187.0
+CTCGAGGAGGCGTACA-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,2557.0
+CTGAAGTAGCGGCTTC-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,4341.0
+CTGATCCCATGCCTAA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,4239.0
+CTGCGGAAGTTGAGTA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2208.0
+CTGGTCTGTGTTTGTG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2002.0
+CTGTGCTGTCATATCG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,8804.0
+CTGTTTAAGACAGACC-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2392.0
+CTTGGCTTCCACGTGG-1-Sun_sample4_TC,CD16+ Monocytes,Sun_sample4_TC,4148.0
+CTTTGCGTCCAAAGTC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2862.0
+GAACCTAAGTAACCCT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3265.0
+GAATAAGTCCGCGTTT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2625.0
+GACCTGGGTGGTACAG-1-Sun_sample4_TC,CD16+ Monocytes,Sun_sample4_TC,6224.0
+GACGCGTAGTTATCGC-1-Sun_sample4_TC,CD20+ B cells,Sun_sample4_TC,2380.0
+GACGTTAAGTATCTCG-1-Sun_sample4_TC,Monocyte-derived dendritic cells,Sun_sample4_TC,7952.0
+GACTAACAGAGGTTAT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3154.0
+GAGCAGAAGCGGCTTC-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,2781.0
+GATCTAGGTCGCCATG-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,1569.0
+GATGAGGTCTGATTCT-1-Sun_sample4_TC,CD8+ T cells,Sun_sample4_TC,2691.0
+GCACTCTCATGACGGA-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,1611.0
+GCACTCTTCTAAGCCA-1-Sun_sample4_TC,Plasmacytoid dendritic cells,Sun_sample4_TC,4400.0
+GCATGATTCGCGTTTC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2793.0
+GCATGTACACTGTCGG-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2385.0
+GCGCAGTAGCTAGGCA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2986.0
+GCGCGATAGCACAGGT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3951.0
+GCGCGATCATAGAAAC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3622.0
+GCTGCTTAGCGGCTTC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3748.0
+GGACATTCACCTATCC-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,3435.0
+GGACGTCCAACCGCCA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3630.0
+GTAGGCCAGTATTGGA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2801.0
+GTCCTCAGTCACACGC-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,3685.0
+GTCGTAATCTAACTGG-1-Sun_sample4_TC,CD8+ T cells,Sun_sample4_TC,1614.0
+GTCTCGTTCAGCGACC-1-Sun_sample4_TC,CD20+ B cells,Sun_sample4_TC,3841.0
+GTGAAGGTCCTACAGA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3482.0
+GTGCAGCCAGCCTTGG-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,4157.0
+GTGTGCGTCCTTTCGG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2993.0
+TACACGATCAGAGCTT-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,3268.0
+TACCTTATCTGCTTGC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,4312.0
+TACGGATGTGCATCTA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3925.0
+TACGGTATCTCGTATT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3243.0
+TACTCATCAGAAGCAC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3106.0
+TACTTACAGTGGTAAT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2598.0
+TAGAGCTTCTCGTATT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,1555.0
+TAGCCGGTCCAGATCA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2779.0
+TAGTGGTGTGCAGGTA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3219.0
+TAGTTGGGTCACCTAA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3558.0
+TATCAGGAGCGATTCT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2102.0
+TATGCCCGTTTGTTGG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2336.0
+TCAACGAGTCTAGTCA-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2401.0
+TCAATCTGTGCCTTGG-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,1717.0
+TCAGCAAAGGCTCATT-1-Sun_sample4_TC,CD20+ B cells,Sun_sample4_TC,2320.0
+TCAGCTCTCGTATCAG-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,2742.0
+TCGGGACCACCGGAAA-1-Sun_sample4_TC,CD20+ B cells,Sun_sample4_TC,2491.0
+TCGTACCAGTCTCCTC-1-Sun_sample4_TC,CD20+ B cells,Sun_sample4_TC,2583.0
+TCGTAGACATCGGAAG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,4366.0
+TCTATTGAGAATAGGG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3002.0
+TCTGAGACAGATCTGT-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,1800.0
+TCTTTCCAGCGTCAAG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2504.0
+TGACTTTAGGCCCTCA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,4202.0
+TGAGCATGTCTCCACT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3360.0
+TGAGCATGTGGTGTAG-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,2769.0
+TGAGCCGGTCTGCAAT-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,2052.0
+TGATTTCAGAGACGAA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,1828.0
+TGCCCTACACGAAACG-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,3295.0
+TGCCCTAGTTAAGATG-1-Sun_sample4_TC,CD8+ T cells,Sun_sample4_TC,4223.0
+TGCTACCGTCGCTTTC-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3024.0
+TGCTACCTCAAAGTAG-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,2750.0
+TGCTGCTGTCAGAAGC-1-Sun_sample4_TC,CD8+ T cells,Sun_sample4_TC,3619.0
+TGGCTGGAGAAGGTGA-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,2555.0
+TGGGAAGGTCATGCCG-1-Sun_sample4_TC,CD14+ Monocytes,Sun_sample4_TC,3118.0
+TGTATTCAGGTGGGTT-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2610.0
+TGTATTCTCCTCATTA-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,3128.0
+TGTTCCGAGGATGCGT-1-Sun_sample4_TC,CD8+ T cells,Sun_sample4_TC,4218.0
+TTCTACACAGTGAGTG-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2751.0
+TTGCGTCCACAACTGT-1-Sun_sample4_TC,NKT cells,Sun_sample4_TC,2818.0
+TTGTAGGGTTCGTGAT-1-Sun_sample4_TC,CD4+ T cells,Sun_sample4_TC,2947.0
+TTTATGCTCTTACCTA-1-Sun_sample4_TC,NK cells,Sun_sample4_TC,2290.0
+CD141_P10_S73-Villani,Monocyte-derived dendritic cells,Villani,867126.2
+CD141_P10_S96-Villani,Monocyte-derived dendritic cells,Villani,863428.0
+CD141_P13_S57-Villani,Monocyte-derived dendritic cells,Villani,831665.6
+CD141_P13_S65-Villani,Monocyte-derived dendritic cells,Villani,835435.3
+CD141_P14_S75-Villani,Monocyte-derived dendritic cells,Villani,851543.94
+CD141_P14_S80-Villani,Monocyte-derived dendritic cells,Villani,871241.4
+CD141_P14_S84-Villani,Monocyte-derived dendritic cells,Villani,837493.44
+CD141_P3_S18-Villani,Monocyte-derived dendritic cells,Villani,843723.9
+CD141_P3_S24-Villani,Monocyte-derived dendritic cells,Villani,851789.75
+CD141_P3_S7-Villani,Monocyte-derived dendritic cells,Villani,849487.6
+CD141_P7_S13-Villani,Monocyte-derived dendritic cells,Villani,799278.8
+CD141_P7_S19-Villani,Monocyte-derived dendritic cells,Villani,834728.4
+CD141_P7_S1-Villani,Monocyte-derived dendritic cells,Villani,826526.8
+CD141_P8_S32-Villani,Monocyte-derived dendritic cells,Villani,846662.56
+CD141_P8_S43-Villani,Monocyte-derived dendritic cells,Villani,842629.8
+CD141_P9_S58-Villani,Monocyte-derived dendritic cells,Villani,863680.3
+CD141_P9_S61-Villani,Monocyte-derived dendritic cells,Villani,856184.0
+CD141_P9_S68-Villani,Monocyte-derived dendritic cells,Villani,867232.56
+pDC_P13_S64-Villani,Plasmacytoid dendritic cells,Villani,861392.8
+pDC_P13_S68-Villani,Plasmacytoid dendritic cells,Villani,851652.8
+pDC_P13_S70-Villani,Plasmacytoid dendritic cells,Villani,832834.0
+pDC_P14_S77-Villani,Plasmacytoid dendritic cells,Villani,874149.44
+pDC_P3_S11-Villani,Plasmacytoid dendritic cells,Villani,875605.8
+pDC_P4_S25-Villani,Plasmacytoid dendritic cells,Villani,834767.25
+pDC_P4_S28-Villani,Plasmacytoid dendritic cells,Villani,836620.44
+pDC_P8_S27-Villani,Plasmacytoid dendritic cells,Villani,877351.7
+pDC_P8_S32-Villani,Plasmacytoid dendritic cells,Villani,876461.6
+pDC_P8_S33-Villani,Plasmacytoid dendritic cells,Villani,856124.3
+DoubleNeg_P13_S53-Villani,Monocyte-derived dendritic cells,Villani,864015.2
+DoubleNeg_P14_S87-Villani,Monocyte-derived dendritic cells,Villani,871619.1
+DoubleNeg_P3_S20-Villani,Monocyte-derived dendritic cells,Villani,870444.5
+DoubleNeg_P4_S30-Villani,Monocyte-derived dendritic cells,Villani,860769.25
+DoubleNeg_P4_S41-Villani,Monocyte-derived dendritic cells,Villani,869848.06
+DoubleNeg_P7_S17-Villani,Monocyte-derived dendritic cells,Villani,882890.5
+CD1C_P10_S84-Villani,Monocyte-derived dendritic cells,Villani,874464.75
+CD1C_P13_S53-Villani,Monocyte-derived dendritic cells,Villani,830205.9
+CD1C_P14_S84-Villani,Monocyte-derived dendritic cells,Villani,859278.0
+CD1C_P14_S89-Villani,Monocyte-derived dendritic cells,Villani,846065.5
+CD1C_P4_S34-Villani,Monocyte-derived dendritic cells,Villani,844681.75
+CD1C_P4_S36-Villani,Monocyte-derived dendritic cells,Villani,839368.5
+CD1C_P4_S40-Villani,Monocyte-derived dendritic cells,Villani,854316.4
+CD1C_P7_S18-Villani,Monocyte-derived dendritic cells,Villani,835536.2
+Mono_classical_S109-Villani,CD14+ Monocytes,Villani,877754.94
+Mono_classical_S110-Villani,CD14+ Monocytes,Villani,874372.8
+Mono_classical_S112-Villani,CD14+ Monocytes,Villani,877970.56
+Mono_classical_S117-Villani,CD14+ Monocytes,Villani,872819.06
+Mono_classical_S15-Villani,CD14+ Monocytes,Villani,858599.2
+Mono_classical_S48-Villani,CD14+ Monocytes,Villani,872338.44
+Mono_classical_S72-Villani,CD16+ Monocytes,Villani,862669.44
+Mono_intermediate_S103-Villani,CD16+ Monocytes,Villani,877186.6
+Mono_intermediate_S85-Villani,CD16+ Monocytes,Villani,869974.75
+Mono_intermediate_S91-Villani,CD16+ Monocytes,Villani,858104.6
+Mono_intermediate_S95-Villani,CD16+ Monocytes,Villani,870078.56
+Mono_nonclassical_S49-Villani,CD16+ Monocytes,Villani,868381.8
+Mono_nonclassical_S64-Villani,CD16+ Monocytes,Villani,901659.75
+Mono_nonclassical_S68-Villani,CD16+ Monocytes,Villani,885618.1
+Mono_nonclassical_S73-Villani,CD16+ Monocytes,Villani,876819.06
+Mono_nonclassical_S84-Villani,CD16+ Monocytes,Villani,859837.8
+Mono_nonclassical_S89-Villani,CD14+ Monocytes,Villani,889552.2
+Mono_nonclassical_S90-Villani,CD14+ Monocytes,Villani,883885.44
+Mono_nonclassical_S98-Villani,CD14+ Monocytes,Villani,867542.0

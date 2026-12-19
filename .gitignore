@@ -12,6 +12,15 @@ work/pilot_deps/
 work/scfoundation_deps/
 work/eval_deps/
 work/scvi_venv/
+work/fm_venv/
+work/UCE_source/
+work/CellPLM_source/
+work/uce_assets/
+work/cellplm_assets/
+work/raw_downloads/
+data/pbmc68k_benchmark_full.h5ad
+work/cellplm_local_pbmc68k_full_embeddings.h5ad
+work/geneformer_v1_local_pbmc68k_full_embeddings.h5ad
 work/tectonic-cache/
 work/fontconfig/
 work/build-en/
@@ -20,6 +29,7 @@ work/scfoundation_official_check/
 
 # Pretrained model weights & cloned upstream repositories
 work/geneformer_v2_104m/
+work/geneformer_v1_30m/
 work/scGPT_human/
 work/scBERT_assets/
 work/genept_assets/

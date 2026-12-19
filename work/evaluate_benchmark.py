@@ -29,6 +29,7 @@ import torch
 import torch.nn as nn
 from scipy import sparse
 from scipy.sparse.csgraph import connected_components
+from scipy.special import softmax
 from sklearn.cluster import AgglomerativeClustering, KMeans
 from sklearn.decomposition import PCA, TruncatedSVD
 from sklearn.linear_model import LogisticRegression
@@ -39,10 +40,11 @@ from sklearn.metrics import (
     f1_score,
     normalized_mutual_info_score,
     precision_recall_fscore_support,
+    roc_auc_score,
     silhouette_samples,
     silhouette_score,
 )
-from sklearn.model_selection import LeaveOneGroupOut
+from sklearn.model_selection import LeaveOneGroupOut, StratifiedKFold
 from sklearn.neighbors import KNeighborsClassifier, NearestNeighbors
 from sklearn.neural_network import MLPClassifier
 from sklearn.pipeline import make_pipeline
@@ -163,25 +165,26 @@ def fit_transform_autoencoder(
     return z_train, z_test
 
 
-def build_classifier(clf_name: str, y_train: np.ndarray, seed: int):
+def build_classifier(clf_name: str, y_train: np.ndarray, seed: int, is_sparse: bool = False):
     """Construct one of the benchmark classifier pipelines."""
+    scaler = StandardScaler(with_mean=not is_sparse)
     if clf_name == "kNN-5":
         return KNeighborsClassifier(n_neighbors=5, metric="cosine", weights="distance")
     if clf_name == "LogReg":
         return make_pipeline(
-            StandardScaler(),
+            scaler,
             LogisticRegression(max_iter=1500, C=1.0, random_state=seed),
         )
     if clf_name == "SVM-RBF":
         return make_pipeline(
-            StandardScaler(),
-            SVC(kernel="rbf", C=2.0, random_state=seed),
+            scaler,
+            SVC(kernel="rbf", C=2.0, decision_function_shape="ovr", cache_size=1000, random_state=seed),
         )
     if clf_name == "MLP":
         _, counts = np.unique(y_train, return_counts=True)
         can_early_stop = len(y_train) >= 100 and int(counts.min()) >= 12
         return make_pipeline(
-            StandardScaler(),
+            scaler,
             MLPClassifier(
                 hidden_layer_sizes=(256, 128),
                 max_iter=300 if can_early_stop else 200,
@@ -212,10 +215,17 @@ def evaluate_classification(
     rarest_classes = class_counts.nsmallest(min(2, len(classes))).index.tolist()
 
     preds_by_clf = {clf: np.empty(labels.shape, dtype=object) for clf in classifiers}
+    probs_by_clf = {
+        clf: np.zeros((len(labels), len(classes)), dtype=np.float32)
+        for clf in classifiers
+    }
     t0 = time.perf_counter()
 
     for fold_idx, (train_idx, test_idx) in enumerate(folds):
-        if repr_name == "Log1p + SVD (50D)":
+        if repr_name == "Raw Counts":
+            train_x = matrix[train_idx]
+            test_x = matrix[test_idx]
+        elif repr_name == "Log1p + SVD (50D)":
             reducer = TruncatedSVD(n_components=50, random_state=seed)
             train_x = reducer.fit_transform(matrix[train_idx])
             test_x = reducer.transform(matrix[test_idx])
@@ -242,22 +252,52 @@ def evaluate_classification(
             train_x = matrix[train_idx]
             test_x = matrix[test_idx]
 
+        is_sparse = sparse.issparse(train_x)
         for clf_name in classifiers:
-            clf = build_classifier(clf_name, y_int[train_idx], seed=seed)
+            clf = build_classifier(clf_name, y_int[train_idx], seed=seed, is_sparse=is_sparse)
             clf.fit(train_x, y_int[train_idx])
             preds_by_clf[clf_name][test_idx] = le.inverse_transform(clf.predict(test_x))
+            if hasattr(clf, "predict_proba"):
+                raw_probs = clf.predict_proba(test_x)
+            else:
+                dec = clf.decision_function(test_x)
+                if dec.ndim == 1:
+                    dec = np.column_stack([-dec, dec])
+                raw_probs = softmax(dec, axis=1)
+            clf_classes = clf.classes_ if hasattr(clf, "classes_") else clf[-1].classes_
+            fold_probs = np.zeros((len(test_idx), len(classes)), dtype=np.float32)
+            fold_probs[:, clf_classes] = np.asarray(raw_probs, dtype=np.float32)
+            probs_by_clf[clf_name][test_idx] = fold_probs
 
     elapsed = round(time.perf_counter() - t0, 2)
     clf_metrics = {}
     for clf_name, preds in preds_by_clf.items():
+        probs = probs_by_clf[clf_name]
         precision, recall, class_f1, support = precision_recall_fscore_support(
             labels, preds, labels=classes, zero_division=0
         )
+        per_class_auc = {}
+        for c_idx, label in enumerate(classes):
+            y_bin = (y_int == c_idx).astype(np.int32)
+            if len(np.unique(y_bin)) == 2:
+                per_class_auc[label] = round(float(roc_auc_score(y_bin, probs[:, c_idx])), 4)
+            else:
+                per_class_auc[label] = None
+
+        try:
+            roc_auc_macro = round(float(roc_auc_score(y_int, probs, multi_class="ovr", average="macro")), 4)
+            roc_auc_weighted = round(float(roc_auc_score(y_int, probs, multi_class="ovr", average="weighted")), 4)
+        except ValueError:
+            valid_aucs = [v for v in per_class_auc.values() if v is not None]
+            roc_auc_macro = round(float(np.mean(valid_aucs)), 4) if valid_aucs else None
+            roc_auc_weighted = None
+
         per_class = {
             label: {
                 "precision": round(float(p), 4),
                 "recall": round(float(r), 4),
                 "f1": round(float(f), 4),
+                "roc_auc": per_class_auc[label],
                 "support": int(n),
             }
             for label, p, r, f, n in zip(classes, precision, recall, class_f1, support)
@@ -268,20 +308,25 @@ def evaluate_classification(
             "macro_f1": round(float(f1_score(labels, preds, labels=classes, average="macro", zero_division=0)), 4),
             "balanced_accuracy": round(float(balanced_accuracy_score(labels, preds)), 4),
             "rare_class_mean_f1": round(rare_f1, 4),
+            "roc_auc_macro_ovr": roc_auc_macro,
+            "roc_auc_weighted_ovr": roc_auc_weighted,
             "per_class": per_class,
         }
-    return clf_metrics, preds_by_clf, elapsed
+    return clf_metrics, preds_by_clf, probs_by_clf, elapsed
 
 
 def evaluate_unsupervised_and_bio(
-    emb: np.ndarray,
+    emb,
     labels: np.ndarray,
     batches: np.ndarray,
     condition: np.ndarray | None = None,
     seed: int = 42,
 ):
     """Compute scIB-style clustering, batch integration, and biological meaning metrics."""
-    x = normalize(np.asarray(emb, dtype=np.float32), norm="l2", axis=1)
+    if sparse.issparse(emb):
+        x = normalize(emb.tocsr().astype(np.float32), norm="l2", axis=1)
+    else:
+        x = normalize(np.asarray(emb, dtype=np.float32), norm="l2", axis=1)
     n_cells = x.shape[0]
     unique_labels = np.unique(labels)
     unique_batches = np.unique(batches)
@@ -293,8 +338,9 @@ def evaluate_unsupervised_and_bio(
     ari_km = float(adjusted_rand_score(labels, km_pred))
     nmi_km = float(normalized_mutual_info_score(labels, km_pred))
 
+    x_for_ward = x.toarray() if sparse.issparse(x) else x
     ward = AgglomerativeClustering(n_clusters=n_classes, linkage="ward")
-    ward_pred = ward.fit_predict(x)
+    ward_pred = ward.fit_predict(x_for_ward)
     ari_ward = float(adjusted_rand_score(labels, ward_pred))
     nmi_ward = float(normalized_mutual_info_score(labels, ward_pred))
 
@@ -434,49 +480,60 @@ def main():
     parser.add_argument("--n-hvgs", type=int, default=2000)
     parser.add_argument("--ae-dim", type=int, default=64)
     parser.add_argument("--ae-epochs", type=int, default=60)
+    parser.add_argument("--classifiers", default="kNN-5,LogReg,SVM-RBF,MLP")
+    parser.add_argument("--skip-raw", action="store_true", help="Skip Raw Counts baseline (useful for very large matrices)")
+    parser.add_argument("--skip-unsupervised", action="store_true", help="Skip O(N^2) unsupervised metrics on very large datasets")
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
 
     set_all_seeds(args.seed)
     adata = ad.read_h5ad(args.input)
     labels = adata.obs[args.label_key].astype(str).to_numpy()
-    batches = adata.obs[args.batch_key].astype(str).to_numpy()
+    batches = adata.obs[args.batch_key].astype(str).to_numpy() if args.batch_key in adata.obs else np.repeat("batch_0", adata.n_obs)
     condition = adata.obs[args.condition_key].astype(str).to_numpy() if args.condition_key in adata.obs else None
 
-    folds = list(LeaveOneGroupOut().split(np.zeros(len(labels)), labels, batches))
-    print(f"Loaded {args.input}: {adata.n_obs} cells x {adata.n_vars} genes, {len(np.unique(labels))} classes, {len(folds)} batches/donors.", flush=True)
+    if len(np.unique(batches)) >= 2:
+        folds = list(LeaveOneGroupOut().split(np.zeros(len(labels)), labels, batches))
+        cv_strategy = f"LeaveOneGroupOut({len(folds)} batches)"
+    else:
+        folds = list(StratifiedKFold(n_splits=5, shuffle=True, random_state=args.seed).split(np.zeros(len(labels)), labels))
+        cv_strategy = "StratifiedKFold(5)"
+    print(f"Loaded {args.input}: {adata.n_obs} cells x {adata.n_vars} genes, {len(np.unique(labels))} classes, CV={cv_strategy}.", flush=True)
     print(f"Device for Autoencoder: {'CUDA (' + torch.cuda.get_device_name(0) + ')' if torch.cuda.is_available() else 'CPU'} | Harmony available: {HAS_HARMONY}", flush=True)
 
+    raw_csr = adata.X.tocsr().astype(np.float32) if sparse.issparse(adata.X) else sparse.csr_matrix(adata.X, dtype=np.float32)
     log1p_csr = normalize_log1p(adata)
-    classifiers = ["kNN-5", "LogReg", "SVM-RBF", "MLP"]
+    classifiers = [c.strip() for c in args.classifiers.split(",") if c.strip()]
 
     # 1. Prepare representation dictionary
-    supervised_inputs = {
-        "Log1p + SVD (50D)": log1p_csr,
-        "HVG + PCA (50D)": log1p_csr,
-        f"Autoencoder ({args.ae_dim}D)": log1p_csr,
-    }
+    supervised_inputs = {}
+    if not args.skip_raw:
+        supervised_inputs["Raw Counts"] = raw_csr
+    supervised_inputs["Log1p + SVD (50D)"] = log1p_csr
+    supervised_inputs["HVG + PCA (50D)"] = log1p_csr
+    supervised_inputs[f"Autoencoder ({args.ae_dim}D)"] = log1p_csr
 
     # Unsupervised full-dataset baseline matrices (no cell-type labels used)
-    all_idx = np.arange(adata.n_obs)
-    full_hvg = select_hvg_dense(log1p_csr, all_idx, n_hvgs=args.n_hvgs)
-    full_svd = TruncatedSVD(n_components=50, random_state=args.seed).fit_transform(log1p_csr)
-    full_pca = PCA(n_components=50, random_state=args.seed).fit_transform(StandardScaler().fit_transform(full_hvg))
-    full_ae, _ = fit_transform_autoencoder(
-        full_hvg, all_idx, None, latent_dim=args.ae_dim, epochs=args.ae_epochs, seed=args.seed
-    )
+    unsupervised_matrices = {}
+    if not args.skip_unsupervised:
+        all_idx = np.arange(adata.n_obs)
+        full_hvg = select_hvg_dense(log1p_csr, all_idx, n_hvgs=args.n_hvgs)
+        full_svd = TruncatedSVD(n_components=50, random_state=args.seed).fit_transform(log1p_csr)
+        full_pca = PCA(n_components=50, random_state=args.seed).fit_transform(StandardScaler().fit_transform(full_hvg))
+        full_ae, _ = fit_transform_autoencoder(
+            full_hvg, all_idx, None, latent_dim=args.ae_dim, epochs=args.ae_epochs, seed=args.seed
+        )
+        if not args.skip_raw:
+            unsupervised_matrices["Raw Counts"] = raw_csr
+        unsupervised_matrices["Log1p + SVD (50D)"] = full_svd
+        unsupervised_matrices["HVG + PCA (50D)"] = full_pca
+        unsupervised_matrices[f"Autoencoder ({args.ae_dim}D)"] = full_ae
 
-    unsupervised_matrices = {
-        "Log1p + SVD (50D)": full_svd,
-        "HVG + PCA (50D)": full_pca,
-        f"Autoencoder ({args.ae_dim}D)": full_ae,
-    }
-
-    if HAS_HARMONY:
-        meta_df = pd.DataFrame({args.batch_key: batches})
-        ho = hm.run_harmony(full_pca, meta_df, args.batch_key, random_state=args.seed)
-        harmony_emb = ho.Z_corr.T if ho.Z_corr.shape[0] == 50 else ho.Z_corr
-        unsupervised_matrices["Harmony (HVG+PCA)"] = np.asarray(harmony_emb, dtype=np.float32)
+        if HAS_HARMONY and len(np.unique(batches)) >= 2:
+            meta_df = pd.DataFrame({args.batch_key: batches})
+            ho = hm.run_harmony(full_pca, meta_df, args.batch_key, random_state=args.seed)
+            harmony_emb = ho.Z_corr.T if ho.Z_corr.shape[0] == 50 else ho.Z_corr
+            unsupervised_matrices["Harmony (HVG+PCA)"] = np.asarray(harmony_emb, dtype=np.float32)
 
     emb_paths = parse_embedding_args(args.emb, adata.n_obs, auto_kang=("kang" in args.tag.lower()))
     for name, path in emb_paths.items():
@@ -523,9 +580,15 @@ def main():
 
     # 2. Run Supervised Evaluation
     supervised_results = {}
+    classes_sorted = sorted(np.unique(labels).tolist())
+    oof_probs_payload = {
+        "labels": np.asarray(labels, dtype=str),
+        "classes": np.asarray(classes_sorted, dtype=str),
+    }
+    oof_key_map = {}
     for name, mat in supervised_inputs.items():
         print(f"[Supervised] Evaluating {name}...", flush=True)
-        clf_metrics, _, elapsed = evaluate_classification(
+        clf_metrics, _, probs_by_clf, elapsed = evaluate_classification(
             name, mat, labels, folds, classifiers,
             seed=args.seed, n_hvgs=args.n_hvgs, ae_dim=args.ae_dim, ae_epochs=args.ae_epochs
         )
@@ -533,14 +596,25 @@ def main():
             "eval_seconds": elapsed,
             "classifiers": clf_metrics,
         }
+        oof_key_map[name] = {}
+        for clf_name, probs in probs_by_clf.items():
+            safe_key = f"prob__{len(oof_probs_payload)}"
+            oof_probs_payload[safe_key] = probs.astype(np.float32)
+            oof_key_map[name][clf_name] = safe_key
+
+    oof_probs_payload["key_map_json"] = np.array([json.dumps(oof_key_map, ensure_ascii=False)])
+    out_probs = ROOT / "work" / f"{args.tag}_oof_probs.npz"
+    np.savez_compressed(out_probs, **oof_probs_payload)
+    print(f"Saved OOF probabilities: {out_probs}", flush=True)
 
     # 3. Run Unsupervised Clustering, Integration & Biological Evaluation
     unsupervised_results = {}
-    for name, mat in unsupervised_matrices.items():
-        print(f"[Unsupervised/Bio] Evaluating {name}...", flush=True)
-        unsupervised_results[name] = evaluate_unsupervised_and_bio(
-            mat, labels, batches, condition=condition, seed=args.seed
-        )
+    if not args.skip_unsupervised:
+        for name, mat in unsupervised_matrices.items():
+            print(f"[Unsupervised/Bio] Evaluating {name}...", flush=True)
+            unsupervised_results[name] = evaluate_unsupervised_and_bio(
+                mat, labels, batches, condition=condition, seed=args.seed
+            )
 
     # 4. Save results
     report = {
@@ -570,6 +644,8 @@ def main():
                 "macro_f1": m["macro_f1"],
                 "balanced_accuracy": m["balanced_accuracy"],
                 "rare_class_mean_f1": m["rare_class_mean_f1"],
+                "roc_auc_macro_ovr": m["roc_auc_macro_ovr"],
+                "roc_auc_weighted_ovr": m["roc_auc_weighted_ovr"],
             })
     sup_df = pd.DataFrame(sup_rows)
     sup_df.to_csv(ROOT / "work" / f"{args.tag}_supervised_summary.csv", index=False)
@@ -580,8 +656,11 @@ def main():
 
     print("\n=== SUPERVISED SUMMARY (Macro F1) ===")
     print(sup_df.pivot(index="method", columns="classifier", values="macro_f1").to_string())
-    print("\n=== UNSUPERVISED / INTEGRATION / BIO SUMMARY ===")
-    print(unsup_df.set_index("method")[["ari_kmeans", "nmi_kmeans", "asw_cell", "avg_bio", "asw_batch", "graph_connectivity", "ilisi_norm", "avg_batch", "overall_scib", "cross_batch_purity_15"]].to_string())
+    print("\n=== SUPERVISED SUMMARY (Macro OvR ROC-AUC) ===")
+    print(sup_df.pivot(index="method", columns="classifier", values="roc_auc_macro_ovr").to_string())
+    if len(unsup_df) > 0:
+        print("\n=== UNSUPERVISED / INTEGRATION / BIO SUMMARY ===")
+        print(unsup_df.set_index("method")[["ari_kmeans", "nmi_kmeans", "asw_cell", "avg_bio", "asw_batch", "graph_connectivity", "ilisi_norm", "avg_batch", "overall_scib", "cross_batch_purity_15"]].to_string())
     print(f"\nSaved: {out_json}", flush=True)
 
 

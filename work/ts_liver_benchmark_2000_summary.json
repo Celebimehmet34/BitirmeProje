@@ -1,0 +1,40 @@
+{
+  "dataset": "Tabula Sapiens Liver (Tabula Sapiens Consortium, 2022)",
+  "source_url": "https://ndownloader.figshare.com/files/34701985",
+  "source_shape": [
+    5007,
+    58870
+  ],
+  "filtered_shape": [
+    4897,
+    40346
+  ],
+  "benchmark_shape": [
+    2000,
+    40346
+  ],
+  "excluded_classes": [
+    "intrahepatic cholangiocyte",
+    "liver dendritic cell",
+    "plasma cell"
+  ],
+  "batch_key": "batch",
+  "batch_counts": {
+    "TSP6_10X": 1059,
+    "TSP14_10X": 858,
+    "TSP6_smartseq2": 83
+  },
+  "class_counts": {
+    "hepatocyte": 636,
+    "macrophage": 564,
+    "monocyte": 250,
+    "endothelial cell of hepatic sinusoid": 172,
+    "endothelial cell": 109,
+    "nk cell": 101,
+    "t cell": 59,
+    "erythrocyte": 44,
+    "neutrophil": 34,
+    "fibroblast": 31
+  },
+  "seed": 42
+}

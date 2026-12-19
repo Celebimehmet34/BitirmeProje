@@ -1,0 +1,49 @@
+{
+  "dataset": "scIB Human Immune (Luecken et al., 2022)",
+  "source_url": "https://ndownloader.figshare.com/files/25717328",
+  "source_shape": [
+    33506,
+    12303
+  ],
+  "filtered_shape": [
+    33506,
+    12303
+  ],
+  "benchmark_shape": [
+    2000,
+    12303
+  ],
+  "excluded_classes": [],
+  "batch_key": "batch",
+  "batch_counts": {
+    "10X": 640,
+    "Oetjen_U": 223,
+    "Freytag": 200,
+    "Oetjen_P": 196,
+    "Oetjen_A": 155,
+    "Sun_sample4_TC": 145,
+    "Sun_sample3_TB": 143,
+    "Sun_sample2_KC": 135,
+    "Sun_sample1_CS": 102,
+    "Villani": 61
+  },
+  "class_counts": {
+    "CD4+ T cells": 657,
+    "CD14+ Monocytes": 387,
+    "CD20+ B cells": 173,
+    "NKT cells": 164,
+    "NK cells": 137,
+    "CD8+ T cells": 131,
+    "Erythrocytes": 90,
+    "CD16+ Monocytes": 60,
+    "Monocyte-derived dendritic cells": 60,
+    "HSPCs": 29,
+    "Erythroid progenitors": 28,
+    "Monocyte progenitors": 26,
+    "Plasmacytoid dendritic cells": 25,
+    "Megakaryocyte progenitors": 15,
+    "CD10+ B cells": 11,
+    "Plasma cells": 7
+  },
+  "seed": 42
+}

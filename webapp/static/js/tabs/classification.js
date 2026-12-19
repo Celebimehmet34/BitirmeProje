@@ -6,6 +6,7 @@ import { card, checkboxGroup, clear, dataTable, el, fmt, kindBadge, matrixTable,
 
 const METRICS = [
   { value: "macro_f1", label: "Makro F1" },
+  { value: "roc_auc_macro_ovr", label: "ROC-AUC (Makro)" },
   { value: "accuracy", label: "Doğruluk" },
   { value: "balanced_accuracy", label: "Dengeli doğruluk" },
   { value: "rare_class_mean_f1", label: "Nadir sınıf F1" },
@@ -56,6 +57,7 @@ function renderResult(container, res) {
       if (!best || v.macro_f1 > best.v.macro_f1) best = { c, v };
     }
     r.best = best.v.macro_f1; r.best_clf = best.c;
+    r.auc = best.v.roc_auc_macro_ovr ?? null;
     r.acc = best.v.accuracy; r.bal = best.v.balanced_accuracy; r.rare = best.v.rare_class_mean_f1;
     return r;
   });
@@ -64,6 +66,7 @@ function renderResult(container, res) {
     { key: "kind", label: "Tür", render: (v) => kindBadge(v) },
     ...clfs.map((c) => ({ key: c, label: c, num: true, heat: "col", best: "max", fmt: fmt.f4 })),
     { key: "best", label: "En iyi", num: true, fmt: fmt.f4, best: "max" },
+    { key: "auc", label: "ROC-AUC*", num: true, fmt: fmt.f4, best: "max", title: "En iyi sınıflandırıcıyla Makro OvR ROC-AUC" },
     { key: "best_clf", label: "En iyi sınıflandırıcı" },
     { key: "acc", label: "Doğruluk*", num: true, fmt: fmt.f4, title: "En iyi sınıflandırıcıyla" },
     { key: "bal", label: "Dengeli doğr.*", num: true, fmt: fmt.f4 },

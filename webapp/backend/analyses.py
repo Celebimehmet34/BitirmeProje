@@ -134,7 +134,7 @@ def run_classification(ds_id: str, params: dict, ctx):
         else:
             matrix, repr_name = dc.rep(name), name
             ctx.log(f"▶ {name} ({matrix.shape[1]}D)")
-        metrics, preds_by_clf, secs = eb.evaluate_classification(
+        metrics, preds_by_clf, probs_by_clf, secs = eb.evaluate_classification(
             repr_name, matrix, dc.labels, folds, classifiers,
             seed=dc.seed, n_hvgs=dc.n_hvgs, ae_dim=dc.ae_dim, ae_epochs=dc.ae_epochs,
         )
@@ -148,7 +148,9 @@ def run_classification(ds_id: str, params: dict, ctx):
             metrics[clf]["per_batch_macro_f1"] = per_batch
         out[name] = {"eval_seconds": secs, "kind": dc.rep_info(name)["kind"], "classifiers": metrics}
         best = max(metrics.items(), key=lambda kv: kv[1]["macro_f1"])
-        ctx.log(f"  {name}: en iyi Makro F1 = {best[1]['macro_f1']:.4f} ({best[0]}), {secs} sn")
+        auc_val = best[1].get("roc_auc_macro_ovr")
+        auc_str = f", AUC = {auc_val:.4f}" if auc_val is not None else ""
+        ctx.log(f"  {name}: en iyi Makro F1 = {best[1]['macro_f1']:.4f}{auc_str} ({best[0]}), {secs} sn")
     rare = pd.Series(dc.labels).value_counts().nsmallest(min(2, len(classes))).index.tolist()
     payload = {
         "classes": classes,
@@ -452,7 +454,7 @@ def run_bio_errors(ds_id: str, params: dict, ctx):
     classes = sorted(np.unique(dc.labels).tolist())
     matrix = dc.log1p if dc.is_fold_baseline(name) else dc.rep(name)
     ctx.progress(0.1, f"{name} + {clf} ile kat dışı tahminler")
-    metrics, preds_by_clf, _ = eb.evaluate_classification(
+    metrics, preds_by_clf, _, _ = eb.evaluate_classification(
         name, matrix, dc.labels, dc.folds(), [clf], seed=dc.seed, n_hvgs=dc.n_hvgs, ae_dim=dc.ae_dim, ae_epochs=dc.ae_epochs
     )
     preds = preds_by_clf[clf].astype(str)
