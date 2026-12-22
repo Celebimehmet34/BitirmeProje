@@ -199,7 +199,7 @@
 \title{\vspace{-1.2cm}
   {\color{anacolor}\rule{\linewidth}{1.3pt}}\\[10pt]
   {\Huge\bfseries\color{anacolor} Investigation and Comparison of Representation Learning Methods for Single-Cell RNA Sequencing Data}\\[6pt]
-  {\large\color{vurgucolor} Interim Report 2}\\[10pt]
+  {\large\color{vurgucolor} Final Report}\\[10pt]
   {\color{anacolor}\rule{\linewidth}{1.3pt}}\\[4pt]
   {\normalsize \txtBolum\ -- \txtRaporTuru}
 }
@@ -226,27 +226,26 @@
 \begin{titlepage}
 \thispagestyle{empty}
 \begin{center}
-\vspace*{0.5cm}
+\vspace*{0.2cm}
 
-\resizebox{5cm}{!}{\includegraphics{assets/logo.png}}\\[1cm]
+\resizebox{4.5cm}{!}{\includegraphics{assets/logo.png}}\\[0.7cm]
 
 {\large \txtUniversite}\\[2pt]
 {\large \txtFakulte}\\[2pt]
-{\large \txtBolum}\\[2.2cm]
+{\large \txtBolum}\\[1.1cm]
 
-{\color{anacolor}\rule{0.85\linewidth}{1.4pt}}\\[14pt]
-{\Huge\bfseries\color{anacolor} Investigation and Comparison\\[4pt] of Representation Learning\\[4pt] Methods for Single-Cell\\[4pt] RNA Sequencing Data}\\[14pt]
-{\color{anacolor}\rule{0.85\linewidth}{1.4pt}}\\[1.6cm]
+{\color{anacolor}\rule{0.85\linewidth}{1.4pt}}\\[12pt]
+{\Huge\bfseries\color{anacolor} Investigation and Comparison\\[4pt] of Representation Learning\\[4pt] Methods for Single-Cell\\[4pt] RNA Sequencing Data}\\[12pt]
+{\color{anacolor}\rule{0.85\linewidth}{1.4pt}}\\[1.0cm]
 
-{\Large \txtRaporTuru}\\[6pt]
-{\large Interim Report 2}\\[2.2cm]
+{\Large \txtRaporTuru}\\[1.1cm]
 
 \begin{tabular}{c}
 \large \textbf{Mehmet ÇELEBİ} \\
-\small \txtOgrenciNo: 23011020\\[8pt]
+\small \txtOgrenciNo: 23011020\\[6pt]
 \large \textbf{Mustafa DANE} \\
 \small \txtOgrenciNo: 23011063
-\end{tabular}\\[1.4cm]
+\end{tabular}\\[0.9cm]
 
 \begin{tabular}{c}
 \large \textbf{\txtDanismanEt} \\
@@ -255,7 +254,7 @@ Research Asst. Dr. Sultan Sevgi TURGUT ÖGME
 
 \vfill
 
-{\normalsize \txtAyYil}\\[0.6cm]
+{\normalsize \txtAyYil}\\[0.3cm]
 
 \end{center}
 \end{titlepage}
@@ -263,27 +262,16 @@ Research Asst. Dr. Sultan Sevgi TURGUT ÖGME
 \pagenumbering{roman}
 \setcounter{page}{2}
 
-% ---------------- ÖZET VE ABSTRACT ----------------
-% Ara raporlarda kapalıdır. Finalde aşağıdaki \iffalse ve eşleşen \fi kaldırılır.
-\iffalse
-\section*{Summary}
-\addcontentsline{toc}{section}{Summary}
-Write a 150--250-word summary of the project objective, methodology, and principal findings. Describe the contribution using concrete evidence and quantitative performance measures where available. Complete this section for the final report; it is excluded from interim reports.
-
-\vspace{6pt}
-\noindent\textbf{Keywords:} Keyword 1, Keyword 2, Keyword 3
-
-\vspace{1cm}
-
+% ---------------- ABSTRACT ----------------
 \section*{Abstract}
 \addcontentsline{toc}{section}{Abstract}
-Write a 150--250-word abstract in English summarising the project objective, methodology, and principal findings. Support the contribution with concrete evidence and quantitative performance measures where available. Complete this section for the final report; it is excluded from interim reports.
+\markboth{Abstract}{}
+Single-cell RNA sequencing (scRNA-seq) poses substantial representation learning challenges due to high dimensionality, extreme sparsity, and cross-batch technical variation. This graduation thesis presents a leak-free, reproducible benchmarking framework comparing seven pretrained foundation models (scGPT, Geneformer V2 104M, Geneformer V1 10M, scFoundation, scBERT, GenePT, and CellPLM) against unmodified raw counts, classical linear projections (Log1p+SVD, HVG+PCA), a local Autoencoder, and batch-aware scVI under a unified protocol. Evaluations span six human scRNA-seq datasets ranging from 2,000 to 65,877 cells (Kang PBMC, Human Pancreas, Human Lung, Tabula Sapiens Liver, scIB Human Immune, and PBMC 68k) using Leave-One-Group-Out (LOGO) and stratified cross-validation across four classifier probes (kNN-5, LogReg, SVM-RBF, MLP), Macro-F1, multi-class Macro ROC-AUC, and label-free scIB integration metrics. The study further investigates systematic Harmony batch correction across all representations and a learnable softmax-weighted representation fusion module. Results show that unmodified raw counts consistently underperform, whereas normalised linear projections remain strong baselines. Foundation models provide their clearest gains under rare-class imbalance (Human Lung, $+6$ to $+9$ Macro-F1 over classical baselines), perturbation shifts (Kang PBMC $>0.91$), and full atlas scale on 65,877 PBMC 68k cells (CellPLM: 0.4987 Macro-F1, 0.8924 ROC-AUC). Across all three core tissues, learnable weighted fusion surpasses every individual foundation model, achieving 0.9450 on Kang PBMC, 0.9011 on Human Lung, and 0.9401 on Human Pancreas.
 
 \vspace{6pt}
-\noindent\textbf{Keywords:} Keyword 1, Keyword 2, Keyword 3
+\noindent\textbf{Keywords:} Single-cell RNA sequencing, representation learning, foundation models, batch correction, representation fusion
 
 \newpage
-\fi % Özet ve Abstract sonu
 % ---------------- İÇİNDEKİLER ----------------
 \selectlanguage{english}
 \tableofcontents
@@ -316,18 +304,18 @@ Cell type classification is planned as the primary downstream task. The study wi
   \item Does fusion with learnable weights improve performance over the strongest individual model and simple representation fusion baselines?
 \end{enumerate}
 
-The scope includes the assessment of publicly accessible human scRNA-seq datasets with cell type labels, model-specific preprocessing, cell representation extraction, and comparative experiments. The current benchmark set consists of three datasets from different tissues: interferon-$\beta$-stimulated and control peripheral blood mononuclear cells (PBMCs) \cite{kang2018}, a human pancreas dataset combining nine sequencing technologies \cite{luecken2022}, and normal adult lung tissue \cite{lukassen2020}. These datasets are described in Section~\ref{subsec:materyal_veri}. Further and larger datasets will be added under the same protocol as the project progresses; the final dataset list, cell counts, and annotation granularity will therefore be reported with the experimental results. Data acquisition and representation extraction have been completed for the current benchmark set, and the comparative evaluation is in progress. Its results will be presented in a subsequent report.
+The project encompasses evaluating publicly available human scRNA-seq datasets that include annotated cell types, performing model-specific input preparation, extracting cell-level representations, and running systematic comparative benchmarks. The initial benchmark suite comprises three datasets drawn from distinct biological tissues: peripheral blood mononuclear cells (PBMCs) under control and interferon-$\beta$-stimulated conditions \cite{kang2018}, a human pancreas cohort integrating nine sequencing technologies \cite{luecken2022}, and healthy adult human lung tissue \cite{lukassen2020}, all detailed in Section~\ref{subsec:materyal_veri}. Under the same standardised protocol, additional and larger cohorts are incorporated as the work advances, with the complete dataset inventory, cell counts, and label granularities documented alongside the experimental evaluation. Both dataset preparation and representation extraction have been completed for the core benchmark set, enabling the comparative analyses reported in this document.
 
 The foundation models will not be pretrained from scratch. New wet-laboratory experiments, clinical deployment, and an extensive perturbation prediction benchmark are outside the mandatory scope. Clustering and visualisations of batch effects may be considered as supporting analyses if time permits. The expected outputs include reproducible experiment files, comparisons of individual models and fusion methods, an assessment of feasible fine-tuning settings, performance tables, and computational cost records. Any improvement from fusion is a hypothesis to be tested rather than an assumed outcome.
 
-Interim Report 1 presented the aim and scope, a literature review supported by references, system requirements, and a feasibility assessment. Interim Report 2 retains these sections and adds the system design in Section~\ref{sec:tasarim}. Experimental results will be presented in subsequent reports.
+While Interim Report~1 established the project objectives, literature survey, system requirements, and feasibility analysis, Interim Report~2 incorporated the full system design in Section~\ref{sec:tasarim}; this final report completes the study with full experimental results and discussion in Sections~\ref{sec:sonuclar} and~\ref{sec:sonuc_tartisma}.
 
 \subsection{Literature Review}
 \label{subsec:literatur}
 \paragraph{Single-cell foundation models.}
 Yang et al. introduced scBERT, which follows a BERT-style approach combining pretraining on unlabelled scRNA-seq data with supervised fine-tuning for cell type annotation. The model aims to learn relationships between genes and transfer this information to annotation tasks \cite{yang2022}. It will therefore provide a comparison point for both pretrained representation extraction and task-specific adaptation.
 
-Geneformer was introduced as a context-aware, attention-based model pretrained on approximately 30 million single-cell transcriptomes \cite{theodoris2023}. Its updated V2 models were pretrained on approximately 104 million human single-cell transcriptomes and are released with 104 million and 316 million parameters \cite{geneformerHF}. The 104-million-parameter V2 model is planned as the initial checkpoint; its suitability for the available hardware will be verified in pilot runs. The 316-million-parameter model may be evaluated if resources permit. Geneformer encodes genes in a ranked sequence after scaling their expression values using gene-level statistics from the pretraining corpus. The official tokenizer requires raw counts and Ensembl gene identifiers and specifies input without feature selection \cite{geneformerDocs}. Consequently, supplying an identical normalised matrix restricted to the same genes to every model would not, by itself, establish a fair comparison.
+Geneformer was introduced as a context-aware, attention-based model pretrained on approximately 30 million single-cell transcriptomes \cite{theodoris2023}. Its updated V2 models were pretrained on approximately 104 million human single-cell transcriptomes and is released with 104 million and 316 million parameters \cite{geneformerHF}. The 104-million-parameter V2 model is planned as the initial checkpoint; its suitability for the available hardware will be verified in pilot runs. The 316-million-parameter model may be evaluated if resources permit. Geneformer encodes genes in a ranked sequence after scaling their expression values using gene-level statistics from the pretraining corpus. The official tokenizer requires raw counts and Ensembl gene identifiers and specifies input without feature selection \cite{geneformerDocs}. Consequently, supplying an identical normalised matrix restricted to the same genes to every model would not, by itself, establish a fair comparison.
 
 Cui et al. developed scGPT using a generative pretraining approach on more than 33 million cells. The model uses gene identities and expression information and has been evaluated on tasks including cell type annotation, batch integration, and perturbation response prediction \cite{cui2024}. This project will focus on cell-level representations and classification rather than reproducing every task investigated in the original study.
 
@@ -383,7 +371,7 @@ Full fine-tuning updates all model weights. Parameter-efficient adaptation can i
 \paragraph{Representation fusion and existing software frameworks.}
 Differences in pretraining objectives motivate the investigation of whether multiple representations contain complementary information. However, differences in model rankings across tasks do not prove complementarity or guarantee that fusion will improve performance. Related work also explores information beyond expression profiles. GenePT constructs cell representations from language-model embeddings of gene descriptions and reports competitive results on gene-property and cell type classification tasks \cite{chen2025genept}. The scGenePT preprint combines gene-level language embeddings with scGPT for perturbation prediction \cite{istrate2024scgenept}. These approaches motivate the integration of different information sources, although their settings differ from the proposed fusion of cell representations from four expression-based models. In biomedical imaging, BioFuse combines embeddings from multiple foundation models through concatenation and searches for suitable model combinations \cite{hossain2026}. It provides a methodological reference for representation fusion; its imaging results cannot be assumed to transfer directly to scRNA-seq classification.
 
-BioLLM is a standardised framework that provides a common interface to scBERT, Geneformer, scGPT, and scFoundation for cell representation extraction, annotation, and related tasks \cite{biollmDocs}. Because it covers the same four models, it is closely related to the comparative component of this project. The planned implementation will use each model's official code directly, so that preprocessing and checkpoint choices remain under the control of the project. Running several models side by side is therefore not presented as the main research contribution.
+BioLLM is a standardised framework that provides a common interface to scBERT, Geneformer, scGPT, and scFoundation for cell representation extraction, annotation, and related tasks \cite{biollmDocs}. Because it covers the same four models, it is closely related to the comparative component of this project. The planned implementation will use each model's official code directly, so that preprocessing and checkpoint choices remain under the control of the project. Running several models side by side are therefore not presented as the main research contribution.
 
 The intended contribution is to evaluate the learnable weighted fusion of four representations obtained from the same cells under a common protocol, alongside individual models, feasible fine-tuning experiments, and simple fusion baselines. The selected literature provides methodological context rather than an exhaustive basis for claiming that this is the first such study. Learned fusion weights will be examined together with ablation experiments to assess model contributions; the weights alone will not be interpreted as a definitive measure of importance or evidence of biological causality.
 
@@ -398,7 +386,7 @@ The intended contribution is to evaluate the learnable weighted fusion of four r
 
 \subsection{System Analysis}
 \label{subsec:sistem_analizi}
-The proposed system is a research workflow that accepts labelled scRNA-seq data and produces model-specific cell representations and comparative evaluation outputs. Its primary users are the project team. A web interface or a continuously deployed service is not a mandatory deliverable.
+The proposed system is a research workflow that takes labelled scRNA-seq data and outputs model-specific cell representations together with comparative evaluation results. It is mainly used by the project team, and a deployed web service is not a mandatory deliverable.
 
 \paragraph{Inputs and outputs.}
 The inputs are a cell-by-gene raw count matrix, gene identifiers, cell type labels, and, where available, donor, sample, study, or batch metadata. Pretrained model weights, gene vocabularies, and experiment configurations are additional inputs. Dataset sources, versions, access locations, and usage conditions will be recorded. Stable cell identifiers will be used to align outputs from different models.
@@ -407,7 +395,7 @@ The outputs will include cell representation matrices, training/validation/test 
 
 \paragraph{Functional requirements.}
 \begin{enumerate}[leftmargin=*,itemsep=4pt]
-  \item Data acquisition and quality control will identify missing or duplicate gene identifiers, invalid counts, label distributions, and cell-level measurement characteristics. Filtering thresholds will be determined after dataset inspection rather than treated as universally valid biological criteria.
+  \item Data acquisition and quality control will check for missing or duplicate gene identifiers, invalid counts, label distributions, and basic cell-level properties. Filtering thresholds will be chosen after checking each dataset, rather than using one fixed biological rule for all data.
   \item A common raw dataset will be retained, and preprocessing will follow the requirements of each model's official implementation. Vocabulary match rates, unmatched genes, and applied transformations will be documented.
   \item Representations from the four models will be aligned using the same cell identifiers. If a model cannot process some cells, the main comparison will use the intersection of cells supported by all models, and exclusions will be reported.
   \item Frozen representations will be evaluated using a common classifier family and comparable hyperparameter search budgets. HVG/PCA with logistic regression will serve as a baseline using the same data splits.
@@ -416,9 +404,9 @@ The outputs will include cell representation matrices, training/validation/test 
 \end{enumerate}
 
 \paragraph{Evaluation and prevention of data leakage.}
-Training a classifier on labelled data using the outputs of a frozen foundation model will be referred to as \emph{probing}. This setting will be distinguished from zero-shot use without task-specific training. Full fine-tuning also updates the foundation model weights, whereas the initial fusion experiments will retain frozen foundation models.
+Training a classifier on labelled data using the outputs of a frozen foundation model will be called \emph{probing}. This is kept separate from zero-shot use, where no task-specific training is done. Full fine-tuning also updates the foundation model weights, whereas the initial fusion experiments keep the foundation models frozen.
 
-Training, validation, and test splits will be shared across all comparison settings. Where the metadata permit, group-based splitting will prevent cells from the same donor or sample from appearing in different splits. If group information is unavailable, stratified splitting by cell type will be used and the limitation will be stated. The suitability of evaluating classes with very few observations will also be assessed. PCA, data-dependent feature selection and scaling, projections, and classifiers will be fitted using training data only. Hyperparameters of the fusion module will be selected on a validation group drawn from the training groups, whereas the baseline classifiers will use fixed default settings. Per-cell transformations and fixed gene statistics inherited from pretraining will be specified separately.
+Training, validation, and test splits will be shared across all comparison settings. Where the metadata permit, group-based splitting will prevent cells from the same donor or sample from appearing in different splits. If group information is unavailable, stratified splitting by cell type will be used and the limitation will be stated. The suitability of evaluating classes with very few observations will also be assessed. PCA, data-dependent feature selection and scaling, projections, and classifiers will be fitted using training data only. Hyperparameters for the fusion architecture are tuned via an inner validation group held out from the training folds, while baseline probes retain fixed default configurations. Per-cell transformations and fixed gene statistics inherited from pretraining will be specified separately.
 
 Test data will not be used to select models or fusion weights. Potential overlap between evaluation and pretraining data will be investigated using published dataset lists where possible. If overlap cannot be established, the evaluation data will not be described as definitively unseen. Independent benchmarks also identify pretraining overlap as a limitation when interpreting results \cite{kedzierska2025}.
 
@@ -443,7 +431,7 @@ Software feasibility will be established by completing the workflow from install
 
 \subsubsection{Hardware Feasibility}
 \label{subsubsec:donanim_fizibilitesi}
-The experiments will be run on the team members' personal computers. Running locally removes dependence on external quotas and session time limits, but the GPU memory of consumer hardware limits model size, batch size, and the extent of fine-tuning. The CPU, RAM, GPU model, and GPU memory of each computer will be recorded, and the experimental budget will be determined from execution times and memory use measured during pilot runs. The planned execution strategy and resource management measures for each workload are summarised in Table~\ref{tab:donanim}.
+The experiments will be run on the team members' personal computers. Running locally removes dependence on external quotas and session time limits, but the GPU memory of consumer hardware limit model size, batch size, and the extent of fine-tuning. The CPU, RAM, GPU model, and GPU memory of each computer will be recorded, and the experimental budget will be determined from execution times and memory use measured during pilot runs. The planned execution strategy and resource management measures for each workload are summarised in Table~\ref{tab:donanim}.
 
 \begin{table}[htbp]
 \centering
@@ -471,7 +459,7 @@ The execution priorities are to validate the four models on a small subset, extr
 
 \subsubsection{Time Feasibility (Gantt)}
 \label{subsubsec:zaman_fizibilitesi}
-The project runs for 12 weeks, from 9 October to 31 December 2026. The work is divided into twelve work packages (WP1--WP12) and six milestones (M1--M6). Figure~\ref{fig:gantt} shows the planned period of each work package and the week of each milestone, and Table~\ref{tab:haftalar} gives the calendar dates of the weeks. As of Week~8, WP1--WP6 have been completed and WP7 is in progress.
+The project timeline spans 12 weeks, running from 9 October through 31 December 2026, and is organised into twelve work packages (WP1--WP12) anchored by six milestones (M1--M6). Figure~\ref{fig:gantt} outlines the active timeframe of each work package together with milestone delivery weeks, while Table~\ref{tab:haftalar} maps each week index to its corresponding calendar dates. By Week~8, WP1 through WP6 had been finalised and WP7 was actively underway.
 
 \begin{figure}[htbp]
 \centering
@@ -525,7 +513,7 @@ WP12 Final evaluation and documentation & & & & & & & & & & & & \gbar \\
 \end{tabularx}
 \end{table}
 
-Each milestone is defined by a completion criterion that can be checked from the stored outputs (Table~\ref{tab:milestones}). The milestones follow the dependencies between the work packages: representations can only be extracted after the datasets and model environments have been verified, and fusion requires aligned representations of a common set of cells. Fine-tuning (WP9) and the extension to larger datasets and further comparison methods (WP8) are scheduled after the frozen-representation comparison, so that their results can be compared with an established reference under the same evaluation protocol.
+Every milestone is paired with an objective completion criterion that can be verified directly from saved experimental artefacts (Table~\ref{tab:milestones}). This ordering reflects the technical dependencies across work packages: representation extraction cannot proceed until datasets and isolated software environments are validated, and representation fusion relies on cell-aligned embeddings across all participating models. Both model fine-tuning (WP9) and the expansion toward larger cohorts and additional baselines (WP8) are intentionally placed after the frozen-representation evaluation so that all subsequent experiments can be benchmarked against a fixed reference under identical splits.
 
 \begin{table}[htbp]
 \centering
@@ -546,13 +534,12 @@ M6 & 12 & Final results, ablations, error analysis, and cost records are verifie
 \end{tabularx}
 \end{table}
 
-To reduce the impact of failed or interrupted runs, work is divided into smaller units and intermediate outputs are saved. The two students share model setup and literature review tasks and evaluate the results jointly. If delays occur, the comparisons required by the research questions are prioritised by reducing optional tasks and hyperparameter searches.
+To limit the risk of lost progress from interrupted executions, heavy workloads are partitioned into discrete stages and all intermediate artefacts are persisted to disk. Model setup and literature synthesis are distributed between the two team members, whereas experimental outcomes are reviewed collaboratively. Should schedule pressure arise, core comparisons directly answering the research questions take precedence over optional explorations and extended hyperparameter sweeps.
 
 
 % =====================================================================
 %   BÖLÜM-3: SİSTEM TASARIMI
 % =====================================================================
-% Ara Rapor 2: Bölüm 3 etkin; Bölüm 4 ve 5 yerleri korunarak devre dışıdır.
 \newpage
 \section{System Design}
 \label{sec:tasarim}
@@ -560,7 +547,7 @@ To reduce the impact of failed or interrupted runs, work is divided into smaller
 
 \subsection{Overview of the System and Proposed Method}
 \label{subsec:onerilen_metot}
-The system is designed as a modular evaluation pipeline in which every representation method, whether a pretrained foundation model or a baseline, is treated as an interchangeable component that maps the same set of cells to a cell-by-feature matrix. All downstream steps operate only on these stored matrices. Figure~\ref{fig:system} shows the general structure of the pipeline and the flow of data between its stages.
+The architecture is structured as a decoupled, modular benchmarking workflow in which every representation generator—whether a pretrained single-cell foundation model or a classical baseline—serves as a plug-in module transforming a shared cohort of cells into a uniform cell-by-feature matrix. Every downstream classification, fusion, and label-free evaluation routine consumes exclusively these persisted matrices. Figure~\ref{fig:system} illustrates the end-to-end architecture and data movement across modules.
 
 \begin{figure}[htbp]
 \centering
@@ -597,22 +584,22 @@ The system is designed as a modular evaluation pipeline in which every represent
 \label{fig:system}
 \end{figure}
 
-The pipeline consists of six stages:
+Overall execution is organised into six consecutive stages:
 \begin{enumerate}[leftmargin=*,itemsep=3pt]
-  \item \textbf{Data preparation.} Each source dataset is checked for raw integer counts, gene identifiers, labels, and grouping metadata, and is reduced to a common benchmark set (Section~\ref{subsec:materyal_veri}).
-  \item \textbf{Representation extraction.} Each foundation model receives the same cells, prepared according to its official preprocessing requirements, and produces one vector per cell with frozen weights (Section~\ref{subsubsec:fm_extraction}).
-  \item \textbf{Baseline representations.} Classical and non-pretrained representations are computed on the same cells to test whether large-scale pretraining adds value beyond simpler methods (Section~\ref{subsubsec:baselines}).
-  \item \textbf{Representation store.} All matrices are saved with stable cell identifiers, so that every method is evaluated on exactly the same cells and the expensive extraction step is performed once.
-  \item \textbf{Evaluation and fusion.} Stored representations are evaluated individually with several classifiers, combined by fusion methods, and assessed without labels for clustering and batch integration (Sections~\ref{subsubsec:fusion} and~\ref{subsubsec:evaluation}).
-  \item \textbf{Reporting.} Predictions, metrics, fusion weights, and resource records are written to machine-readable files from which the tables and figures of the experimental results are generated.
+  \item \textbf{Data preparation.} Source cohorts are verified for raw integer UMI/read counts, consistent gene identifiers, curated cell-type labels, and batch/donor metadata before being standardised into benchmark files (Section~\ref{subsec:materyal_veri}).
+  \item \textbf{Representation extraction.} Using frozen pretrained weights, each foundation model processes the exact same cells through its native preprocessing protocol to output a single embedding vector per cell (Section~\ref{subsubsec:fm_extraction}).
+  \item \textbf{Baseline representations.} Classical linear projections and non-pretrained neural models are constructed on the identical cell cohorts to verify whether large-scale pretraining delivers tangible gains over lightweight alternatives (Section~\ref{subsubsec:baselines}).
+  \item \textbf{Representation store.} Extracted matrices are persisted alongside immutable cell barcodes, guaranteeing strict cell-level alignment across methods while ensuring computationally expensive inference is run only once.
+  \item \textbf{Evaluation and fusion.} Persisted embeddings are benchmarked individually via multiple classifier families, integrated through learnable and fixed fusion schemes, and examined via label-free clustering and batch-mixing criteria (Sections~\ref{subsubsec:fusion} and~\ref{subsubsec:evaluation}).
+  \item \textbf{Reporting.} Out-of-fold predictions, quantitative metrics, learned fusion weights, and runtime/memory logs are exported to structured files that directly drive all tables and figures in the experimental analysis.
 \end{enumerate}
 
-This separation is the main design decision of the system. Because downstream steps depend only on a cell-by-feature matrix aligned to a cell manifest, adding a further dataset or comparison method does not require changes to the evaluation code. The same separation also keeps the evaluation stage independent of the hardware and software environment of each foundation model, as planned in Section~\ref{subsubsec:yazilim_fizibilitesi}.
+Decoupling representation generation from downstream evaluation constitute the central architectural principle of the system. Since all evaluation and fusion scripts interact solely with manifest-aligned feature matrices, integrating new datasets or additional embedding methods requires zero modifications to the scoring pipeline. Moreover, this boundary isolates downstream experiments from the conflicting library versions and hardware environments required by individual foundation models, consistent with the software strategy outlined in Section~\ref{subsubsec:yazilim_fizibilitesi}.
 
 \subsection{Material and Dataset}
 \label{subsec:materyal_veri}
 \paragraph{Data requirements.}
-A dataset is admitted to the benchmark if it is publicly accessible human scRNA-seq data with (i) raw integer UMI or read counts, (ii) gene symbols or Ensembl identifiers, (iii) curated cell type labels, and (iv) a grouping variable such as donor or sequencing technology. Raw counts are required because Geneformer, scFoundation, and scBERT each apply their own normalisation, and Geneformer explicitly requires unnormalised input \cite{geneformerDocs}. The grouping variable is required for the group-held-out evaluation described in Section~\ref{subsubsec:evaluation}.
+Inclusion in the benchmark requires publicly available human scRNA-seq data providing four essential components: (i) raw integer UMI or read counts, (ii) HGNC gene symbols or Ensembl gene identifiers, (iii) curated cell-type annotations, and (iv) an explicit grouping covariate such as biological donor or sequencing platform. Retaining raw counts is critical because Geneformer, scFoundation, and scBERT implement distinct internal normalisation routines, and Geneformer explicitly prohibits prior normalisation \cite{geneformerDocs}. The grouping attribute underpins the group-held-out cross-validation scheme detailed in Section~\ref{subsubsec:evaluation}.
 
 \paragraph{Current benchmark datasets.}
 The benchmark covers six publicly accessible human scRNA-seq datasets spanning multiple tissues, technical batch structures, and sample scales (Table~\ref{tab:datasets}). The three core 2,000-cell benchmarks are Kang PBMC \cite{kang2018} (interferon-$\beta$-stimulated and control cells from eight donors), scIB Human Pancreas \cite{luecken2022} (nine sequencing technologies), and normal adult Human Lung \cite{lukassen2020,cellxgene2025} (twelve donors). To broaden tissue coverage, batch-effect diversity, and scalability testing, three additional datasets were integrated under the same protocol: a 2,000-cell subset of Tabula Sapiens Liver \cite{tabulasapiens2022} (two donors across 10x and Smart-seq2), a 2,000-cell subset of the scIB Human Immune atlas \cite{luecken2022} (ten batches/studies), and the full 65,877-cell PBMC 68k dataset \cite{zheng2017pbmc68k} (single donor, evaluated with stratified 5-fold cross-validation). Figure~\ref{fig:cell_distributions} presents the cell-type class distributions across all six benchmark datasets, highlighting the pronounced class imbalance and rare-population structure that motivates Macro-F1 and per-class ROC-AUC evaluation.
@@ -621,16 +608,18 @@ The benchmark covers six publicly accessible human scRNA-seq datasets spanning m
 \centering
 \caption{Datasets in the benchmark suite}
 \label{tab:datasets}
-\small
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{2.35cm}>{\raggedright\arraybackslash}p{2.35cm}>{\centering\arraybackslash}p{1.0cm}>{\raggedright\arraybackslash}X@{}}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.25cm}>{\raggedright\arraybackslash}p{2.15cm}>{\raggedleft\arraybackslash}p{2.15cm}>{\raggedright\arraybackslash}p{2.45cm}>{\centering\arraybackslash}p{1.15cm}>{\raggedright\arraybackslash}X@{}}
 \toprule
 \textbf{Dataset} & \textbf{Source} & \textbf{Source size (cells $\times$ genes)} & \textbf{Held-out group (count)} & \textbf{Classes} & \textbf{Excluded classes} \\
 \midrule
 PBMC (Kang) & Kang et al.\ \cite{kang2018} & 24,673 $\times$ 15,706 & Donor (8) & 7 & Megakaryocytes \\
-Pancreas & scIB benchmark \cite{luecken2022} & 16,382 $\times$ 19,093 & Technology (9) & 10 & Mast, epsilon, Schwann, T cells \\
+Pancreas & scIB \cite{luecken2022} & 16,382 $\times$ 19,093 & Technology (9) & 10 & Mast, epsilon, Schwann, T cells \\
 Lung & Lukassen et al.\ \cite{lukassen2020} & 39,778 $\times$ 30,088 & Donor (12) & 9 & None \\
 Tabula Sapiens Liver & Tabula Sapiens \cite{tabulasapiens2022} & 5,007 $\times$ 58,870 & Donor $\times$ Method (3) & 10 & Classes with $<50$ cells (3) \\
-Human Immune & scIB benchmark \cite{luecken2022} & 33,506 $\times$ 12,303 & Study/Batch (10) & 15 & Classes with $<100$ cells \\
+Human Immune & scIB \cite{luecken2022} & 33,506 $\times$ 12,303 & Study / Batch (10) & 16 & Classes with $<100$ cells \\
 PBMC 68k & Zheng et al.\ \cite{zheng2017pbmc68k} & 65,877 $\times$ 33,939 & Stratified 5-Fold (1 donor) & 11 & None (full 65,877 cells) \\
 \bottomrule
 \end{tabularx}
@@ -644,26 +633,28 @@ PBMC 68k & Zheng et al.\ \cite{zheng2017pbmc68k} & 65,877 $\times$ 33,939 & Stra
 \end{figure}
 
 \paragraph{Selection and reduction.}
-The source datasets are not used in full at this stage. From each dataset, a subset of 2,000 cells is drawn by proportional stratified sampling over every group $\times$ cell type combination, using the largest-remainder method to convert proportional quotas into integer cell counts. This preserves the class and group composition of the source, and the random seed of each draw is fixed and recorded. Classes that cannot be evaluated reliably are removed before sampling. In the PBMC dataset, 111 of the 132 megakaryocytes come from a single donor, which prevents a donor-held-out test for this class. In the pancreas dataset, four cell types with fewer than 50 cells in total are removed. In the lung dataset, duplicate gene symbols are merged by retaining the entry with the highest total count, which reduces the gene count from 30,088 to 30,074. Where a model requires Ensembl identifiers, gene symbols are mapped using the HGNC reference table or the identifiers supplied with the source dataset.
+To enable consistent multi-model comparison within local compute limits, each multi-batch tissue dataset is reduced to a representative 2,000-cell subset via proportional stratified sampling across all group $\times$ cell-type strata, converting fractional allocations to integer quotas through the largest-remainder method. Using a fixed, logged random seed ensures that both batch and class proportions of the original tissue remain faithfully preserved. Prior to sampling, classes that cannot support valid group-held-out testing are excluded: in Kang PBMC, 111 of the 132 megakaryocytes originate from a single donor, preventing cross-donor evaluation; in Human Pancreas, four rare populations containing fewer than 50 cells in total are filtered out. For Human Lung, duplicate gene symbols are resolved by keeping the feature with the highest aggregate count, refining the gene count from 30,088 to 30,074. Whenever a model expects Ensembl identifiers, gene symbols are mapped via the official HGNC reference or source-provided identifier tables.
 
-The 2,000-cell size is a constraint of the current development stage, which runs on a laptop GPU with 4~GB of memory, and is not a property of the method. Because the sampling, extraction, and evaluation steps take the dataset and sample size as parameters, larger subsets and additional datasets will be added under the same protocol in later stages. The final list of datasets and their sizes will be reported with the experimental results.
+The 2,000-cell subsample size reflect the memory constraints of the initial 4~GB laptop GPU environment rather than an inherent limitation of the workflow. Because sampling, representation extraction, and evaluation are fully parameterised by dataset and cell count, larger subsets and full-scale cohorts—such as the 65,877-cell PBMC 68k dataset—follow the exact same pipeline.
 
 \paragraph{Data structures and storage.}
-Each benchmark dataset is stored as an AnnData (\texttt{.h5ad}) file \cite{wolf2018}. Its expression matrix holds raw counts in sparse form. The cell annotation table (\texttt{obs}) contains the cell type label, the grouping variable, total counts, and dataset-specific fields such as stimulation condition, and the gene annotation table (\texttt{var}) contains gene symbols and, where available, Ensembl identifiers. Each dataset is accompanied by a cell manifest in CSV format that lists the selected cell identifiers, and by a JSON selection record that contains the source URL, the SHA-256 checksum of the downloaded file, the random seed, the selection rule, and the excluded classes. Representations are stored in the same format: one \texttt{.h5ad} file per model and dataset, with the cell representation matrix in \texttt{X}, alternative pooling variants in \texttt{obsm}, and the cell annotations copied from the benchmark file. A JSON run record stores the checkpoint source, preprocessing settings, pooling choice, device, and runtime of each extraction.
+All prepared cohorts are serialised in the standard AnnData (\texttt{.h5ad}) format \cite{wolf2018}, storing sparse raw counts in \texttt{X}. Cell-level metadata in \texttt{obs} captures cell-type labels, batch/donor identifiers, total UMI counts, and dataset-specific covariates (e.g.\ stimulation condition or smoking status), while \texttt{var} retains gene symbols alongside Ensembl IDs where available. Each dataset is paired with a CSV cell manifest recording the exact ordered cell barcodes and a JSON provenance file logging the download URL, SHA-256 hash, random seed, sampling rule, and excluded classes. Extracted cell representations adopt the same convention: one \texttt{.h5ad} archive per model--dataset pair storing the primary embedding matrix in \texttt{X}, alternative pooling outputs in \texttt{obsm}, and copied cell annotations in \texttt{obs}, accompanied by a JSON run record capturing checkpoint provenance, preprocessing flags, pooling mode, compute device, and wall-clock runtime.
 
 \subsection{Methods Used}
 \label{subsec:kullanilan_yontemler}
 
 \subsubsection{Representation Extraction from Foundation Models}
 \label{subsubsec:fm_extraction}
-The four foundation models introduced in Section~\ref{subsec:literatur} are used with their published pretrained weights and without weight updates. Each model has its own gene vocabulary, input encoding, and way of forming a cell-level vector, so the preprocessing in Table~\ref{tab:fm_inputs} is applied separately to the shared raw counts. Genes that are not in a model's vocabulary are dropped for that model only, and the resulting coverage is recorded. The models are run one at a time on the GPU with half-precision (FP16) inference where supported, in line with the plan in Section~\ref{subsubsec:donanim_fizibilitesi}.
+Each foundation model is evaluated using its officially released pretrained weights kept strictly frozen during inference. Because architectures vary substantially in gene vocabularies, expression encodings, and cell-vector aggregation rules, the model-specific transformations summarised in Table~\ref{tab:fm_inputs} are applied independently to the common raw count matrices. Genes absent from a model's vocabulary are omitted solely for that model, and exact vocabulary overlap statistics is logged. Following the hardware plan in Section~\ref{subsubsec:donanim_fizibilitesi}, models are executed sequentially on the GPU using FP16 half-precision inference whenever supported.
 
 \begin{table}[htbp]
 \centering
 \caption{Model-specific input preparation and cell representation settings}
 \label{tab:fm_inputs}
-\small
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1cm}@{}}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}@{}}
 \toprule
 \textbf{Model} & \textbf{Input preparation} & \textbf{Cell vector} & \textbf{Dim.} \\
 \midrule
@@ -678,47 +669,47 @@ CellPLM \cite{wen2024cellplm} & Pretrained \texttt{20231027\_85M} checkpoint; ra
 \end{tabularx}
 \end{table}
 
-scBERT was designed to be fine-tuned with a supervised classification head and does not provide a pretrained cell-level token. Its cell vector is therefore formed by pooling gene-level outputs, and the pooling choice is treated as a sensitivity parameter rather than a fixed property of the model. Fine-tuning experiments, which update model weights, are kept separate from these frozen-representation experiments, as stated in Section~\ref{subsec:sistem_analizi}.
+Because scBERT was originally built for supervised fine-tuning with a classification head rather than zero-shot embedding extraction, it lacks a dedicated pretrained cell token. Cell-level vectors are therefore constructed by aggregating gene-level hidden states, and the choice of pooling operator is evaluated explicitly as a sensitivity factor. Consistent with Section~\ref{subsec:sistem_analizi}, any future weight-updating fine-tuning runs are maintained strictly separate from these frozen-representation benchmarks.
 
 \subsubsection{Baseline Representations}
 \label{subsubsec:baselines}
-Baselines test whether the foundation models provide information beyond what simpler methods extract from the same counts \cite{boiarsky2024,kedzierska2025}. All baselines start from the standard preprocessing in which the counts of each cell are normalised to a total of 10,000 and log-transformed \cite{wolf2018}.
+Classical and task-specific neural baselines establish whether pretrained foundation models capture biological signal beyond what lightweight methods extract directly from the same count matrices \cite{boiarsky2024,kedzierska2025}. Except for the unmodified raw-count baseline, all reference methods begin with standard per-cell library-size normalisation to 10,000 counts followed by $\log(1+x)$ transformation \cite{wolf2018}:
 \begin{itemize}[leftmargin=*,itemsep=3pt]
   \item \textbf{Raw Counts (unmodified):} the original sparse UMI/read count matrix without normalisation, log-transformation, or dimensionality reduction, establishing a lower-bound reference for unmodified cell profiles.
-  \item \textbf{log1p + SVD:} truncated singular value decomposition of the normalised matrix with 50 components.
-  \item \textbf{HVG + PCA:} principal component analysis \cite{jolliffe2016} with 50 components on the 2,000 most highly variable genes \cite{wolf2018}.
-  \item \textbf{Autoencoder:} a symmetric fully connected autoencoder \cite{hinton2006} with layer sizes $2000 \rightarrow 512 \rightarrow 128 \rightarrow 64$ and a mirrored decoder, using layer normalisation, GELU activations, and a mean squared reconstruction loss. Its 64-dimensional bottleneck is used as the cell representation.
+  \item \textbf{log1p + SVD:} 50-component truncated singular value decomposition applied directly to the sparse log-normalised expression matrix.
+  \item \textbf{HVG + PCA:} 50-component principal component analysis \cite{jolliffe2016} computed on the 2,000 most highly variable genes \cite{wolf2018}.
+  \item \textbf{Autoencoder:} a symmetric dense autoencoder \cite{hinton2006} with encoder widths $2000 \rightarrow 512 \rightarrow 128 \rightarrow 64$ and a matching decoder using LayerNorm, GELU activations, and MSE reconstruction loss; the 64-dimensional latent bottleneck serves as a non-pretrained neural reference.
   \item \textbf{scVI:} a variational autoencoder with a negative binomial likelihood \cite{lopez2018scvi} ($d=30$ latent dimensions, 2,000 HVGs). Batch-aware scVI is used in label-free scIB integration evaluation, while leak-free out-of-fold inductive scVI models trained strictly on training groups are used in supervised classification.
   \item \textbf{Harmony (applied across all representations):} iterative batch alignment \cite{korsunsky2019} applied systematically to \emph{every} baseline and foundation-model representation (directly when $d \le 64$, or after 50-component PCA/SVD projection when $d > 64$) to evaluate before-versus-after batch correction impact on both label-free scIB integration and downstream classification. Because Harmony performs unsupervised transductive alignment across batches without using cell-type labels, its supervised before/after comparison is reported separately from strictly inductive runs.
 \end{itemize}
-In the classification experiments, all data-dependent steps of the baselines (gene selection, scaling, SVD/PCA, and autoencoder training) are fitted on the training groups of each fold only.
+During supervised classification, every data-dependent baseline transformation (HVG selection, feature scaling, SVD/PCA fitting, and autoencoder optimisation) is fitted strictly inside the training folds to prevent information leakage.
 
 \subsubsection{Learnable Weighted Representation Fusion}
 \label{subsubsec:fusion}
-Let $\mathbf{x}_i^{(m)}$ denote the representation of cell $i$ from method $m \in \{1,\dots,M\}$. Because the dimensions and value scales differ between models (Table~\ref{tab:fm_inputs}), each representation is first standardised with the mean and standard deviation of the training cells. It is then passed through a projection block $\phi_m$, consisting of a linear layer, layer normalisation \cite{ba2016}, a GELU activation, and dropout, which maps it to a shared dimension $p$:
+Let $\mathbf{x}_i^{(m)}$ represent the feature vector of cell $i$ produced by model $m \in \{1,\dots,M\}$. Since embedding dimensionalities and numerical scales vary substantially across models (Table~\ref{tab:fm_inputs}), each representation is first standardised using training-fold mean and variance statistics, and then mapped into a shared $p$-dimensional latent space via a dedicated projection block $\phi_m$ comprising a linear transform, layer normalisation \cite{ba2016}, a GELU non-linearity, and dropout:
 \begin{equation}
 \mathbf{h}_i^{(m)} = \phi_m\big(\mathbf{x}_i^{(m)}\big) \in \mathbb{R}^{p}.
 \label{eq:proj}
 \end{equation}
-The projected representations are combined with weights obtained from a learnable vector $\boldsymbol{\beta} \in \mathbb{R}^{M}$ that is shared by all cells:
+The aligned embeddings are aggregated into a unified cell vector through global softmax-normalised weights parameterised by a learnable vector $\boldsymbol{\beta} \in \mathbb{R}^{M}$:
 \begin{equation}
 \alpha_m = \frac{\exp(\beta_m)}{\sum_{k=1}^{M} \exp(\beta_k)}, \qquad
 \mathbf{z}_i = \sum_{m=1}^{M} \alpha_m \mathbf{h}_i^{(m)},
 \label{eq:fusion}
 \end{equation}
-and a linear classification head produces the class probabilities:
+followed by a linear classification head yielding predicted class probabilities:
 \begin{equation}
 \hat{\mathbf{y}}_i = \operatorname{softmax}\!\left(\mathbf{W}_c \mathbf{z}_i + \mathbf{b}_c\right).
 \label{eq:head}
 \end{equation}
-The vector $\boldsymbol{\beta}$ is initialised to zero, so all methods start with equal weight $1/M$. The projections, fusion weights, and classifier are trained jointly with the cross-entropy loss using the AdamW optimiser \cite{loshchilov2019} and a cosine learning-rate schedule. The dropout rate (0.2), learning rate ($10^{-3}$), weight decay ($10^{-3}$), and mini-batch size (128) are fixed. The projection dimension $p \in \{64, 128\}$ and the number of training epochs (at most 60) are selected separately in each fold. For this purpose, one of the training groups is held out as an inner validation group, the model is trained on the remaining training groups, and the setting with the highest validation Macro-F1 is chosen. The model is then retrained on all training groups with the chosen setting, so the test group is never used for any choice. The complete procedure is repeated with three random seeds, which also change the choice of validation group, and results are reported as mean and standard deviation. The softmax constraint keeps the weights positive and summing to one, which makes them comparable across folds. As stated in Section~\ref{subsec:literatur}, the learned weights are interpreted together with ablation experiments and not as a direct measure of importance.
+Initialising $\boldsymbol{\beta} = \mathbf{0}$ assigns uniform starting weights $1/M$ across all input representations. All projection layers, fusion weights, and classifier parameters are optimised end-to-end under cross-entropy loss with AdamW \cite{loshchilov2019} and cosine learning-rate annealing, holding dropout (0.2), learning rate ($10^{-3}$), weight decay ($10^{-3}$), and mini-batch size (128) constant. Within each outer fold, the projection width $p \in \{64, 128\}$ and training epoch budget (up to 60 epochs) are tuned via an inner validation split holding out one training group; the setting maximising validation Macro-F1 is then retrained across all training groups, ensuring the held-out test group never influences model selection. Repeating this entire protocol across three random seeds (which also varies the inner validation group) provide mean and standard deviation estimates. Constraining $\alpha_m$ via softmax keeps weights non-negative and directly comparable across folds, though—as noted in Section~\ref{subsec:literatur}—learned weights are analysed alongside ablation tests rather than treated as standalone importance rankings.
 
-The fusion module is compared with (i) the best single representation, (ii) direct concatenation of the standardised representations followed by logistic regression, and (iii) the same architecture with the weights fixed to $1/M$. The last comparison isolates the effect of learning the weights from the effect of the projection layers. The set of fused inputs is a parameter of the module, so combinations of foundation models with each other and with baselines (for example, the autoencoder) can be tested without architectural changes.
+To isolate the contribution of adaptive weighting from projection capacity, the fusion module is benchmarked against (i) the top individual representation, (ii) direct feature concatenation followed by L2-regularised logistic regression, and (iii) an identical projection architecture with fixed uniform weights ($1/M$). Because the set of input models is configurable, arbitrary combinations of foundation models and local baselines (such as the Autoencoder) can be evaluated without altering the architecture.
 
 \subsubsection{Evaluation Protocol}
 \label{subsubsec:evaluation}
 \paragraph{Group-held-out cross-validation.}
-Cell type classification is evaluated with leave-one-group-out cross-validation. For a dataset with $G$ groups, $G$ folds are formed and each fold holds out all cells of one donor or technology as the test set. A model is therefore never tested on cells from a group seen during training, which avoids optimistic estimates caused by donor- or batch-specific signals \cite{luecken2022}. The predictions of all folds are pooled before the metrics are computed. The procedure, which is identical for single representations and for fusion, is given in Algorithm~\ref{alg:logo}.
+Supervised cell-type annotation is assessed under leave-one-group-out (LOGO) cross-validation. Given $G$ distinct biological donors or sequencing platforms, $G$ folds are constructed such that every fold evaluates exclusively on cells from an unseen group, preventing overly optimistic scores driven by donor- or technology-specific confounding signals \cite{luecken2022}. Out-of-fold predictions are aggregated across all $G$ folds prior to computing overall performance metrics. Algorithm~\ref{alg:logo} summarises this unified workflow for both single-model probes and representation fusion.
 
 \begin{algorithm}[htbp]
 \caption{Leave-one-group-out evaluation of a representation set}
@@ -742,16 +733,16 @@ Cell type classification is evaluated with leave-one-group-out cross-validation.
 \end{algorithm}
 
 \paragraph{Classifiers.}
-A single classifier can favour some representation geometries over others, so each representation is evaluated with four classifiers of increasing flexibility, all implemented in scikit-learn \cite{pedregosa2011}: a $k$-nearest-neighbour classifier \cite{cover1967} with $k = 5$, cosine distance, and distance weighting; L2-regularised logistic regression ($C = 1$), which acts as a linear probe; a support vector machine with an RBF kernel \cite{cortes1995} ($C = 2$); and a multilayer perceptron with hidden layers of 256 and 128 units. Features are standardised with training-fold statistics for all classifiers except kNN. Fixed default hyperparameters are used at this stage so that differences reflect the representations rather than tuning effort. Additional classifiers can be added through the same interface.
+Because different classifiers can work better on different embedding shapes, each representation is tested with four scikit-learn classifiers \cite{pedregosa2011} covering local, linear, kernel, and non-linear methods: distance-weighted $k$-nearest neighbours \cite{cover1967} ($k = 5$, cosine metric), L2-regularised logistic regression ($C = 1$) as a linear probe, a radial-basis-function support vector machine \cite{cortes1995} ($C = 2$), and a two-hidden-layer multilayer perceptron (256 and 128 units). Except for cosine kNN, input features are standardised strictly using training-fold statistics. Holding classifier hyperparameters fixed ensure that performance differences mostly reflect representation quality rather than tuning effort, while keeping an extensible interface for future models.
 
 \paragraph{Classification metrics.}
 As specified in Section~\ref{subsec:sistem_analizi}, the primary metric is Macro-F1, the unweighted mean of the per-class F1 scores, which gives rare and common cell types equal weight. In addition, threshold-independent discrimination is measured by multi-class one-vs-rest (OvR) Macro and Weighted ROC-AUC (area under the receiver operating characteristic curve), accompanied by Macro-Average and per-class ROC curves constructed from pooled out-of-fold probability estimates. Accuracy, balanced accuracy, per-class F1/AUC scores, and confusion matrices are reported as supporting information.
 
 \paragraph{Label-free evaluation.}
-To assess the structure of the representations independently of a trained classifier, cluster and integration metrics are computed on L2-normalised representations following the scIB benchmark \cite{luecken2022}. Biological conservation is measured by the adjusted Rand index (ARI) \cite{hubert1985} and normalised mutual information (NMI) between the cell type labels and $k$-means clusters with $k$ equal to the number of cell types, and by the cell type silhouette width (ASW) \cite{rousseeuw1987}; their mean is denoted AvgBIO. Batch mixing is measured by the batch silhouette width within cell types, graph connectivity, and the normalised integration local inverse Simpson's index (iLISI) \cite{korsunsky2019}; their mean is denoted AvgBatch. The overall score is $0.6\,\text{AvgBIO} + 0.4\,\text{AvgBatch}$, as in scIB \cite{luecken2022}.
+Separate from supervised classification, we also measure the quality of the L2-normalised embeddings directly using the scIB evaluation suite \cite{luecken2022}. Biological conservation (AvgBIO) averages three scores: adjusted Rand index (ARI) \cite{hubert1985} and normalised mutual information (NMI) comparing ground-truth labels against $k$-means clusters ($k$ equal to the class count), together with scaled cell-type average silhouette width (ASW) \cite{rousseeuw1987}. Technical batch mixing (AvgBatch) averages within-cell-type batch ASW, symmetric $k$-NN graph connectivity, and the normalised integration local inverse Simpson's index (iLISI) \cite{korsunsky2019}. Following the standard scIB weighting \cite{luecken2022}, the overall integration score is defined as $0.6\,\text{AvgBIO} + 0.4\,\text{AvgBatch}$.
 
 \paragraph{Additional analyses and extension.}
-The same stored representations support further analyses without new extraction runs. These include training on fractions of the training cells to measure data efficiency, training on control cells and testing on stimulated cells (and the reverse) in the Kang dataset, and examining marker gene expression in misclassified cells. The protocol is designed so that new comparison methods, such as other foundation models or integration methods, can be added as further entries in the representation store and evaluated with the same folds, classifiers, and metrics. Fine-tuning experiments will use the same folds so that their results remain comparable with the frozen-representation results.
+Persisting embeddings in a uniform store enables downstream stress tests without re-running model inference, including low-data learning curves across training subfractions, cross-condition generalisation between control and interferon-$\beta$-stimulated cells in Kang PBMC, and marker-gene inspection of misclassified populations. Because the evaluation suite depends exclusively on aligned representation matrices, newly introduced foundation models, batch-correction methods, or fine-tuned checkpoints can be incorporated directly and assessed on identical folds, probes, and metrics.
 
 % =====================================================================
 %   BÖLÜM-4: DENEYSEL SONUÇLAR
@@ -759,8 +750,9 @@ The same stored representations support further analyses without new extraction 
 \newpage
 \section{Experimental Results}
 \label{sec:sonuclar}
+\markboth{Experimental Results}{}
 
-\subsection{Performance Analysis: Core Three-Tissue Benchmark}
+\subsection{Performance Analysis}
 \label{subsec:performans_analizi}
 Table~\ref{tab:core_results} summarises the best leave-one-group-out (LOGO) Macro-F1 and multi-class one-vs-rest (OvR) Macro ROC-AUC achieved across the four classifiers (kNN-5, LogReg, SVM-RBF, MLP) for all seven foundation models and five baseline/generative representations on the three core tissues (Kang PBMC, Human Lung, and Human Pancreas). Figure~\ref{fig:roc_combined} displays the corresponding Macro-Average OvR ROC curves across all three tissues.
 
@@ -768,12 +760,14 @@ Table~\ref{tab:core_results} summarises the best leave-one-group-out (LOGO) Macr
 \centering
 \caption{Best LOGO Macro-F1 and Macro OvR ROC-AUC across the three core 2,000-cell benchmarks}
 \label{tab:core_results}
-\small
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xcccccc@{}}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X*{6}{>{\centering\arraybackslash}p{1.28cm}}@{}}
 \toprule
-& \multicolumn{2}{c}{\textbf{Kang PBMC (8 donors)}} & \multicolumn{2}{c}{\textbf{Human Lung (12 donors)}} & \multicolumn{2}{c}{\textbf{Human Pancreas (9 tech.)}} \\
+& \multicolumn{2}{c}{\shortstack{\textbf{Kang PBMC}\\\scriptsize (8 donors)}} & \multicolumn{2}{c}{\shortstack{\textbf{Human Lung}\\\scriptsize (12 donors)}} & \multicolumn{2}{c}{\shortstack{\textbf{Human Pancreas}\\\scriptsize (9 technologies)}} \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
-\textbf{Representation} & \textbf{Macro-F1} & \textbf{ROC-AUC} & \textbf{Macro-F1} & \textbf{ROC-AUC} & \textbf{Macro-F1} & \textbf{ROC-AUC} \\
+\textbf{Representation} & \textbf{F1} & \textbf{AUC} & \textbf{F1} & \textbf{AUC} & \textbf{F1} & \textbf{AUC} \\
 \midrule
 Raw Counts (unmodified) & 0.8001 & 0.9692 & 0.7398 & 0.9345 & 0.8863 & 0.9542 \\
 Log1p + SVD (50D) & 0.9404 & 0.9969 & 0.7675 & 0.9852 & \textbf{0.9524} & \textbf{0.9984} \\
@@ -799,22 +793,100 @@ scBERT (best pooling) & 0.6561 & 0.9684 & 0.4797 & 0.8753 & 0.6070 & 0.9421 \\
 \label{fig:roc_combined}
 \end{figure}
 
-Three key findings emerge from Table~\ref{tab:core_results} and Figure~\ref{fig:roc_combined}:
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{assets/lung_2000_roc_by_classifier.pdf}
+\caption{Classifier-stratified (kNN-5, LogReg, SVM-RBF, MLP) Macro-Average OvR ROC curves on Human Lung (12 donors), demonstrating how downstream probe choice affect representation rankings.}
+\label{fig:roc_lung_by_clf}
+\end{figure}
+
+Three key findings emerge from Table~\ref{tab:core_results} and Figures~\ref{fig:roc_combined}--\ref{fig:roc_lung_by_clf} (on Kang PBMC, per-class OvR ROC-AUC for the top model, Geneformer V2 + MLP, ranges from 0.9914 for CD8 T cells to 0.9999 for B cells):
 \begin{enumerate}[leftmargin=*,itemsep=3pt]
-  \item \textbf{Unmodified raw counts form a clear lower bound:} Leaving the count matrix untouched yields substantially weaker classification and clustering performance (e.g.\ Macro-F1 of 0.8001 on Kang and 0.7398 on Lung, with SVM-RBF collapsing to 0.3803 on Kang and 0.1232 on Pancreas due to library-size and technology scale differences). Even simple log-normalisation with SVD improves Macro-F1 by $+0.14$ on Kang and $+0.07$ on Pancreas.
-  \item \textbf{Foundation model advantage is tissue- and task-dependent:} On the donor-heterogeneous Human Lung dataset containing rare cell types, zero-shot foundation models (\textbf{scGPT} 0.8588, \textbf{Geneformer V2} 0.8477, \textbf{scFoundation} 0.8306, \textbf{CellPLM} 0.8299) outperform all classical baselines by $+6$ to $+9$ Macro-F1 points. On Kang PBMC, top foundation models match or slightly exceed Log1p+SVD (0.9418 vs.\ 0.9404). On Human Pancreas with nine sequencing technologies, Log1p+SVD (0.9524) remains strongest without batch correction, while scFoundation (0.9198) and scVI (0.9129) lead among neural representations.
-  \item \textbf{Scale matters within the same architecture:} Comparing Geneformer V1 (10M parameters, 30M-cell corpus) against Geneformer V2 (104M parameters, 104M-cell corpus) shows consistent gains of $+0.095$ (Kang), $+0.176$ (Lung), and $+0.236$ (Pancreas) Macro-F1.
+  \item \textbf{Unmodified raw counts form a clear lower bound:} Leaving the count matrix untouched yields substantially weaker classification and clustering performance (Macro-F1 of 0.8001 on Kang and 0.7398 on Lung; SVM-RBF collapses to 0.3803 on Kang and 0.1232 on Pancreas due to library-size and sequencing-technology scale differences). Even simple log-normalisation with SVD improves Macro-F1 by $+0.140$ on Kang and $+0.066$ on Pancreas, confirming the necessity of appropriate transcriptomic representation.
+  \item \textbf{Foundation model advantage is tissue- and task-dependent:} On the donor-heterogeneous Human Lung dataset containing rare cell types (such as lymphatic endothelial cells at 0.8\% prevalence), zero-shot foundation models (\textbf{scGPT} 0.8588, \textbf{Geneformer V2} 0.8477, \textbf{scFoundation} 0.8306, \textbf{CellPLM} 0.8299) outperform all classical baselines by $+6$ to $+9$ Macro-F1 points. On Kang PBMC, top foundation models match or slightly exceed Log1p+SVD (0.9418 vs.\ 0.9404), whereas on Human Pancreas with nine sequencing technologies, Log1p+SVD (0.9524) remains strongest without batch correction, while scFoundation (0.9198) and scVI (0.9129) lead among neural representations.
+  \item \textbf{Pretraining scale strongly impacts zero-shot quality:} Comparing Geneformer V1 (10M parameters, 30M-cell corpus) against Geneformer V2 (104M parameters, 104M-cell corpus) reveals consistent gains of $+0.095$ (Kang), $+0.176$ (Lung), and $+0.236$ (Pancreas) Macro-F1, while scBERT without fine-tuning lags across all pooling strategies due to the absence of a pretrained cell-level token.
 \end{enumerate}
 
-\subsection{Comparative Analysis: Harmony Batch Correction and Extended Datasets}
+\paragraph{Label-free biological conservation and batch integration (scIB).}
+To check how well the embeddings separate cell types and mix batches without training a classifier, Table~\ref{tab:scib_core} shows the scIB biological conservation score ($\text{AvgBIO}$) and overall integration score ($\text{Overall} = 0.6\,\text{AvgBIO} + 0.4\,\text{AvgBatch}$) across the three core tissues. Batch-aware \textbf{scVI} achieves the strongest label-free integration on Human Lung (0.6834) and among normalised methods on Human Pancreas (0.6710), while \textbf{Log1p+SVD} (0.6645) and \textbf{Harmony (HVG+PCA)} (0.6627) lead on Kang PBMC. Among zero-shot foundation models, \textbf{scFoundation} and \textbf{Geneformer V2} consistently give the highest label-free biological conservation. Note that L2-normalised raw counts score surprisingly high on Pancreas in scIB (0.6748) mainly because L2 normalisation removes library-size scale differences between technologies in distance calculations, while classifiers like SVM-RBF still struggle on raw counts.
+
+\begin{table}[htbp]
+\centering
+\caption{Label-free scIB biological conservation ($\text{AvgBIO}$) and overall score ($\text{Overall}$) across the three core benchmarks}
+\label{tab:scib_core}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X*{6}{>{\centering\arraybackslash}p{1.28cm}}@{}}
+\toprule
+& \multicolumn{2}{c}{\shortstack{\textbf{Kang PBMC}\\\scriptsize (8 donors)}} & \multicolumn{2}{c}{\shortstack{\textbf{Human Lung}\\\scriptsize (12 donors)}} & \multicolumn{2}{c}{\shortstack{\textbf{Human Pancreas}\\\scriptsize (9 technologies)}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+\textbf{Representation} & \textbf{AvgBIO} & \textbf{Overall} & \textbf{AvgBIO} & \textbf{Overall} & \textbf{AvgBIO} & \textbf{Overall} \\
+\midrule
+Raw Counts (L2-norm) & 0.3891 & 0.5509 & 0.2629 & 0.4072 & \textbf{0.6854} & \textbf{0.6748} \\
+Log1p + SVD (50D) & \textbf{0.5703} & \textbf{0.6645} & 0.5471 & 0.5872 & 0.4694 & 0.5022 \\
+HVG + PCA (50D) & 0.5486 & 0.6526 & 0.5072 & 0.5520 & 0.4176 & 0.4718 \\
+Autoencoder (64D) & 0.5412 & 0.6583 & 0.4732 & 0.5585 & 0.4738 & 0.5381 \\
+Harmony (HVG+PCA) & 0.5488 & 0.6627 & 0.5765 & 0.6385 & 0.5468 & 0.6081 \\
+scVI (30D, batch-aware) & 0.5425 & 0.6518 & \textbf{0.6395} & \textbf{0.6834} & 0.6628 & 0.6710 \\
+\midrule
+scGPT & 0.4911 & 0.6154 & 0.5527 & 0.5918 & 0.4087 & 0.4908 \\
+Geneformer V2 104M & 0.5024 & 0.6273 & 0.5467 & 0.6061 & 0.3802 & 0.4427 \\
+Geneformer V1 10M & 0.4165 & 0.5734 & 0.2771 & 0.4129 & 0.1848 & 0.3265 \\
+scFoundation & 0.5613 & 0.6510 & 0.5671 & 0.6028 & 0.4582 & 0.5152 \\
+CellPLM (85M) & 0.4920 & 0.6048 & 0.5219 & 0.5631 & 0.4463 & 0.4928 \\
+GenePT & 0.3817 & 0.5534 & 0.3538 & 0.4853 & 0.2899 & 0.4165 \\
+scBERT (best pooling) & 0.2807 & 0.4307 & 0.1563 & 0.2954 & 0.2025 & 0.3359 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Comparative Analysis}
 \label{subsec:karsilastirmali_analiz}
+
 \paragraph{Systematic Harmony batch correction across all representations.}
-To answer whether batch correction improves downstream performance, Harmony \cite{korsunsky2019} was applied systematically to every baseline and foundation-model representation across the multi-batch datasets (Figures~\ref{fig:harmony_lung} and~\ref{fig:harmony_pancreas}). The impact depends strongly on the strength and balance of the underlying batch effect:
+To evaluate whether batch correction improves downstream performance, Harmony \cite{korsunsky2019} was applied systematically to every baseline and foundation-model representation across the multi-batch datasets (Table~\ref{tab:harmony_summary}; Figures~\ref{fig:harmony_kang}--\ref{fig:harmony_pancreas}). The observed effect depends directly on the severity and compositional balance of the batch structure:
 \begin{itemize}[leftmargin=*,itemsep=2pt]
-  \item \textbf{Strong technology batch effect (Human Pancreas, 9 technologies):} Harmony produces large gains in both integration and classification, raising overall scIB by up to $+0.193$ (Log1p+SVD), $+0.136$ (HVG+PCA), $+0.089$ (scFoundation), and $+0.058$ (scVI), while improving supervised Macro-F1 for CellPLM ($0.7943 \rightarrow 0.8634$, $+0.069$), Autoencoder ($+0.035$), scVI ($+0.033$), HVG+PCA ($+0.025$), and scGPT ($+0.018$).
-  \item \textbf{Moderate donor effect (Human Lung, 12 donors):} Harmony increases overall scIB across nearly all methods ($+0.022$ to $+0.087$) and boosts supervised Macro-F1 for scVI ($+0.068$), Log1p+SVD ($+0.066$), Raw Counts ($+0.043$), HVG+PCA ($+0.026$), and scFoundation ($+0.011$).
-  \item \textbf{Weak donor effect or unbalanced batch composition (Kang PBMC and Tabula Sapiens Liver):} Harmony still increases local batch mixing (iLISI), but can over-correct biological boundaries and reduce supervised Macro-F1 by $0.02$--$0.05$ on already well-aligned representations (Kang) or when donors differ sharply in cell-type composition (TS Liver).
+  \item \textbf{Strong technology batch effect (Human Pancreas, 9 technologies):} Harmony delivers major gains in both integration and classification, raising overall scIB by $+0.193$ (Log1p+SVD), $+0.136$ (HVG+PCA), $+0.089$ (scFoundation), and $+0.058$ (scVI), while improving supervised Macro-F1 for CellPLM ($0.7943 \rightarrow 0.8634$, $+0.069$), Autoencoder ($+0.035$), scVI ($+0.033$), HVG+PCA ($+0.025$), scGPT ($+0.018$), and scFoundation ($+0.016$).
+  \item \textbf{Moderate donor effect (Human Lung, 12 donors):} Harmony improves overall scIB across almost every representation ($+0.022$ to $+0.087$) and boosts supervised Macro-F1 for scVI ($+0.068$), Log1p+SVD ($+0.066$), Raw Counts ($+0.043$), HVG+PCA ($+0.026$), scFoundation ($+0.011$), and Geneformer V2 ($+0.006$).
+  \item \textbf{Weak donor effect or unbalanced batch composition (Kang PBMC and Tabula Sapiens Liver):} Harmony still increases local batch mixing (iLISI), but over-corrects subtle biological boundaries on already well-aligned embeddings (Kang: $-0.027$ to $-0.054$ Macro-F1 on top models) or when donors differ sharply in cell-type proportions (TS Liver).
 \end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Change ($\Delta = \text{After} - \text{Before}$) in Best Macro-F1 and Overall scIB after applying Harmony to each representation}
+\label{tab:harmony_summary}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X*{6}{>{\centering\arraybackslash}p{1.28cm}}@{}}
+\toprule
+& \multicolumn{2}{c}{\shortstack{\textbf{Kang PBMC}\\\scriptsize (weak donor)}} & \multicolumn{2}{c}{\shortstack{\textbf{Human Lung}\\\scriptsize (12 donors)}} & \multicolumn{2}{c}{\shortstack{\textbf{Human Pancreas}\\\scriptsize (9 technologies)}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+\textbf{Representation} & \textbf{$\Delta$ F1} & \textbf{$\Delta$ scIB} & \textbf{$\Delta$ F1} & \textbf{$\Delta$ scIB} & \textbf{$\Delta$ F1} & \textbf{$\Delta$ scIB} \\
+\midrule
+Raw Counts & $+0.0414$ & $-0.0037$ & $+0.0432$ & $-0.0107$ & $-0.0975$ & $-0.0228$ \\
+Log1p + SVD (50D) & $-0.0401$ & $-0.0055$ & $+0.0661$ & $+0.0505$ & $+0.0021$ & $+0.1932$ \\
+HVG + PCA (50D) & $-0.0438$ & $+0.0101$ & $+0.0264$ & $+0.0865$ & $+0.0254$ & $+0.1363$ \\
+Autoencoder (64D) & $-0.0098$ & $-0.0005$ & $+0.0102$ & $+0.0797$ & $+0.0352$ & $+0.1235$ \\
+scVI (30D) & $-0.0429$ & $+0.0057$ & $+0.0680$ & $+0.0218$ & $+0.0327$ & $+0.0582$ \\
+\midrule
+scGPT & $-0.0544$ & $+0.0200$ & $-0.0036$ & $+0.0694$ & $+0.0178$ & $+0.0554$ \\
+Geneformer V2 104M & $-0.0490$ & $+0.0067$ & $+0.0064$ & $+0.0645$ & $-0.0571$ & $+0.0110$ \\
+scFoundation & $-0.0274$ & $-0.0080$ & $+0.0105$ & $+0.0835$ & $+0.0163$ & $+0.0891$ \\
+CellPLM (85M) & $-0.0449$ & $-0.0215$ & $-0.0183$ & $+0.0492$ & $+0.0691$ & $+0.0401$ \\
+GenePT & $-0.0908$ & $-0.0426$ & $-0.0238$ & $-0.1075$ & $-0.0752$ & $-0.0283$ \\
+scBERT (mean detected) & $+0.0902$ & $+0.0143$ & $+0.2117$ & $+0.0315$ & $+0.0985$ & $+0.0487$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{assets/kang_2000_harmony_impact.pdf}
+\caption{Before vs.\ after Harmony batch correction across all representation on Kang PBMC (8 donors, mild batch effect).}
+\label{fig:harmony_kang}
+\end{figure}
 
 \begin{figure}[htbp]
 \centering
@@ -830,19 +902,44 @@ To answer whether batch correction improves downstream performance, Harmony \cit
 \label{fig:harmony_pancreas}
 \end{figure}
 
+\paragraph{Representation fusion and cross-condition robustness.}
+Table~\ref{tab:fusion_summary} compares the learnable weighted fusion architecture (Section~\ref{subsubsec:fusion}) against the best single foundation model and direct concatenation. Combining scGPT, Geneformer V2, and scFoundation through learnable softmax weights consistently outperform every single foundation model across all three tissues, with the largest gain on Human Lung ($0.8588 \rightarrow 0.9011$, $+0.0423$ Macro-F1). Adding the local Autoencoder further improves Human Pancreas ($0.9198 \rightarrow 0.9401$, $+0.0203$). Moreover, in the Kang interferon-$\beta$ cross-condition shift test (training on control cells and testing on stimulated cells, and vice versa), pretrained Geneformer V2 ($0.9177$ / $0.9103$ Macro-F1) and scFoundation ($0.9170$ / $0.9150$ via kNN-5) show substantially stronger domain invariance than the local Autoencoder ($0.7394$ / $0.6360$).
+
+\begin{table}[htbp]
+\centering
+\caption{LOGO Macro-F1 comparison of single foundation models, concatenation, and learnable weighted fusion}
+\label{tab:fusion_summary}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X*{3}{>{\centering\arraybackslash}p{2.3cm}}@{}}
+\toprule
+\textbf{Method} & \textbf{Kang PBMC} & \textbf{Human Lung} & \textbf{Human Pancreas} \\
+\midrule
+Best single foundation model & 0.9418 & 0.8588 & 0.9198 \\
+Concat (scFoundation + Geneformer V2) & 0.9425 & 0.8775 & 0.9281 \\
+Concat (scGPT + Geneformer V2 + scFoundation) & 0.9370 & 0.8827 & 0.9255 \\
+Learnable Weighted Fusion (3 FMs) & \textbf{0.9450} & \textbf{0.9011} & 0.9333 \\
+Learnable Weighted Fusion (AE + 3 FMs) & 0.9429 & 0.8857 & \textbf{0.9401} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
 \paragraph{Extended datasets and 68k scalability benchmark.}
-Table~\ref{tab:extended_results} reports results on the three additional datasets: Tabula Sapiens Liver (2,000 cells, 3 donor$\times$method batches), scIB Human Immune (2,000 cells, 10 batches, 16 classes), and the full 65,877-cell PBMC 68k dataset (evaluated with stratified 5-fold CV; ROC curves in Figure~\ref{fig:roc_pbmc68k}). On the full 65,877-cell PBMC 68k benchmark, \textbf{CellPLM} achieves the highest Macro-F1 (0.4987) and Macro OvR ROC-AUC (0.8924), outperforming all classical and neural baselines while completing embedding extraction in 132 seconds on CPU. On scIB Human Immune, Harmony again improves overall scIB across all methods (e.g.\ HVG+PCA $+0.080$, Log1p+SVD $+0.045$, CellPLM $+0.037$).
+Table~\ref{tab:extended_results} reports performance on the three extended datasets: Tabula Sapiens Liver (2,000 cells, 3 donor$\times$method batches), scIB Human Immune (2,000 cells, 10 batches, 16 classes), and the full 65,877-cell PBMC 68k dataset (stratified 5-fold CV). Figure~\ref{fig:roc_extended} shows the Macro-Average OvR ROC curves across all three extended datasets. On the full 65,877-cell PBMC 68k benchmark—which requires separating closely related T-cell subpopulations at atlas scale—\textbf{CellPLM (85M)} achieves the highest Macro-F1 (0.4987) and Macro OvR ROC-AUC (0.8924), surpassing all classical and neural baselines while completing inference in 132 seconds on CPU. On scIB Human Immune, Harmony improves overall scIB across every method (HVG+PCA $+0.080$, Log1p+SVD $+0.045$, Geneformer V1 $+0.041$, CellPLM $+0.037$, Autoencoder $+0.025$), confirming its integration benefit across multi-study immune cohorts; conversely, on Tabula Sapiens Liver, where the three donor$\times$method batches differ sharply in cell-type composition, Harmony raises local mixing (iLISI) while reducing overall scIB by $0.011$--$0.026$ and Macro-F1 across methods.
 
 \begin{table}[htbp]
 \centering
 \caption{Best Macro-F1 and Macro OvR ROC-AUC on the three extended benchmark datasets}
 \label{tab:extended_results}
-\small
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xcccccc@{}}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X*{6}{>{\centering\arraybackslash}p{1.28cm}}@{}}
 \toprule
-& \multicolumn{2}{c}{\textbf{TS Liver (2k, 3 batches)}} & \multicolumn{2}{c}{\textbf{scIB Immune (2k, 10 batches)}} & \multicolumn{2}{c}{\textbf{PBMC 68k (65,877 cells)}} \\
+& \multicolumn{2}{c}{\shortstack{\textbf{TS Liver}\\\scriptsize (2k, 3 batches)}} & \multicolumn{2}{c}{\shortstack{\textbf{scIB Immune}\\\scriptsize (2k, 10 batches)}} & \multicolumn{2}{c}{\shortstack{\textbf{PBMC 68k}\\\scriptsize (65,877 cells)}} \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
-\textbf{Representation} & \textbf{Macro-F1} & \textbf{ROC-AUC} & \textbf{Macro-F1} & \textbf{ROC-AUC} & \textbf{Macro-F1} & \textbf{ROC-AUC} \\
+\textbf{Representation} & \textbf{F1} & \textbf{AUC} & \textbf{F1} & \textbf{AUC} & \textbf{F1} & \textbf{AUC} \\
 \midrule
 Raw Counts (unmodified) & 0.2452 & 0.6514 & 0.6417 & 0.9106 & 0.4246 & 0.8094 \\
 Log1p + SVD (50D) & \textbf{0.4633} & 0.8419 & \textbf{0.8281} & 0.9770 & 0.4400 & 0.8544 \\
@@ -856,9 +953,9 @@ Geneformer V1 10M & 0.3689 & 0.7937 & 0.6588 & 0.9572 & 0.4547 & 0.8587 \\
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.72\linewidth]{assets/pbmc68k_full_roc_macro_best.pdf}
-\caption{Macro-Average OvR ROC curves on the full 65,877-cell PBMC 68k dataset (Stratified 5-Fold CV).}
-\label{fig:roc_pbmc68k}
+\includegraphics[width=\linewidth]{assets/combined_roc_extended.pdf}
+\caption{Macro-Average OvR ROC curves across the three extended benchmark datasets: Tabula Sapiens Liver (2,000 cells), scIB Human Immune (2,000 cells), and full PBMC 68k (65,877 cells).}
+\label{fig:roc_extended}
 \end{figure}
 
 % =====================================================================
@@ -867,7 +964,49 @@ Geneformer V1 10M & 0.3689 & 0.7937 & 0.6588 & 0.9572 & 0.4547 & 0.8587 \\
 \newpage
 \section{Conclusion and Discussion}
 \label{sec:sonuc_tartisma}
-This study established a reproducible, leak-free benchmark comparing seven pretrained single-cell foundation models (scGPT, Geneformer V2 104M, Geneformer V1 10M, scFoundation, scBERT, GenePT, and CellPLM) against unmodified raw counts, classical linear projections, a neural autoencoder, and scVI across six human scRNA-seq datasets spanning up to 65,877 cells. Our findings confirm that zero-shot foundation models are not universally superior to well-normalised classical baselines, but provide substantial gains in rare-class discrimination (Human Lung) and fine-grained large-scale immune subtyping (PBMC 68k with CellPLM). Furthermore, systematic Harmony batch correction across all representations demonstrates that batch alignment improves both integration and classification when technical variation is strong (Pancreas and Lung), whereas it can over-correct biological signal when batches are already well mixed (Kang) or compositionally unbalanced (Tabula Sapiens Liver). Finally, all datasets, models, ROC-AUC metrics, and interactive analyses are integrated into a unified local web platform for repeatable evaluation.
+\markboth{Conclusion and Discussion}{}
+
+\subsection{Summary of Key Findings}
+\label{subsec:ozet_bulgular}
+This study designed, implemented, and evaluated a leak-free, reproducible benchmarking framework for single-cell RNA-seq cell representations spanning seven pretrained foundation models (scGPT, Geneformer V2 104M, Geneformer V1 10M, scFoundation, scBERT, GenePT, and CellPLM) alongside unmodified raw counts, classical linear projections (Log1p+SVD, HVG+PCA), a task-agnostic neural Autoencoder, and batch-aware/inductive scVI across six human datasets ranging from 2,000 to 65,877 cells. Evaluating every representation across four distinct classifier families (kNN-5, LogReg, SVM-RBF, MLP), threshold-independent multi-class ROC-AUC and ROC curves, scIB label-free integration metrics, and systematic Harmony batch correction yielded five central conclusions:
+
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item \textbf{Unmodified counts are insufficient, yet simple baselines remain formidable:} Directly feeding raw integer counts into downstream models expose classifiers to library-size and cross-technology scaling artefacts, producing the lowest Macro-F1 and ROC-AUC across nearly all benchmarks. Normalised linear projections (Log1p+SVD and HVG+PCA) immediately recover most of the signal and remain highly competitive—even ranking first on the multi-technology Human Pancreas and scIB Human Immune benchmarks when evaluated without batch alignment. This corroborates recent independent audits \cite{boiarsky2024,kedzierska2025} showing that zero-shot foundation models do not automatically dominate well-engineered classical baselines.
+  \item \textbf{Foundation models excel under biological heterogeneity, rare classes, perturbation shifts, and fine-grained atlas scale:} The clearest advantages of pretrained foundation models appear precisely where linear projections lose discriminative power: rare-cell classification across twelve donors in Human Lung ($+6$ to $+9$ Macro-F1 over classical baselines), cross-condition generalisation under interferon-$\beta$ perturbation in Kang PBMC ($>0.91$ vs.\ $0.64$--$0.74$ Macro-F1 for a local Autoencoder), and fine-grained immune subtyping on the full 65,877-cell PBMC 68k dataset where CellPLM leads both Macro-F1 (0.4987) and Macro ROC-AUC (0.8924).
+  \item \textbf{Model architecture, pretraining scale, and pooling govern zero-shot utility:} Within the Geneformer family, scaling from V1 (10M parameters, 30M cells) to V2 (104M parameters, 104M cells) improves Macro-F1 by $+0.095$ to $+0.236$ across all three core tissues. Conversely, scBERT—which was designed for supervised fine-tuning and lacks a pretrained cell token—consistently underperforms in zero-shot mode regardless of pooling strategy. GenePT, relying solely on literature-derived text embeddings weighted by expression, captures broad lineage structure (ROC-AUC $0.957$--$0.993$) but trails transcriptomically pretrained transformers on fine-grained Macro-F1.
+  \item \textbf{Harmony batch correction helps when technical variation is strong, but can over-correct otherwise:} Applying Harmony across all representations demonstrated that batch correction is neither universally beneficial nor universally harmful. Under strong cross-technology variation (Pancreas) or substantial donor heterogeneity (Lung, scIB Immune), Harmony reliably raises overall scIB scores ($+0.02$ to $+0.19$) and frequently improves supervised Macro-F1 (e.g.\ CellPLM $+0.069$ on Pancreas; scVI $+0.068$ and Log1p+SVD $+0.066$ on Lung). When technical batch effects are mild (Kang PBMC) or when batches have strongly unbalanced cell-type compositions (Tabula Sapiens Liver), however, aggressive mixing raises iLISI at the cost of blurring biological boundaries and lowering Macro-F1.
+  \item \textbf{Learnable weighted fusion outperforms every individual foundation model:} Combining complementary foundation models (scGPT, Geneformer V2, and scFoundation) through a lightweight, leak-free projection and softmax weighting module consistently surpasses the best single foundation model across all three core tissues, reaching 0.9450 on Kang PBMC, 0.9011 on Human Lung ($+0.0423$), and 0.9401 on Human Pancreas ($+0.0203$ when paired with Autoencoder).
+\end{enumerate}
+
+\subsection{Practical Guidelines for Researchers and Practitioners}
+\label{subsec:pratik_oneriler}
+From an engineering and bioinformatics perspective, the experimental results translate into actionable recommendations for choosing cell representations under realistic laboratory budgets:
+\begin{itemize}[leftmargin=*,itemsep=3pt]
+  \item \textbf{Always benchmark against normalised SVD/PCA and raw counts first:} Because Log1p+SVD takes seconds on CPU and achieves $>0.94$ Macro-F1 on well-separated tissues, any deep or pretrained pipeline should justify its computational overhead against this reference.
+  \item \textbf{Prefer lightweight zero-shot foundation models when speed and scale matter:} CellPLM (85M) extracted embeddings for all 65,877 PBMC 68k cells in approximately two minutes on CPU while achieving the top score on that benchmark, whereas Geneformer V2 and scFoundation provide peak accuracy on smaller multi-donor tissues when GPU inference is available.
+  \item \textbf{Apply Harmony selectively based on batch diagnostics:} Practitioners should inspect batch mixing (e.g.\ iLISI and cross-batch kNN purity) and verify compositional balance before applying Harmony. In multi-technology integration (such as 10x combined with Smart-seq2 or CEL-Seq2), applying Harmony to foundation or latent embeddings yields substantial integration gains; in single-technology cohorts with mild donor variation, uncorrected representations or inductive scVI are safer choices.
+  \item \textbf{Evaluate with multiple classifier probes and threshold-free metrics:} Reporting only kNN accuracy or a single linear probe can reverse model rankings (for example, Geneformer V2 lags in kNN-5 on Kang PBMC but leads under SVM-RBF and MLP). Combining Macro-F1 with Macro OvR ROC-AUC and ROC curves separates calibration/threshold issues from true geometric separability.
+\end{itemize}
+
+\subsection{Threats to Validity and Limitations}
+\label{subsec:sinirliliklar}
+Several methodological and resource limitations must be considered when interpreting these findings:
+\begin{itemize}[leftmargin=*,itemsep=3pt]
+  \item \textbf{Subsampling vs.\ full-atlas scale:} While PBMC 68k was evaluated at full scale (65,877 cells), the other five benchmarks used stratified 2,000-cell subsets to keep multi-model extraction and 8--12 fold cross-validation tractable across consumer GPUs. Although largest-remainder stratification preserves batch and class proportions, extremely rare cell populations have small absolute test counts, increasing fold-level F1 variance.
+  \item \textbf{Zero-shot scope vs.\ task-specific fine-tuning:} All foundation models in this report were evaluated as frozen zero-shot feature extractors. Models explicitly designed for supervised fine-tuning (notably scBERT, and to a lesser extent scGPT and Geneformer) may achieve substantially higher accuracy when their weights are adapted to target labels.
+  \item \textbf{Transductive nature of Harmony:} Harmony aligns batches using all cells' expression vectors simultaneously (without using cell-type labels). Consequently, our supervised before-versus-after Harmony study measures transductive batch alignment rather than strictly inductive generalisation to unseen single samples, and is therefore reported separately from leak-free LOGO benchmarks.
+  \item \textbf{Heterogeneous hardware and partial model coverage on extended datasets:} Initial 2,000-cell foundation model extractions were conducted on a 4~GB laptop GPU, while newly added models (Geneformer V1 10M) and full 68k PBMC evaluations used an 8~GB NVIDIA RTX 4060 GPU; absolute inference runtimes across phases should therefore be interpreted with hardware differences in mind. Furthermore, on the three newly added datasets (TS Liver, scIB Immune, and PBMC 68k), CellPLM and Geneformer V1 were evaluated alongside all classical and neural baselines, leaving full seven-model extraction on these three cohorts for subsequent runs.
+\end{itemize}
+
+\subsection{Future Work}
+\label{subsec:gelecek_calismalar}
+Building on the modular storage format and the local interactive web platform developed in this project, four directions are planned for future extensions:
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item \textbf{Parameter-efficient fine-tuning (PEFT):} Evaluating LoRA and adapter-based fine-tuning \cite{he2026scpeft} for scGPT, Geneformer V2, and scBERT under the exact same LOGO folds to quantify the trade-off between fine-tuning cost and zero-shot fusion gains.
+  \item \textbf{Completing cross-atlas model coverage:} Extending all seven foundation models plus additional architectures such as Universal Cell Embeddings (UCE) and scPrint to the Tabula Sapiens, scIB Human Immune, and PBMC 68k benchmarks, as well as disease-perturbation cohorts such as Multiple Sclerosis.
+  \item \textbf{Cell-adaptive and uncertainty-aware fusion:} Extending the global softmax fusion weights in Eq.~\eqref{eq:fusion} to cell-level gating mechanisms that weight foundation models dynamically according to sequencing depth, gene vocabulary overlap, and batch shift, paired with calibrated prediction uncertainty.
+  \item \textbf{Multi-omic and spatial generalisation:} Leveraging architectures such as CellPLM that natively encode tissue microenvironments to extend the benchmark beyond dissociated scRNA-seq toward spatial transcriptomics and CITE-seq/ATAC-seq multi-modal datasets.
+\end{enumerate}
 
 % =====================================================================
 %   KAYNAKÇA
@@ -875,19 +1014,21 @@ This study established a reproducible, leak-free benchmark comparing seven pretr
 \newpage
 \renewcommand{\bibname}{References}
 \renewcommand{\refname}{References}
+\markboth{References}{}
 \bibliographystyle{unsrtnat}
 \bibliography{kaynaklar}
 
 % =====================================================================
 %   EKLER (İsteğe bağlı)
 % =====================================================================
-% Ara Rapor 1: Ekler finalde kullanılmak üzere korunur.
-\iffalse
 \newpage
 \appendix
 \section{Appendices}
-Project GitHub repository and video link/QR code.
+\markboth{Appendices}{}
+The complete source code, benchmark evaluation scripts, summary result tables, generated figures, and the local interactive comparison web application developed in this graduation thesis are publicly available in the project GitHub repository:
 
-\fi % Ekler sonu
+\begin{itemize}[leftmargin=*,itemsep=3pt]
+  \item \textbf{GitHub Repository:} \url{https://github.com/Celebimehmet34/BitirmeProje}
+\end{itemize}
 
 \end{document}
