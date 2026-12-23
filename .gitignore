@@ -69,3 +69,4 @@ work/model_input_validation.json
 
 # Web arayüzü çalışma verileri (yüklenen dosyalar, temsiller, sonuçlar)
 webapp/storage/
+work/cache/

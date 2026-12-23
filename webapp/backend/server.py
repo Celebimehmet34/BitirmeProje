@@ -19,6 +19,14 @@ from .jobs import manager
 app = FastAPI(title="Tek Hücre Temsil Karşılaştırma Arayüzü")
 
 
+@app.middleware("http")
+async def _no_cache_static(request, call_next):
+    resp = await call_next(request)
+    if request.url.path == "/" or request.url.path.endswith((".js", ".css", ".html")):
+        resp.headers["Cache-Control"] = "no-store, must-revalidate"
+    return resp
+
+
 def _err(exc: Exception, code: int = 400):
     raise HTTPException(status_code=code, detail=str(exc))
 
@@ -222,6 +230,154 @@ def delete_result(ds_id: str, rid: str):
     _meta_or_404(ds_id)
     dsm.delete_result(ds_id, rid)
     return {"ok": True}
+
+
+# ---------------------------------------------------------------- statistical significance (Page 10)
+
+@app.get("/api/significance/meta")
+def significance_meta(dataset_id: str | None = None):
+    import stat_significance as ss
+
+    builtins = []
+    for k in ss.ALL_6_KEYS:
+        info = ss.BUILTIN_TAG_MAP[k]
+        p = ss.WORK / f"{info['tag']}_oof_probs.npz"
+        if p.exists():
+            builtins.append({"key": k, "tag": info["tag"], "label": info["label"]})
+
+    active_info = None
+    if dataset_id:
+        try:
+            meta = dsm.load_meta(dataset_id)
+            cls_runs = sorted(
+                [r for r in meta.get("results", []) if r["analysis"] == "classification"],
+                key=lambda r: r["created"],
+                reverse=True,
+            )
+            oof_runs = []
+            for r in cls_runs:
+                try:
+                    full = dsm.load_result(dataset_id, r["id"])
+                    oof_file = (full.get("data") or {}).get("oof_preds_file")
+                    if oof_file and (dsm.dataset_dir(dataset_id) / "results" / oof_file).exists():
+                        oof_runs.append({
+                            "id": r["id"],
+                            "title": r["title"],
+                            "created": r["created"],
+                            "classifiers": (full.get("data") or {}).get("classifiers", CLASSIFIERS),
+                        })
+                except Exception:
+                    continue
+            builtin_fallback = dataset_id.replace("builtin_", "") if dataset_id.startswith("builtin_") else None
+            if builtin_fallback not in ss.BUILTIN_TAG_MAP:
+                builtin_fallback = None
+            active_info = {
+                "id": dataset_id,
+                "name": meta["name"],
+                "oof_runs": oof_runs,
+                "builtin_fallback": builtin_fallback,
+            }
+        except Exception:
+            active_info = None
+
+    return {
+        "builtin_datasets": builtins,
+        "classifiers": CLASSIFIERS,
+        "scopes": [
+            {"value": "6x6", "label": "6 Veri Seti × 6 Ortak Model"},
+            {"value": "3xall", "label": "3 Ana Doku × Tüm Modeller"},
+        ],
+        "metrics": [
+            {"value": "macro_f1", "label": "Makro F1"},
+            {"value": "roc_auc", "label": "Makro OvR ROC-AUC"},
+            {"value": "overall_scib", "label": "scIB Overall"},
+        ],
+        "active_dataset": active_info,
+    }
+
+
+@app.get("/api/significance/friedman")
+def significance_friedman(
+    scope: str = "6x6",
+    metric: str = "macro_f1",
+    classifier: str = "best",
+    alpha: float = 0.05,
+):
+    import stat_significance as ss
+
+    try:
+        return ss.compute_friedman_nemenyi(scope=scope, metric=metric, classifier=classifier, alpha=alpha, use_cache=True)
+    except Exception as exc:  # noqa: BLE001
+        _err(exc)
+
+
+@app.get("/api/significance/mcnemar")
+def significance_mcnemar(
+    source: str = "builtin",
+    dataset: str = "kang",
+    classifier: str = "LogReg",
+    correction: str = "holm",
+    result_id: str | None = None,
+):
+    import stat_significance as ss
+
+    if correction not in ("holm", "fdr_bh"):
+        correction = "holm"
+    try:
+        if source == "builtin":
+            return ss.mcnemar_from_builtin(dataset, classifier=classifier, correction=correction, use_cache=True)
+
+        # Active/custom webapp dataset
+        meta = _meta_or_404(dataset)
+        cls_runs = sorted(
+            [r for r in meta.get("results", []) if r["analysis"] == "classification"],
+            key=lambda r: r["created"],
+            reverse=True,
+        )
+        target_run = None
+        if result_id:
+            target_run = next((r for r in cls_runs if r["id"] == result_id), None)
+        else:
+            for r in cls_runs:
+                full = dsm.load_result(dataset, r["id"])
+                oof_file = (full.get("data") or {}).get("oof_preds_file")
+                if oof_file and (dsm.dataset_dir(dataset) / "results" / oof_file).exists():
+                    target_run = r
+                    break
+
+        if target_run is not None:
+            full = dsm.load_result(dataset, target_run["id"])
+            oof_file = (full.get("data") or {}).get("oof_preds_file")
+            if not oof_file:
+                raise ValueError("Seçilen sınıflandırma sonucunda OOF tahmin kaydı yok; lütfen Sayfa 3'te sınıflandırmayı yeniden çalıştırın.")
+            npz_path = dsm.dataset_dir(dataset) / "results" / oof_file
+            labels, preds_by_method, avail_clfs = ss.load_oof_preds_from_npz(npz_path, classifier)
+            if classifier not in avail_clfs and avail_clfs:
+                classifier = avail_clfs[0]
+                labels, preds_by_method, avail_clfs = ss.load_oof_preds_from_npz(npz_path, classifier)
+            kinds = {m: (meta.get("representations", {}).get(m) or {}).get("kind") for m in preds_by_method}
+            res = ss.compute_mcnemar_matrix(labels, preds_by_method, correction=correction, method_kinds=kinds)
+            res["source"] = "dataset_oof"
+            res["dataset_id"] = dataset
+            res["dataset_label"] = meta["name"]
+            res["result_id"] = target_run["id"]
+            res["classifier"] = classifier
+            res["available_classifiers"] = avail_clfs
+            return res
+
+        # Fallback for builtin_* registered datasets if classification hasn't been re-run inside webapp
+        if dataset.startswith("builtin_"):
+            bkey = dataset.replace("builtin_", "")
+            if bkey in ss.BUILTIN_TAG_MAP:
+                res = ss.mcnemar_from_builtin(bkey, classifier=classifier, correction=correction, use_cache=True)
+                res["note"] = "Aktif veri seti için hazır benchmark OOF olasılıkları kullanıldı."
+                return res
+
+        raise ValueError("Bu veri seti için henüz OOF tahmin kaydı bulunmuyor. Lütfen önce Sayfa 3 (Sınıflandırma) analizini çalıştırın.")
+    except HTTPException:
+        raise
+    except Exception as exc:  # noqa: BLE001
+        _err(exc)
 
 
 # ---------------------------------------------------------------- jobs

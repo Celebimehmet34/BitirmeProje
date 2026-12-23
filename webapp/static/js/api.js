@@ -32,6 +32,9 @@ export const api = {
   job: (jid, from = 0) => request("GET", `/api/jobs/${jid}?log_from=${from}`),
   jobs: (dsId) => request("GET", `/api/jobs${dsId ? `?dataset_id=${dsId}` : ""}`),
   cancelJob: (jid) => request("POST", `/api/jobs/${jid}/cancel`),
+  sigMeta: (dsId) => request("GET", `/api/significance/meta${dsId ? `?dataset_id=${encodeURIComponent(dsId)}` : ""}`),
+  sigFriedman: (q) => request("GET", `/api/significance/friedman?${new URLSearchParams(q).toString()}`),
+  sigMcNemar: (q) => request("GET", `/api/significance/mcnemar?${new URLSearchParams(q).toString()}`),
 
   // Multipart upload with progress callback (fetch has no upload progress).
   upload(url, formData, onProgress) {

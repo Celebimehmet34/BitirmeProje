@@ -6,6 +6,7 @@ work/analyze_bio_and_costs.py) and only adds method selection and
 JSON-friendly outputs for charts and tables.
 """
 
+import json
 import threading
 import time
 
@@ -126,6 +127,11 @@ def run_classification(ds_id: str, params: dict, ctx):
     classes = sorted(np.unique(dc.labels).tolist())
     ctx.log(f"{len(methods)} yöntem × {len(classifiers)} sınıflandırıcı, {len(folds)} kat (her katta bir {'katman' if dc.pseudo_batch else 'batch/donör'} test)")
     out = {}
+    oof_payload = {
+        "labels": np.asarray(dc.labels, dtype=str),
+        "classes": np.asarray(classes, dtype=str),
+    }
+    pred_map = {}
     for i, name in enumerate(methods):
         ctx.progress(i / len(methods), f"{name} değerlendiriliyor ({i + 1}/{len(methods)})")
         if dc.is_fold_baseline(name):
@@ -138,8 +144,12 @@ def run_classification(ds_id: str, params: dict, ctx):
             repr_name, matrix, dc.labels, folds, classifiers,
             seed=dc.seed, n_hvgs=dc.n_hvgs, ae_dim=dc.ae_dim, ae_epochs=dc.ae_epochs,
         )
+        pred_map[name] = {}
         for clf, preds in preds_by_clf.items():
             preds = preds.astype(str)
+            p_key = f"pred__{len(oof_payload)}"
+            oof_payload[p_key] = preds
+            pred_map[name][clf] = p_key
             metrics[clf]["confusion"] = confusion_matrix(dc.labels, preds, labels=classes).tolist()
             per_batch = {}
             for b in np.unique(dc.batches):
@@ -151,6 +161,12 @@ def run_classification(ds_id: str, params: dict, ctx):
         auc_val = best[1].get("roc_auc_macro_ovr")
         auc_str = f", AUC = {auc_val:.4f}" if auc_val is not None else ""
         ctx.log(f"  {name}: en iyi Makro F1 = {best[1]['macro_f1']:.4f}{auc_str} ({best[0]}), {secs} sn")
+    # Save cell-level OOF predictions for McNemar statistical significance tests
+    oof_payload["pred_map_json"] = np.array([json.dumps(pred_map, ensure_ascii=False)])
+    results_dir = dsm.dataset_dir(ds_id) / "results"
+    results_dir.mkdir(parents=True, exist_ok=True)
+    oof_filename = f"oof_preds_{int(time.time() * 1000)}.npz"
+    np.savez_compressed(results_dir / oof_filename, **oof_payload)
     rare = pd.Series(dc.labels).value_counts().nsmallest(min(2, len(classes))).index.tolist()
     payload = {
         "classes": classes,
@@ -160,6 +176,7 @@ def run_classification(ds_id: str, params: dict, ctx):
         "n_folds": len(folds),
         "fold_scheme": "5 katlı tabakalı CV" if dc.pseudo_batch else "Leave-One-Group-Out (batch/donör dışarıda)",
         "methods": out,
+        "oof_preds_file": oof_filename,
     }
     rec = dsm.add_result(ds_id, "classification", f"Sınıflandırma: {len(methods)} yöntem", params, payload)
     return {"result_id": rec["id"]}
@@ -499,6 +516,87 @@ def run_bio_errors(ds_id: str, params: dict, ctx):
     return {"result_id": rec["id"]}
 
 
+# ======================================================================
+# 8. Representation space similarity (Linear CKA & k-NN Jaccard)
+# ======================================================================
+
+def run_rep_similarity(ds_id: str, params: dict, ctx):
+    import rep_similarity as rs
+    from scipy import sparse
+
+    dc = get_context(ds_id)
+    methods = params.get("methods") or []
+    include_raw = bool(params.get("include_raw", True))
+    knn_metric = params.get("knn_metric", "cosine")
+    if knn_metric not in ("cosine", "euclidean"):
+        knn_metric = "cosine"
+    max_cells = int(params.get("max_cells", 5000))
+    knn_k_values = (10, 15, 30)
+
+    _check_methods(dc, methods, supervised=False)
+    reps = {}
+    kinds = {}
+    if include_raw and "Raw Counts" not in methods:
+        reps["Raw Counts"] = dc.adata.X.tocsr() if sparse.issparse(dc.adata.X) else np.asarray(dc.adata.X, dtype=np.float32)
+        kinds["Raw Counts"] = "baseline"
+    for m in methods:
+        reps[m] = dc.rep(m)
+        kinds[m] = dc.rep_info(m)["kind"]
+
+    if len(reps) < 2:
+        raise ValueError("Benzerlik analizi için en az 2 temsil seçin")
+
+    ctx.progress(0.1, f"{len(reps)} temsil yükleniyor ({len(dc.labels)} hücre)")
+    ctx.log(f"{len(reps)} temsil için Doğrusal CKA ve k-NN Jaccard ({knn_metric}, k={knn_k_values}) hesaplanıyor…")
+
+    # Collect latest classification F1 scores & fusion results if available
+    f1_scores = {}
+    fusion_results = []
+    meta_results = sorted(dc.meta.get("results", []), key=lambda r: r["created"], reverse=True)
+    for r in meta_results:
+        if r["analysis"] == "classification" and not f1_scores:
+            try:
+                cres = dsm.load_result(ds_id, r["id"])
+                for m_name, m_val in (cres.get("data", {}).get("methods") or {}).items():
+                    clfs = m_val.get("classifiers") or {}
+                    vals = [c.get("macro_f1") for c in clfs.values() if c.get("macro_f1") is not None]
+                    if vals:
+                        f1_scores[m_name] = round(float(max(vals)), 4)
+            except Exception:
+                pass
+        elif r["analysis"] == "fusion":
+            try:
+                fusion_results.append(dsm.load_result(ds_id, r["id"]))
+            except Exception:
+                pass
+
+    builtin_key = ds_id.replace("builtin_", "") if ds_id.startswith("builtin_") else None
+    t0 = time.perf_counter()
+    ctx.progress(0.35, "Doğrusal CKA ve k-NN komşuluk örtüşmesi hesaplanıyor")
+    payload = rs.analyze_representation_similarity(
+        reps=reps,
+        labels=dc.labels,
+        method_kinds=kinds,
+        knn_k_values=knn_k_values,
+        knn_metric=knn_metric,
+        max_cells=max_cells,
+        seed=dc.seed,
+        f1_scores=f1_scores or None,
+        builtin_key=builtin_key,
+        webapp_fusion_results=fusion_results or None,
+    )
+    payload["seconds"] = round(time.perf_counter() - t0, 2)
+    ctx.progress(0.95, "Sonuç kaydediliyor")
+    if payload["most_similar"]:
+        ms = payload["most_similar"][0]
+        ctx.log(f"En benzer çift: {ms['method_a']} ↔ {ms['method_b']} (CKA={ms['cka']:.4f})")
+    if payload["top_complementary"]:
+        tc = payload["top_complementary"][0]
+        ctx.log(f"En tamamlayıcı füzyon adayı: {tc['method_a']} ↔ {tc['method_b']} (CKA={tc['cka']:.4f})")
+    rec = dsm.add_result(ds_id, "rep_similarity", f"Temsil benzerliği: {len(reps)} temsil", params, payload)
+    return {"result_id": rec["id"]}
+
+
 ANALYSES = {
     "classification": ("Denetimli sınıflandırma", run_classification),
     "clustering": ("Kümeleme & entegrasyon", run_clustering),
@@ -507,4 +605,5 @@ ANALYSES = {
     "low_data": ("Az veri testi", run_low_data),
     "cross_condition": ("Koşul geçişi", run_cross_condition),
     "bio_errors": ("Biyolojik hata analizi", run_bio_errors),
+    "rep_similarity": ("Temsil uzayı benzerliği", run_rep_similarity),
 }

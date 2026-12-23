@@ -9,6 +9,8 @@ import { renderData, statusBadge } from "./tabs/data.js";
 import { renderHistory } from "./tabs/history.js";
 import { renderBio, renderCondition, renderFusion, renderLowData } from "./tabs/novel.js";
 import { renderPrep, stopPrepPolling } from "./tabs/prep.js";
+import { renderSignificance } from "./tabs/significance.js";
+import { renderSimilarity } from "./tabs/similarity.js";
 import { renderVisual } from "./tabs/visual.js";
 
 const TABS = [
@@ -21,6 +23,8 @@ const TABS = [
   { group: "Özgün analizler", id: "low_data", label: "Az Veri Testi", render: renderLowData, ready: true },
   { group: "Özgün analizler", id: "cross_condition", label: "Koşul Geçişi", render: renderCondition, ready: true },
   { group: "Özgün analizler", id: "bio_errors", label: "Hata Analizi", render: renderBio, ready: true },
+  { group: "Özgün analizler", id: "significance", label: "İstatistiksel Anlamlılık", render: renderSignificance },
+  { group: "Özgün analizler", id: "rep_similarity", label: "Temsil Uzayı Benzerliği", render: renderSimilarity, ready: true },
   { group: "Sonuçlar", id: "history", label: "Genel Özet & Geçmiş", render: renderHistory, ready: true },
 ];
 
