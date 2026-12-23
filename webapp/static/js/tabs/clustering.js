@@ -23,7 +23,7 @@ const COLS = [
 export function renderClustering(view) {
   analysisPage(view, {
     key: "clustering",
-    title: "4. Kümeleme, Batch Entegrasyonu ve Biyolojik Korunum",
+    title: "5. Kümeleme, Batch Entegrasyonu ve Biyolojik Korunum",
     description: "Etiketsiz değerlendirme: temsil uzayında hücre tipleri ayrı kümeler oluşturuyor mu (AvgBIO), farklı donör/batch'ler iyi karışıyor mu (AvgBatch)? scIB tarzı ölçütler kullanılır.",
     explain: el("div", {}, el("b", {}, "Harmony "), "batch etiketini kullanan bir düzeltme yöntemi olduğu için yalnızca bu analizde seçilebilir."),
     buildForm(container, meta) {

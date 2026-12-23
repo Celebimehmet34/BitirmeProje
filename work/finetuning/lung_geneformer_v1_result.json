@@ -1,0 +1,461 @@
+{
+  "dataset": "lung",
+  "dataset_label": "Human Lung (2k, 12 donors)",
+  "model": "geneformer_v1",
+  "model_display": "Geneformer V1 10M",
+  "n_cells": 2000,
+  "n_classes": 9,
+  "n_folds": 12,
+  "classes": [
+    "T cell",
+    "club cell",
+    "endothelial cell",
+    "endothelial cell of lymphatic vessel",
+    "fibroblast of lung",
+    "lung multiciliated epithelial cell",
+    "monocyte",
+    "pulmonary alveolar type 1 cell",
+    "pulmonary alveolar type 2 cell"
+  ],
+  "finetuned": {
+    "macro_f1": 0.7112,
+    "weighted_f1": 0.8938,
+    "accuracy": 0.9015,
+    "balanced_accuracy": 0.699,
+    "roc_auc_macro_ovr": 0.9685,
+    "per_class_f1": {
+      "T cell": 0.3784,
+      "club cell": 0.7188,
+      "endothelial cell": 0.8759,
+      "endothelial cell of lymphatic vessel": 0.0,
+      "fibroblast of lung": 0.7448,
+      "lung multiciliated epithelial cell": 0.8612,
+      "monocyte": 0.9471,
+      "pulmonary alveolar type 1 cell": 0.9345,
+      "pulmonary alveolar type 2 cell": 0.9403
+    },
+    "per_class_auc": {
+      "T cell": 0.8901,
+      "club cell": 0.9779,
+      "endothelial cell": 0.9905,
+      "endothelial cell of lymphatic vessel": 0.9399,
+      "fibroblast of lung": 0.951,
+      "lung multiciliated epithelial cell": 0.9859,
+      "monocyte": 0.9958,
+      "pulmonary alveolar type 1 cell": 0.9944,
+      "pulmonary alveolar type 2 cell": 0.9908
+    },
+    "confusion": [
+      [
+        14,
+        1,
+        4,
+        0,
+        2,
+        2,
+        4,
+        6,
+        16
+      ],
+      [
+        0,
+        46,
+        0,
+        0,
+        2,
+        3,
+        0,
+        3,
+        16
+      ],
+      [
+        3,
+        0,
+        187,
+        0,
+        2,
+        2,
+        8,
+        5,
+        2
+      ],
+      [
+        1,
+        1,
+        7,
+        0,
+        4,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        8,
+        0,
+        54,
+        3,
+        2,
+        2,
+        6
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        2,
+        90,
+        2,
+        2,
+        3
+      ],
+      [
+        3,
+        0,
+        10,
+        0,
+        0,
+        2,
+        358,
+        1,
+        5
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        321,
+        16
+      ],
+      [
+        4,
+        7,
+        1,
+        0,
+        2,
+        6,
+        1,
+        7,
+        733
+      ]
+    ],
+    "scib": {
+      "avg_bio": 0.4388,
+      "avg_batch": 0.3145,
+      "overall_scib": 0.3891,
+      "ari_kmeans": 0.3354,
+      "nmi_kmeans": 0.4585,
+      "asw_cell": 0.5223,
+      "ilisi_norm": 0.0129
+    }
+  },
+  "zero_shot": {
+    "best_classifier": "LogReg",
+    "best_macro_f1": 0.6714,
+    "best_roc_auc": 0.9499,
+    "classifiers": {
+      "kNN-5": {
+        "macro_f1": 0.5327,
+        "accuracy": 0.771,
+        "roc_auc_macro_ovr": 0.8105
+      },
+      "LogReg": {
+        "macro_f1": 0.6714,
+        "accuracy": 0.851,
+        "roc_auc_macro_ovr": 0.9499
+      },
+      "SVM-RBF": {
+        "macro_f1": 0.6422,
+        "accuracy": 0.848,
+        "roc_auc_macro_ovr": 0.8901
+      },
+      "MLP": {
+        "macro_f1": 0.6448,
+        "accuracy": 0.8395,
+        "roc_auc_macro_ovr": 0.9366
+      }
+    },
+    "scib": {
+      "avg_bio": 0.2771,
+      "avg_batch": 0.6164,
+      "overall_scib": 0.4129,
+      "ari_kmeans": 0.1412,
+      "nmi_kmeans": 0.1867,
+      "asw_cell": 0.5035,
+      "ilisi_norm": 0.2944
+    }
+  },
+  "comparison": {
+    "delta_macro_f1": 0.0398,
+    "delta_roc_auc": 0.0186,
+    "delta_avg_bio": 0.1617,
+    "delta_avg_batch": -0.3019,
+    "delta_overall_scib": -0.0238,
+    "mcnemar_vs_best_zs": {
+      "b": 163,
+      "c": 62,
+      "n_disc": 225,
+      "stat": 44.44444444444444,
+      "p_raw": 2.6167849372106072e-11,
+      "test": "chi2_cc",
+      "stars": "***",
+      "acc_diff": 0.0505
+    },
+    "mcnemar_vs_classifiers": {
+      "kNN-5": {
+        "b": 294,
+        "c": 33,
+        "n_disc": 327,
+        "stat": 206.72782874617738,
+        "p_raw": 7.108647279994787e-47,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.1305
+      },
+      "LogReg": {
+        "b": 163,
+        "c": 62,
+        "n_disc": 225,
+        "stat": 44.44444444444444,
+        "p_raw": 2.6167849372106072e-11,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.0505
+      },
+      "SVM-RBF": {
+        "b": 156,
+        "c": 46,
+        "n_disc": 202,
+        "stat": 58.81683168316832,
+        "p_raw": 1.7305453416936227e-14,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.055
+      },
+      "MLP": {
+        "b": 172,
+        "c": 48,
+        "n_disc": 220,
+        "stat": 68.76818181818182,
+        "p_raw": 1.1074512958910545e-16,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.062
+      }
+    },
+    "per_class": [
+      {
+        "class": "T cell",
+        "support": 49,
+        "zs_f1": 0.5393,
+        "ft_f1": 0.3784,
+        "delta_f1": -0.1609,
+        "ft_auc": 0.8901
+      },
+      {
+        "class": "club cell",
+        "support": 70,
+        "zs_f1": 0.4217,
+        "ft_f1": 0.7188,
+        "delta_f1": 0.2971,
+        "ft_auc": 0.9779
+      },
+      {
+        "class": "endothelial cell",
+        "support": 209,
+        "zs_f1": 0.776,
+        "ft_f1": 0.8759,
+        "delta_f1": 0.0999,
+        "ft_auc": 0.9905
+      },
+      {
+        "class": "endothelial cell of lymphatic vessel",
+        "support": 15,
+        "zs_f1": 0.0,
+        "ft_f1": 0.0,
+        "delta_f1": 0.0,
+        "ft_auc": 0.9399
+      },
+      {
+        "class": "fibroblast of lung",
+        "support": 77,
+        "zs_f1": 0.7448,
+        "ft_f1": 0.7448,
+        "delta_f1": 0.0,
+        "ft_auc": 0.951
+      },
+      {
+        "class": "lung multiciliated epithelial cell",
+        "support": 100,
+        "zs_f1": 0.8473,
+        "ft_f1": 0.8612,
+        "delta_f1": 0.0139,
+        "ft_auc": 0.9859
+      },
+      {
+        "class": "monocyte",
+        "support": 379,
+        "zs_f1": 0.9451,
+        "ft_f1": 0.9471,
+        "delta_f1": 0.002,
+        "ft_auc": 0.9958
+      },
+      {
+        "class": "pulmonary alveolar type 1 cell",
+        "support": 340,
+        "zs_f1": 0.8555,
+        "ft_f1": 0.9345,
+        "delta_f1": 0.079,
+        "ft_auc": 0.9944
+      },
+      {
+        "class": "pulmonary alveolar type 2 cell",
+        "support": 761,
+        "zs_f1": 0.9128,
+        "ft_f1": 0.9403,
+        "delta_f1": 0.0275,
+        "ft_auc": 0.9908
+      }
+    ]
+  },
+  "cost": {
+    "strategy": "LoRA (r=8, alpha=16) + Linear Head",
+    "total_params": 10298121,
+    "trainable_params": 101129,
+    "trainable_pct": 0.982,
+    "total_train_seconds": 1193.76,
+    "mean_fold_seconds": 99.48,
+    "mean_best_epoch": 8.83,
+    "peak_vram_mb": 486.3,
+    "zs_extract_seconds": 33.33
+  },
+  "tissue_refs": {
+    "best_classic": {
+      "name": "Log1p + SVD (50D)",
+      "macro_f1": 0.7675,
+      "roc_auc": 0.9852
+    },
+    "best_zs_fm": {
+      "name": "scGPT",
+      "macro_f1": 0.8588,
+      "roc_auc": 0.9846
+    }
+  },
+  "fold_details": [
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.7925,
+      "test_fold_f1": 0.7012,
+      "seconds": 99.85,
+      "peak_vram_mb": 457.3,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 9,
+      "best_val_f1": 0.7391,
+      "test_fold_f1": 0.7053,
+      "seconds": 98.78,
+      "peak_vram_mb": 483.7,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 6,
+      "best_val_f1": 0.7155,
+      "test_fold_f1": 0.5708,
+      "seconds": 91.32,
+      "peak_vram_mb": 463.8,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.6991,
+      "test_fold_f1": 0.8595,
+      "seconds": 99.24,
+      "peak_vram_mb": 468.6,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.7535,
+      "test_fold_f1": 0.7158,
+      "seconds": 98.06,
+      "peak_vram_mb": 457.3,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.6957,
+      "test_fold_f1": 0.5586,
+      "seconds": 97.74,
+      "peak_vram_mb": 472.3,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 9,
+      "best_val_f1": 0.7503,
+      "test_fold_f1": 0.6757,
+      "seconds": 102.6,
+      "peak_vram_mb": 486.3,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 9,
+      "best_val_f1": 0.774,
+      "test_fold_f1": 0.5665,
+      "seconds": 106.37,
+      "peak_vram_mb": 457.3,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 6,
+      "best_val_f1": 0.6834,
+      "test_fold_f1": 0.5121,
+      "seconds": 89.69,
+      "peak_vram_mb": 458.5,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.718,
+      "test_fold_f1": 0.7865,
+      "seconds": 100.28,
+      "peak_vram_mb": 457.2,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 8,
+      "best_val_f1": 0.7411,
+      "test_fold_f1": 0.6429,
+      "seconds": 105.15,
+      "peak_vram_mb": 457.3,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    },
+    {
+      "best_epoch": 9,
+      "best_val_f1": 0.7297,
+      "test_fold_f1": 0.6627,
+      "seconds": 104.68,
+      "peak_vram_mb": 467.9,
+      "total_params": 10298121,
+      "trainable_params": 101129
+    }
+  ]
+}

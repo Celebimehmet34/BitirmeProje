@@ -535,6 +535,36 @@ def harmony_builtin_get(key: str):
     }
 
 
+# ---------------------------------------------------------------- fine-tuning results (Page 4)
+
+@app.get("/api/finetuning/summary")
+def finetuning_summary():
+    import json as _json
+    from .config import WORK
+
+    p = WORK / "finetuning" / "finetuning_summary.json"
+    if not p.exists():
+        return {"available": False, "datasets": {}, "rows": []}
+    data = _json.loads(p.read_text(encoding="utf-8"))
+    return {"available": True, **data}
+
+
+@app.get("/api/finetuning/{dataset}")
+def finetuning_dataset(dataset: str):
+    import json as _json
+    from .config import WORK
+
+    clean = dataset.replace("builtin_", "")
+    p = WORK / "finetuning" / "finetuning_summary.json"
+    if not p.exists():
+        _err(FileNotFoundError("Fine-tuning sonuçları henüz oluşturulmadı."), 404)
+    data = _json.loads(p.read_text(encoding="utf-8"))
+    ds_map = data.get("datasets") or {}
+    if clean not in ds_map:
+        _err(KeyError(f"Bu veri seti için fine-tuning sonucu yok: {clean}"), 404)
+    return ds_map[clean]
+
+
 # ---------------------------------------------------------------- jobs
 
 @app.get("/api/jobs")

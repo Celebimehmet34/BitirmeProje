@@ -1,0 +1,466 @@
+{
+  "dataset": "pancreas",
+  "dataset_label": "Human Pancreas (2k, 9 tech)",
+  "model": "geneformer_v2",
+  "model_display": "Geneformer V2 104M",
+  "n_cells": 2000,
+  "n_classes": 10,
+  "n_folds": 9,
+  "classes": [
+    "acinar",
+    "activated_stellate",
+    "alpha",
+    "beta",
+    "delta",
+    "ductal",
+    "endothelial",
+    "gamma",
+    "macrophage",
+    "quiescent_stellate"
+  ],
+  "finetuned": {
+    "macro_f1": 0.9585,
+    "weighted_f1": 0.965,
+    "accuracy": 0.965,
+    "balanced_accuracy": 0.959,
+    "roc_auc_macro_ovr": 0.9958,
+    "per_class_f1": {
+      "acinar": 0.9002,
+      "activated_stellate": 0.9649,
+      "alpha": 0.9889,
+      "beta": 0.9854,
+      "delta": 0.928,
+      "ductal": 0.928,
+      "endothelial": 0.9744,
+      "gamma": 0.9767,
+      "macrophage": 1.0,
+      "quiescent_stellate": 0.9388
+    },
+    "per_class_auc": {
+      "acinar": 0.9919,
+      "activated_stellate": 0.9996,
+      "alpha": 0.9946,
+      "beta": 0.9976,
+      "delta": 0.9865,
+      "ductal": 0.9914,
+      "endothelial": 1.0,
+      "gamma": 0.997,
+      "macrophage": 1.0,
+      "quiescent_stellate": 0.9995
+    },
+    "confusion": [
+      [
+        185,
+        1,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        55,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        3,
+        1,
+        667,
+        0,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        507,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        6,
+        116,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        14,
+        0,
+        2,
+        1,
+        0,
+        245,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        38,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        84,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        23
+      ]
+    ],
+    "scib": {
+      "avg_bio": 0.5225,
+      "avg_batch": 0.4479,
+      "overall_scib": 0.4927,
+      "ari_kmeans": 0.3613,
+      "nmi_kmeans": 0.6271,
+      "asw_cell": 0.5792,
+      "ilisi_norm": 0.0367
+    }
+  },
+  "zero_shot": {
+    "best_classifier": "LogReg",
+    "best_macro_f1": 0.8681,
+    "best_roc_auc": 0.991,
+    "classifiers": {
+      "kNN-5": {
+        "macro_f1": 0.718,
+        "accuracy": 0.767,
+        "roc_auc_macro_ovr": 0.8908
+      },
+      "LogReg": {
+        "macro_f1": 0.8681,
+        "accuracy": 0.8935,
+        "roc_auc_macro_ovr": 0.991
+      },
+      "SVM-RBF": {
+        "macro_f1": 0.7908,
+        "accuracy": 0.8585,
+        "roc_auc_macro_ovr": 0.9426
+      },
+      "MLP": {
+        "macro_f1": 0.818,
+        "accuracy": 0.858,
+        "roc_auc_macro_ovr": 0.987
+      }
+    },
+    "scib": {
+      "avg_bio": 0.3802,
+      "avg_batch": 0.5365,
+      "overall_scib": 0.4427,
+      "ari_kmeans": 0.2855,
+      "nmi_kmeans": 0.368,
+      "asw_cell": 0.487,
+      "ilisi_norm": 0.0851
+    }
+  },
+  "comparison": {
+    "delta_macro_f1": 0.0904,
+    "delta_roc_auc": 0.0048,
+    "delta_avg_bio": 0.1423,
+    "delta_avg_batch": -0.0886,
+    "delta_overall_scib": 0.05,
+    "mcnemar_vs_best_zs": {
+      "b": 170,
+      "c": 27,
+      "n_disc": 197,
+      "stat": 102.35532994923858,
+      "p_raw": 4.640484079522933e-24,
+      "test": "chi2_cc",
+      "stars": "***",
+      "acc_diff": 0.0715
+    },
+    "mcnemar_vs_classifiers": {
+      "kNN-5": {
+        "b": 415,
+        "c": 19,
+        "n_disc": 434,
+        "stat": 359.5046082949309,
+        "p_raw": 3.609560136530751e-80,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.198
+      },
+      "LogReg": {
+        "b": 170,
+        "c": 27,
+        "n_disc": 197,
+        "stat": 102.35532994923858,
+        "p_raw": 4.640484079522933e-24,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.0715
+      },
+      "SVM-RBF": {
+        "b": 238,
+        "c": 17,
+        "n_disc": 255,
+        "stat": 189.80392156862746,
+        "p_raw": 3.5085756218341475e-43,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.1105
+      },
+      "MLP": {
+        "b": 238,
+        "c": 24,
+        "n_disc": 262,
+        "stat": 173.16412213740458,
+        "p_raw": 1.5070476135021957e-39,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.107
+      }
+    },
+    "per_class": [
+      {
+        "class": "acinar",
+        "support": 205,
+        "zs_f1": 0.8311,
+        "ft_f1": 0.9002,
+        "delta_f1": 0.0691,
+        "ft_auc": 0.9919
+      },
+      {
+        "class": "activated_stellate",
+        "support": 56,
+        "zs_f1": 0.9558,
+        "ft_f1": 0.9649,
+        "delta_f1": 0.0091,
+        "ft_auc": 0.9996
+      },
+      {
+        "class": "alpha",
+        "support": 675,
+        "zs_f1": 0.919,
+        "ft_f1": 0.9889,
+        "delta_f1": 0.0699,
+        "ft_auc": 0.9946
+      },
+      {
+        "class": "beta",
+        "support": 514,
+        "zs_f1": 0.9558,
+        "ft_f1": 0.9854,
+        "delta_f1": 0.0296,
+        "ft_auc": 0.9976
+      },
+      {
+        "class": "delta",
+        "support": 129,
+        "zs_f1": 0.7055,
+        "ft_f1": 0.928,
+        "delta_f1": 0.2225,
+        "ft_auc": 0.9865
+      },
+      {
+        "class": "ductal",
+        "support": 262,
+        "zs_f1": 0.8917,
+        "ft_f1": 0.928,
+        "delta_f1": 0.0363,
+        "ft_auc": 0.9914
+      },
+      {
+        "class": "endothelial",
+        "support": 40,
+        "zs_f1": 0.9351,
+        "ft_f1": 0.9744,
+        "delta_f1": 0.0393,
+        "ft_auc": 1.0
+      },
+      {
+        "class": "gamma",
+        "support": 85,
+        "zs_f1": 0.7051,
+        "ft_f1": 0.9767,
+        "delta_f1": 0.2716,
+        "ft_auc": 0.997
+      },
+      {
+        "class": "macrophage",
+        "support": 10,
+        "zs_f1": 0.8889,
+        "ft_f1": 1.0,
+        "delta_f1": 0.1111,
+        "ft_auc": 1.0
+      },
+      {
+        "class": "quiescent_stellate",
+        "support": 24,
+        "zs_f1": 0.8936,
+        "ft_f1": 0.9388,
+        "delta_f1": 0.0452,
+        "ft_auc": 0.9995
+      }
+    ]
+  },
+  "cost": {
+    "strategy": "LoRA (r=8, alpha=16) + Linear Head",
+    "total_params": 104373514,
+    "trainable_params": 599050,
+    "trainable_pct": 0.574,
+    "total_train_seconds": 3725.71,
+    "mean_fold_seconds": 413.97,
+    "mean_best_epoch": 4.67,
+    "peak_vram_mb": 3652.1,
+    "zs_extract_seconds": null
+  },
+  "tissue_refs": {
+    "best_classic": {
+      "name": "Log1p + SVD (50D)",
+      "macro_f1": 0.9524,
+      "roc_auc": 0.9984
+    },
+    "best_zs_fm": {
+      "name": "scFoundation",
+      "macro_f1": 0.9198,
+      "roc_auc": 0.9962
+    }
+  },
+  "fold_details": [
+    {
+      "best_epoch": 3,
+      "best_val_f1": 0.965,
+      "test_fold_f1": 0.9957,
+      "seconds": 363.6,
+      "peak_vram_mb": 3651.7,
+      "total_params": 104373514,
+      "trainable_params": 599050
+    },
+    {
+      "best_epoch": 3,
+      "best_val_f1": 0.9763,
+      "test_fold_f1": 0.9662,
+      "seconds": 334.7,
+      "peak_vram_mb": 3651.1,
+      "total_params": 104373514,
+      "trainable_params": 599050
+    },
+    {
+      "best_epoch": 6,
+      "best_val_f1": 0.9766,
+      "test_fold_f1": 0.8902,
+      "seconds": 445.94,
+      "peak_vram_mb": 3650.1,
+      "total_params": 104373514,
+      "trainable_params": 599050
+    },
+    {
+      "best_epoch": 6,
+      "best_val_f1": 0.991,
+      "test_fold_f1": 0.9854,
+      "seconds": 412.02,
+      "peak_vram_mb": 3652.1,
+      "total_params": 104373514,
+      "trainable_params": 599050
+    },
+    {
+      "best_epoch": 6,
+      "best_val_f1": 0.9784,
+      "test_fold_f1": 0.9548,
+      "seconds": 422.67,
+      "peak_vram_mb": 3651.4,
+      "total_params": 104373514,
+      "trainable_params": 599050
+    },
+    {
+      "best_epoch": 4,
+      "best_val_f1": 0.9803,
+      "test_fold_f1": 0.9602,
+      "seconds": 370.2,
+      "peak_vram_mb": 3651.9,
+      "total_params": 104373514,
+      "trainable_params": 599050
+    },
+    {
+      "best_epoch": 6,
+      "best_val_f1": 0.9681,
+      "test_fold_f1": 0.9683,
+      "seconds": 454.37,
+      "peak_vram_mb": 3650.4,
+      "total_params": 104373514,
+      "trainable_params": 599050
+    },
+    {
+      "best_epoch": 4,
+      "best_val_f1": 0.9796,
+      "test_fold_f1": 0.9477,
+      "seconds": 484.44,
+      "peak_vram_mb": 3650.6,
+      "total_params": 104373514,
+      "trainable_params": 599050
+    },
+    {
+      "best_epoch": 4,
+      "best_val_f1": 0.971,
+      "test_fold_f1": 0.9294,
+      "seconds": 437.77,
+      "peak_vram_mb": 3650.9,
+      "total_params": 104373514,
+      "trainable_params": 599050
+    }
+  ]
+}

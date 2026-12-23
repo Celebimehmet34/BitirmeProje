@@ -6,6 +6,7 @@ import { clear, el, toast } from "./ui.js";
 import { renderClassification } from "./tabs/classification.js";
 import { renderClustering } from "./tabs/clustering.js";
 import { renderData, statusBadge } from "./tabs/data.js";
+import { renderFineTuning } from "./tabs/finetuning.js";
 import { renderHarmony } from "./tabs/harmony.js";
 import { renderHistory } from "./tabs/history.js";
 import { renderBio, renderCondition, renderFusion, renderLowData } from "./tabs/novel.js";
@@ -18,6 +19,7 @@ const TABS = [
   { group: "Veri", id: "data", label: "Veri Yükleme", render: renderData },
   { group: "Veri", id: "prep", label: "Ön Hazırlık", render: renderPrep },
   { group: "Temel karşılaştırmalar", id: "classification", label: "Sınıflandırma", render: renderClassification, ready: true },
+  { group: "Temel karşılaştırmalar", id: "finetuning", label: "İnce Ayar (Fine-Tuning)", render: renderFineTuning },
   { group: "Temel karşılaştırmalar", id: "clustering", label: "Kümeleme & Entegrasyon", render: renderClustering, ready: true },
   { group: "Temel karşılaştırmalar", id: "visual", label: "Görselleştirme", render: renderVisual, ready: true },
   { group: "Özgün analizler", id: "rep_similarity", label: "Temsil Uzayı Benzerliği", render: renderSimilarity, ready: true },

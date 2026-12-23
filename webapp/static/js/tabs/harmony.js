@@ -29,11 +29,11 @@ function fmtSignedPts(v) {
 
 export function renderHarmony(view) {
   view.append(el("div", { class: "page-head" }, el("div", {},
-    el("h2", {}, "12. Harmony Batch Düzeltme Etkisi (Öncesi vs. Sonrası)"),
+    el("h2", {}, "13. Harmony Batch Düzeltme Etkisi (Öncesi vs. Sonrası)"),
     el("p", {}, "Tüm taban ve temel model temsillerine ayrı ayrı Harmony uygulayarak batch düzeltmesinin denetimli (Makro F1, ROC-AUC) ve etiketsiz (scIB AvgBIO / AvgBatch) başarım üzerindeki net etkisini karşılaştırır."))));
 
   view.append(notice("info",
-    "Bilimsel not: Harmony hücre tipi etiketlerine bakmaz ancak tüm donör/batch hücrelerini birlikte hizaladığı (transductive) için katı sızıntısız LOGO kıyaslamasından (Sayfa 3 & 7) ayrı olarak bu sayfada raporlanır."));
+    "Bilimsel not: Harmony hücre tipi etiketlerine bakmaz ancak tüm donör/batch hücrelerini birlikte hizaladığı (transductive) için katı sızıntısız LOGO kıyaslamasından (Sayfa 3 & 8) ayrı olarak bu sayfada raporlanır."));
 
   const isCustomActive = isReady() && state.meta && !state.meta.id.startsWith("builtin_");
   let mode = isCustomActive ? "live" : "precomputed";

@@ -38,6 +38,8 @@ export const api = {
   fusionSuggestions: (dsId) => request("GET", `/api/datasets/${encodeURIComponent(dsId)}/fusion-suggestions`),
   harmonyBuiltins: () => request("GET", "/api/harmony/builtin"),
   harmonyBuiltin: (key) => request("GET", `/api/harmony/builtin/${encodeURIComponent(key)}`),
+  ftSummary: () => request("GET", "/api/finetuning/summary"),
+  ftDataset: (key) => request("GET", `/api/finetuning/${encodeURIComponent(key)}`),
 
   // Multipart upload with progress callback (fetch has no upload progress).
   upload(url, formData, onProgress) {

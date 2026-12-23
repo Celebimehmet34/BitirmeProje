@@ -16,10 +16,10 @@ const ANALYSIS_LABEL = {
 };
 
 export function renderHistory(view) {
-  if (!isReady()) return notReady(view, "13. Genel Özet ve Sonuç Geçmişi");
+  if (!isReady()) return notReady(view, "14. Genel Özet ve Sonuç Geçmişi");
   const meta = state.meta;
   view.append(el("div", { class: "page-head" }, el("div", {},
-    el("h2", {}, "13. Genel Özet ve Sonuç Geçmişi"),
+    el("h2", {}, "14. Genel Özet ve Sonuç Geçmişi"),
     el("p", {}, "Her analizin en son sonucunu tek tabloda birleştirir; tüm geçmiş çalıştırmalar aşağıda listelenir."))));
   const summaryHost = el("div");
   view.append(summaryHost);

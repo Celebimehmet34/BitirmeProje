@@ -6,7 +6,7 @@ import { tile } from "./classification.js";
 export function renderSimilarity(view) {
   analysisPage(view, {
     key: "rep_similarity",
-    title: "6. Temsil Uzayı Benzerliği",
+    title: "7. Temsil Uzayı Benzerliği",
     description: "Farklı temel ve taban modellerin ürettiği hücre gömme uzaylarının birbirine ne kadar benzediğini ek model çıkarımı yapmadan Doğrusal CKA ve k-NN komşuluk örtüşmesiyle (Jaccard) ölçer.",
     explain: el("div", {},
       el("div", {}, el("b", {}, "Doğrusal CKA: "), "Boyut farklarına ve ortogonal döndürmelere duyarsız [0, 1] benzerlik skoru. 1 = özdeş global geometri."),

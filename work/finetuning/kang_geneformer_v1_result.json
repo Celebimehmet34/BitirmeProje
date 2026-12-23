@@ -1,0 +1,367 @@
+{
+  "dataset": "kang",
+  "dataset_label": "Kang PBMC (2k, 8 donors)",
+  "model": "geneformer_v1",
+  "model_display": "Geneformer V1 10M",
+  "n_cells": 2000,
+  "n_classes": 7,
+  "n_folds": 8,
+  "classes": [
+    "B cells",
+    "CD14+ Monocytes",
+    "CD4 T cells",
+    "CD8 T cells",
+    "Dendritic cells",
+    "FCGR3A+ Monocytes",
+    "NK cells"
+  ],
+  "finetuned": {
+    "macro_f1": 0.902,
+    "weighted_f1": 0.9496,
+    "accuracy": 0.9495,
+    "balanced_accuracy": 0.9024,
+    "roc_auc_macro_ovr": 0.996,
+    "per_class_f1": {
+      "B cells": 0.9746,
+      "CD14+ Monocytes": 0.9571,
+      "CD4 T cells": 0.983,
+      "CD8 T cells": 0.8182,
+      "Dendritic cells": 0.8642,
+      "FCGR3A+ Monocytes": 0.8111,
+      "NK cells": 0.9059
+    },
+    "per_class_auc": {
+      "B cells": 0.9998,
+      "CD14+ Monocytes": 0.998,
+      "CD4 T cells": 0.9983,
+      "CD8 T cells": 0.9911,
+      "Dendritic cells": 0.9966,
+      "FCGR3A+ Monocytes": 0.9925,
+      "NK cells": 0.9955
+    },
+    "confusion": [
+      [
+        211,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        446,
+        0,
+        0,
+        2,
+        17,
+        0
+      ],
+      [
+        4,
+        1,
+        896,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        108,
+        0,
+        0,
+        17
+      ],
+      [
+        2,
+        4,
+        0,
+        0,
+        35,
+        1,
+        0
+      ],
+      [
+        0,
+        15,
+        0,
+        0,
+        1,
+        73,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        9,
+        0,
+        0,
+        130
+      ]
+    ],
+    "scib": {
+      "avg_bio": 0.4889,
+      "avg_batch": 0.3429,
+      "overall_scib": 0.4305,
+      "ari_kmeans": 0.3459,
+      "nmi_kmeans": 0.569,
+      "asw_cell": 0.5519,
+      "ilisi_norm": 0.0119
+    }
+  },
+  "zero_shot": {
+    "best_classifier": "SVM-RBF",
+    "best_macro_f1": 0.8468,
+    "best_roc_auc": 0.9884,
+    "classifiers": {
+      "kNN-5": {
+        "macro_f1": 0.751,
+        "accuracy": 0.8625,
+        "roc_auc_macro_ovr": 0.9434
+      },
+      "LogReg": {
+        "macro_f1": 0.826,
+        "accuracy": 0.906,
+        "roc_auc_macro_ovr": 0.9884
+      },
+      "SVM-RBF": {
+        "macro_f1": 0.8468,
+        "accuracy": 0.92,
+        "roc_auc_macro_ovr": 0.9812
+      },
+      "MLP": {
+        "macro_f1": 0.8126,
+        "accuracy": 0.905,
+        "roc_auc_macro_ovr": 0.9868
+      }
+    },
+    "scib": {
+      "avg_bio": 0.4165,
+      "avg_batch": 0.8089,
+      "overall_scib": 0.5734,
+      "ari_kmeans": 0.3154,
+      "nmi_kmeans": 0.434,
+      "asw_cell": 0.4999,
+      "ilisi_norm": 0.5254
+    }
+  },
+  "comparison": {
+    "delta_macro_f1": 0.0552,
+    "delta_roc_auc": 0.0076,
+    "delta_avg_bio": 0.0724,
+    "delta_avg_batch": -0.466,
+    "delta_overall_scib": -0.1429,
+    "mcnemar_vs_best_zs": {
+      "b": 118,
+      "c": 57,
+      "n_disc": 175,
+      "stat": 20.571428571428573,
+      "p_raw": 5.744711919156856e-06,
+      "test": "chi2_cc",
+      "stars": "***",
+      "acc_diff": 0.0305
+    },
+    "mcnemar_vs_classifiers": {
+      "kNN-5": {
+        "b": 224,
+        "c": 50,
+        "n_disc": 274,
+        "stat": 109.22992700729927,
+        "p_raw": 1.4451174100013332e-25,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.087
+      },
+      "LogReg": {
+        "b": 137,
+        "c": 50,
+        "n_disc": 187,
+        "stat": 39.55080213903744,
+        "p_raw": 3.196351091759341e-10,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.0435
+      },
+      "SVM-RBF": {
+        "b": 118,
+        "c": 57,
+        "n_disc": 175,
+        "stat": 20.571428571428573,
+        "p_raw": 5.744711919156856e-06,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.0305
+      },
+      "MLP": {
+        "b": 135,
+        "c": 46,
+        "n_disc": 181,
+        "stat": 42.78453038674033,
+        "p_raw": 6.111353674017542e-11,
+        "test": "chi2_cc",
+        "stars": "***",
+        "acc_diff": 0.0445
+      }
+    },
+    "per_class": [
+      {
+        "class": "B cells",
+        "support": 215,
+        "zs_f1": 0.9547,
+        "ft_f1": 0.9746,
+        "delta_f1": 0.0199,
+        "ft_auc": 0.9998
+      },
+      {
+        "class": "CD14+ Monocytes",
+        "support": 466,
+        "zs_f1": 0.9603,
+        "ft_f1": 0.9571,
+        "delta_f1": -0.0032,
+        "ft_auc": 0.998
+      },
+      {
+        "class": "CD4 T cells",
+        "support": 916,
+        "zs_f1": 0.9616,
+        "ft_f1": 0.983,
+        "delta_f1": 0.0214,
+        "ft_auc": 0.9983
+      },
+      {
+        "class": "CD8 T cells",
+        "support": 132,
+        "zs_f1": 0.6446,
+        "ft_f1": 0.8182,
+        "delta_f1": 0.1736,
+        "ft_auc": 0.9911
+      },
+      {
+        "class": "Dendritic cells",
+        "support": 42,
+        "zs_f1": 0.7945,
+        "ft_f1": 0.8642,
+        "delta_f1": 0.0697,
+        "ft_auc": 0.9966
+      },
+      {
+        "class": "FCGR3A+ Monocytes",
+        "support": 89,
+        "zs_f1": 0.8571,
+        "ft_f1": 0.8111,
+        "delta_f1": -0.046,
+        "ft_auc": 0.9925
+      },
+      {
+        "class": "NK cells",
+        "support": 140,
+        "zs_f1": 0.7546,
+        "ft_f1": 0.9059,
+        "delta_f1": 0.1513,
+        "ft_auc": 0.9955
+      }
+    ]
+  },
+  "cost": {
+    "strategy": "LoRA (r=8, alpha=16) + Linear Head",
+    "total_params": 10297607,
+    "trainable_params": 100615,
+    "trainable_pct": 0.977,
+    "total_train_seconds": 494.5,
+    "mean_fold_seconds": 61.81,
+    "mean_best_epoch": 9.62,
+    "peak_vram_mb": 457.3,
+    "zs_extract_seconds": 8.45
+  },
+  "tissue_refs": {
+    "best_classic": {
+      "name": "Log1p + SVD (50D)",
+      "macro_f1": 0.9404,
+      "roc_auc": 0.9969
+    },
+    "best_zs_fm": {
+      "name": "Geneformer V2 104M",
+      "macro_f1": 0.9418,
+      "roc_auc": 0.9973
+    }
+  },
+  "fold_details": [
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.9314,
+      "test_fold_f1": 0.8676,
+      "seconds": 64.39,
+      "peak_vram_mb": 436.1,
+      "total_params": 10297607,
+      "trainable_params": 100615
+    },
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.9211,
+      "test_fold_f1": 0.9076,
+      "seconds": 56.21,
+      "peak_vram_mb": 429.0,
+      "total_params": 10297607,
+      "trainable_params": 100615
+    },
+    {
+      "best_epoch": 9,
+      "best_val_f1": 0.9182,
+      "test_fold_f1": 0.8903,
+      "seconds": 61.08,
+      "peak_vram_mb": 457.3,
+      "total_params": 10297607,
+      "trainable_params": 100615
+    },
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.9526,
+      "test_fold_f1": 0.9719,
+      "seconds": 66.55,
+      "peak_vram_mb": 445.3,
+      "total_params": 10297607,
+      "trainable_params": 100615
+    },
+    {
+      "best_epoch": 9,
+      "best_val_f1": 0.9518,
+      "test_fold_f1": 0.9213,
+      "seconds": 67.29,
+      "peak_vram_mb": 453.2,
+      "total_params": 10297607,
+      "trainable_params": 100615
+    },
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.9002,
+      "test_fold_f1": 0.8169,
+      "seconds": 62.27,
+      "peak_vram_mb": 453.2,
+      "total_params": 10297607,
+      "trainable_params": 100615
+    },
+    {
+      "best_epoch": 10,
+      "best_val_f1": 0.967,
+      "test_fold_f1": 0.8766,
+      "seconds": 58.48,
+      "peak_vram_mb": 427.6,
+      "total_params": 10297607,
+      "trainable_params": 100615
+    },
+    {
+      "best_epoch": 9,
+      "best_val_f1": 0.9334,
+      "test_fold_f1": 0.9087,
+      "seconds": 58.23,
+      "peak_vram_mb": 415.5,
+      "total_params": 10297607,
+      "trainable_params": 100615
+    }
+  ]
+}

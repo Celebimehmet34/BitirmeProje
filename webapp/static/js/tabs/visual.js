@@ -8,10 +8,10 @@ import { card, clear, el, seg, select, toast } from "../ui.js";
 const cache = new Map(); // `${ds}|${method}|${algo}` -> projection payload
 
 export function renderVisual(view) {
-  if (!isReady()) return notReady(view, "5. Temsil Uzayı Görselleştirme");
+  if (!isReady()) return notReady(view, "6. Temsil Uzayı Görselleştirme");
   const meta = state.meta;
   view.append(el("div", { class: "page-head" }, el("div", {},
-    el("h2", {}, "5. Temsil Uzayı Görselleştirme"),
+    el("h2", {}, "6. Temsil Uzayı Görselleştirme"),
     el("p", {}, "Her temsili 2 boyuta indirip hücreleri hücre tipi, batch veya koşula göre renklendirin. İki yöntemi yan yana koyarak hangi uzayda hücre tiplerinin daha iyi ayrıştığını, batch'lerin ne kadar karıştığını görün."))));
   const names = Object.keys(meta.representations);
   const pref = (re) => names.find((n) => re.test(n));

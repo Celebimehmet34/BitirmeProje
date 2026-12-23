@@ -55,11 +55,11 @@ const FUSION_METRICS = [
 export function renderFusion(view) {
   analysisPage(view, {
     key: "fusion",
-    title: "7. Temsil Füzyonu",
+    title: "8. Temsil Füzyonu",
     description: "Birden çok temsili dört farklı stratejiyle birleştirerek tekil modellerin üzerine çıkılıp çıkılamadığını sızıntısız LOGO çapraz doğrulama ile test eder.",
     explain: el("div", {},
       el("div", {}, el("b", {}, "4 Strateji: "), "Erken birleştirme (Concat), geç birleştirme (Olasılık Ortalaması), sabit eşit ağırlıklı projeksiyon (1/M ablasyonu) ve öğrenilebilir softmax ağırlıklı füzyon aynı katlarda kıyaslanır."),
-      el("div", { class: "mt" }, el("b", {}, "CKA Önerileri: "), "Sayfa 6'daki (Temsil Uzayı Benzerliği) düşük CKA + yüksek F1 çiftleri doğrudan tek tıkla seçilebilir."),
+      el("div", { class: "mt" }, el("b", {}, "CKA Önerileri: "), "Sayfa 7'deki (Temsil Uzayı Benzerliği) düşük CKA + yüksek F1 çiftleri doğrudan tek tıkla seçilebilir."),
       el("div", { class: "mt" }, "Autoencoder seçilirse her katta yalnızca eğitim hücreleriyle kat-dışı (out-of-fold) hesaplanır.")),
     buildForm(container, meta) {
       const reps = meta.representations;
@@ -86,7 +86,7 @@ export function renderFusion(view) {
         clear(suggHost).append(
           el("h4", { class: "mb" }, "Hızlı Model Seçimi (Önerilen Gruplar)"),
           el("div", { class: "help mb" }, res.has_cka
-            ? "Sayfa 6'daki temsil benzerliği (CKA) analizine göre birbirini tamamlayan çiftler ve sık kullanılan model grupları. 'Seç'e basınca alttaki listede işaretlenir."
+            ? "Sayfa 7'deki temsil benzerliği (CKA) analizine göre birbirini tamamlayan çiftler ve sık kullanılan model grupları. 'Seç'e basınca alttaki listede işaretlenir."
             : "Sık kullanılan model kombinasyonları. 'Seç'e basınca alttaki listede işaretlenir."),
           list);
       }).catch(() => { /* ignore */ });
@@ -312,7 +312,7 @@ export function renderFusion(view) {
 export function renderLowData(view) {
   analysisPage(view, {
     key: "low_data",
-    title: "8. Az Veri Stres Testi",
+    title: "9. Az Veri Stres Testi",
     description: "Her katta eğitim hücrelerinin yalnızca bir kısmı (sınıf oranları korunarak) kullanılır; test batch'i tam kalır. Etiketli veri az olduğunda hangi temsilin daha dayanıklı olduğunu gösterir.",
     explain: el("div", {}, "Her oran birden çok rastgele tohumla tekrarlanır; grafikte ortalama, tabloda ± standart sapma verilir. Taban yöntemler etiketsiz tüm-veri temsilleriyle girer (projedeki analizle aynı)."),
     buildForm(container, meta) {
@@ -387,7 +387,7 @@ export function renderLowData(view) {
 export function renderCondition(view) {
   analysisPage(view, {
     key: "cross_condition",
-    title: "9. Koşul Geçişi (Biyolojik Durum Değişimi)",
+    title: "10. Koşul Geçişi (Biyolojik Durum Değişimi)",
     description: "Bir koşuldaki hücrelerle eğitip diğer koşuldaki hücrelerin tipini tahmin eder (ör. kontrol → IFN-β uyarılmış). Temsilin biyolojik durum değişimine karşı ne kadar sağlam olduğunu ölçer.",
     explain: el("div", {}, "Taban yöntemler (SVD/PCA/Autoencoder) yalnızca eğitim koşulundaki hücrelere uydurulur."),
     buildForm(container, m) {
@@ -466,7 +466,7 @@ export function renderCondition(view) {
 export function renderBio(view) {
   analysisPage(view, {
     key: "bio_errors",
-    title: "10. Biyolojik Hata Analizi",
+    title: "11. Biyolojik Hata Analizi",
     description: "Seçilen temsil + sınıflandırıcının en sık karıştırdığı hücre tipi çiftlerini bulur ve bu hücrelerde ayırt edici marker genlerin ifadesine bakar. Hatalar biyolojik geçiş bölgesinde mi yoksa rastgele mi?",
     explain: el("div", {}, "Her çift için üç grup karşılaştırılır: ", el("b", {}, "doğru sınıflanan gerçek tip"), ", ", el("b", {}, "yanlış sınıflanan hücreler"), " ve ", el("b", {}, "doğru sınıflanan tahmin edilen tip"),
       ". Yanlış sınıflananların ifadesi iki grubun arasında kalıyorsa hata biyolojik olarak anlamlıdır (ör. CD8 T → NK)."),
