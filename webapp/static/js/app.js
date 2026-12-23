@@ -6,6 +6,7 @@ import { clear, el, toast } from "./ui.js";
 import { renderClassification } from "./tabs/classification.js";
 import { renderClustering } from "./tabs/clustering.js";
 import { renderData, statusBadge } from "./tabs/data.js";
+import { renderHarmony } from "./tabs/harmony.js";
 import { renderHistory } from "./tabs/history.js";
 import { renderBio, renderCondition, renderFusion, renderLowData } from "./tabs/novel.js";
 import { renderPrep, stopPrepPolling } from "./tabs/prep.js";
@@ -19,12 +20,13 @@ const TABS = [
   { group: "Temel karşılaştırmalar", id: "classification", label: "Sınıflandırma", render: renderClassification, ready: true },
   { group: "Temel karşılaştırmalar", id: "clustering", label: "Kümeleme & Entegrasyon", render: renderClustering, ready: true },
   { group: "Temel karşılaştırmalar", id: "visual", label: "Görselleştirme", render: renderVisual, ready: true },
+  { group: "Özgün analizler", id: "rep_similarity", label: "Temsil Uzayı Benzerliği", render: renderSimilarity, ready: true },
   { group: "Özgün analizler", id: "fusion", label: "Temsil Füzyonu", render: renderFusion, ready: true },
   { group: "Özgün analizler", id: "low_data", label: "Az Veri Testi", render: renderLowData, ready: true },
   { group: "Özgün analizler", id: "cross_condition", label: "Koşul Geçişi", render: renderCondition, ready: true },
   { group: "Özgün analizler", id: "bio_errors", label: "Hata Analizi", render: renderBio, ready: true },
   { group: "Özgün analizler", id: "significance", label: "İstatistiksel Anlamlılık", render: renderSignificance },
-  { group: "Özgün analizler", id: "rep_similarity", label: "Temsil Uzayı Benzerliği", render: renderSimilarity, ready: true },
+  { group: "Özgün analizler", id: "harmony_impact", label: "Harmony Etkisi", render: renderHarmony },
   { group: "Sonuçlar", id: "history", label: "Genel Özet & Geçmiş", render: renderHistory, ready: true },
 ];
 

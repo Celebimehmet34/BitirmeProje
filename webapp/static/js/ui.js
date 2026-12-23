@@ -210,14 +210,16 @@ export function methodPicker(reps, opts = {}) {
   const groupName = "pick_" + Math.random().toString(36).slice(2);
   const order = ["baseline", "harmony", "foundation", "user"];
   for (const kind of order) {
-    const items = groups[kind];
+    const items = groups[kind].filter(([name, info]) => {
+      if (opts.supervised && info.supervised_ok === false) return false;
+      if (opts.exclude && opts.exclude.includes(name)) return false;
+      return true;
+    });
     if (!items.length) continue;
     const list = el("div", { class: "picker-list" });
     for (const [name, info] of items) {
-      const disabled = (opts.supervised && info.supervised_ok === false) || (opts.exclude && opts.exclude.includes(name));
-      const input = el("input", { type: multi ? "checkbox" : "radio", name: groupName, disabled });
-      input.checked = selected.has(name) && !disabled;
-      if (disabled) selected.delete(name);
+      const input = el("input", { type: multi ? "checkbox" : "radio", name: groupName });
+      input.checked = selected.has(name);
       input.addEventListener("change", () => {
         if (!multi) selected.clear();
         if (input.checked) selected.add(name); else selected.delete(name);
@@ -225,13 +227,26 @@ export function methodPicker(reps, opts = {}) {
       });
       inputs.push([name, input]);
       list.append(el("label", {
-        class: "picker-item" + (disabled ? " disabled" : ""),
-        title: disabled ? "Denetimli analizlerde kullanılamaz: Harmony batch etiketini kullanarak tüm veriye uydurulur (sızıntı olur)." : (info.source || ""),
+        class: "picker-item",
+        title: info.source || "",
       }, input, el("span", { class: "kind-dot", style: { background: kindColor(info.kind) } }), name, el("span", { class: "dim" }, `${info.dim}D`)));
     }
     root.append(el("div", { class: "picker-group" }, el("h5", {}, KIND_LABEL[kind]), list));
   }
+  // Remove any initially-selected names that were hidden by supervised/exclude filters
+  const visible = new Set(inputs.map(([n]) => n));
+  for (const n of [...selected]) if (!visible.has(n)) selected.delete(n);
   root.getSelected = () => [...selected];
+  root.setSelected = (names) => {
+    const want = new Set(names || []);
+    selected.clear();
+    inputs.forEach(([n, i]) => {
+      const ok = want.has(n) && !i.disabled;
+      i.checked = ok;
+      if (ok) selected.add(n);
+    });
+    fire();
+  };
   return root;
 }
 

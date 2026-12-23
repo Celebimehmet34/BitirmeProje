@@ -24,7 +24,7 @@ import pandas as pd
 import torch
 import torch.nn as nn
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import accuracy_score, balanced_accuracy_score, f1_score
+from sklearn.metrics import accuracy_score, balanced_accuracy_score, confusion_matrix, f1_score, roc_auc_score
 from sklearn.model_selection import LeaveOneGroupOut
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import make_pipeline
@@ -160,7 +160,55 @@ def _train_fusion_model(
 def _predict_fusion(model, xs: list[torch.Tensor], device: torch.device):
     with torch.inference_mode():
         logits, w = model([t.to(device) for t in xs])
-    return logits.argmax(dim=1).cpu().numpy(), w.cpu().numpy()
+        probs = torch.softmax(logits, dim=1).cpu().numpy()
+    return logits.argmax(dim=1).cpu().numpy(), probs, w.cpu().numpy()
+
+
+def _fusion_eval_summary(
+    labels: np.ndarray,
+    batches: np.ndarray,
+    preds: np.ndarray,
+    probs: np.ndarray | None,
+    classes: list[str],
+) -> dict:
+    labels_s = np.asarray(labels, dtype=str)
+    preds_s = np.asarray(preds, dtype=str)
+    batches_s = np.asarray(batches, dtype=str)
+    per_cls = f1_score(labels_s, preds_s, labels=classes, average=None, zero_division=0)
+    per_batch = {}
+    for b in sorted(np.unique(batches_s).tolist()):
+        m = batches_s == b
+        b_cls = sorted(np.unique(labels_s[m]).tolist())
+        per_batch[b] = round(float(f1_score(labels_s[m], preds_s[m], labels=b_cls, average="macro", zero_division=0)), 4)
+
+    roc_auc = None
+    if probs is not None and len(classes) >= 2:
+        try:
+            cls_to_i = {c: i for i, c in enumerate(classes)}
+            y_idx = np.array([cls_to_i[c] for c in labels_s])
+            if len(classes) == 2:
+                roc_auc = round(float(roc_auc_score(y_idx, probs[:, 1])), 4)
+            else:
+                roc_auc = round(float(roc_auc_score(y_idx, probs, multi_class="ovr", average="macro")), 4)
+        except Exception:
+            roc_auc = None
+
+    return {
+        "accuracy": round(float(accuracy_score(labels_s, preds_s)), 4),
+        "macro_f1": round(float(f1_score(labels_s, preds_s, labels=classes, average="macro", zero_division=0)), 4),
+        "balanced_accuracy": round(float(balanced_accuracy_score(labels_s, preds_s)), 4),
+        "roc_auc_macro_ovr": roc_auc,
+        "per_class_f1": {c: round(float(v), 4) for c, v in zip(classes, per_cls)},
+        "per_batch_macro_f1": per_batch,
+        "confusion": confusion_matrix(labels_s, preds_s, labels=classes).tolist(),
+    }
+
+
+def _align_proba(clf_classes: np.ndarray, proba: np.ndarray, n_global: int) -> np.ndarray:
+    out = np.zeros((proba.shape[0], n_global), dtype=np.float64)
+    for col_i, cls_id in enumerate(clf_classes):
+        out[:, int(cls_id)] = proba[:, col_i]
+    return out
 
 
 def train_eval_learnable_fusion(
@@ -171,35 +219,60 @@ def train_eval_learnable_fusion(
     proj_dim: int = 128,
     epochs: int = 45,
     learn_weights: bool = True,
+    n_seeds: int = 1,
 ):
-    """Single-seed LOGO evaluation with fixed hyperparameters (used by the web app)."""
-    set_all_seeds(seed)
+    """LOGO evaluation of projection fusion (learnable softmax weights or fixed 1/M equal weights)."""
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     le = LabelEncoder()
     y_int = le.fit_transform(labels)
-    n_classes = len(le.classes_)
+    classes = [str(c) for c in le.classes_.tolist()]
+    n_classes = len(classes)
     folds = list(LeaveOneGroupOut().split(np.zeros(len(labels)), labels, batches))
 
-    preds = np.empty(len(labels), dtype=object)
-    fold_weights = []
-    for fold_idx, (train_idx, test_idx) in enumerate(folds):
-        set_all_seeds(seed + fold_idx)
-        tr_xs, te_xs = _standardised_tensors(emb_list, train_idx, test_idx)
-        model, _ = _train_fusion_model(
-            tr_xs, y_int[train_idx], n_classes, proj_dim, epochs, epochs, learn_weights, device
-        )
-        pred_int, w = _predict_fusion(model, te_xs, device)
-        preds[test_idx] = le.inverse_transform(pred_int)
-        fold_weights.append(w.tolist())
+    n_seeds = max(1, int(n_seeds))
+    seed_metrics = []
+    all_fold_weights = []
+    prob_sum = np.zeros((len(labels), n_classes), dtype=np.float64)
+    first_preds = None
 
-    classes = sorted(np.unique(labels).tolist())
+    for s_off in range(n_seeds):
+        cur_seed = seed + s_off
+        set_all_seeds(cur_seed)
+        preds = np.empty(len(labels), dtype=object)
+        probs = np.zeros((len(labels), n_classes), dtype=np.float64)
+        for fold_idx, (train_idx, test_idx) in enumerate(folds):
+            set_all_seeds(cur_seed + fold_idx * 17)
+            tr_xs, te_xs = _standardised_tensors(emb_list, train_idx, test_idx)
+            model, _ = _train_fusion_model(
+                tr_xs, y_int[train_idx], n_classes, proj_dim, epochs, epochs, learn_weights, device
+            )
+            pred_int, te_probs, w = _predict_fusion(model, te_xs, device)
+            preds[test_idx] = le.inverse_transform(pred_int)
+            probs[test_idx] = te_probs
+            all_fold_weights.append(w.tolist())
+        if first_preds is None:
+            first_preds = preds
+        prob_sum += probs
+        seed_metrics.append(_fusion_eval_summary(labels, batches, preds, probs, classes))
+
+    avg_probs = prob_sum / float(n_seeds)
+    ens_preds = le.inverse_transform(np.argmax(avg_probs, axis=1)) if n_seeds > 1 else first_preds
+    summary = _fusion_eval_summary(labels, batches, ens_preds, avg_probs, classes)
+    if n_seeds > 1:
+        summary["macro_f1"] = round(float(np.mean([m["macro_f1"] for m in seed_metrics])), 4)
+        summary["macro_f1_std"] = round(float(np.std([m["macro_f1"] for m in seed_metrics])), 4)
+        summary["accuracy"] = round(float(np.mean([m["accuracy"] for m in seed_metrics])), 4)
+        summary["balanced_accuracy"] = round(float(np.mean([m["balanced_accuracy"] for m in seed_metrics])), 4)
+        aucs = [m["roc_auc_macro_ovr"] for m in seed_metrics if m["roc_auc_macro_ovr"] is not None]
+        if aucs:
+            summary["roc_auc_macro_ovr"] = round(float(np.mean(aucs)), 4)
+
     weights_key = "mean_learned_weights" if learn_weights else "fixed_weights"
-    return {
-        "accuracy": round(float(accuracy_score(labels, preds)), 4),
-        "macro_f1": round(float(f1_score(labels, preds, labels=classes, average="macro", zero_division=0)), 4),
-        "balanced_accuracy": round(float(balanced_accuracy_score(labels, preds)), 4),
-        weights_key: [round(float(x), 4) for x in np.mean(fold_weights, axis=0)],
-    }
+    w_arr = np.asarray(all_fold_weights, dtype=np.float64)
+    summary[weights_key] = [round(float(x), 4) for x in w_arr.mean(axis=0)]
+    summary["weight_std"] = [round(float(x), 4) for x in w_arr.std(axis=0)]
+    summary["n_seeds"] = n_seeds
+    return summary
 
 
 def train_eval_fusion_tuned(
@@ -251,7 +324,7 @@ def train_eval_fusion_tuned(
             model, _ = _train_fusion_model(
                 tr_xs, y_int[train_idx], n_classes, best[1], max_epochs, best[2], learn_weights, device
             )
-            pred_int, w = _predict_fusion(model, te_xs, device)
+            pred_int, _, w = _predict_fusion(model, te_xs, device)
             preds[test_idx] = le.inverse_transform(pred_int)
             all_weights.append(w.tolist())
             selections.append({
@@ -288,18 +361,40 @@ def eval_concat_logreg(emb_list: list[np.ndarray], labels: np.ndarray, batches: 
     concat = np.concatenate(normed, axis=1)
     le = LabelEncoder()
     y_int = le.fit_transform(labels)
+    classes = [str(c) for c in le.classes_.tolist()]
+    n_classes = len(classes)
     preds = np.empty(len(labels), dtype=object)
+    probs = np.zeros((len(labels), n_classes), dtype=np.float64)
     for train_idx, test_idx in folds:
         clf = make_pipeline(StandardScaler(), LogisticRegression(max_iter=1500, C=1.0, random_state=seed))
         clf.fit(concat[train_idx], y_int[train_idx])
-        preds[test_idx] = le.inverse_transform(clf.predict(concat[test_idx]))
-    classes = sorted(np.unique(labels).tolist())
-    return {
-        "dim": int(concat.shape[1]),
-        "accuracy": round(float(accuracy_score(labels, preds)), 4),
-        "macro_f1": round(float(f1_score(labels, preds, labels=classes, average="macro", zero_division=0)), 4),
-        "balanced_accuracy": round(float(balanced_accuracy_score(labels, preds)), 4),
-    }
+        p_te = _align_proba(clf.classes_, clf.predict_proba(concat[test_idx]), n_classes)
+        probs[test_idx] = p_te
+        preds[test_idx] = le.inverse_transform(np.argmax(p_te, axis=1))
+    out = _fusion_eval_summary(labels, batches, preds, probs, classes)
+    out["dim"] = int(concat.shape[1])
+    return out
+
+
+def eval_late_fusion_prob_avg(emb_list: list[np.ndarray], labels: np.ndarray, batches: np.ndarray, seed: int = 42):
+    """Late Fusion: fit an independent LogReg on each representation per LOGO fold and average OOF probabilities."""
+    folds = list(LeaveOneGroupOut().split(np.zeros(len(labels)), labels, batches))
+    le = LabelEncoder()
+    y_int = le.fit_transform(labels)
+    classes = [str(c) for c in le.classes_.tolist()]
+    n_classes = len(classes)
+    probs = np.zeros((len(labels), n_classes), dtype=np.float64)
+    for train_idx, test_idx in folds:
+        fold_prob_sum = np.zeros((len(test_idx), n_classes), dtype=np.float64)
+        for mat in emb_list:
+            clf = make_pipeline(StandardScaler(), LogisticRegression(max_iter=1500, C=1.0, random_state=seed))
+            clf.fit(mat[train_idx], y_int[train_idx])
+            fold_prob_sum += _align_proba(clf.classes_, clf.predict_proba(mat[test_idx]), n_classes)
+        probs[test_idx] = fold_prob_sum / float(len(emb_list))
+    preds = le.inverse_transform(np.argmax(probs, axis=1))
+    out = _fusion_eval_summary(labels, batches, preds, probs, classes)
+    out["dim"] = int(sum(m.shape[1] for m in emb_list))
+    return out
 
 
 def run_fusion_analysis(adata, embs, batch_key: str, seed: int = 42):

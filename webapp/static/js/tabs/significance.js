@@ -19,7 +19,7 @@ function fmtSigned(v, digits = 2) {
 
 export function renderSignificance(view) {
   view.append(el("div", { class: "page-head" }, el("div", {},
-    el("h2", {}, "10. İstatistiksel Anlamlılık"),
+    el("h2", {}, "11. İstatistiksel Anlamlılık"),
     el("p", {}, "Modeller arasındaki performans farklarının rastlantısal mı yoksa istatistiksel olarak anlamlı mı olduğunu iki düzeyde sınar: çoklu veri seti Friedman–Nemenyi Kritik Fark (CD) testi ve hücre düzeyinde ikili McNemar testi."))));
 
   const root = el("div", {}, el("div", { class: "muted" }, "İstatistiksel analiz metaverileri yükleniyor…"));

@@ -35,6 +35,9 @@ export const api = {
   sigMeta: (dsId) => request("GET", `/api/significance/meta${dsId ? `?dataset_id=${encodeURIComponent(dsId)}` : ""}`),
   sigFriedman: (q) => request("GET", `/api/significance/friedman?${new URLSearchParams(q).toString()}`),
   sigMcNemar: (q) => request("GET", `/api/significance/mcnemar?${new URLSearchParams(q).toString()}`),
+  fusionSuggestions: (dsId) => request("GET", `/api/datasets/${encodeURIComponent(dsId)}/fusion-suggestions`),
+  harmonyBuiltins: () => request("GET", "/api/harmony/builtin"),
+  harmonyBuiltin: (key) => request("GET", `/api/harmony/builtin/${encodeURIComponent(key)}`),
 
   // Multipart upload with progress callback (fetch has no upload progress).
   upload(url, formData, onProgress) {

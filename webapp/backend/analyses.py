@@ -269,9 +269,10 @@ def run_fusion(ds_id: str, params: dict, ctx):
 
     dc = get_context(ds_id)
     comps = params.get("components") or []
-    strategies = params.get("strategies") or ["concat", "weighted"]
+    strategies = params.get("strategies") or ["concat", "late", "equal", "weighted"]
     epochs = int(params.get("epochs", 45))
     proj_dim = int(params.get("proj_dim", 128))
+    n_seeds = max(1, min(5, int(params.get("n_seeds", 1))))
     if len(comps) < 2:
         raise ValueError("Füzyon için en az 2 temsil seçin")
     _check_methods(dc, comps, supervised=True)
@@ -283,30 +284,79 @@ def run_fusion(ds_id: str, params: dict, ctx):
             mats[c] = _oof_autoencoder(dc, ctx)
         else:
             mats[c] = dc.rep(c)
+    emb_list = [mats[c] for c in comps]
     rows = []
-    total = len(comps) * bool(params.get("include_singles", True)) + len(strategies)
+    valid_strats = [s for s in ("concat", "late", "equal", "weighted") if s in strategies]
+    if not valid_strats:
+        raise ValueError("En az bir füzyon stratejisi seçin")
+    total = len(comps) * bool(params.get("include_singles", True)) + len(valid_strats)
     step = 0
     if params.get("include_singles", True):
         for c in comps:
             ctx.progress(step / total, f"Tekil: {c}")
             r = nv.eval_concat_logreg([mats[c]], dc.labels, dc.batches, seed=dc.seed)
             rows.append({"name": c, "type": "single", "models": [c], **r})
-            ctx.log(f"Tekil {c}: Makro F1 {r['macro_f1']:.4f}")
+            auc_s = f", AUC {r['roc_auc_macro_ovr']:.4f}" if r.get("roc_auc_macro_ovr") is not None else ""
+            ctx.log(f"Tekil {c}: Makro F1 {r['macro_f1']:.4f}{auc_s}")
             step += 1
-    if "concat" in strategies:
-        ctx.progress(step / total, "Birleştirme (concat) + LogReg")
-        r = nv.eval_concat_logreg([mats[c] for c in comps], dc.labels, dc.batches, seed=dc.seed)
+    if "concat" in valid_strats:
+        ctx.progress(step / total, "Concat + LogReg")
+        r = nv.eval_concat_logreg(emb_list, dc.labels, dc.batches, seed=dc.seed)
         rows.append({"name": f"Concat ({' + '.join(comps)})", "type": "concat", "models": comps, **r})
-        ctx.log(f"Concat: Makro F1 {r['macro_f1']:.4f}")
+        ctx.log(f"Concat + LogReg: Makro F1 {r['macro_f1']:.4f}, AUC {r.get('roc_auc_macro_ovr')}")
         step += 1
-    if "weighted" in strategies:
-        ctx.progress(step / total, "Öğrenilebilir ağırlıklı füzyon eğitiliyor")
-        r = nv.train_eval_learnable_fusion([mats[c] for c in comps], dc.labels, dc.batches, seed=dc.seed, proj_dim=proj_dim, epochs=epochs)
-        rows.append({"name": f"Learnable Weighted Fusion ({len(comps)})", "type": "weighted", "models": comps,
-                     "dim": proj_dim, "weights": dict(zip(comps, r.pop("mean_learned_weights"))), **r})
-        ctx.log(f"Ağırlıklı füzyon: Makro F1 {r['macro_f1']:.4f}")
-    payload = {"rows": rows, "components": comps, "epochs": epochs, "proj_dim": proj_dim}
-    rec = dsm.add_result(ds_id, "fusion", f"Füzyon: {len(comps)} temsil", params, payload)
+    if "late" in valid_strats:
+        ctx.progress(step / total, "Olasılık Ortalaması (Late Fusion)")
+        r = nv.eval_late_fusion_prob_avg(emb_list, dc.labels, dc.batches, seed=dc.seed)
+        rows.append({"name": f"Olasılık Ortalaması ({len(comps)})", "type": "late", "models": comps, **r})
+        ctx.log(f"Olasılık Ortalaması: Makro F1 {r['macro_f1']:.4f}, AUC {r.get('roc_auc_macro_ovr')}")
+        step += 1
+    if "equal" in valid_strats:
+        ctx.progress(step / total, f"Eşit Ağırlıklı Füzyon ({n_seeds} tohum)")
+        r = nv.train_eval_learnable_fusion(
+            emb_list, dc.labels, dc.batches, seed=dc.seed, proj_dim=proj_dim, epochs=epochs,
+            learn_weights=False, n_seeds=n_seeds,
+        )
+        rows.append({
+            "name": f"Eşit Ağırlıklı Füzyon ({len(comps)})",
+            "type": "equal",
+            "models": comps,
+            "dim": proj_dim,
+            "weights": dict(zip(comps, r.pop("fixed_weights"))),
+            "weight_std": dict(zip(comps, r.pop("weight_std", [0.0] * len(comps)))),
+            **r,
+        })
+        ctx.log(f"Eşit Ağırlıklı Füzyon: Makro F1 {r['macro_f1']:.4f}, AUC {r.get('roc_auc_macro_ovr')}")
+        step += 1
+    if "weighted" in valid_strats:
+        ctx.progress(step / total, f"Öğrenilebilir Ağırlıklı Füzyon ({n_seeds} tohum)")
+        r = nv.train_eval_learnable_fusion(
+            emb_list, dc.labels, dc.batches, seed=dc.seed, proj_dim=proj_dim, epochs=epochs,
+            learn_weights=True, n_seeds=n_seeds,
+        )
+        rows.append({
+            "name": f"Öğrenilebilir Ağırlıklı Füzyon ({len(comps)})",
+            "type": "weighted",
+            "models": comps,
+            "dim": proj_dim,
+            "weights": dict(zip(comps, r.pop("mean_learned_weights"))),
+            "weight_std": dict(zip(comps, r.pop("weight_std", [0.0] * len(comps)))),
+            **r,
+        })
+        ctx.log(f"Öğrenilebilir Ağırlıklı Füzyon: Makro F1 {r['macro_f1']:.4f}, AUC {r.get('roc_auc_macro_ovr')}")
+    classes = sorted(np.unique(dc.labels).tolist())
+    batches = sorted(np.unique(dc.batches).tolist())
+    payload = {
+        "rows": rows,
+        "components": comps,
+        "strategies": valid_strats,
+        "classes": classes,
+        "batches": batches,
+        "epochs": epochs,
+        "proj_dim": proj_dim,
+        "n_seeds": n_seeds,
+    }
+    rec = dsm.add_result(ds_id, "fusion", f"Füzyon: {len(comps)} temsil ({len(valid_strats)} strateji)", params, payload)
     return {"result_id": rec["id"]}
 
 
@@ -597,6 +647,100 @@ def run_rep_similarity(ds_id: str, params: dict, ctx):
     return {"result_id": rec["id"]}
 
 
+# ======================================================================
+# 9. Systematic Harmony batch-correction impact (Before vs After)
+# ======================================================================
+
+def run_harmony_impact(ds_id: str, params: dict, ctx):
+    import evaluate_benchmark as eb
+    import run_harmony_study as hs
+    from scipy import sparse
+
+    dc = get_context(ds_id)
+    if dc.pseudo_batch or len(np.unique(dc.batches)) < 2:
+        raise ValueError("Bu veri setinde gerçek bir batch/donör sütunu yok; Harmony yalnızca çok-batch'li veri setlerinde uygulanabilir.")
+
+    methods = [m for m in (params.get("methods") or []) if m != HARMONY_NAME]
+    include_raw = bool(params.get("include_raw", True))
+    classifiers = [c for c in (params.get("classifiers") or CLASSIFIERS) if c in CLASSIFIERS]
+    if not classifiers:
+        raise ValueError("En az bir sınıflandırıcı seçin")
+    _check_methods(dc, methods, supervised=True)
+
+    work_items = []
+    if include_raw and "Raw Counts" not in methods:
+        raw_mat = dc.adata.X.tocsr().astype(np.float32) if sparse.issparse(dc.adata.X) else sparse.csr_matrix(dc.adata.X, dtype=np.float32)
+        work_items.append(("Raw Counts", raw_mat, "baseline", False))
+    for m in methods:
+        work_items.append((m, dc.rep(m), dc.rep_info(m)["kind"], dc.is_fold_baseline(m)))
+    if not work_items:
+        raise ValueError("En az bir temsil seçin")
+
+    folds = dc.folds()
+    rows = []
+    total = len(work_items)
+    ctx.log(f"{total} temsil × {len(classifiers)} sınıflandırıcı için Harmony Öncesi vs. Sonrası hesaplanıyor ({len(folds)} batch)…")
+
+    for i, (name, full_mat, kind, is_fold_base) in enumerate(work_items):
+        ctx.progress(i / total, f"Harmony: {name} ({i + 1}/{total})")
+        t0 = time.perf_counter()
+        # Before-Harmony supervised (fold-clean for SVD/PCA/AE) + unsupervised
+        sup_in_before = dc.log1p if is_fold_base else full_mat
+        b_clf, _, _, _ = eb.evaluate_classification(
+            name, sup_in_before, dc.labels, folds, classifiers,
+            seed=dc.seed, n_hvgs=dc.n_hvgs, ae_dim=dc.ae_dim, ae_epochs=dc.ae_epochs,
+        )
+        b_unsup = eb.evaluate_unsupervised_and_bio(full_mat, dc.labels, dc.batches, condition=dc.condition, seed=dc.seed)
+
+        # Apply Harmony and evaluate After
+        z_harm, prep_note = hs.apply_harmony(full_mat, dc.batches, "batch", seed=dc.seed)
+        a_clf, _, _, _ = eb.evaluate_classification(
+            f"{name} + Harmony", z_harm, dc.labels, folds, classifiers, seed=dc.seed
+        )
+        a_unsup = eb.evaluate_unsupervised_and_bio(z_harm, dc.labels, dc.batches, condition=dc.condition, seed=dc.seed)
+
+        best_f1_b = max(m["macro_f1"] for m in b_clf.values())
+        best_f1_a = max(m["macro_f1"] for m in a_clf.values())
+        aucs_b = [m["roc_auc_macro_ovr"] for m in b_clf.values() if m.get("roc_auc_macro_ovr") is not None]
+        aucs_a = [m["roc_auc_macro_ovr"] for m in a_clf.values() if m.get("roc_auc_macro_ovr") is not None]
+        best_auc_b = max(aucs_b) if aucs_b else None
+        best_auc_a = max(aucs_a) if aucs_a else None
+
+        row = {
+            "method": name,
+            "kind": kind,
+            "harmony_prep": prep_note,
+            "seconds": round(time.perf_counter() - t0, 2),
+            "best_macro_f1_before": round(float(best_f1_b), 4),
+            "best_macro_f1_after": round(float(best_f1_a), 4),
+            "delta_best_macro_f1": round(float(best_f1_a - best_f1_b), 4),
+            "best_auc_before": round(float(best_auc_b), 4) if best_auc_b is not None else None,
+            "best_auc_after": round(float(best_auc_a), 4) if best_auc_a is not None else None,
+            "delta_best_auc": round(float(best_auc_a - best_auc_b), 4) if (best_auc_a is not None and best_auc_b is not None) else None,
+            "avg_bio_before": round(float(b_unsup["avg_bio"]), 4),
+            "avg_bio_after": round(float(a_unsup["avg_bio"]), 4),
+            "delta_avg_bio": round(float(a_unsup["avg_bio"] - b_unsup["avg_bio"]), 4),
+            "avg_batch_before": round(float(b_unsup["avg_batch"]), 4),
+            "avg_batch_after": round(float(a_unsup["avg_batch"]), 4),
+            "delta_avg_batch": round(float(a_unsup["avg_batch"] - b_unsup["avg_batch"]), 4),
+            "overall_scib_before": round(float(b_unsup["overall_scib"]), 4),
+            "overall_scib_after": round(float(a_unsup["overall_scib"]), 4),
+            "delta_overall_scib": round(float(a_unsup["overall_scib"] - b_unsup["overall_scib"]), 4),
+        }
+        rows.append(row)
+        ctx.log(f"  {name}: Δ F1 = {row['delta_best_macro_f1']:+.4f}, Δ scIB = {row['delta_overall_scib']:+.4f} ({prep_note})")
+
+    payload = {
+        "rows": rows,
+        "classifiers": classifiers,
+        "n_batches": int(len(np.unique(dc.batches))),
+        "n_cells": int(len(dc.labels)),
+        "source": "live",
+    }
+    rec = dsm.add_result(ds_id, "harmony_impact", f"Harmony etkisi: {len(rows)} temsil", params, payload)
+    return {"result_id": rec["id"]}
+
+
 ANALYSES = {
     "classification": ("Denetimli sınıflandırma", run_classification),
     "clustering": ("Kümeleme & entegrasyon", run_clustering),
@@ -606,4 +750,5 @@ ANALYSES = {
     "cross_condition": ("Koşul geçişi", run_cross_condition),
     "bio_errors": ("Biyolojik hata analizi", run_bio_errors),
     "rep_similarity": ("Temsil uzayı benzerliği", run_rep_similarity),
+    "harmony_impact": ("Harmony etkisi (öncesi vs. sonrası)", run_harmony_impact),
 }

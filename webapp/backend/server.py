@@ -232,6 +232,88 @@ def delete_result(ds_id: str, rid: str):
     return {"ok": True}
 
 
+@app.get("/api/datasets/{ds_id}/fusion-suggestions")
+def fusion_suggestions(ds_id: str):
+    """Return up to 4 clean CKA-informed and preset fusion combinations for the dataset."""
+    import json as _json
+    import rep_similarity as rs
+
+    meta = _meta_or_404(ds_id)
+    reps = meta.get("representations") or {}
+    sup_reps = {k: v for k, v in reps.items() if v.get("supervised_ok") is not False}
+    avail = set(sup_reps.keys())
+
+    # Try latest saved rep_similarity result first, then builtin CKA cache
+    sim_data = None
+    sim_source = None
+    sim_runs = sorted(
+        [r for r in meta.get("results", []) if r["analysis"] == "rep_similarity"],
+        key=lambda r: r["created"],
+        reverse=True,
+    )
+    if sim_runs:
+        try:
+            sim_data = dsm.load_result(ds_id, sim_runs[0]["id"]).get("data")
+            sim_source = "webapp_result"
+        except Exception:
+            sim_data = None
+    if sim_data is None and ds_id.startswith("builtin_"):
+        bkey = ds_id.replace("builtin_", "")
+        cache_p = rs.CACHE_DIR / f"sim_{bkey}_cosine_5000_42.json"
+        if cache_p.exists():
+            try:
+                sim_data = _json.loads(cache_p.read_text(encoding="utf-8"))
+                sim_source = "builtin_cache"
+            except Exception:
+                sim_data = None
+
+    suggestions = []
+    seen = set()
+
+    def _add(title: str, badge: str, hint: str, models: list[str]):
+        clean = [m for m in models if m in avail]
+        if len(clean) < 2:
+            return
+        sig = tuple(sorted(clean))
+        if sig in seen:
+            return
+        seen.add(sig)
+        suggestions.append({"title": title, "badge": badge, "hint": hint, "models": clean})
+
+    # 1 & 2. Top 2 complementary pairs directly from Page 6 CKA similarity (no circular fusion lookup)
+    if sim_data:
+        comp_added = 0
+        for p in sim_data.get("top_complementary") or []:
+            if p["method_a"] in avail and p["method_b"] in avail:
+                comp_added += 1
+                lbl = "Birbirini En İyi Tamamlayan Çift" if comp_added == 1 else "2. En Tamamlayıcı Çift"
+                _add(
+                    lbl,
+                    f"CKA {p['cka']:.2f}",
+                    f"{p['method_a']} + {p['method_b']} (düşük örtüşme = farklı bilgi)",
+                    [p["method_a"], p["method_b"]],
+                )
+                if comp_added >= 2:
+                    break
+
+    # 3. Core 3 Foundation Models preset (or top available FMs)
+    fms_pref = ["scGPT", "Geneformer V2 104M", "scFoundation", "CellPLM", "Geneformer V1 10M", "GenePT"]
+    avail_fms = [m for m in fms_pref if m in avail]
+    if len(avail_fms) >= 3:
+        _add("En Güçlü 3 Foundation Model", "3 FM", " + ".join(avail_fms[:3]), avail_fms[:3])
+    elif len(avail_fms) == 2:
+        _add("Mevcut Foundation Modeller", "2 FM", " + ".join(avail_fms), avail_fms)
+
+    # 4. Hybrid preset (best FM + best baseline/generative)
+    base_pref = ["scVI (30D)", "Log1p + SVD (50D)", "HVG + PCA (50D)", "Autoencoder (64D)"]
+    avail_base = [m for m in base_pref if m in avail]
+    if avail_fms and avail_base:
+        hybrid = avail_fms[:2] + [avail_base[0]]
+        _add("Hibrit Grup (Foundation + Taban)", "Hibrit", " + ".join(hybrid), hybrid)
+
+    return {"has_cka": sim_data is not None, "source": sim_source, "suggestions": suggestions[:4]}
+
+
 # ---------------------------------------------------------------- statistical significance (Page 10)
 
 @app.get("/api/significance/meta")
@@ -378,6 +460,79 @@ def significance_mcnemar(
         raise
     except Exception as exc:  # noqa: BLE001
         _err(exc)
+
+
+# ---------------------------------------------------------------- precomputed Harmony study (Page 12)
+
+@app.get("/api/harmony/builtin")
+def harmony_builtin_list():
+    import stat_significance as ss
+
+    out = []
+    for k in ("kang", "pancreas", "lung", "ts_liver", "immune_human"):
+        info = ss.BUILTIN_TAG_MAP[k]
+        p = ss.WORK / f"{info['tag']}_harmony_study.json"
+        if p.exists():
+            out.append({"key": k, "tag": info["tag"], "label": info["label"]})
+    return {"datasets": out}
+
+
+@app.get("/api/harmony/builtin/{key}")
+def harmony_builtin_get(key: str):
+    import json as _json
+    import stat_significance as ss
+
+    clean = key.replace("builtin_", "")
+    if clean not in ss.BUILTIN_TAG_MAP:
+        _err(KeyError(key), 404)
+    info = ss.BUILTIN_TAG_MAP[clean]
+    p = ss.WORK / f"{info['tag']}_harmony_study.json"
+    if not p.exists():
+        _err(FileNotFoundError(f"Bu veri seti için hazır Harmony çalışması yok: {info['label']}"), 404)
+    raw = _json.loads(p.read_text(encoding="utf-8"))
+    rows = []
+    for name, entry in (raw.get("methods") or {}).items():
+        b_sup = entry.get("before_supervised") or {}
+        a_sup = entry.get("after_supervised") or {}
+        b_uns = entry.get("before_unsupervised") or {}
+        a_uns = entry.get("after_unsupervised") or {}
+        if not b_sup or not a_sup or not b_uns or not a_uns:
+            continue
+        bf1 = max(m["macro_f1"] for m in b_sup.values())
+        af1 = max(m["macro_f1"] for m in a_sup.values())
+        baucs = [m["roc_auc_macro_ovr"] for m in b_sup.values() if m.get("roc_auc_macro_ovr") is not None]
+        aaucs = [m["roc_auc_macro_ovr"] for m in a_sup.values() if m.get("roc_auc_macro_ovr") is not None]
+        bauc = max(baucs) if baucs else None
+        aauc = max(aaucs) if aaucs else None
+        rows.append({
+            "method": name,
+            "kind": ss.infer_method_kind(name),
+            "harmony_prep": entry.get("harmony_prep", ""),
+            "best_macro_f1_before": round(float(bf1), 4),
+            "best_macro_f1_after": round(float(af1), 4),
+            "delta_best_macro_f1": round(float(af1 - bf1), 4),
+            "best_auc_before": round(float(bauc), 4) if bauc is not None else None,
+            "best_auc_after": round(float(aauc), 4) if aauc is not None else None,
+            "delta_best_auc": round(float(aauc - bauc), 4) if (aauc is not None and bauc is not None) else None,
+            "avg_bio_before": round(float(b_uns["avg_bio"]), 4),
+            "avg_bio_after": round(float(a_uns["avg_bio"]), 4),
+            "delta_avg_bio": round(float(a_uns["avg_bio"] - b_uns["avg_bio"]), 4),
+            "avg_batch_before": round(float(b_uns["avg_batch"]), 4),
+            "avg_batch_after": round(float(a_uns["avg_batch"]), 4),
+            "delta_avg_batch": round(float(a_uns["avg_batch"] - b_uns["avg_batch"]), 4),
+            "overall_scib_before": round(float(b_uns["overall_scib"]), 4),
+            "overall_scib_after": round(float(a_uns["overall_scib"]), 4),
+            "delta_overall_scib": round(float(a_uns["overall_scib"] - b_uns["overall_scib"]), 4),
+        })
+    return {
+        "dataset_key": clean,
+        "dataset_label": info["label"],
+        "n_cells": raw.get("n_cells"),
+        "n_batches": raw.get("n_batches"),
+        "classifiers": CLASSIFIERS,
+        "rows": rows,
+        "source": "precomputed",
+    }
 
 
 # ---------------------------------------------------------------- jobs

@@ -1,12 +1,12 @@
 // Page 11 — Representation Space Similarity (Linear CKA & k-NN Neighborhood Overlap + Fusion Synergy).
 import { analysisPage } from "../analysis.js";
-import { card, clear, dataTable, downloadCSV, el, fmt, kindBadge, kindColor, methodPicker, notice, seg, select, seqColor } from "../ui.js";
+import { card, clear, dataTable, downloadCSV, el, fmt, kindColor, methodPicker, seg, select, seqColor } from "../ui.js";
 import { tile } from "./classification.js";
 
 export function renderSimilarity(view) {
   analysisPage(view, {
     key: "rep_similarity",
-    title: "11. Temsil Uzayı Benzerliği",
+    title: "6. Temsil Uzayı Benzerliği",
     description: "Farklı temel ve taban modellerin ürettiği hücre gömme uzaylarının birbirine ne kadar benzediğini ek model çıkarımı yapmadan Doğrusal CKA ve k-NN komşuluk örtüşmesiyle (Jaccard) ölçer.",
     explain: el("div", {},
       el("div", {}, el("b", {}, "Doğrusal CKA: "), "Boyut farklarına ve ortogonal döndürmelere duyarsız [0, 1] benzerlik skoru. 1 = özdeş global geometri."),
@@ -184,34 +184,6 @@ function renderResult(container, res) {
     pairListTable(d.top_complementary, "tamamlayici_ciftler.csv"),
   );
   container.append(el("div", { class: "grid cols-2" }, simCard, compCard));
-
-  // ---- Fusion Synergy Connection
-  if (d.fusion_synergy && d.fusion_synergy.length) {
-    const synRows = d.fusion_synergy.map((r) => ({
-      ...r,
-      comps_str: r.components.join(" + "),
-      delta_pts: r.delta_f1 != null ? r.delta_f1 * 100 : null,
-    }));
-    const bestSyn = [...synRows].filter((r) => r.delta_pts != null).sort((a, b) => b.delta_pts - a.delta_pts)[0];
-    const insight = bestSyn
-      ? `En yüksek füzyon kazancı "${bestSyn.fusion_name}" (${bestSyn.delta_pts >= 0 ? "+" : ""}${fmt.f2(bestSyn.delta_pts)} puan Makro F1) kombinasyonunda gözlenmiştir; bileşenler arası ortalama CKA = ${fmt.f4(bestSyn.mean_pair_cka)} (min CKA = ${fmt.f4(bestSyn.min_pair_cka)}). Düşük-orta CKA örtüşmesine sahip güçlü modeller birleştirildiğinde tamamlayıcı bilgi kazancı oluşmaktadır.`
-      : "Bileşenler arası CKA benzerliği ile füzyon başarımı birlikte özetlenmiştir.";
-
-    container.append(card(
-      "Füzyon Sinerjisi Bağlantısı (CKA vs. Δ Makro F1)",
-      "Mevcut füzyon sonuçlarındaki kazanç (Δ Makro F1) ile birleştirilen temsillerin kendi aralarındaki CKA benzerliği.",
-      notice("info", insight),
-      el("div", { class: "mt" }, dataTable([
-        { key: "fusion_name", label: "Füzyon stratejisi" },
-        { key: "comps_str", label: "Bileşenler" },
-        { key: "mean_pair_cka", label: "Ort. Çift CKA", num: true, fmt: fmt.f4 },
-        { key: "min_pair_cka", label: "Min Çift CKA", num: true, fmt: fmt.f4 },
-        { key: "best_single_f1", label: "En iyi tekil F1", num: true, fmt: fmt.f4 },
-        { key: "fused_f1", label: "Füzyon F1", num: true, fmt: fmt.f4, best: "max" },
-        { key: "delta_pts", label: "Füzyon kazancı (puan)", num: true, best: "max", render: (v) => v == null ? "–" : `${v >= 0 ? "+" : ""}${fmt.f2(v)}` },
-      ], synRows, { sortKey: "delta_pts", filename: "fuzyon_sinerji_cka.csv" })),
-    ));
-  }
 }
 
 function pairListTable(pairs, filename) {
