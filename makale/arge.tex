@@ -262,7 +262,19 @@ Research Asst. Dr. Sultan Sevgi TURGUT ÖGME
 \pagenumbering{roman}
 \setcounter{page}{2}
 
-% ---------------- ABSTRACT ----------------
+% ---------------- ÖZET VE ABSTRACT ----------------
+\section*{Özet}
+\addcontentsline{toc}{section}{Özet}
+\markboth{Özet}{}
+Tek hücreli RNA dizileme (scRNA-seq) verileri seyrek, yüksek boyutlu ve örnekler ile platformlar arasında değişken yapıdadır. Bu çalışmada yedi temel model (scGPT, Geneformer V1 ve V2, scFoundation, scBERT, GenePT, CellPLM); ham sayımlar, Log1p+SVD, HVG+PCA, otokodlayıcı ve scVI ile karşılaştırılmıştır. Değerlendirmelerde 2.000 ile 65.877 hücre arasında değişen altı insan veri kümesi (Kang PBMC, Pancreas, Lung, TS Liver, scIB Immune, PBMC 68k) kullanılmıştır. Bir grubu dışarıda bırakma (LOGO) veya 5 katlı katmanlı çapraz doğrulama ile dört sınıflandırıcı Makro-F1 ve Makro ROC-AUC ölçütlerinde test edilmiş; ayrıca Harmony ve scIB entegrasyonu, öğrenilebilir temsil füzyonu ve Geneformer V1, V2 ile CellPLM üzerinde LOGO LoRA ince ayarı incelenmiştir. Yöntemler McNemar ve Friedman--Nemenyi testleriyle, temsil uzayı benzerliği ise Doğrusal CKA ile değerlendirilmiştir.
+
+Ham sayımlar düşük başarım verirken Log1p+SVD belirgin iyileşme sağlamıştır. Sıfır-atış (zero-shot) temel model kazanımları en çok seyrek Lung hücre tiplerinde ($+6$--$+9$ puan) ve TS Liver'da (scFoundation: 0,6219; $+15,9$ puan) görülmüştür. scFoundation ayrıca scIB Immune'de lider olmuştur (0,8408 F1; 0,9861 AUC). Kang uyarılmamış ve interferon-$\beta$ koşulları arası geçişte Geneformer V2 ve scFoundation 0,91 F1'i aşmıştır. PBMC 68k'da Geneformer V2 (0,5005 F1) ve CellPLM (0,4987 F1; 0,8924 AUC) en iyi sonuçları vermiştir. Öğrenilebilir füzyon ana dokularda tekil modelleri geçmiştir (Kang 0,9450; Lung 0,9011; Pancreas 0,9401). LoRA ince ayarı Geneformer V2'yi Pancreas'ta 0,9585'e ($+0,0904$) ve Lung'da 0,8740'a çıkararak Pancreas'taki V1--V2 farkını \%75 azaltmıştır. Geliştirilen yerel web uygulaması kullanıcıların kendi \texttt{.h5ad} dosyalarını etkileşimli olarak değerlendirmesini sağlamaktadır.
+
+\vspace{6pt}
+\noindent\textbf{Anahtar Kelimeler:} Tek hücreli RNA dizileme, temsil öğrenme, temel modeller, yığın etkisi düzeltme, temsil füzyonu
+
+\vspace{0.7cm}
+
 \section*{Abstract}
 \addcontentsline{toc}{section}{Abstract}
 \markboth{Abstract}{}
