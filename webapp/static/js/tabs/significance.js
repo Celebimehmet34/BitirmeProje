@@ -41,7 +41,7 @@ export function renderSignificance(view) {
 // Section A: Multi-dataset Friedman + Nemenyi + Vector SVG CD Diagram
 // =====================================================================
 function buildFriedmanSection(host, meta) {
-  let scope = "6x6";
+  let scope = "6xall";
   let metric = "macro_f1";
   let classifier = "best";
   let alpha = 0.05;

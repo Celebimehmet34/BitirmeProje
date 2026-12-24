@@ -63,7 +63,7 @@ def draw_cd_panel(ax, res: dict, panel_title: str):
     cliques = res["nemenyi"]["cliques"]
     fr = res["friedman"]
 
-    ax.set_xlim(-1.45, k + 2.45)
+    ax.set_xlim(-2.9, k + 3.9)
     n_left = (k + 1) // 2
     n_right = k - n_left
     max_side = max(n_left, n_right)
@@ -144,23 +144,24 @@ def draw_cd_panel(ax, res: dict, panel_title: str):
 
 
 def plot_friedman_cd():
-    r_f1 = ss.compute_friedman_nemenyi("6x6", "macro_f1", "best", 0.05, use_cache=True)
-    r_auc = ss.compute_friedman_nemenyi("6x6", "roc_auc", "best", 0.05, use_cache=True)
-    r_scib = ss.compute_friedman_nemenyi("6x6", "overall_scib", "best", 0.05, use_cache=True)
+    r_f1 = ss.compute_friedman_nemenyi("6xall", "macro_f1", "best", 0.05, use_cache=True)
+    r_auc = ss.compute_friedman_nemenyi("6xall", "roc_auc", "best", 0.05, use_cache=True)
+    r_scib = ss.compute_friedman_nemenyi("6xall", "overall_scib", "best", 0.05, use_cache=True)
 
-    fig, axes = plt.subplots(3, 1, figsize=(9.2, 6.9), dpi=300)
-    draw_cd_panel(axes[0], r_f1, "(a) Best Macro-F1 across 6 Datasets")
-    draw_cd_panel(axes[1], r_auc, "(b) Best Macro OvR ROC-AUC across 6 Datasets")
-    draw_cd_panel(axes[2], r_scib, "(c) Label-Free scIB Overall across 5 Multi-Batch Datasets")
+    fig, axes = plt.subplots(3, 1, figsize=(10.2, 10.2), dpi=300)
+    draw_cd_panel(axes[0], r_f1, "(a) Best Macro-F1 across All 6 Datasets (12 Models)")
+    draw_cd_panel(axes[1], r_auc, "(b) Best Macro OvR ROC-AUC across All 6 Datasets (12 Models)")
+    draw_cd_panel(axes[2], r_scib, "(c) Label-Free scIB Overall across 5 Multi-Batch Datasets (13 Models)")
 
     # Legend at bottom
     handles = [
         plt.Line2D([0], [0], marker="o", color="w", markerfacecolor=KIND_COLORS["foundation"], markersize=7, label="Foundation Model"),
         plt.Line2D([0], [0], marker="o", color="w", markerfacecolor=KIND_COLORS["baseline"], markersize=7, label="Baseline / Neural"),
+        plt.Line2D([0], [0], marker="o", color="w", markerfacecolor=KIND_COLORS["harmony"], markersize=7, label="Harmony Batch-Corrected"),
         plt.Line2D([0], [0], color="#111827", lw=3.0, label="Statistically indistinguishable group (|Δ rank| < CD)"),
     ]
-    fig.legend(handles=handles, loc="lower center", ncol=3, frameon=False, fontsize=8.5, bbox_to_anchor=(0.5, 0.005))
-    fig.tight_layout(rect=[0, 0.04, 1, 1], h_pad=0.6)
+    fig.legend(handles=handles, loc="lower center", ncol=2, frameon=False, fontsize=8.5, bbox_to_anchor=(0.5, 0.005))
+    fig.tight_layout(rect=[0, 0.05, 1, 1], h_pad=0.7)
 
     out_pdf = FIG_DIR / "friedman_cd_summary.pdf"
     fig.savefig(out_pdf, bbox_inches="tight")
@@ -229,7 +230,7 @@ def plot_cka_core3():
 
 def print_report_summary():
     print("\n================ EXACT METRICS FOR LATEX ================")
-    for scope in ("6x6", "3xall"):
+    for scope in ("6xall", "6x6", "3xall"):
         print(f"\n--- Friedman [{scope}] ---")
         for m in ("macro_f1", "roc_auc", "overall_scib"):
             r = ss.compute_friedman_nemenyi(scope, m, "best", 0.05, use_cache=True)

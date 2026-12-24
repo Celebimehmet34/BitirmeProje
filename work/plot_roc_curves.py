@@ -28,7 +28,9 @@ METHOD_COLORS = {
     "scVI (30D)": "#b45309",
     "scGPT": "#2563eb",
     "Geneformer V2 104M": "#059669",
+    "Geneformer V1 10M": "#10b981",
     "scFoundation": "#7c3aed",
+    "CellPLM": "#ec4899",
     "GenePT": "#0891b2",
     "scBERT (mean detected)": "#dc2626",
     "scBERT (mean all)": "#ef4444",
@@ -47,6 +49,9 @@ DATASET_TITLES = {
     "kang_2000": "Kang PBMC (2,000 cells, 8 donors)",
     "lung_2000": "Human Lung (2,000 cells, 12 donors)",
     "pancreas_2000": "Human Pancreas (2,000 cells, 9 technologies)",
+    "ts_liver_2000": "Tabula Sapiens Liver (2,000 cells, 3 batches)",
+    "immune_human_2000": "scIB Human Immune (2,000 cells, 10 batches)",
+    "pbmc68k_full": "PBMC 68k Full (65,877 cells, 11 classes)",
 }
 
 

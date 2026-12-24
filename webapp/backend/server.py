@@ -366,8 +366,9 @@ def significance_meta(dataset_id: str | None = None):
         "builtin_datasets": builtins,
         "classifiers": CLASSIFIERS,
         "scopes": [
-            {"value": "6x6", "label": "6 Veri Seti × 6 Ortak Model"},
+            {"value": "6xall", "label": "6 Veri Seti × Tüm Modeller"},
             {"value": "3xall", "label": "3 Ana Doku × Tüm Modeller"},
+            {"value": "6x6", "label": "6 Veri Seti × 6 Temel Model"},
         ],
         "metrics": [
             {"value": "macro_f1", "label": "Makro F1"},
@@ -380,7 +381,7 @@ def significance_meta(dataset_id: str | None = None):
 
 @app.get("/api/significance/friedman")
 def significance_friedman(
-    scope: str = "6x6",
+    scope: str = "6xall",
     metric: str = "macro_f1",
     classifier: str = "best",
     alpha: float = 0.05,

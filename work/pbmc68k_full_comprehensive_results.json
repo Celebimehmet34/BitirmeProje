@@ -27,7 +27,7 @@
   ],
   "supervised_metrics": {
     "Raw Counts": {
-      "eval_seconds": 432.32,
+      "eval_seconds": 365.04,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.4114,
@@ -117,88 +117,88 @@
           }
         },
         "LogReg": {
-          "accuracy": 0.4764,
-          "macro_f1": 0.4246,
-          "balanced_accuracy": 0.4049,
-          "rare_class_mean_f1": 0.3821,
-          "roc_auc_macro_ovr": 0.8094,
-          "roc_auc_weighted_ovr": 0.7816,
+          "accuracy": 0.4766,
+          "macro_f1": 0.4248,
+          "balanced_accuracy": 0.405,
+          "rare_class_mean_f1": 0.3807,
+          "roc_auc_macro_ovr": 0.8095,
+          "roc_auc_weighted_ovr": 0.7817,
           "per_class": {
             "CD14+ Monocyte": {
-              "precision": 0.762,
-              "recall": 0.6744,
-              "f1": 0.7156,
-              "roc_auc": 0.9754,
+              "precision": 0.763,
+              "recall": 0.6781,
+              "f1": 0.718,
+              "roc_auc": 0.9756,
               "support": 2749
             },
             "CD19+ B": {
-              "precision": 0.5664,
-              "recall": 0.5694,
-              "f1": 0.5679,
-              "roc_auc": 0.8535,
+              "precision": 0.5663,
+              "recall": 0.5686,
+              "f1": 0.5674,
+              "roc_auc": 0.8537,
               "support": 5674
             },
             "CD34+": {
-              "precision": 0.9824,
-              "recall": 0.6255,
-              "f1": 0.7643,
-              "roc_auc": 0.9467,
+              "precision": 0.9822,
+              "recall": 0.6217,
+              "f1": 0.7615,
+              "roc_auc": 0.9466,
               "support": 267
             },
             "CD4+ T Helper2": {
               "precision": 0.0,
               "recall": 0.0,
               "f1": 0.0,
-              "roc_auc": 0.6663,
+              "roc_auc": 0.6662,
               "support": 92
             },
             "CD4+/CD25 T Reg": {
-              "precision": 0.2384,
-              "recall": 0.2778,
-              "f1": 0.2566,
-              "roc_auc": 0.7304,
+              "precision": 0.2377,
+              "recall": 0.2765,
+              "f1": 0.2556,
+              "roc_auc": 0.7305,
               "support": 5921
             },
             "CD4+/CD45RA+/CD25- Naive T": {
-              "precision": 0.0675,
-              "recall": 0.0666,
-              "f1": 0.067,
-              "roc_auc": 0.6893,
+              "precision": 0.0695,
+              "recall": 0.0683,
+              "f1": 0.0688,
+              "roc_auc": 0.6894,
               "support": 1802
             },
             "CD4+/CD45RO+ Memory": {
-              "precision": 0.1195,
-              "recall": 0.1311,
-              "f1": 0.125,
-              "roc_auc": 0.6989,
+              "precision": 0.118,
+              "recall": 0.1297,
+              "f1": 0.1236,
+              "roc_auc": 0.699,
               "support": 2945
             },
             "CD56+ NK": {
-              "precision": 0.7442,
-              "recall": 0.6987,
-              "f1": 0.7207,
+              "precision": 0.7459,
+              "recall": 0.6994,
+              "f1": 0.7219,
               "roc_auc": 0.9414,
               "support": 8440
             },
             "CD8+ Cytotoxic T": {
-              "precision": 0.4782,
-              "recall": 0.4865,
-              "f1": 0.4824,
+              "precision": 0.4784,
+              "recall": 0.4869,
+              "f1": 0.4826,
               "roc_auc": 0.6926,
               "support": 19941
             },
             "CD8+/CD45RA+ Naive Cytotoxic": {
-              "precision": 0.4729,
+              "precision": 0.4725,
               "recall": 0.4654,
-              "f1": 0.4691,
+              "f1": 0.4689,
               "roc_auc": 0.7725,
               "support": 16032
             },
             "Dendritic": {
-              "precision": 0.554,
-              "recall": 0.4583,
-              "f1": 0.5016,
-              "roc_auc": 0.9365,
+              "precision": 0.5571,
+              "recall": 0.4603,
+              "f1": 0.5041,
+              "roc_auc": 0.9367,
               "support": 2014
             }
           }
@@ -206,7 +206,7 @@
       }
     },
     "Log1p + SVD (50D)": {
-      "eval_seconds": 68.5,
+      "eval_seconds": 67.96,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.4767,
@@ -328,11 +328,11 @@
               "precision": 0.0,
               "recall": 0.0,
               "f1": 0.0,
-              "roc_auc": 0.7362,
+              "roc_auc": 0.7361,
               "support": 92
             },
             "CD4+/CD25 T Reg": {
-              "precision": 0.3775,
+              "precision": 0.3776,
               "recall": 0.1522,
               "f1": 0.2169,
               "roc_auc": 0.798,
@@ -369,7 +369,7 @@
             "CD8+/CD45RA+ Naive Cytotoxic": {
               "precision": 0.4872,
               "recall": 0.7003,
-              "f1": 0.5747,
+              "f1": 0.5746,
               "roc_auc": 0.8282,
               "support": 16032
             },
@@ -385,7 +385,7 @@
       }
     },
     "HVG + PCA (50D)": {
-      "eval_seconds": 99.67,
+      "eval_seconds": 77.67,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.538,
@@ -424,9 +424,9 @@
               "support": 92
             },
             "CD4+/CD25 T Reg": {
-              "precision": 0.3287,
+              "precision": 0.3288,
               "recall": 0.2101,
-              "f1": 0.2563,
+              "f1": 0.2564,
               "roc_auc": 0.6915,
               "support": 5921
             },
@@ -438,9 +438,9 @@
               "support": 1802
             },
             "CD4+/CD45RO+ Memory": {
-              "precision": 0.1298,
+              "precision": 0.1297,
               "recall": 0.0503,
-              "f1": 0.0725,
+              "f1": 0.0724,
               "roc_auc": 0.6017,
               "support": 2945
             },
@@ -452,7 +452,7 @@
               "support": 8440
             },
             "CD8+ Cytotoxic T": {
-              "precision": 0.5267,
+              "precision": 0.5266,
               "recall": 0.4585,
               "f1": 0.4902,
               "roc_auc": 0.7181,
@@ -477,15 +477,15 @@
         "LogReg": {
           "accuracy": 0.6111,
           "macro_f1": 0.4795,
-          "balanced_accuracy": 0.4665,
+          "balanced_accuracy": 0.4664,
           "rare_class_mean_f1": 0.3802,
           "roc_auc_macro_ovr": 0.8871,
           "roc_auc_weighted_ovr": 0.8683,
           "per_class": {
             "CD14+ Monocyte": {
-              "precision": 0.7515,
-              "recall": 0.8119,
-              "f1": 0.7806,
+              "precision": 0.7511,
+              "recall": 0.8123,
+              "f1": 0.7805,
               "roc_auc": 0.9931,
               "support": 2749
             },
@@ -511,8 +511,8 @@
               "support": 92
             },
             "CD4+/CD25 T Reg": {
-              "precision": 0.4293,
-              "recall": 0.288,
+              "precision": 0.429,
+              "recall": 0.2881,
               "f1": 0.3447,
               "roc_auc": 0.8516,
               "support": 5921
@@ -533,8 +533,8 @@
             },
             "CD56+ NK": {
               "precision": 0.8452,
-              "recall": 0.8064,
-              "f1": 0.8253,
+              "recall": 0.8066,
+              "f1": 0.8255,
               "roc_auc": 0.9847,
               "support": 8440
             },
@@ -546,16 +546,16 @@
               "support": 19941
             },
             "CD8+/CD45RA+ Naive Cytotoxic": {
-              "precision": 0.5225,
-              "recall": 0.7606,
+              "precision": 0.5226,
+              "recall": 0.7605,
               "f1": 0.6195,
               "roc_auc": 0.8573,
               "support": 16032
             },
             "Dendritic": {
-              "precision": 0.6317,
-              "recall": 0.568,
-              "f1": 0.5982,
+              "precision": 0.6316,
+              "recall": 0.567,
+              "f1": 0.5976,
               "roc_auc": 0.9735,
               "support": 2014
             }
@@ -564,178 +564,1610 @@
       }
     },
     "Autoencoder (64D)": {
-      "eval_seconds": 330.87,
+      "eval_seconds": 532.54,
       "classifiers": {
         "kNN-5": {
-          "accuracy": 0.4525,
-          "macro_f1": 0.3899,
-          "balanced_accuracy": 0.3686,
-          "rare_class_mean_f1": 0.3615,
-          "roc_auc_macro_ovr": 0.7181,
-          "roc_auc_weighted_ovr": 0.7145,
+          "accuracy": 0.4431,
+          "macro_f1": 0.3837,
+          "balanced_accuracy": 0.361,
+          "rare_class_mean_f1": 0.3561,
+          "roc_auc_macro_ovr": 0.7135,
+          "roc_auc_weighted_ovr": 0.7073,
           "per_class": {
             "CD14+ Monocyte": {
-              "precision": 0.7041,
-              "recall": 0.7097,
-              "f1": 0.7069,
-              "roc_auc": 0.9415,
+              "precision": 0.6993,
+              "recall": 0.6995,
+              "f1": 0.6994,
+              "roc_auc": 0.9341,
               "support": 2749
             },
             "CD19+ B": {
-              "precision": 0.726,
-              "recall": 0.5404,
-              "f1": 0.6196,
-              "roc_auc": 0.8049,
+              "precision": 0.7176,
+              "recall": 0.5254,
+              "f1": 0.6066,
+              "roc_auc": 0.7994,
               "support": 5674
             },
             "CD34+": {
-              "precision": 0.8301,
-              "recall": 0.6404,
-              "f1": 0.723,
-              "roc_auc": 0.8433,
+              "precision": 0.8267,
+              "recall": 0.6255,
+              "f1": 0.7122,
+              "roc_auc": 0.8336,
               "support": 267
             },
             "CD4+ T Helper2": {
               "precision": 0.0,
               "recall": 0.0,
               "f1": 0.0,
-              "roc_auc": 0.5022,
+              "roc_auc": 0.5078,
               "support": 92
             },
             "CD4+/CD25 T Reg": {
-              "precision": 0.1936,
-              "recall": 0.1248,
-              "f1": 0.1518,
-              "roc_auc": 0.601,
+              "precision": 0.1809,
+              "recall": 0.1197,
+              "f1": 0.1441,
+              "roc_auc": 0.5973,
               "support": 5921
             },
             "CD4+/CD45RA+/CD25- Naive T": {
-              "precision": 0.0928,
-              "recall": 0.04,
-              "f1": 0.0559,
-              "roc_auc": 0.5546,
+              "precision": 0.1094,
+              "recall": 0.0472,
+              "f1": 0.0659,
+              "roc_auc": 0.5531,
               "support": 1802
             },
             "CD4+/CD45RO+ Memory": {
-              "precision": 0.0895,
-              "recall": 0.039,
-              "f1": 0.0544,
-              "roc_auc": 0.5676,
+              "precision": 0.093,
+              "recall": 0.0441,
+              "f1": 0.0599,
+              "roc_auc": 0.563,
               "support": 2945
             },
             "CD56+ NK": {
-              "precision": 0.7662,
-              "recall": 0.5547,
-              "f1": 0.6435,
-              "roc_auc": 0.8858,
+              "precision": 0.7638,
+              "recall": 0.5219,
+              "f1": 0.6201,
+              "roc_auc": 0.8716,
               "support": 8440
             },
             "CD8+ Cytotoxic T": {
-              "precision": 0.4162,
+              "precision": 0.4107,
               "recall": 0.4585,
-              "f1": 0.4363,
-              "roc_auc": 0.6411,
+              "f1": 0.4333,
+              "roc_auc": 0.6331,
               "support": 19941
             },
             "CD8+/CD45RA+ Naive Cytotoxic": {
-              "precision": 0.3927,
-              "recall": 0.5684,
-              "f1": 0.4645,
-              "roc_auc": 0.7147,
+              "precision": 0.3849,
+              "recall": 0.5546,
+              "f1": 0.4545,
+              "roc_auc": 0.7075,
               "support": 16032
             },
             "Dendritic": {
-              "precision": 0.5066,
-              "recall": 0.3784,
-              "f1": 0.4332,
-              "roc_auc": 0.8428,
+              "precision": 0.4918,
+              "recall": 0.3744,
+              "f1": 0.4251,
+              "roc_auc": 0.8483,
               "support": 2014
             }
           }
         },
         "LogReg": {
-          "accuracy": 0.5809,
-          "macro_f1": 0.4581,
-          "balanced_accuracy": 0.4452,
-          "rare_class_mean_f1": 0.3766,
-          "roc_auc_macro_ovr": 0.8634,
-          "roc_auc_weighted_ovr": 0.8468,
+          "accuracy": 0.5781,
+          "macro_f1": 0.4545,
+          "balanced_accuracy": 0.4413,
+          "rare_class_mean_f1": 0.3686,
+          "roc_auc_macro_ovr": 0.8598,
+          "roc_auc_weighted_ovr": 0.8444,
           "per_class": {
             "CD14+ Monocyte": {
-              "precision": 0.739,
-              "recall": 0.7952,
-              "f1": 0.7661,
-              "roc_auc": 0.9906,
+              "precision": 0.7405,
+              "recall": 0.8047,
+              "f1": 0.7713,
+              "roc_auc": 0.9899,
               "support": 2749
             },
             "CD19+ B": {
-              "precision": 0.8568,
-              "recall": 0.6126,
-              "f1": 0.7144,
-              "roc_auc": 0.8875,
+              "precision": 0.8626,
+              "recall": 0.6094,
+              "f1": 0.7142,
+              "roc_auc": 0.8845,
               "support": 5674
             },
             "CD34+": {
-              "precision": 0.9144,
-              "recall": 0.6404,
-              "f1": 0.7533,
-              "roc_auc": 0.9607,
+              "precision": 0.8978,
+              "recall": 0.6255,
+              "f1": 0.7373,
+              "roc_auc": 0.9514,
               "support": 267
             },
             "CD4+ T Helper2": {
               "precision": 0.0,
               "recall": 0.0,
               "f1": 0.0,
-              "roc_auc": 0.7226,
+              "roc_auc": 0.7129,
               "support": 92
             },
             "CD4+/CD25 T Reg": {
-              "precision": 0.3875,
-              "recall": 0.188,
-              "f1": 0.2532,
-              "roc_auc": 0.8144,
+              "precision": 0.3941,
+              "recall": 0.1807,
+              "f1": 0.2478,
+              "roc_auc": 0.8118,
               "support": 5921
             },
             "CD4+/CD45RA+/CD25- Naive T": {
-              "precision": 0.3696,
-              "recall": 0.0094,
-              "f1": 0.0184,
-              "roc_auc": 0.7718,
+              "precision": 0.4,
+              "recall": 0.0078,
+              "f1": 0.0152,
+              "roc_auc": 0.7683,
               "support": 1802
             },
             "CD4+/CD45RO+ Memory": {
-              "precision": 0.2955,
-              "recall": 0.0044,
-              "f1": 0.0087,
-              "roc_auc": 0.7895,
+              "precision": 0.2667,
+              "recall": 0.0041,
+              "f1": 0.008,
+              "roc_auc": 0.7854,
               "support": 2945
             },
             "CD56+ NK": {
-              "precision": 0.8072,
-              "recall": 0.7977,
-              "f1": 0.8025,
-              "roc_auc": 0.9773,
+              "precision": 0.8034,
+              "recall": 0.7995,
+              "f1": 0.8015,
+              "roc_auc": 0.9765,
               "support": 8440
             },
             "CD8+ Cytotoxic T": {
-              "precision": 0.5186,
-              "recall": 0.6182,
-              "f1": 0.564,
-              "roc_auc": 0.7751,
+              "precision": 0.5108,
+              "recall": 0.6228,
+              "f1": 0.5612,
+              "roc_auc": 0.7723,
               "support": 19941
             },
             "CD8+/CD45RA+ Naive Cytotoxic": {
-              "precision": 0.5111,
-              "recall": 0.6956,
-              "f1": 0.5892,
-              "roc_auc": 0.8432,
+              "precision": 0.5093,
+              "recall": 0.6824,
+              "f1": 0.5833,
+              "roc_auc": 0.8406,
               "support": 16032
             },
             "Dendritic": {
-              "precision": 0.6069,
-              "recall": 0.5357,
-              "f1": 0.5691,
+              "precision": 0.6104,
+              "recall": 0.5174,
+              "f1": 0.5601,
+              "roc_auc": 0.9641,
+              "support": 2014
+            }
+          }
+        }
+      }
+    },
+    "scGPT": {
+      "eval_seconds": 234.78,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.5294,
+          "macro_f1": 0.4383,
+          "balanced_accuracy": 0.4232,
+          "rare_class_mean_f1": 0.3822,
+          "roc_auc_macro_ovr": 0.7516,
+          "roc_auc_weighted_ovr": 0.7725,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7181,
+              "recall": 0.8276,
+              "f1": 0.769,
+              "roc_auc": 0.9645,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.7546,
+              "recall": 0.6221,
+              "f1": 0.682,
+              "roc_auc": 0.8329,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.9399,
+              "recall": 0.6442,
+              "f1": 0.7644,
+              "roc_auc": 0.8461,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.5028,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.2871,
+              "recall": 0.177,
+              "f1": 0.219,
+              "roc_auc": 0.6685,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0476,
+              "recall": 0.0139,
+              "f1": 0.0215,
+              "roc_auc": 0.5446,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.1283,
+              "recall": 0.0469,
+              "f1": 0.0686,
+              "roc_auc": 0.5933,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.7507,
+              "recall": 0.7726,
+              "f1": 0.7615,
+              "roc_auc": 0.9516,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.4958,
+              "recall": 0.5277,
+              "f1": 0.5112,
+              "roc_auc": 0.7173,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.4594,
+              "recall": 0.6124,
+              "f1": 0.525,
+              "roc_auc": 0.7778,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.6345,
+              "recall": 0.4111,
+              "f1": 0.4989,
+              "roc_auc": 0.8682,
+              "support": 2014
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.6027,
+          "macro_f1": 0.4792,
+          "balanced_accuracy": 0.4741,
+          "rare_class_mean_f1": 0.3855,
+          "roc_auc_macro_ovr": 0.8698,
+          "roc_auc_weighted_ovr": 0.8611,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7421,
+              "recall": 0.809,
+              "f1": 0.7741,
+              "roc_auc": 0.9904,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.9029,
+              "recall": 0.6147,
+              "f1": 0.7315,
+              "roc_auc": 0.9115,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.786,
+              "recall": 0.7566,
+              "f1": 0.771,
+              "roc_auc": 0.9904,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.6702,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.4058,
+              "recall": 0.3032,
+              "f1": 0.3471,
+              "roc_auc": 0.8421,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0476,
+              "recall": 0.0006,
+              "f1": 0.0011,
+              "roc_auc": 0.7563,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.214,
+              "recall": 0.0353,
+              "f1": 0.0606,
+              "roc_auc": 0.8124,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.8157,
+              "recall": 0.8213,
+              "f1": 0.8185,
+              "roc_auc": 0.9822,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.5892,
+              "recall": 0.5727,
+              "f1": 0.5808,
+              "roc_auc": 0.7953,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.5158,
+              "recall": 0.7789,
+              "f1": 0.6206,
+              "roc_auc": 0.8529,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.6181,
+              "recall": 0.5223,
+              "f1": 0.5662,
+              "roc_auc": 0.9645,
+              "support": 2014
+            }
+          }
+        }
+      }
+    },
+    "Geneformer V2 104M": {
+      "eval_seconds": 219.1,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.5293,
+          "macro_f1": 0.4499,
+          "balanced_accuracy": 0.4424,
+          "rare_class_mean_f1": 0.4061,
+          "roc_auc_macro_ovr": 0.7655,
+          "roc_auc_weighted_ovr": 0.7772,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7297,
+              "recall": 0.8094,
+              "f1": 0.7675,
+              "roc_auc": 0.9748,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.8087,
+              "recall": 0.5832,
+              "f1": 0.6777,
+              "roc_auc": 0.8217,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.8924,
+              "recall": 0.7453,
+              "f1": 0.8122,
+              "roc_auc": 0.9136,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.5241,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.2982,
+              "recall": 0.214,
+              "f1": 0.2492,
+              "roc_auc": 0.6876,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0498,
+              "recall": 0.0139,
+              "f1": 0.0217,
+              "roc_auc": 0.5449,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.1152,
+              "recall": 0.0486,
+              "f1": 0.0683,
+              "roc_auc": 0.5922,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.7115,
+              "recall": 0.8526,
+              "f1": 0.7757,
+              "roc_auc": 0.9649,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.4885,
+              "recall": 0.5193,
+              "f1": 0.5035,
+              "roc_auc": 0.7185,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.4667,
+              "recall": 0.5687,
+              "f1": 0.5127,
+              "roc_auc": 0.7789,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.6194,
+              "recall": 0.5114,
+              "f1": 0.5602,
+              "roc_auc": 0.8996,
+              "support": 2014
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.6163,
+          "macro_f1": 0.5005,
+          "balanced_accuracy": 0.4931,
+          "rare_class_mean_f1": 0.4144,
+          "roc_auc_macro_ovr": 0.8806,
+          "roc_auc_weighted_ovr": 0.8729,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7577,
+              "recall": 0.7836,
+              "f1": 0.7704,
+              "roc_auc": 0.9914,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.8645,
+              "recall": 0.6174,
+              "f1": 0.7203,
+              "roc_auc": 0.9184,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.8623,
+              "recall": 0.7978,
+              "f1": 0.8288,
+              "roc_auc": 0.9902,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.6907,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.4308,
+              "recall": 0.3685,
+              "f1": 0.3972,
+              "roc_auc": 0.8622,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0532,
+              "recall": 0.0028,
+              "f1": 0.0053,
+              "roc_auc": 0.7738,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.2369,
+              "recall": 0.0812,
+              "f1": 0.1209,
+              "roc_auc": 0.8332,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.8322,
+              "recall": 0.8306,
+              "f1": 0.8314,
+              "roc_auc": 0.9851,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.616,
+              "recall": 0.5898,
+              "f1": 0.6027,
+              "roc_auc": 0.8106,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.5362,
+              "recall": 0.7712,
+              "f1": 0.6326,
+              "roc_auc": 0.8644,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.6113,
+              "recall": 0.5809,
+              "f1": 0.5957,
+              "roc_auc": 0.9668,
+              "support": 2014
+            }
+          }
+        }
+      }
+    },
+    "scFoundation": {
+      "eval_seconds": 1410.25,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.5666,
+          "macro_f1": 0.4756,
+          "balanced_accuracy": 0.4699,
+          "rare_class_mean_f1": 0.4051,
+          "roc_auc_macro_ovr": 0.7831,
+          "roc_auc_weighted_ovr": 0.8042,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7317,
+              "recall": 0.8134,
+              "f1": 0.7704,
+              "roc_auc": 0.9753,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.8004,
+              "recall": 0.6239,
+              "f1": 0.7012,
+              "roc_auc": 0.8428,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.8484,
+              "recall": 0.7753,
+              "f1": 0.8102,
+              "roc_auc": 0.9209,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.5019,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.3506,
+              "recall": 0.288,
+              "f1": 0.3162,
+              "roc_auc": 0.734,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0464,
+              "recall": 0.0155,
+              "f1": 0.0233,
+              "roc_auc": 0.5546,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.1594,
+              "recall": 0.0757,
+              "f1": 0.1027,
+              "roc_auc": 0.6398,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.787,
+              "recall": 0.8434,
+              "f1": 0.8142,
+              "roc_auc": 0.9661,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.5583,
+              "recall": 0.5425,
+              "f1": 0.5503,
+              "roc_auc": 0.7561,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.4903,
+              "recall": 0.6459,
+              "f1": 0.5574,
+              "roc_auc": 0.8057,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.6316,
+              "recall": 0.5457,
+              "f1": 0.5855,
+              "roc_auc": 0.9169,
+              "support": 2014
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.5794,
+          "macro_f1": 0.4877,
+          "balanced_accuracy": 0.4808,
+          "rare_class_mean_f1": 0.4012,
+          "roc_auc_macro_ovr": 0.8698,
+          "roc_auc_weighted_ovr": 0.8591,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7449,
+              "recall": 0.7501,
+              "f1": 0.7475,
+              "roc_auc": 0.9887,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.7114,
+              "recall": 0.6338,
+              "f1": 0.6703,
+              "roc_auc": 0.9115,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.859,
+              "recall": 0.7528,
+              "f1": 0.8024,
+              "roc_auc": 0.9913,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.6924,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.3759,
+              "recall": 0.3398,
+              "f1": 0.357,
+              "roc_auc": 0.8388,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.12,
+              "recall": 0.0655,
+              "f1": 0.0847,
+              "roc_auc": 0.7554,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.1794,
+              "recall": 0.1297,
+              "f1": 0.1506,
+              "roc_auc": 0.8009,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.8022,
+              "recall": 0.8095,
+              "f1": 0.8058,
+              "roc_auc": 0.9821,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.5927,
+              "recall": 0.56,
+              "f1": 0.5759,
+              "roc_auc": 0.7924,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.5332,
+              "recall": 0.6627,
+              "f1": 0.591,
+              "roc_auc": 0.8522,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.5739,
+              "recall": 0.5844,
+              "f1": 0.5791,
+              "roc_auc": 0.9624,
+              "support": 2014
+            }
+          }
+        }
+      }
+    },
+    "scBERT (mean all)": {
+      "eval_seconds": 188.24,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.3076,
+          "macro_f1": 0.2321,
+          "balanced_accuracy": 0.2193,
+          "rare_class_mean_f1": 0.2287,
+          "roc_auc_macro_ovr": 0.6127,
+          "roc_auc_weighted_ovr": 0.6054,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.4098,
+              "recall": 0.3361,
+              "f1": 0.3693,
+              "roc_auc": 0.7687,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.1316,
+              "recall": 0.1473,
+              "f1": 0.139,
+              "roc_auc": 0.5492,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.5698,
+              "recall": 0.382,
+              "f1": 0.4574,
+              "roc_auc": 0.736,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.5026,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.1137,
+              "recall": 0.1172,
+              "f1": 0.1154,
+              "roc_auc": 0.5248,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0316,
+              "recall": 0.0228,
+              "f1": 0.0264,
+              "roc_auc": 0.5188,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.0469,
+              "recall": 0.035,
+              "f1": 0.0401,
+              "roc_auc": 0.5081,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.5064,
+              "recall": 0.4992,
+              "f1": 0.5027,
+              "roc_auc": 0.7846,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.3341,
+              "recall": 0.3819,
+              "f1": 0.3564,
+              "roc_auc": 0.5377,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.356,
+              "recall": 0.3385,
+              "f1": 0.347,
+              "roc_auc": 0.6342,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.2893,
+              "recall": 0.1524,
+              "f1": 0.1997,
+              "roc_auc": 0.6751,
+              "support": 2014
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.5433,
+          "macro_f1": 0.4231,
+          "balanced_accuracy": 0.412,
+          "rare_class_mean_f1": 0.3562,
+          "roc_auc_macro_ovr": 0.8452,
+          "roc_auc_weighted_ovr": 0.8181,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7302,
+              "recall": 0.7868,
+              "f1": 0.7575,
+              "roc_auc": 0.9899,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.759,
+              "recall": 0.5557,
+              "f1": 0.6416,
+              "roc_auc": 0.8675,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.9123,
+              "recall": 0.5843,
+              "f1": 0.7123,
+              "roc_auc": 0.9706,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.7365,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.3643,
+              "recall": 0.0995,
+              "f1": 0.1563,
+              "roc_auc": 0.7685,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.7297,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.2778,
+              "recall": 0.0017,
+              "f1": 0.0034,
+              "roc_auc": 0.7505,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.7834,
+              "recall": 0.765,
+              "f1": 0.7741,
+              "roc_auc": 0.9723,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.468,
+              "recall": 0.5983,
+              "f1": 0.5252,
+              "roc_auc": 0.7333,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.4812,
+              "recall": 0.6448,
+              "f1": 0.5511,
+              "roc_auc": 0.816,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.5758,
+              "recall": 0.496,
+              "f1": 0.5329,
+              "roc_auc": 0.9626,
+              "support": 2014
+            }
+          }
+        }
+      }
+    },
+    "scBERT (mean detected)": {
+      "eval_seconds": 87.66,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.4653,
+          "macro_f1": 0.381,
+          "balanced_accuracy": 0.3633,
+          "rare_class_mean_f1": 0.3475,
+          "roc_auc_macro_ovr": 0.7178,
+          "roc_auc_weighted_ovr": 0.7225,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.6878,
+              "recall": 0.7719,
+              "f1": 0.7275,
+              "roc_auc": 0.9594,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.6497,
+              "recall": 0.4226,
+              "f1": 0.5121,
+              "roc_auc": 0.7735,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.9423,
+              "recall": 0.5506,
+              "f1": 0.695,
+              "roc_auc": 0.7956,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.5189,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.1778,
+              "recall": 0.0893,
+              "f1": 0.1189,
+              "roc_auc": 0.5968,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0578,
+              "recall": 0.0172,
+              "f1": 0.0265,
+              "roc_auc": 0.5399,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.0764,
+              "recall": 0.0248,
+              "f1": 0.0374,
+              "roc_auc": 0.5492,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.6866,
+              "recall": 0.7088,
+              "f1": 0.6975,
+              "roc_auc": 0.9227,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.4164,
+              "recall": 0.4812,
+              "f1": 0.4464,
+              "roc_auc": 0.6425,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.4219,
+              "recall": 0.5637,
+              "f1": 0.4826,
+              "roc_auc": 0.7399,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.5716,
+              "recall": 0.3664,
+              "f1": 0.4466,
+              "roc_auc": 0.857,
+              "support": 2014
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.5731,
+          "macro_f1": 0.4484,
+          "balanced_accuracy": 0.4396,
+          "rare_class_mean_f1": 0.3544,
+          "roc_auc_macro_ovr": 0.8528,
+          "roc_auc_weighted_ovr": 0.8382,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7315,
+              "recall": 0.8076,
+              "f1": 0.7676,
+              "roc_auc": 0.9903,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.8373,
+              "recall": 0.5931,
+              "f1": 0.6943,
+              "roc_auc": 0.8828,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.7768,
+              "recall": 0.6517,
+              "f1": 0.7088,
+              "roc_auc": 0.9579,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.6786,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.3966,
+              "recall": 0.1834,
+              "f1": 0.2508,
+              "roc_auc": 0.805,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.7482,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.1566,
+              "recall": 0.0088,
+              "f1": 0.0167,
+              "roc_auc": 0.782,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.8071,
+              "recall": 0.7963,
+              "f1": 0.8017,
+              "roc_auc": 0.9755,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.5118,
+              "recall": 0.6081,
+              "f1": 0.5558,
+              "roc_auc": 0.7642,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.4998,
+              "recall": 0.6882,
+              "f1": 0.579,
+              "roc_auc": 0.8319,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.6336,
+              "recall": 0.498,
+              "f1": 0.5577,
+              "roc_auc": 0.9643,
+              "support": 2014
+            }
+          }
+        }
+      }
+    },
+    "scBERT (max)": {
+      "eval_seconds": 106.53,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.3181,
+          "macro_f1": 0.2263,
+          "balanced_accuracy": 0.2019,
+          "rare_class_mean_f1": 0.2771,
+          "roc_auc_macro_ovr": 0.6058,
+          "roc_auc_weighted_ovr": 0.598,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.3795,
+              "recall": 0.1666,
+              "f1": 0.2315,
+              "roc_auc": 0.6832,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.2182,
+              "recall": 0.1519,
+              "f1": 0.1791,
+              "roc_auc": 0.5846,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.8462,
+              "recall": 0.412,
+              "f1": 0.5542,
+              "roc_auc": 0.7436,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.5031,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.103,
+              "recall": 0.065,
+              "f1": 0.0797,
+              "roc_auc": 0.5239,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0343,
+              "recall": 0.0139,
+              "f1": 0.0198,
+              "roc_auc": 0.5221,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.0755,
+              "recall": 0.0323,
+              "f1": 0.0452,
+              "roc_auc": 0.5241,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.5556,
+              "recall": 0.3859,
+              "f1": 0.4555,
+              "roc_auc": 0.7887,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.3264,
+              "recall": 0.4303,
+              "f1": 0.3712,
+              "roc_auc": 0.5342,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.3157,
+              "recall": 0.4314,
+              "f1": 0.3646,
+              "roc_auc": 0.6085,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.3317,
+              "recall": 0.1321,
+              "f1": 0.1889,
+              "roc_auc": 0.6473,
+              "support": 2014
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.4553,
+          "macro_f1": 0.3169,
+          "balanced_accuracy": 0.3127,
+          "rare_class_mean_f1": 0.2937,
+          "roc_auc_macro_ovr": 0.7634,
+          "roc_auc_weighted_ovr": 0.7475,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.5971,
+              "recall": 0.6206,
+              "f1": 0.6086,
+              "roc_auc": 0.9558,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.5205,
+              "recall": 0.1923,
+              "f1": 0.2808,
+              "roc_auc": 0.7563,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.7318,
+              "recall": 0.4906,
+              "f1": 0.5874,
+              "roc_auc": 0.8949,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.5233,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.2049,
+              "recall": 0.0071,
+              "f1": 0.0137,
+              "roc_auc": 0.6644,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.6804,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.6572,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.685,
+              "recall": 0.6788,
+              "f1": 0.6819,
+              "roc_auc": 0.9368,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.3941,
+              "recall": 0.5829,
+              "f1": 0.4702,
+              "roc_auc": 0.6519,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.426,
+              "recall": 0.5656,
+              "f1": 0.486,
+              "roc_auc": 0.7605,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.4371,
+              "recall": 0.3019,
+              "f1": 0.3571,
+              "roc_auc": 0.9157,
+              "support": 2014
+            }
+          }
+        }
+      }
+    },
+    "GenePT": {
+      "eval_seconds": 801.7,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.456,
+          "macro_f1": 0.3478,
+          "balanced_accuracy": 0.3335,
+          "rare_class_mean_f1": 0.3458,
+          "roc_auc_macro_ovr": 0.6968,
+          "roc_auc_weighted_ovr": 0.7122,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.666,
+              "recall": 0.6311,
+              "f1": 0.6481,
+              "roc_auc": 0.9166,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.5573,
+              "recall": 0.4351,
+              "f1": 0.4887,
+              "roc_auc": 0.7652,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.9193,
+              "recall": 0.5543,
+              "f1": 0.6916,
+              "roc_auc": 0.788,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.4973,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.206,
+              "recall": 0.0767,
+              "f1": 0.1118,
+              "roc_auc": 0.5898,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0393,
+              "recall": 0.0078,
+              "f1": 0.013,
+              "roc_auc": 0.5304,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.0887,
+              "recall": 0.0173,
+              "f1": 0.029,
+              "roc_auc": 0.5397,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.6176,
+              "recall": 0.7169,
+              "f1": 0.6636,
+              "roc_auc": 0.9149,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.4201,
+              "recall": 0.4544,
+              "f1": 0.4366,
+              "roc_auc": 0.6352,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.4136,
+              "recall": 0.6059,
+              "f1": 0.4916,
+              "roc_auc": 0.7401,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.4971,
+              "recall": 0.1688,
+              "f1": 0.252,
+              "roc_auc": 0.7478,
+              "support": 2014
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.5902,
+          "macro_f1": 0.4707,
+          "balanced_accuracy": 0.4601,
+          "rare_class_mean_f1": 0.3488,
+          "roc_auc_macro_ovr": 0.8645,
+          "roc_auc_weighted_ovr": 0.8574,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7366,
+              "recall": 0.7537,
+              "f1": 0.7451,
+              "roc_auc": 0.9901,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.8128,
+              "recall": 0.6237,
+              "f1": 0.7058,
+              "roc_auc": 0.9064,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.7555,
+              "recall": 0.6479,
+              "f1": 0.6976,
+              "roc_auc": 0.9758,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.6699,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.3805,
+              "recall": 0.2923,
+              "f1": 0.3307,
+              "roc_auc": 0.8331,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.181,
+              "recall": 0.0211,
+              "f1": 0.0378,
+              "roc_auc": 0.7523,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.2055,
+              "recall": 0.0737,
+              "f1": 0.1085,
+              "roc_auc": 0.7962,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.8226,
+              "recall": 0.7961,
+              "f1": 0.8091,
+              "roc_auc": 0.9802,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.5766,
+              "recall": 0.5889,
+              "f1": 0.5827,
+              "roc_auc": 0.7936,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.5212,
+              "recall": 0.7209,
+              "f1": 0.605,
+              "roc_auc": 0.8501,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.5684,
+              "recall": 0.5427,
+              "f1": 0.5552,
+              "roc_auc": 0.9622,
+              "support": 2014
+            }
+          }
+        }
+      }
+    },
+    "scVI (30D)": {
+      "eval_seconds": 59.96,
+      "classifiers": {
+        "kNN-5": {
+          "accuracy": 0.5308,
+          "macro_f1": 0.4356,
+          "balanced_accuracy": 0.4351,
+          "rare_class_mean_f1": 0.3497,
+          "roc_auc_macro_ovr": 0.7602,
+          "roc_auc_weighted_ovr": 0.7795,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.6533,
+              "recall": 0.8432,
+              "f1": 0.7362,
+              "roc_auc": 0.9788,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.7291,
+              "recall": 0.635,
+              "f1": 0.6788,
+              "roc_auc": 0.8398,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.7703,
+              "recall": 0.6404,
+              "f1": 0.6994,
+              "roc_auc": 0.8339,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.5027,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.3112,
+              "recall": 0.243,
+              "f1": 0.2729,
+              "roc_auc": 0.6982,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0391,
+              "recall": 0.0117,
+              "f1": 0.018,
+              "roc_auc": 0.5479,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.1259,
+              "recall": 0.0553,
+              "f1": 0.0769,
+              "roc_auc": 0.6077,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.7159,
+              "recall": 0.8011,
+              "f1": 0.7561,
+              "roc_auc": 0.9574,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.5032,
+              "recall": 0.508,
+              "f1": 0.5056,
+              "roc_auc": 0.7149,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.4823,
+              "recall": 0.5884,
+              "f1": 0.5301,
+              "roc_auc": 0.7843,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.5921,
+              "recall": 0.4598,
+              "f1": 0.5176,
+              "roc_auc": 0.8962,
+              "support": 2014
+            }
+          }
+        },
+        "LogReg": {
+          "accuracy": 0.61,
+          "macro_f1": 0.4748,
+          "balanced_accuracy": 0.46,
+          "rare_class_mean_f1": 0.3672,
+          "roc_auc_macro_ovr": 0.8781,
+          "roc_auc_weighted_ovr": 0.866,
+          "per_class": {
+            "CD14+ Monocyte": {
+              "precision": 0.7451,
+              "recall": 0.8261,
+              "f1": 0.7835,
+              "roc_auc": 0.9926,
+              "support": 2749
+            },
+            "CD19+ B": {
+              "precision": 0.8657,
+              "recall": 0.6294,
+              "f1": 0.7288,
+              "roc_auc": 0.9026,
+              "support": 5674
+            },
+            "CD34+": {
+              "precision": 0.9578,
+              "recall": 0.5955,
+              "f1": 0.7344,
               "roc_auc": 0.9651,
+              "support": 267
+            },
+            "CD4+ T Helper2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.7315,
+              "support": 92
+            },
+            "CD4+/CD25 T Reg": {
+              "precision": 0.4236,
+              "recall": 0.2724,
+              "f1": 0.3316,
+              "roc_auc": 0.8469,
+              "support": 5921
+            },
+            "CD4+/CD45RA+/CD25- Naive T": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "roc_auc": 0.7877,
+              "support": 1802
+            },
+            "CD4+/CD45RO+ Memory": {
+              "precision": 0.3125,
+              "recall": 0.0051,
+              "f1": 0.01,
+              "roc_auc": 0.8181,
+              "support": 2945
+            },
+            "CD56+ NK": {
+              "precision": 0.8306,
+              "recall": 0.8321,
+              "f1": 0.8314,
+              "roc_auc": 0.9841,
+              "support": 8440
+            },
+            "CD8+ Cytotoxic T": {
+              "precision": 0.5582,
+              "recall": 0.641,
+              "f1": 0.5968,
+              "roc_auc": 0.8022,
+              "support": 19941
+            },
+            "CD8+/CD45RA+ Naive Cytotoxic": {
+              "precision": 0.5382,
+              "recall": 0.7287,
+              "f1": 0.6191,
+              "roc_auc": 0.8597,
+              "support": 16032
+            },
+            "Dendritic": {
+              "precision": 0.6586,
+              "recall": 0.5298,
+              "f1": 0.5872,
+              "roc_auc": 0.9683,
               "support": 2014
             }
           }
@@ -743,7 +2175,7 @@
       }
     },
     "CellPLM": {
-      "eval_seconds": 367.08,
+      "eval_seconds": 282.71,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.5669,
@@ -761,9 +2193,9 @@
               "support": 2749
             },
             "CD19+ B": {
-              "precision": 0.781,
+              "precision": 0.7809,
               "recall": 0.6086,
-              "f1": 0.6841,
+              "f1": 0.684,
               "roc_auc": 0.8308,
               "support": 5674
             },
@@ -833,7 +2265,7 @@
           }
         },
         "LogReg": {
-          "accuracy": 0.6245,
+          "accuracy": 0.6242,
           "macro_f1": 0.4987,
           "balanced_accuracy": 0.4972,
           "rare_class_mean_f1": 0.42,
@@ -841,16 +2273,16 @@
           "roc_auc_weighted_ovr": 0.8756,
           "per_class": {
             "CD14+ Monocyte": {
-              "precision": 0.7445,
-              "recall": 0.8596,
-              "f1": 0.7979,
+              "precision": 0.7451,
+              "recall": 0.8603,
+              "f1": 0.7986,
               "roc_auc": 0.9937,
               "support": 2749
             },
             "CD19+ B": {
               "precision": 0.9095,
-              "recall": 0.6056,
-              "f1": 0.727,
+              "recall": 0.6057,
+              "f1": 0.7272,
               "roc_auc": 0.9199,
               "support": 5674
             },
@@ -869,9 +2301,9 @@
               "support": 92
             },
             "CD4+/CD25 T Reg": {
-              "precision": 0.4334,
-              "recall": 0.3738,
-              "f1": 0.4014,
+              "precision": 0.4323,
+              "recall": 0.3741,
+              "f1": 0.4011,
               "roc_auc": 0.8662,
               "support": 5921
             },
@@ -883,37 +2315,37 @@
               "support": 1802
             },
             "CD4+/CD45RO+ Memory": {
-              "precision": 0.2436,
-              "recall": 0.0228,
-              "f1": 0.0416,
+              "precision": 0.2462,
+              "recall": 0.0221,
+              "f1": 0.0405,
               "roc_auc": 0.8473,
               "support": 2945
             },
             "CD56+ NK": {
-              "precision": 0.8319,
-              "recall": 0.8534,
+              "precision": 0.832,
+              "recall": 0.8533,
               "f1": 0.8425,
               "roc_auc": 0.9868,
               "support": 8440
             },
             "CD8+ Cytotoxic T": {
-              "precision": 0.6187,
-              "recall": 0.5808,
-              "f1": 0.5991,
+              "precision": 0.6181,
+              "recall": 0.5805,
+              "f1": 0.5987,
               "roc_auc": 0.8103,
               "support": 19941
             },
             "CD8+/CD45RA+ Naive Cytotoxic": {
-              "precision": 0.5344,
-              "recall": 0.8096,
-              "f1": 0.6438,
-              "roc_auc": 0.8675,
+              "precision": 0.5341,
+              "recall": 0.8088,
+              "f1": 0.6434,
+              "roc_auc": 0.8674,
               "support": 16032
             },
             "Dendritic": {
-              "precision": 0.6681,
-              "recall": 0.5328,
-              "f1": 0.5928,
+              "precision": 0.6692,
+              "recall": 0.5333,
+              "f1": 0.5935,
               "roc_auc": 0.9732,
               "support": 2014
             }
@@ -922,7 +2354,7 @@
       }
     },
     "Geneformer V1 10M": {
-      "eval_seconds": 80.1,
+      "eval_seconds": 92.27,
       "classifiers": {
         "kNN-5": {
           "accuracy": 0.483,
@@ -1012,45 +2444,45 @@
           }
         },
         "LogReg": {
-          "accuracy": 0.5788,
+          "accuracy": 0.5789,
           "macro_f1": 0.4547,
-          "balanced_accuracy": 0.4515,
-          "rare_class_mean_f1": 0.3664,
-          "roc_auc_macro_ovr": 0.8587,
+          "balanced_accuracy": 0.4518,
+          "rare_class_mean_f1": 0.3661,
+          "roc_auc_macro_ovr": 0.8586,
           "roc_auc_weighted_ovr": 0.8422,
           "per_class": {
             "CD14+ Monocyte": {
-              "precision": 0.7515,
-              "recall": 0.8076,
+              "precision": 0.7505,
+              "recall": 0.8087,
               "f1": 0.7785,
               "roc_auc": 0.9916,
               "support": 2749
             },
             "CD19+ B": {
-              "precision": 0.8539,
-              "recall": 0.5911,
+              "precision": 0.8543,
+              "recall": 0.5909,
               "f1": 0.6986,
               "roc_auc": 0.8956,
               "support": 5674
             },
             "CD34+": {
-              "precision": 0.7313,
-              "recall": 0.7341,
-              "f1": 0.7327,
-              "roc_auc": 0.9688,
+              "precision": 0.7269,
+              "recall": 0.7378,
+              "f1": 0.7323,
+              "roc_auc": 0.9681,
               "support": 267
             },
             "CD4+ T Helper2": {
               "precision": 0.0,
               "recall": 0.0,
               "f1": 0.0,
-              "roc_auc": 0.7039,
+              "roc_auc": 0.7033,
               "support": 92
             },
             "CD4+/CD25 T Reg": {
-              "precision": 0.3957,
-              "recall": 0.1848,
-              "f1": 0.2519,
+              "precision": 0.3944,
+              "recall": 0.1843,
+              "f1": 0.2512,
               "roc_auc": 0.8023,
               "support": 5921
             },
@@ -1062,37 +2494,37 @@
               "support": 1802
             },
             "CD4+/CD45RO+ Memory": {
-              "precision": 0.2148,
+              "precision": 0.2164,
               "recall": 0.0098,
               "f1": 0.0188,
               "roc_auc": 0.78,
               "support": 2945
             },
             "CD56+ NK": {
-              "precision": 0.8047,
+              "precision": 0.805,
               "recall": 0.7954,
-              "f1": 0.8,
+              "f1": 0.8002,
               "roc_auc": 0.9773,
               "support": 8440
             },
             "CD8+ Cytotoxic T": {
               "precision": 0.5197,
-              "recall": 0.6059,
-              "f1": 0.5595,
+              "recall": 0.6063,
+              "f1": 0.5596,
               "roc_auc": 0.7672,
               "support": 19941
             },
             "CD8+/CD45RA+ Naive Cytotoxic": {
-              "precision": 0.5056,
-              "recall": 0.7097,
-              "f1": 0.5905,
+              "precision": 0.506,
+              "recall": 0.7096,
+              "f1": 0.5907,
               "roc_auc": 0.8388,
               "support": 16032
             },
             "Dendritic": {
-              "precision": 0.6226,
-              "recall": 0.5283,
-              "f1": 0.5716,
+              "precision": 0.6243,
+              "recall": 0.5273,
+              "f1": 0.5717,
               "roc_auc": 0.9686,
               "support": 2014
             }

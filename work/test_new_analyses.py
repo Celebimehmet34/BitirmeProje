@@ -163,7 +163,8 @@ def test_fastapi_endpoints():
     assert r_meta.status_code == 200, r_meta.text
     meta = r_meta.json()
     assert len(meta["builtin_datasets"]) == 6
-    assert len(meta["scopes"]) == 2
+    assert len(meta["scopes"]) == 3
+    assert any(s["value"] == "6xall" for s in meta["scopes"])
 
     r_fr6 = client.get("/api/significance/friedman?scope=6x6&metric=macro_f1&classifier=best&alpha=0.05")
     assert r_fr6.status_code == 200, r_fr6.text

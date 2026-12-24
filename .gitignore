@@ -19,8 +19,9 @@ work/uce_assets/
 work/cellplm_assets/
 work/raw_downloads/
 data/pbmc68k_benchmark_full.h5ad
-work/cellplm_local_pbmc68k_full_embeddings.h5ad
-work/geneformer_v1_local_pbmc68k_full_embeddings.h5ad
+work/*_local_pbmc68k_full_embeddings.h5ad
+work/scfoundation_local_pbmc68k_10000_embeddings.h5ad
+work/genept_local_pbmc68k_10000_embeddings.h5ad
 work/tectonic-cache/
 work/fontconfig/
 work/build-en/

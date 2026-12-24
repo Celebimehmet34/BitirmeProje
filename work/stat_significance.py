@@ -456,22 +456,22 @@ def _extract_model_score(
 
 
 def compute_friedman_nemenyi(
-    scope: str = "6x6",
+    scope: str = "6xall",
     metric: str = "macro_f1",
     classifier: str = "best",
     alpha: float = 0.05,
     use_cache: bool = True,
 ) -> dict[str, Any]:
     """Run multi-dataset Friedman test + Nemenyi post-hoc CD analysis."""
-    if scope not in ("6x6", "3xall"):
-        raise ValueError("Kapsam '6x6' veya '3xall' olmalıdır.")
+    if scope not in ("6xall", "6x6", "3xall"):
+        raise ValueError("Kapsam '6xall', '6x6' veya '3xall' olmalıdır.")
     if metric not in ("macro_f1", "roc_auc", "overall_scib"):
         raise ValueError("Metrik 'macro_f1', 'roc_auc' veya 'overall_scib' olmalıdır.")
 
     eff_clf = "label_free" if metric == "overall_scib" else classifier
     cache_file = CACHE_DIR / f"friedman_{scope}_{metric}_{eff_clf}_{str(alpha).replace('.', '_')}.json"
 
-    ds_keys = ALL_6_KEYS if scope == "6x6" else CORE_3_KEYS
+    ds_keys = ALL_6_KEYS if scope in ("6xall", "6x6") else CORE_3_KEYS
     json_paths = [WORK / f"{BUILTIN_TAG_MAP[k]['tag']}_comprehensive_results.json" for k in ds_keys]
     latest_mtime = max((p.stat().st_mtime for p in json_paths if p.exists()), default=0.0)
     if use_cache and cache_file.exists() and cache_file.stat().st_mtime >= latest_mtime:
@@ -495,7 +495,7 @@ def compute_friedman_nemenyi(
 
     candidate_models = list(COMMON_6_MODELS if scope == "6x6" else CORE_ALL_SUPERVISED_MODELS)
     if metric == "overall_scib" and "Harmony (HVG+PCA)" not in candidate_models:
-        if scope == "3xall":
+        if scope in ("6xall", "3xall"):
             candidate_models.insert(4, "Harmony (HVG+PCA)")
 
     # Keep only models present across ALL loaded datasets (complete block design)
@@ -580,9 +580,14 @@ def compute_friedman_nemenyi(
         "overall_scib": "scIB Overall",
     }
 
+    scope_labels = {
+        "6xall": "6 Veri Seti × Tüm Modeller",
+        "6x6": "6 Veri Seti × 6 Ortak Model",
+        "3xall": "3 Ana Doku × Tüm Modeller",
+    }
     payload = {
         "scope": scope,
-        "scope_label": "6 Veri Seti × 6 Ortak Model" if scope == "6x6" else "3 Ana Doku × Tüm Modeller",
+        "scope_label": scope_labels[scope],
         "metric": metric,
         "metric_label": metric_labels[metric],
         "classifier": eff_clf,
@@ -627,7 +632,7 @@ def compute_friedman_nemenyi(
 
 def precompute_all():
     print("Precomputing statistical significance caches...")
-    for scope in ("6x6", "3xall"):
+    for scope in ("6xall", "6x6", "3xall"):
         for metric in ("macro_f1", "roc_auc", "overall_scib"):
             res = compute_friedman_nemenyi(scope=scope, metric=metric, classifier="best", alpha=0.05, use_cache=True)
             fr = res["friedman"]
