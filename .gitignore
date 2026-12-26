@@ -72,3 +72,12 @@ work/model_input_validation.json
 webapp/storage/
 work/cache/
 work/finetuning/folds/
+
+# Local-only drafts, LaTeX source, presentation builds, and legacy pilot scripts
+colab/
+raporlar/
+makale/
+work/evaluate_pilot.py
+work/prepare_kang_pilot.py
+work/reduce_references_15.py
+work/translate_report_en.py
