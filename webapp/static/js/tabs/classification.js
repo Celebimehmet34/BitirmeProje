@@ -24,17 +24,21 @@ export function renderClassification(view) {
       const reps = meta.representations;
       const initial = Object.keys(reps).filter((n) => reps[n].supervised_ok !== false && !/scBERT \(mean all\)/.test(n));
       const picker = methodPicker(reps, { supervised: true, initial });
+      const incRaw = el("input", { type: "checkbox", checked: false });
       const clfs = checkboxGroup(state.system.classifiers.map((c) => ({ value: c, label: c })), state.system.classifiers);
       container.append(
         el("h4", { class: "mb" }, "Temsiller"), picker,
+        el("label", { class: "check mt" }, incRaw, "Ham sayım matrisini (Raw Counts) dahil et"),
+        el("div", { class: "help" }, "Hiç ön işleme/temsil olmadan doğrudan ham gen sayımlarıyla alt sınırı ölçer."),
         el("h4", { class: "mb mt" }, "Sınıflandırıcılar"), clfs,
         el("div", { class: "help mt" }, "kNN-5 (kosinüs), LogReg (L2 lineer probe), SVM-RBF, MLP (256→128)."));
       return {
         getParams() {
           const methods = picker.getSelected();
-          if (!methods.length) throw new Error("En az bir temsil seçin");
+          const include_raw = incRaw.checked;
+          if (!methods.length && !include_raw) throw new Error("En az bir temsil veya ham sayım seçin");
           if (!clfs.getSelected().length) throw new Error("En az bir sınıflandırıcı seçin");
-          return { methods, classifiers: clfs.getSelected() };
+          return { methods, include_raw, classifiers: clfs.getSelected() };
         },
       };
     },

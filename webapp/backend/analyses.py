@@ -118,27 +118,44 @@ def run_classification(ds_id: str, params: dict, ctx):
     import evaluate_benchmark as eb
 
     dc = get_context(ds_id)
-    methods = params.get("methods") or []
+    methods = list(params.get("methods") or [])
+    include_raw = bool(params.get("include_raw", False))
     classifiers = [c for c in (params.get("classifiers") or CLASSIFIERS) if c in CLASSIFIERS]
     if not classifiers:
         raise ValueError("En az bir sınıflandırıcı seçin")
-    _check_methods(dc, methods, supervised=True)
+    reg_methods = [m for m in methods if m != "Raw Counts"]
+    if reg_methods:
+        _check_methods(dc, reg_methods, supervised=True)
+    run_list = list(reg_methods)
+    if (include_raw or "Raw Counts" in methods) and "Raw Counts" not in run_list:
+        run_list.append("Raw Counts")
+    if not run_list:
+        raise ValueError("En az bir yöntem seçin")
     folds = dc.folds()
     classes = sorted(np.unique(dc.labels).tolist())
-    ctx.log(f"{len(methods)} yöntem × {len(classifiers)} sınıflandırıcı, {len(folds)} kat (her katta bir {'katman' if dc.pseudo_batch else 'batch/donör'} test)")
+    ctx.log(f"{len(run_list)} yöntem × {len(classifiers)} sınıflandırıcı, {len(folds)} kat (her katta bir {'katman' if dc.pseudo_batch else 'batch/donör'} test)")
     out = {}
     oof_payload = {
         "labels": np.asarray(dc.labels, dtype=str),
         "classes": np.asarray(classes, dtype=str),
     }
     pred_map = {}
-    for i, name in enumerate(methods):
-        ctx.progress(i / len(methods), f"{name} değerlendiriliyor ({i + 1}/{len(methods)})")
-        if dc.is_fold_baseline(name):
+    for i, name in enumerate(run_list):
+        ctx.progress(i / len(run_list), f"{name} değerlendiriliyor ({i + 1}/{len(run_list)})")
+        if name == "Raw Counts":
+            from scipy import sparse
+            raw_x = dc.adata.X
+            matrix = raw_x.tocsr().astype(np.float32) if sparse.issparse(raw_x) else sparse.csr_matrix(raw_x, dtype=np.float32)
+            repr_name = "Raw Counts"
+            rep_kind = "baseline"
+            ctx.log(f"▶ Raw Counts ({matrix.shape[1]} gen, ham sayım alt sınırı)")
+        elif dc.is_fold_baseline(name):
             matrix, repr_name = dc.log1p, name
+            rep_kind = dc.rep_info(name)["kind"]
             ctx.log(f"▶ {name}: her katta yalnızca eğitim hücrelerine yeniden uydurulur (sızıntısız)")
         else:
             matrix, repr_name = dc.rep(name), name
+            rep_kind = dc.rep_info(name)["kind"]
             ctx.log(f"▶ {name} ({matrix.shape[1]}D)")
         metrics, preds_by_clf, probs_by_clf, secs = eb.evaluate_classification(
             repr_name, matrix, dc.labels, folds, classifiers,
@@ -156,7 +173,7 @@ def run_classification(ds_id: str, params: dict, ctx):
                 m = dc.batches == b
                 per_batch[str(b)] = round(float(f1_score(dc.labels[m], preds[m], labels=sorted(np.unique(dc.labels[m])), average="macro", zero_division=0)), 4)
             metrics[clf]["per_batch_macro_f1"] = per_batch
-        out[name] = {"eval_seconds": secs, "kind": dc.rep_info(name)["kind"], "classifiers": metrics}
+        out[name] = {"eval_seconds": secs, "kind": rep_kind, "classifiers": metrics}
         best = max(metrics.items(), key=lambda kv: kv[1]["macro_f1"])
         auc_val = best[1].get("roc_auc_macro_ovr")
         auc_str = f", AUC = {auc_val:.4f}" if auc_val is not None else ""
